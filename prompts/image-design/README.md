@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**795 prompts in this category**
+**794 prompts in this category**
 
 ## Table of Contents
 
@@ -322,7 +322,6 @@
 - [Girls](girls.md)
 - [Glacier Calving into a Turquoise Arctic Fjord](glacier-calving-into-a-turquoise-arctic-fjord.md)
 - [Glacier Calving into a Turquoise Arctic Fjord (Image-to-Video Animation)](glacier-calving-into-a-turquoise-arctic-fjord-image-to-video-animation.md)
-- [Glam Horror Editorial Portrait](glam-horror-editorial-portrait.md)
 - [Glass Igloos Glowing Under a Green and Violet Aurora in Snowy Lapland](glass-igloos-glowing-under-a-green-and-violet-aurora-in-snowy-lapland.md)
 - [Glass Igloos Under the Northern Lights (Image-to-Video Animation)](glass-igloos-under-the-northern-lights-image-to-video-animation.md)
 - [Glassblower Shaping a Cobalt Vase at Golden Hour](glassblower-shaping-a-cobalt-vase-at-golden-hour.md)

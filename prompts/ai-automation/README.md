@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**186 prompts in this category**
+**187 prompts in this category**
 
 ## Table of Contents
 
@@ -89,6 +89,7 @@
 - [General Assistant System Prompt](general-assistant-system-prompt.md)
 - [Generate an enhanced command prompt](generate-an-enhanced-command-prompt.md)
 - [Generate GitLab CI Templates](generate-gitlab-ci-templates.md)
+- [Glam Horror Editorial Portrait](glam-horror-editorial-portrait.md)
 - [Gmail Search Strings](gmail-search-strings.md)
 - [god mode](god-mode.md)
 - [Golden Hour Backlit Profile Portrait](golden-hour-backlit-profile-portrait.md)
