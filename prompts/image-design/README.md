@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**792 prompts in this category**
+**791 prompts in this category**
 
 ## Table of Contents
 
@@ -504,7 +504,6 @@
 - [Nostalgic Anime Development Board: Character Sheet + 8-Frame Storyboard (The Summer Detour)](nostalgic-anime-development-board-character-sheet-8-frame-storyboard-the-summer-detour.md)
 - [Ocean of Memories: 30-Second Dawn Beach with Glowing Bottles (16:9 Video)](ocean-of-memories-30-second-dawn-beach-with-glowing-bottles-16-9-video.md)
 - [Off The Beaten Path](off-the-beaten-path.md)
-- [Ominous Clown Cosplay Duo Portrait](ominous-clown-cosplay-duo-portrait.md)
 - [Online Review Text Generator](online-review-text-generator.md)
 - [Only Bad Movie Recs](only-bad-movie-recs.md)
 - [Open Source LLM Guide](open-source-llm-guide.md)

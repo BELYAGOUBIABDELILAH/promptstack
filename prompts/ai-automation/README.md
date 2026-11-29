@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**188 prompts in this category**
+**189 prompts in this category**
 
 ## Table of Contents
 
@@ -129,6 +129,7 @@
 - [Nostalgic Mixed-Media Memory Card](nostalgic-mixed-media-memory-card.md)
 - [Nurse](nurse.md)
 - [Odds daily](odds-daily.md)
+- [Ominous Clown Cosplay Duo Portrait](ominous-clown-cosplay-duo-portrait.md)
 - [Orchestrate Multi-Agent Workflows](orchestrate-multi-agent-workflows.md)
 - [Parallel Agents With Goal](parallel-agents-with-goal.md)
 - [pdfcount](pdfcount.md)
