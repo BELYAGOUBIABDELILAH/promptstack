@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-11-29T09:20:52.692Z",
+  "last_updated": "2026-11-29T10:20:55.479Z",
   "page": 32,
   "per_page": 100,
-  "total": 3853,
+  "total": 3854,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_370782369222",
+      "slug": "senior-ai-data-engineering-meta-prompt-generator",
+      "title": "Senior AI & Data Engineering Meta-Prompt Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "platform",
+          "default": "[ChatGPT/Gemini/Claude]"
+        },
+        {
+          "name": "task",
+          "default": "[task]"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_370782369222.json"
+    },
     {
       "id": "opl_85aa22972a2f",
       "slug": "senior-backend-engineer",
@@ -1230,15 +1248,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e52051c9ee20.json"
-    },
-    {
-      "id": "opl_04d22b3eb11a",
-      "slug": "social-media-strategist",
-      "title": "Social Media Strategist",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_04d22b3eb11a.json"
     }
   ]
 }

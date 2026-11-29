@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T09:20:52.692Z",
+  "last_updated": "2026-11-29T10:20:55.479Z",
   "page": 37,
   "per_page": 100,
-  "total": 3853,
+  "total": 3854,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_6c2f88e3882f",
+      "slug": "trustshield",
+      "title": "TrustShield",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6c2f88e3882f.json"
+    },
     {
       "id": "opl_2ccd1f1bfb75",
       "slug": "tts-announcement-creator",
@@ -1162,36 +1171,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1079a1c69ed9.json"
-    },
-    {
-      "id": "opl_b339d6db9a11",
-      "slug": "vfd-fault-code-explainer",
-      "title": "VFD Fault Code Explainer",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "Drive make, model and firmware if known",
-          "default": null
-        },
-        {
-          "name": "Driven load",
-          "default": "conveyor"
-        },
-        {
-          "name": "Fault code and text",
-          "default": null
-        },
-        {
-          "name": "Motor nameplate",
-          "default": " kW or HP, volts, FLA, rpm"
-        },
-        {
-          "name": "When it trips",
-          "default": "on start, at full speed, on stop, random"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b339d6db9a11.json"
     }
   ]
 }

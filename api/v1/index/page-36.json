@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T09:20:52.692Z",
+  "last_updated": "2026-11-29T10:20:55.479Z",
   "page": 36,
   "per_page": 100,
-  "total": 3853,
+  "total": 3854,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_57738c3f8da2",
+      "slug": "text-brevity-assistant",
+      "title": "Text Brevity Assistant",
+      "category": "Documentation",
+      "folder": "documentation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_57738c3f8da2.json"
+    },
     {
       "id": "opl_c3f097db2c80",
       "slug": "text-cleaner-remove-format-elements",
@@ -1115,15 +1124,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_47de518607eb.json"
-    },
-    {
-      "id": "opl_6c2f88e3882f",
-      "slug": "trustshield",
-      "title": "TrustShield",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6c2f88e3882f.json"
     }
   ]
 }

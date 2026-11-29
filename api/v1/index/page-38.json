@@ -1,12 +1,42 @@
 {
-  "last_updated": "2026-11-29T09:20:52.692Z",
+  "last_updated": "2026-11-29T10:20:55.479Z",
   "page": 38,
   "per_page": 100,
-  "total": 3853,
+  "total": 3854,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_b339d6db9a11",
+      "slug": "vfd-fault-code-explainer",
+      "title": "VFD Fault Code Explainer",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "Drive make, model and firmware if known",
+          "default": null
+        },
+        {
+          "name": "Driven load",
+          "default": "conveyor"
+        },
+        {
+          "name": "Fault code and text",
+          "default": null
+        },
+        {
+          "name": "Motor nameplate",
+          "default": " kW or HP, volts, FLA, rpm"
+        },
+        {
+          "name": "When it trips",
+          "default": "on start, at full speed, on stop, random"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b339d6db9a11.json"
+    },
     {
       "id": "opl_585e5e97120d",
       "slug": "vibe-coding-master",
@@ -1077,15 +1107,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4c38d3273535.json"
-    },
-    {
-      "id": "opl_94f65e0038fb",
-      "slug": "wide-angle-fashion-portrait-with-a-giant-chess-queen",
-      "title": "Wide-Angle Fashion Portrait with a Giant Chess Queen",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_94f65e0038fb.json"
     }
   ]
 }

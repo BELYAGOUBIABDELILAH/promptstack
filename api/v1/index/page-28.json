@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-11-29T09:20:52.692Z",
+  "last_updated": "2026-11-29T10:20:55.479Z",
   "page": 28,
   "per_page": 100,
-  "total": 3853,
+  "total": 3854,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_3a23ff6e184e",
+      "slug": "prd-and-technical-documentation-generator",
+      "title": "prd-and-technical-documentation-generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "documentType",
+          "default": "PRD"
+        },
+        {
+          "name": "productFeature",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3a23ff6e184e.json"
+    },
     {
       "id": "opl_52f4c863cf68",
       "slug": "pre-interview-intelligence-dossier",
@@ -1208,15 +1226,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f8adb947547e.json"
-    },
-    {
-      "id": "opl_d63a232d7c7c",
-      "slug": "prompt-to-learn-free-ai-website-which-will-be-most-useful-fo",
-      "title": "Prompt to learn free AI website which will be most useful for me to use for free",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d63a232d7c7c.json"
     }
   ]
 }
