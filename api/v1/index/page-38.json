@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 38,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_1079a1c69ed9",
+      "slug": "version-review",
+      "title": "Version Review",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1079a1c69ed9.json"
+    },
     {
       "id": "opl_b339d6db9a11",
       "slug": "vfd-fault-code-explainer",
@@ -1098,15 +1107,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_611c77c098de.json"
-    },
-    {
-      "id": "opl_4c38d3273535",
-      "slug": "wickedsmaht-fun",
-      "title": "Wickedsmaht.fun",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4c38d3273535.json"
     }
   ]
 }

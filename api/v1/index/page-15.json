@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 15,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prompts": [
+    {
+      "id": "opl_8699e946133f",
+      "slug": "expert-discovery-interviewer-guide",
+      "title": "Expert Discovery Interviewer Guide",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8699e946133f.json"
+    },
     {
       "id": "opl_861fd85c03e6",
       "slug": "expert-discrete-mathematics-exam-answering",
@@ -1217,15 +1226,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cfb264f13b73.json"
-    },
-    {
-      "id": "opl_57c6848a686e",
-      "slug": "food-scout",
-      "title": "Food Scout",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_57c6848a686e.json"
     }
   ]
 }

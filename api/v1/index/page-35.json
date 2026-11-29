@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 35,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_dee61f047436",
+      "slug": "swot-analysis-for-political-risk-and-international-relations",
+      "title": "SWOT Analysis for Political Risk and International Relations",
+      "category": "General",
+      "folder": "general",
+      "variables": [
+        {
+          "name": "region",
+          "default": null
+        },
+        {
+          "name": "scenario",
+          "default": null
+        },
+        {
+          "name": "timeline",
+          "default": "current"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dee61f047436.json"
+    },
     {
       "id": "opl_8248134b0366",
       "slug": "symbiote-suit-editorial-portrait",
@@ -988,15 +1010,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d68ed59646cb.json"
-    },
-    {
-      "id": "opl_3685695c6976",
-      "slug": "text-based-adventure-game",
-      "title": "Text Based Adventure Game",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3685695c6976.json"
     }
   ]
 }

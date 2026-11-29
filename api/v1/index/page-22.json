@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 22,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_5570efe3d750",
+      "slug": "llm-api-guide",
+      "title": "LLM API Guide",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5570efe3d750.json"
+    },
     {
       "id": "opl_148eee2bf64b",
       "slug": "llm-application-taste",
@@ -1178,24 +1187,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a86a9f2e7477.json"
-    },
-    {
-      "id": "opl_ce5cb18e7407",
-      "slug": "master-storyteller-and-sales-copywriter-prompt",
-      "title": "Master Storyteller and Sales Copywriter Prompt",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "e.g. FinesseOS",
-          "default": null
-        },
-        {
-          "name": "FinesseOS",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ce5cb18e7407.json"
     }
   ]
 }

@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 20,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_0a88c8966dba",
+      "slug": "ios-localization-file-translation",
+      "title": "iOS Localization File Translation",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "APP_NAME",
+          "default": null
+        },
+        {
+          "name": "TARGET_LANGUAGE",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0a88c8966dba.json"
+    },
     {
       "id": "opl_68de381b1454",
       "slug": "ios-recipe-generator-create-recipes-from-available-ingredien",
@@ -1028,15 +1046,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8f53a7dbaf20.json"
-    },
-    {
-      "id": "opl_9fe6818a172b",
-      "slug": "kubernetes-taste",
-      "title": "Kubernetes taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9fe6818a172b.json"
     }
   ]
 }

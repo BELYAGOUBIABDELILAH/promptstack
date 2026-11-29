@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 12,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prompts": [
+    {
+      "id": "opl_6c84e200afa3",
+      "slug": "data-visualization-taste",
+      "title": "Data Visualization taste",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6c84e200afa3.json"
+    },
     {
       "id": "opl_679aa4555bc8",
       "slug": "database-architect-agent-role",
@@ -1197,15 +1206,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_01a9313158e6.json"
-    },
-    {
-      "id": "opl_e70fe0b69fb3",
-      "slug": "dictated-email-formatter",
-      "title": "Dictated email formatter",
-      "category": "Sales & Business",
-      "folder": "sales-business",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e70fe0b69fb3.json"
     }
   ]
 }

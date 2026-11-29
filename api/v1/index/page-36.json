@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 36,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_3685695c6976",
+      "slug": "text-based-adventure-game",
+      "title": "Text Based Adventure Game",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3685695c6976.json"
+    },
     {
       "id": "opl_57738c3f8da2",
       "slug": "text-brevity-assistant",
@@ -1115,15 +1124,6 @@
       "folder": "business-career",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_45f7e59d41ba.json"
-    },
-    {
-      "id": "opl_47de518607eb",
-      "slug": "troubleshoot-production-issue",
-      "title": "Troubleshoot Production Issue",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_47de518607eb.json"
     }
   ]
 }

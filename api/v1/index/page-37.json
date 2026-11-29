@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 37,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_47de518607eb",
+      "slug": "troubleshoot-production-issue",
+      "title": "Troubleshoot Production Issue",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_47de518607eb.json"
+    },
     {
       "id": "opl_6c2f88e3882f",
       "slug": "trustshield",
@@ -1162,15 +1171,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6ea05c94dc81.json"
-    },
-    {
-      "id": "opl_1079a1c69ed9",
-      "slug": "version-review",
-      "title": "Version Review",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1079a1c69ed9.json"
     }
   ]
 }

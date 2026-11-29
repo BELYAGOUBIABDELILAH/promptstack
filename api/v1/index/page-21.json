@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 21,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_9fe6818a172b",
+      "slug": "kubernetes-taste",
+      "title": "Kubernetes taste",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9fe6818a172b.json"
+    },
     {
       "id": "opl_e24f6534cab4",
       "slug": "la-llorona-intro-scene",
@@ -1280,15 +1289,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0d93a7243452.json"
-    },
-    {
-      "id": "opl_5570efe3d750",
-      "slug": "llm-api-guide",
-      "title": "LLM API Guide",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5570efe3d750.json"
     }
   ]
 }

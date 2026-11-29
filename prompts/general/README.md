@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**161 prompts in this category**
+**162 prompts in this category**
 
 ## Table of Contents
 
@@ -17,6 +17,7 @@
 - [automatic job apply](automatic-job-apply.md)
 - [Aws transform](aws-transform.md)
 - [Azulejo Blue-and-White Tile Mural of a Sardine Fishing Boat at Dawn](azulejo-blue-and-white-tile-mural-of-a-sardine-fishing-boat-at-dawn.md)
+- [Based on Everything You Know About Me, Carve This Pumpkin (Personalized Jack-o'-Lantern)](based-on-everything-you-know-about-me-carve-this-pumpkin-per.md)
 - [Based on everything you know about me, roast and don't hold back. Say it in Portuguese slang Just like this, but add way more português swear words](based-on-everything-you-know-about-me-roast-and-don-t-hold-back-say-it-in-portuguese-slang-just-like-this-but-add-way-mo.md)
 - [Başlık](basl-k.md)
 - [Batik Textile Pattern of Twin Peacocks and Lotus Ponds](batik-textile-pattern-of-twin-peacocks-and-lotus-ponds.md)

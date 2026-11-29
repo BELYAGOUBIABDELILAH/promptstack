@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 32,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_d3297de90aa3",
+      "slug": "senior-academic-advisor",
+      "title": "Senior Academic Advisor",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d3297de90aa3.json"
+    },
     {
       "id": "opl_370782369222",
       "slug": "senior-ai-data-engineering-meta-prompt-generator",
@@ -1230,24 +1239,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d4fa5ec0233.json"
-    },
-    {
-      "id": "opl_e52051c9ee20",
-      "slug": "social-media-post-creator-for-recruitment",
-      "title": "Social Media Post Creator for Recruitment",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "contactEmail",
-          "default": null
-        },
-        {
-          "name": "location",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e52051c9ee20.json"
     }
   ]
 }

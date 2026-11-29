@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 34,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_ac60a86ce75a",
+      "slug": "step-3b-creative-exploration",
+      "title": "Step 3b: Creative Exploration",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ac60a86ce75a.json"
+    },
     {
       "id": "opl_fb150cc7272c",
       "slug": "step-4a-implementation-plan",
@@ -1139,28 +1148,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dbefb7cdddb0.json"
-    },
-    {
-      "id": "opl_dee61f047436",
-      "slug": "swot-analysis-for-political-risk-and-international-relations",
-      "title": "SWOT Analysis for Political Risk and International Relations",
-      "category": "General",
-      "folder": "general",
-      "variables": [
-        {
-          "name": "region",
-          "default": null
-        },
-        {
-          "name": "scenario",
-          "default": null
-        },
-        {
-          "name": "timeline",
-          "default": "current"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dee61f047436.json"
     }
   ]
 }

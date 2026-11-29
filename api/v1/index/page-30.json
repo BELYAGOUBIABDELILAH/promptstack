@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 30,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_21721b391d32",
+      "slug": "realistic-food-image-generator",
+      "title": "Realistic Food Image Generator",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "FOOD_NAME",
+          "default": "Fried chicken tenders with french fries"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_21721b391d32.json"
+    },
     {
       "id": "opl_6b9bd925efac",
       "slug": "realistic-i-mage-json-prompt",
@@ -1055,15 +1069,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_31dd1cda63c5.json"
-    },
-    {
-      "id": "opl_91d4e257084e",
-      "slug": "risograph-print-of-a-crowded-night-train-carriage",
-      "title": "Risograph Print of a Crowded Night Train Carriage",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_91d4e257084e.json"
     }
   ]
 }

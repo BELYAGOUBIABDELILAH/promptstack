@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 9,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prompts": [
+    {
+      "id": "opl_1bd52a218048",
+      "slug": "code-review-by-coderabit",
+      "title": "Code Review by CodeRabit",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1bd52a218048.json"
+    },
     {
       "id": "opl_6f1b265e0e37",
       "slug": "code-review-discussion",
@@ -1310,15 +1319,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e81a9613507a.json"
-    },
-    {
-      "id": "opl_99ebe5124654",
-      "slug": "contextual-email-responder",
-      "title": "Contextual Email Responder",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_99ebe5124654.json"
     }
   ]
 }

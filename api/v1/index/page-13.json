@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 13,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prompts": [
+    {
+      "id": "opl_e70fe0b69fb3",
+      "slug": "dictated-email-formatter",
+      "title": "Dictated email formatter",
+      "category": "Sales & Business",
+      "folder": "sales-business",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e70fe0b69fb3.json"
+    },
     {
       "id": "opl_87359ce13b50",
       "slug": "dictated-system-prompt-editor",
@@ -1121,15 +1130,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c6a91428882b.json"
-    },
-    {
-      "id": "opl_c5338c34f12c",
-      "slug": "editing-improving-texts",
-      "title": "Editing improving texts",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c5338c34f12c.json"
     }
   ]
 }

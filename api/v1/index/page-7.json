@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 7,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-6.json",
   "prompts": [
+    {
+      "id": "opl_6250f511e2a6",
+      "slug": "business-contract-generator",
+      "title": "Business Contract Generator",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6250f511e2a6.json"
+    },
     {
       "id": "opl_9c040e5bab6d",
       "slug": "business-engineer-dashboard-creator",
@@ -1156,24 +1165,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_92865b5ff4be.json"
-    },
-    {
-      "id": "opl_fd4c648dbe64",
-      "slug": "chinese-to-english-translation-proofreading-expert",
-      "title": "Chinese to English Translation Proofreading Expert",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "input",
-          "default": null
-        },
-        {
-          "name": "output",
-          "default": "Hello"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fd4c648dbe64.json"
     }
   ]
 }

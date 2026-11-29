@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-11-29T12:20:51.756Z",
+  "last_updated": "2026-11-29T13:20:58.946Z",
   "page": 23,
   "per_page": 100,
-  "total": 3854,
+  "total": 3855,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_ce5cb18e7407",
+      "slug": "master-storyteller-and-sales-copywriter-prompt",
+      "title": "Master Storyteller and Sales Copywriter Prompt",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "e.g. FinesseOS",
+          "default": null
+        },
+        {
+          "name": "FinesseOS",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ce5cb18e7407.json"
+    },
     {
       "id": "opl_c4c3479ede4f",
       "slug": "master-s-assessment-question-helper",
@@ -1085,15 +1103,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7aa81dc33df1.json"
-    },
-    {
-      "id": "opl_8d7950c3c376",
-      "slug": "moltpass-client-cryptographic-passport-for-ai-agents",
-      "title": "MoltPass Client -- Cryptographic Passport for AI Agents",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8d7950c3c376.json"
     }
   ]
 }
