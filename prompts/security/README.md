@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**86 prompts in this category**
+**87 prompts in this category**
 
 ## Table of Contents
 
@@ -11,6 +11,7 @@
 - [🧠 PromptAudit](promptaudit.md)
 - [🚀 STRATEGIC MODE](strategic-mode.md)
 - [🛡️ RED TEAM MODE](red-team-mode.md)
+- [1980s vs Modern Café Split-Screen Video Scene](1980s-vs-modern-caf-split-screen-video-scene.md)
 - [AI Agent Orchestration Assistant (Advisory)](ai-agent-orchestration-assistant-advisory.md)
 - [AI Web search Customer](ai-web-search-customer.md)
 - [Analyze code scanning security issues and dependency updates if vulnerable](analyze-code-scanning-security-issues-and-dependency-updates-if-vulnerable.md)
