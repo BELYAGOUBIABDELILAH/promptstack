@@ -22496,6 +22496,48 @@
     "snippet": "Analyze CI/CD job failure data for: [PROJECT/GROUP] Time range: Last [N] days Identify the top 10 most frequently failing jobs. For each job, provide: | Job Name | Stage | Failur"
   },
   {
+    "id": "opl_e3561d6a7c6c",
+    "title": "Treehouse Retreat Concept Brief Builder",
+    "category": "Data & Analytics",
+    "folder": "data-analytics",
+    "slug": "treehouse-retreat-concept-brief-builder",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "self-build with a carpenter's help, mid-range materials"
+      },
+      {
+        "name": "must_have",
+        "default": "a big window facing the forest, a covered deck, a small wood stove, a rope swing"
+      },
+      {
+        "name": "site",
+        "default": "a single huge old oak in a sloping meadow at the edge of a beech forest, trunk about 1.2 m wide, splitting into three main limbs about 5 m up"
+      },
+      {
+        "name": "size",
+        "default": "a small cabin about 3 x 4 m on a deck about 3.5 m above the ground"
+      },
+      {
+        "name": "style",
+        "default": "warm natural timber, a little storybook but not cartoonish, simple modern details"
+      },
+      {
+        "name": "use",
+        "default": "a family retreat for reading, sleepovers for two kids, and quiet evenings for the adults"
+      },
+      {
+        "name": "view_a",
+        "default": "summer afternoon, full green canopy, seen from the meadow at the front left"
+      },
+      {
+        "name": "view_b",
+        "default": "snowy winter evening, bare branches, windows glowing, seen from the front right"
+      }
+    ],
+    "snippet": "Act as an architectural designer who specializes in treehouses, garden studios, and small timber retreats, and as a visualization art director. I will describe a treehouse I am dre"
+  },
+  {
     "id": "opl_6c2f88e3882f",
     "title": "TrustShield",
     "category": "Data & Analytics",
@@ -35600,48 +35642,6 @@
     "slug": "transparent-svg-image-for-cricut-printing",
     "variables": [],
     "snippet": "I want to create a transparent background image for a SVG file to print on my Cricut so I can apply permanent vinyl to a car. What I want is \"text\" to say - Look Pretty Play Dirty"
-  },
-  {
-    "id": "opl_e3561d6a7c6c",
-    "title": "Treehouse Retreat Concept Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "treehouse-retreat-concept-brief-builder",
-    "variables": [
-      {
-        "name": "budget",
-        "default": "self-build with a carpenter's help, mid-range materials"
-      },
-      {
-        "name": "must_have",
-        "default": "a big window facing the forest, a covered deck, a small wood stove, a rope swing"
-      },
-      {
-        "name": "site",
-        "default": "a single huge old oak in a sloping meadow at the edge of a beech forest, trunk about 1.2 m wide, splitting into three main limbs about 5 m up"
-      },
-      {
-        "name": "size",
-        "default": "a small cabin about 3 x 4 m on a deck about 3.5 m above the ground"
-      },
-      {
-        "name": "style",
-        "default": "warm natural timber, a little storybook but not cartoonish, simple modern details"
-      },
-      {
-        "name": "use",
-        "default": "a family retreat for reading, sleepovers for two kids, and quiet evenings for the adults"
-      },
-      {
-        "name": "view_a",
-        "default": "summer afternoon, full green canopy, seen from the meadow at the front left"
-      },
-      {
-        "name": "view_b",
-        "default": "snowy winter evening, bare branches, windows glowing, seen from the front right"
-      }
-    ],
-    "snippet": "Act as an architectural designer who specializes in treehouses, garden studios, and small timber retreats, and as a visualization art director. I will describe a treehouse I am dre"
   },
   {
     "id": "opl_29bc158d0b2e",

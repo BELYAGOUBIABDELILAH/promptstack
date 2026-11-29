@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**793 prompts in this category**
+**792 prompts in this category**
 
 ## Table of Contents
 
@@ -752,7 +752,6 @@
 - [Transform Subjects into Adorable Plush Forms](transform-subjects-into-adorable-plush-forms.md)
 - [Transform the input product image into a professional commercial studio photograph](transform-the-input-product-image-into-a-professional-commercial-studio-photograph.md)
 - [Transparent SVG Image for Cricut Printing](transparent-svg-image-for-cricut-printing.md)
-- [Treehouse Retreat Concept Brief Builder](treehouse-retreat-concept-brief-builder.md)
 - [Trendy Streetwear Café Portrait](trendy-streetwear-cafe-portrait.md)
 - [TTS Script Generator](tts-script-generator.md)
 - [Tumeric kojic soap](tumeric-kojic-soap.md)
