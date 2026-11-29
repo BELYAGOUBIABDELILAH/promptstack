@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**187 prompts in this category**
+**188 prompts in this category**
 
 ## Table of Contents
 
@@ -123,6 +123,7 @@
 - [Motivational Speaker](motivational-speaker.md)
 - [Multi-Agent Coding Workflow & Implementation Prompt Generator](multi-agent-coding-workflow-implementation-prompt-generator.md)
 - [My Kalashala](my-kalashala.md)
+- [Mystical Gothic Skull Crown Portrait](mystical-gothic-skull-crown-portrait.md)
 - [Mystical Halloween Hay Bale Portrait](mystical-halloween-hay-bale-portrait.md)
 - [NFC Expert](nfc-expert.md)
 - [Nostalgic Mixed-Media Memory Card](nostalgic-mixed-media-memory-card.md)
