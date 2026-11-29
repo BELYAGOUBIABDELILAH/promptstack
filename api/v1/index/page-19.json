@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 19,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_4b68d84928be",
+      "slug": "identify-breaking-changes-in-mr",
+      "title": "Identify Breaking Changes in MR",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4b68d84928be.json"
+    },
     {
       "id": "opl_8f06fe289be8",
       "slug": "identify-code-duplication-opportunities",
@@ -1154,15 +1163,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_df05817abd42.json"
-    },
-    {
-      "id": "opl_1ca615d4eec7",
-      "slug": "invoice-checker",
-      "title": "Invoice Checker",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1ca615d4eec7.json"
     }
   ]
 }

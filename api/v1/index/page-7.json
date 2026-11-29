@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 7,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-6.json",
   "prompts": [
+    {
+      "id": "opl_fbe8ca994cbd",
+      "slug": "business-continuity-advisor",
+      "title": "Business Continuity Advisor",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fbe8ca994cbd.json"
+    },
     {
       "id": "opl_6250f511e2a6",
       "slug": "business-contract-generator",
@@ -1151,20 +1160,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ebd3776c91b.json"
-    },
-    {
-      "id": "opl_92865b5ff4be",
-      "slug": "chinese-to-english-translation-assistant",
-      "title": "Chinese to English Translation Assistant",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "input",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_92865b5ff4be.json"
     }
   ]
 }

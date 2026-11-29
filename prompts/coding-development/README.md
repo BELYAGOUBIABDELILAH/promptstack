@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1354 prompts in this category**
+**1355 prompts in this category**
 
 ## Table of Contents
 
@@ -41,6 +41,7 @@
 - [about what is github](about-what-is-github.md)
 - [Abstract 3D Topology Puzzle Architect](abstract-3d-topology-puzzle-architect.md)
 - [Academic analyst and exam pattern extractor](academic-analyst-and-exam-pattern-extractor.md)
+- [Accessibility Audit Checklist Writer for Web UIs](accessibility-audit-checklist-writer-for-web-uis.md)
 - [Accessibility Auditor Agent Role](accessibility-auditor-agent-role.md)
 - [Accessibility Expert](accessibility-expert.md)
 - [Accessibility Testing Superpower](accessibility-testing-superpower.md)

@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 10,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-9.json",
   "prompts": [
+    {
+      "id": "opl_e81a9613507a",
+      "slug": "context7-documentation-expert-agent",
+      "title": "Context7 Documentation Expert Agent",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "{ secrets.COPILOT_MCP_CONTEXT7",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e81a9613507a.json"
+    },
     {
       "id": "opl_99ebe5124654",
       "slug": "contextual-email-responder",
@@ -1241,15 +1255,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5e21df68371c.json"
-    },
-    {
-      "id": "opl_07da2668908a",
-      "slug": "crew-ai-implementation-planner",
-      "title": "Crew AI Implementation Planner",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_07da2668908a.json"
     }
   ]
 }

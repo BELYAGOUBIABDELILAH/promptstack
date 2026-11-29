@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 30,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_b28fc8423e4d",
+      "slug": "realistic-amateur-phone-photo-with-whatsapp-chat",
+      "title": "Realistic Amateur Phone Photo with WhatsApp Chat",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "language_name",
+          "default": "Turkish"
+        },
+        {
+          "name": "receiver_name",
+          "default": null
+        },
+        {
+          "name": "talk_style",
+          "default": null
+        },
+        {
+          "name": "talk_subject",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b28fc8423e4d.json"
+    },
     {
       "id": "opl_0afedbbc65b1",
       "slug": "realistic-amateur-vibe-candid-photography-prompt",
@@ -1031,44 +1057,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_94e1b305e346.json"
-    },
-    {
-      "id": "opl_f6145e29ee64",
-      "slug": "rip-mckinsey-here-are-10-prompts-to-replace-expensive-busine",
-      "title": "RIP McKinsey: Here are 10 prompts to replace expensive business consultants",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "company",
-          "default": null
-        },
-        {
-          "name": "describe_funnel",
-          "default": null
-        },
-        {
-          "name": "describe_operations",
-          "default": null
-        },
-        {
-          "name": "insert_data",
-          "default": null
-        },
-        {
-          "name": "insert_primary_goal",
-          "default": null
-        },
-        {
-          "name": "product",
-          "default": null
-        },
-        {
-          "name": "target_market",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f6145e29ee64.json"
     }
   ]
 }

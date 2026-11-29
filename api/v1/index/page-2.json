@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 2,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-3.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index.json",
@@ -130,6 +130,15 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_42bd4358a639.json"
+    },
+    {
+      "id": "opl_15e5ea0bcc9e",
+      "slug": "accessibility-audit-checklist-writer-for-web-uis",
+      "title": "Accessibility Audit Checklist Writer for Web UIs",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_15e5ea0bcc9e.json"
     },
     {
       "id": "opl_8c120562199e",
@@ -2254,60 +2263,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3c51bde755a9.json"
-    },
-    {
-      "id": "opl_a4739b4237fc",
-      "slug": "aegean-cliffside-village-sunset-scene-concept-brief-builder",
-      "title": "Aegean Cliffside Village Sunset Scene Concept Brief Builder",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "chapel",
-          "default": "a small white chapel with a bright blue dome and a cross at the top-left"
-        },
-        {
-          "name": "distance",
-          "default": "dark volcanic cliffs curving away and hazy islands and headlands on the horizon"
-        },
-        {
-          "name": "flowers",
-          "default": "big clusters of magenta bougainvillea along the walls and the stairway"
-        },
-        {
-          "name": "idea",
-          "default": "a quiet summer evening in a whitewashed village on a Greek island cliff, with the sun touching the horizon and a small ferry crossing the sea below"
-        },
-        {
-          "name": "lights",
-          "default": "a few windows and wall lanterns already glowing warm in the village"
-        },
-        {
-          "name": "mood",
-          "default": "warm, peaceful, romantic, timeless, summer evening"
-        },
-        {
-          "name": "sea",
-          "default": "a calm deep blue sea filling the right side, with one small white ferry mid-right leaving a thin wake"
-        },
-        {
-          "name": "sky",
-          "default": "the sun just above the horizon on the right, an orange, pink, and violet sky with long thin clouds"
-        },
-        {
-          "name": "stairway",
-          "default": "a winding stone stairway with low white walls leading down through the village in the lower left-center"
-        },
-        {
-          "name": "style",
-          "default": "photoreal travel photography, golden hour, natural but rich colors"
-        },
-        {
-          "name": "village",
-          "default": "white cube houses with flat roofs, blue doors, and small terraces stacked down a steep cliff on the left side of the frame"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a4739b4237fc.json"
     }
   ]
 }

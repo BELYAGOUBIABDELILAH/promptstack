@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 12,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prompts": [
+    {
+      "id": "opl_55e747af78b9",
+      "slug": "data-visualization-ideator",
+      "title": "Data Visualization Ideator",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_55e747af78b9.json"
+    },
     {
       "id": "opl_6c84e200afa3",
       "slug": "data-visualization-taste",
@@ -1197,15 +1206,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd028d292628.json"
-    },
-    {
-      "id": "opl_01a9313158e6",
-      "slug": "dictated-data-formatter",
-      "title": "Dictated Data Formatter",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_01a9313158e6.json"
     }
   ]
 }

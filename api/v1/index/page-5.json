@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 5,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-6.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-4.json",
   "prompts": [
+    {
+      "id": "opl_a1c1e0c1342e",
+      "slug": "article-summary-and-comprehension",
+      "title": "Article Summary and Comprehension",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "articleTitle",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a1c1e0c1342e.json"
+    },
     {
       "id": "opl_70e2934a0e38",
       "slug": "article-summary-prompt",
@@ -1189,15 +1203,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dce0aa9bcc12.json"
-    },
-    {
-      "id": "opl_0173ef0e834e",
-      "slug": "based-on-everything-you-know-about-me-roast-and-don-t-hold-back-say-it-in-portuguese-slang-just-like-this-but-add-way-mo",
-      "title": "Based on everything you know about me, roast and don't hold back. Say it in Portuguese slang Just like this, but add way more português swear words",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0173ef0e834e.json"
     }
   ]
 }

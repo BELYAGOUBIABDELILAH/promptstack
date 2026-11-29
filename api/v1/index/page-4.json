@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 4,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-5.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-3.json",
   "prompts": [
+    {
+      "id": "opl_4d5ab609701c",
+      "slug": "airport-food-finder",
+      "title": "Airport Food Finder",
+      "category": "Food & Recipes",
+      "folder": "food-recipes",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4d5ab609701c.json"
+    },
     {
       "id": "opl_302119b6cc7f",
       "slug": "airtable-assistant",
@@ -1142,20 +1151,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_113a2b4d91c2.json"
-    },
-    {
-      "id": "opl_a1c1e0c1342e",
-      "slug": "article-summary-and-comprehension",
-      "title": "Article Summary and Comprehension",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "articleTitle",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a1c1e0c1342e.json"
     }
   ]
 }

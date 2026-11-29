@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 28,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_94549790791d",
+      "slug": "prd",
+      "title": "PRD",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "add_your_company_context_charter_tech_stack_team_size_etc",
+          "default": null
+        },
+        {
+          "name": "your_productfeature_idea",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_94549790791d.json"
+    },
     {
       "id": "opl_34a6373dd009",
       "slug": "prd-critic-for-early-stage-startups",
@@ -1217,15 +1235,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5f0af4935a28.json"
-    },
-    {
-      "id": "opl_45e3d3ce4558",
-      "slug": "prompt-refiner",
-      "title": "Prompt Refiner",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_45e3d3ce4558.json"
     }
   ]
 }

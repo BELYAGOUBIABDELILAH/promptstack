@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 16,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_cfb264f13b73",
+      "slug": "food-critic",
+      "title": "Food Critic",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cfb264f13b73.json"
+    },
     {
       "id": "opl_57c6848a686e",
       "slug": "food-scout",
@@ -1052,15 +1061,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_839a58835e2f.json"
-    },
-    {
-      "id": "opl_8c534dd2ee79",
-      "slug": "gitkraken-assistant",
-      "title": "GitKraken Assistant",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8c534dd2ee79.json"
     }
   ]
 }

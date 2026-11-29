@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 18,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_0e7d864fac51",
+      "slug": "hebrew-message-writer",
+      "title": "Hebrew Message Writer",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0e7d864fac51.json"
+    },
     {
       "id": "opl_d8aed2bbb3cc",
       "slug": "hedgehog-postman-in-an-autumn-village-watercolor-storybook",
@@ -1169,15 +1178,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3e1212521fcc.json"
-    },
-    {
-      "id": "opl_4b68d84928be",
-      "slug": "identify-breaking-changes-in-mr",
-      "title": "Identify Breaking Changes in MR",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4b68d84928be.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 6,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-7.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-5.json",
   "prompts": [
+    {
+      "id": "opl_0173ef0e834e",
+      "slug": "based-on-everything-you-know-about-me-roast-and-don-t-hold-back-say-it-in-portuguese-slang-just-like-this-but-add-way-mo",
+      "title": "Based on everything you know about me, roast and don't hold back. Say it in Portuguese slang Just like this, but add way more português swear words",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0173ef0e834e.json"
+    },
     {
       "id": "opl_90ad884ef506",
       "slug": "bash-aliases",
@@ -1077,15 +1086,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f6978559d1e6.json"
-    },
-    {
-      "id": "opl_fbe8ca994cbd",
-      "slug": "business-continuity-advisor",
-      "title": "Business Continuity Advisor",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fbe8ca994cbd.json"
     }
   ]
 }

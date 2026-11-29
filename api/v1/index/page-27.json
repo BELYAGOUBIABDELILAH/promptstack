@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T16:20:55.825Z",
+  "last_updated": "2026-11-29T17:20:52.839Z",
   "page": 27,
   "per_page": 100,
-  "total": 3856,
+  "total": 3857,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_9cc9cf453bcf",
+      "slug": "photoreal-arctic-hare-curled-asleep-in-powder-snow-at-blue-hour",
+      "title": "Photoreal Arctic Hare Curled Asleep in Powder Snow at Blue Hour",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9cc9cf453bcf.json"
+    },
     {
       "id": "opl_32d7f2b96c1b",
       "slug": "photoreal-atlantic-puffin-colony-on-a-sea-cliff-at-golden-hour",
@@ -1204,24 +1213,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2bb63963c304.json"
-    },
-    {
-      "id": "opl_94549790791d",
-      "slug": "prd",
-      "title": "PRD",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "add_your_company_context_charter_tech_stack_team_size_etc",
-          "default": null
-        },
-        {
-          "name": "your_productfeature_idea",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_94549790791d.json"
     }
   ]
 }
