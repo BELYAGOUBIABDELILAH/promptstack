@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-29T15:20:56.819Z",
+  "last_updated": "2026-11-29T16:20:55.825Z",
   "page": 23,
   "per_page": 100,
-  "total": 3855,
+  "total": 3856,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
@@ -419,6 +419,15 @@
       "folder": "documentation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0600736c0e8c.json"
+    },
+    {
+      "id": "opl_b61cb7f96f59",
+      "slug": "meeting-notes-to-action-items-extractor-json",
+      "title": "Meeting Notes to Action Items Extractor (JSON)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b61cb7f96f59.json"
     },
     {
       "id": "opl_288f7543b153",
@@ -1094,15 +1103,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_10826d6810ee.json"
-    },
-    {
-      "id": "opl_7aa81dc33df1",
-      "slug": "module-wrap-up-next-steps-video-generation",
-      "title": "Module Wrap-Up & Next Steps Video Generation",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7aa81dc33df1.json"
     }
   ]
 }

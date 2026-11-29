@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T15:20:56.819Z",
+  "last_updated": "2026-11-29T16:20:55.825Z",
   "page": 33,
   "per_page": 100,
-  "total": 3855,
+  "total": 3856,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_6d4fa5ec0233",
+      "slug": "social-media-post-analyzer",
+      "title": "Social Media Post Analyzer",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d4fa5ec0233.json"
+    },
     {
       "id": "opl_e52051c9ee20",
       "slug": "social-media-post-creator-for-recruitment",
@@ -992,15 +1001,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d862254f2e6f.json"
-    },
-    {
-      "id": "opl_afab032797e5",
-      "slug": "step-3a-technical-deep-dive",
-      "title": "Step 3a: Technical Deep Dive",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_afab032797e5.json"
     }
   ]
 }

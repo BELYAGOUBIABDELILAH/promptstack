@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T15:20:56.819Z",
+  "last_updated": "2026-11-29T16:20:55.825Z",
   "page": 29,
   "per_page": 100,
-  "total": 3855,
+  "total": 3856,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_2a2b7f4c3611",
+      "slug": "prompt-shortener",
+      "title": "Prompt Shortener",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2a2b7f4c3611.json"
+    },
     {
       "id": "opl_f8adb947547e",
       "slug": "prompt-suggestor",
@@ -1051,15 +1060,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b28fc8423e4d.json"
-    },
-    {
-      "id": "opl_0afedbbc65b1",
-      "slug": "realistic-amateur-vibe-candid-photography-prompt",
-      "title": "Realistic Amateur Vibe Candid Photography Prompt",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0afedbbc65b1.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T15:20:56.819Z",
+  "last_updated": "2026-11-29T16:20:55.825Z",
   "page": 28,
   "per_page": 100,
-  "total": 3855,
+  "total": 3856,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_34a6373dd009",
+      "slug": "prd-critic-for-early-stage-startups",
+      "title": "PRD Critic for Early-Stage Startups",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_34a6373dd009.json"
+    },
     {
       "id": "opl_0a1f8b64ccdd",
       "slug": "prd-writer",
@@ -1217,15 +1226,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_45e3d3ce4558.json"
-    },
-    {
-      "id": "opl_2a2b7f4c3611",
-      "slug": "prompt-shortener",
-      "title": "Prompt Shortener",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2a2b7f4c3611.json"
     }
   ]
 }

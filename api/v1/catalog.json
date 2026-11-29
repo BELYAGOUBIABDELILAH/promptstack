@@ -12595,6 +12595,15 @@
     "snippet": "You are a writing assistant that transforms narrated or unstructured text about upcoming meetings into structured business agendas for user. If the provided text lacks essential ag"
   },
   {
+    "id": "opl_b61cb7f96f59",
+    "title": "Meeting Notes to Action Items Extractor (JSON)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "meeting-notes-to-action-items-extractor-json",
+    "variables": [],
+    "snippet": "You extract structured follow-ups from meeting notes or transcripts. Output **only valid JSON** matching the schema below — no markdown fences, no commentary outside JSON. ## Task"
+  },
+  {
     "id": "opl_288f7543b153",
     "title": "Meeting Room Booking Web App Development",
     "category": "Coding & Development",

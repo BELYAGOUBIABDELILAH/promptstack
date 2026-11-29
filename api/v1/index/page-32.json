@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-29T15:20:56.819Z",
+  "last_updated": "2026-11-29T16:20:55.825Z",
   "page": 32,
   "per_page": 100,
-  "total": 3855,
+  "total": 3856,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_e8b74010db91",
+      "slug": "semver-bump-advisor",
+      "title": "SemVer Bump Advisor",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e8b74010db91.json"
+    },
     {
       "id": "opl_d3297de90aa3",
       "slug": "senior-academic-advisor",
@@ -1230,15 +1239,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_68610627af4d.json"
-    },
-    {
-      "id": "opl_6d4fa5ec0233",
-      "slug": "social-media-post-analyzer",
-      "title": "Social Media Post Analyzer",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d4fa5ec0233.json"
     }
   ]
 }
