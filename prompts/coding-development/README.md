@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1351 prompts in this category**
+**1352 prompts in this category**
 
 ## Table of Contents
 
@@ -338,6 +338,7 @@
 - [Cozy Mushroom-Embroidered Knit Cape Cardigan: Autumn Outfit Prompt for Any Character](cozy-mushroom-embroidered-knit-cape-cardigan-autumn-outfit-prompt-for-any-character.md)
 - [Cozy Night in Ankara: A Turkish TV Series Snapshot](cozy-night-in-ankara-a-turkish-tv-series-snapshot.md)
 - [Crear un retrato familiar combinando dos personas](crear-un-retrato-familiar-combinando-dos-personas.md)
+- [Create a bank website with a lot of functions  naming it FATE BANK](create-a-bank-website-with-a-lot-of-functions-naming-it-fate.md)
 - [Create a CAN Simulation in Python](create-a-can-simulation-in-python.md)
 - [Create a Cultural Superhero Movie Poster](create-a-cultural-superhero-movie-poster.md)
 - [Create a logic where a 3D geometric mesh](create-a-logic-where-a-3d-geometric-mesh.md)
