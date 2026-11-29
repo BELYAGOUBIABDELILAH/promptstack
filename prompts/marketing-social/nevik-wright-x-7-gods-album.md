@@ -1,7 +1,7 @@
 # Nevik Wright  x 7 Gods Album
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** nevikwright09@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -54,4 +54,4 @@
 > 🔗 [LINK IN BIO — SEVEN GOD, NEVIK WRIGHT] Instagram @nevik_wright_music
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)

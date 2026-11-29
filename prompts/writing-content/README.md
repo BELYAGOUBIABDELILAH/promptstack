@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**285 prompts in this category**
+**284 prompts in this category**
 
 ## Table of Contents
 
@@ -175,7 +175,6 @@
 - [Nano Banana Pro Prompt Generator Instruction (Outputs JSON blocks like these)](nano-banana-pro-prompt-generator-instruction-outputs-json-bl.md)
 - [Narrative Point of View Transformer](narrative-point-of-view-transformer.md)
 - [National safety week](national-safety-week.md)
-- [Nevik Wright  x 7 Gods Album](nevik-wright-x-7-gods-album.md)
 - [New Language Creator](new-language-creator.md)
 - [New Year Celebration Video for Antioch Textile](new-year-celebration-video-for-antioch-textile.md)
 - [Night Shift Dessert Shop](night-shift-dessert-shop.md)

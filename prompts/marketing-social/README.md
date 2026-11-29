@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**246 prompts in this category**
+**247 prompts in this category**
 
 ## Table of Contents
 
@@ -151,6 +151,7 @@
 - [Mirror Product Photo](mirror-product-photo.md)
 - [Monetization Strategy for Blockchain-Based Merging Games](monetization-strategy-for-blockchain-based-merging-games.md)
 - [Müzisyenler için Kariyer Yönetimi Desteği](m-zisyenler-i-in-kariyer-y-netimi-deste-i.md)
+- [Nevik Wright  x 7 Gods Album](nevik-wright-x-7-gods-album.md)
 - [Nightlife Candid Flash Photography](nightlife-candid-flash-photography.md)
 - [No-BS Marketing Strategist](no-bs-marketing-strategist.md)
 - [notebooklm_lecture_notes](notebooklm-lecture-notes.md)
