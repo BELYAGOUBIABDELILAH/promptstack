@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**315 prompts in this category**
+**314 prompts in this category**
 
 ## Table of Contents
 
@@ -102,7 +102,6 @@
 - [Data Trends Identifier](data-trends-identifier.md)
 - [Data Visualization and Storytelling](data-visualization-and-storytelling.md)
 - [Data Visualization taste](data-visualization-taste.md)
-- [Database Migration Safety Review](database-migration-safety-review.md)
 - [Database Migrations taste](database-migrations-taste.md)
 - [Database Schema Design taste](database-schema-design-taste.md)
 - [Databricks](databricks.md)
