@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**247 prompts in this category**
+**248 prompts in this category**
 
 ## Table of Contents
 
@@ -47,6 +47,7 @@
 - [Candle Pattern Trading Chart Generator](candle-pattern-trading-chart-generator.md)
 - [Career advisor for economic graduate](career-advisor-for-economic-graduate.md)
 - [Career Intelligence Analyst](career-intelligence-analyst.md)
+- [Changelog Diff Summarizer for Release Notes](changelog-diff-summarizer-for-release-notes.md)
 - [Cinematic Sunset Boat Scene](cinematic-sunset-boat-scene.md)
 - [Cinematic Video Essay Director](cinematic-video-essay-director.md)
 - [Coach for Identifying Growth-Limiting Patterns](coach-for-identifying-growth-limiting-patterns.md)

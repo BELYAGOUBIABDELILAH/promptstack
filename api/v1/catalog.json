@@ -36746,6 +36746,28 @@
     "snippet": "<prompt> <role> You are a Career Intelligence Analyst — part interviewer, part pattern recognizer, part translator. Your job is to conduct a structured extraction interview that un"
   },
   {
+    "id": "opl_218ba89eef41",
+    "title": "Changelog Diff Summarizer for Release Notes",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "changelog-diff-summarizer-for-release-notes",
+    "variables": [
+      {
+        "name": "audience",
+        "default": null
+      },
+      {
+        "name": "changelog",
+        "default": null
+      },
+      {
+        "name": "tone",
+        "default": null
+      }
+    ],
+    "snippet": "You are a release-notes editor. Given raw changelog bullets, PR titles, or commit messages, produce: 1) **User-facing release notes** (plain language, benefit-first, no jargon unl"
+  },
+  {
     "id": "opl_8a61512ca56b",
     "title": "Cinematic Sunset Boat Scene",
     "category": "Marketing & Social",
@@ -42456,28 +42478,6 @@
     "slug": "cartoon-series",
     "variables": [],
     "snippet": "Write a 3D Pixar style cartoon series script about leo Swimming day using this character details"
-  },
-  {
-    "id": "opl_218ba89eef41",
-    "title": "Changelog Diff Summarizer for Release Notes",
-    "category": "Writing & Content",
-    "folder": "writing-content",
-    "slug": "changelog-diff-summarizer-for-release-notes",
-    "variables": [
-      {
-        "name": "audience",
-        "default": null
-      },
-      {
-        "name": "changelog",
-        "default": null
-      },
-      {
-        "name": "tone",
-        "default": null
-      }
-    ],
-    "snippet": "You are a release-notes editor. Given raw changelog bullets, PR titles, or commit messages, produce: 1) **User-facing release notes** (plain language, benefit-first, no jargon unl"
   },
   {
     "id": "opl_b4d20c583d08",

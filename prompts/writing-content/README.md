@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**284 prompts in this category**
+**283 prompts in this category**
 
 ## Table of Contents
 
@@ -52,7 +52,6 @@
 - [Car poster](car-poster.md)
 - [Car Repair Manual Writer](car-repair-manual-writer.md)
 - [Cartoon series](cartoon-series.md)
-- [Changelog Diff Summarizer for Release Notes](changelog-diff-summarizer-for-release-notes.md)
 - [Chaotic Text Editor](chaotic-text-editor.md)
 - [Character](character.md)
 - [ChatGPT Prompt Generator](chatgpt-prompt-generator.md)
