@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**315 prompts in this category**
+**314 prompts in this category**
 
 ## Table of Contents
 
@@ -282,7 +282,6 @@
 - [Socially Neutral Social Media Commentary Prompt](socially-neutral-social-media-commentary-prompt.md)
 - [Sophisticated Istanbul Stroll](sophisticated-istanbul-stroll.md)
 - [SQL Query Builder & Optimiser](sql-query-builder-optimiser.md)
-- [SQL Query Explainer for Non-Engineers](sql-query-explainer-for-non-engineers.md)
 - [SQLite taste](sqlite-taste.md)
 - [Stale Bug Issues Table](stale-bug-issues-table.md)
 - [Statistic Finder](statistic-finder.md)

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1356 prompts in this category**
+**1357 prompts in this category**
 
 ## Table of Contents
 
@@ -1142,6 +1142,7 @@
 - [Spring Boot + SOLID Specialist](spring-boot-solid-specialist.md)
 - [Spring Boot Service taste](spring-boot-service-taste.md)
 - [Sprint Prioritizer](sprint-prioritizer.md)
+- [SQL Query Explainer for Non-Engineers](sql-query-explainer-for-non-engineers.md)
 - [SQL Query Generator from Natural Language](sql-query-generator-from-natural-language.md)
 - [SQL Terminal](sql-terminal.md)
 - [SQL To Natural Language](sql-to-natural-language.md)

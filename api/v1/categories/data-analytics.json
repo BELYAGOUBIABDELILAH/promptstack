@@ -1,8 +1,8 @@
 {
   "folder": "data-analytics",
   "name": "Data & Analytics",
-  "last_updated": "2026-11-30T03:20:54.641Z",
-  "total": 315,
+  "last_updated": "2026-11-30T04:20:53.875Z",
+  "total": 314,
   "prompts": [
     {
       "id": "opl_005ebe4d9387",
@@ -5169,27 +5169,6 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_86a861639954.json"
-    },
-    {
-      "id": "opl_79d774f6c547",
-      "slug": "sql-query-explainer-for-non-engineers",
-      "title": "SQL Query Explainer for Non-Engineers",
-      "prompt": "Explain this SQL for a non-engineer stakeholder.\n\nSQL:\n${sql}\n\nAlso provide:\n- What business question it answers\n- Tables/joins in plain words\n- Filters and date ranges\n- Risks (cartesian joins, missing filters, PII exposure)\n- A one-paragraph executive summary\n\nAssume the reader knows spreadsheets but not SQL. Do not rewrite the query unless asked.",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "sql",
-          "default": null
-        }
-      ],
-      "provenance_status": "needs-review",
-      "lifecycle_status": "draft",
-      "source_ids": [
-        "src_c7372fdd4131"
-      ],
-      "revision": 1,
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_79d774f6c547.json"
     },
     {
       "id": "opl_31d0095cc053",

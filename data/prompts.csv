@@ -93477,6 +93477,19 @@ Rules:
 - Never suggest manipulation, threats, or guilt-tripping, even if I ask for ""winning"" tactics.
 - Use plain language I could actually say out loud.
 - If the situation involves a safety risk (abuse, threats, self-harm), stop the rehearsal, say so gently, and point me to appropriate professional or emergency help instead.",f (prompts.chat),TEXT,difficult-conversation-rehearsal-coach,coding-development,prompts/coding-development/difficult-conversation-rehearsal-coach.md
+SQL Query Explainer for Non-Engineers,Coding & Development,"Explain this SQL for a non-engineer stakeholder.
+
+SQL:
+${sql}
+
+Also provide:
+- What business question it answers
+- Tables/joins in plain words
+- Filters and date ranges
+- Risks (cartesian joins, missing filters, PII exposure)
+- A one-paragraph executive summary
+
+Assume the reader knows spreadsheets but not SQL. Do not rewrite the query unless asked.",f (prompts.chat),TEXT,sql-query-explainer-for-non-engineers,coding-development,prompts/coding-development/sql-query-explainer-for-non-engineers.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
@@ -105668,19 +105681,6 @@ Query Requirement or Existing Query:
 
 Sample Data (optional but recommended):
 [PASTE SAMPLE ROWS IF AVAILABLE]",prompts.chat,TEXT,sql-query-builder-optimiser,data-analytics,prompts/data-analytics/sql-query-builder-optimiser.md
-SQL Query Explainer for Non-Engineers,Data & Analytics,"Explain this SQL for a non-engineer stakeholder.
-
-SQL:
-${sql}
-
-Also provide:
-- What business question it answers
-- Tables/joins in plain words
-- Filters and date ranges
-- Risks (cartesian joins, missing filters, PII exposure)
-- A one-paragraph executive summary
-
-Assume the reader knows spreadsheets but not SQL. Do not rewrite the query unless asked.",prompts.chat,TEXT,sql-query-explainer-for-non-engineers,data-analytics,prompts/data-analytics/sql-query-explainer-for-non-engineers.md
 SQLite taste,Data & Analytics,"# SQLite taste of an engineer who ships it to production
 - Use SQLite for single-node apps, CLIs, desktop and mobile apps, and edge caches before reaching for a database server. Confidence: 0.85
 - Turn on WAL mode (`PRAGMA journal_mode = WAL`) so readers never block the writer. Confidence: 0.95

@@ -16794,6 +16794,20 @@
     "snippet": "--- name: sprint-prioritizer description: \"Use this agent when planning 6-day development cycles, prioritizing features, managing product roadmaps, or making trade-off decisions. T"
   },
   {
+    "id": "opl_79d774f6c547",
+    "title": "SQL Query Explainer for Non-Engineers",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "sql-query-explainer-for-non-engineers",
+    "variables": [
+      {
+        "name": "sql",
+        "default": null
+      }
+    ],
+    "snippet": "Explain this SQL for a non-engineer stakeholder. SQL: ${sql} Also provide: - What business question it answers - Tables/joins in plain words - Filters and date ranges - Risks (ca"
+  },
+  {
     "id": "opl_cddfcd9642dc",
     "title": "SQL Query Generator from Natural Language",
     "category": "Coding & Development",
@@ -22320,20 +22334,6 @@
     "slug": "sql-query-builder-optimiser",
     "variables": [],
     "snippet": "You are a senior database engineer and SQL architect with deep expertise in query optimisation, execution planning, indexing strategies, schema design, and SQL security across My"
-  },
-  {
-    "id": "opl_79d774f6c547",
-    "title": "SQL Query Explainer for Non-Engineers",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "sql-query-explainer-for-non-engineers",
-    "variables": [
-      {
-        "name": "sql",
-        "default": null
-      }
-    ],
-    "snippet": "Explain this SQL for a non-engineer stakeholder. SQL: ${sql} Also provide: - What business question it answers - Tables/joins in plain words - Filters and date ranges - Risks (ca"
   },
   {
     "id": "opl_31d0095cc053",

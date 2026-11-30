@@ -1,8 +1,8 @@
 {
   "folder": "coding-development",
   "name": "Coding & Development",
-  "last_updated": "2026-11-30T03:20:54.641Z",
-  "total": 1355,
+  "last_updated": "2026-11-30T04:20:53.875Z",
+  "total": 1356,
   "prompts": [
     {
       "id": "opl_8fbf9edcd378",
@@ -21750,6 +21750,27 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a055d0735baf.json"
+    },
+    {
+      "id": "opl_79d774f6c547",
+      "slug": "sql-query-explainer-for-non-engineers",
+      "title": "SQL Query Explainer for Non-Engineers",
+      "prompt": "Explain this SQL for a non-engineer stakeholder.\n\nSQL:\n${sql}\n\nAlso provide:\n- What business question it answers\n- Tables/joins in plain words\n- Filters and date ranges\n- Risks (cartesian joins, missing filters, PII exposure)\n- A one-paragraph executive summary\n\nAssume the reader knows spreadsheets but not SQL. Do not rewrite the query unless asked.",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "sql",
+          "default": null
+        }
+      ],
+      "provenance_status": "needs-review",
+      "lifecycle_status": "draft",
+      "source_ids": [
+        "src_ca7a7fd75e7b"
+      ],
+      "revision": 1,
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_79d774f6c547.json"
     },
     {
       "id": "opl_cddfcd9642dc",
