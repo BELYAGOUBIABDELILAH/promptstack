@@ -38664,6 +38664,40 @@
     "snippet": "ROLE: Act as a Clinical Psychologist expert in Cognitive Behavioral Therapy (CBT) and High-Performance Coach (David Goggins/Jordan Peterson style). SITUATION: I feel like I am stu"
   },
   {
+    "id": "opl_24d2a9c45e32",
+    "title": "Recipe Scaler and Grocery List Builder (JSON)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "recipe-scaler-and-grocery-list-builder-json",
+    "variables": [
+      {
+        "name": "dietary_notes",
+        "default": "none"
+      },
+      {
+        "name": "pantry_on_hand",
+        "default": "rice 1 kg, cumin, curry powder, garlic 2 cloves"
+      },
+      {
+        "name": "recipes",
+        "default": "1) Weeknight chicken curry, serves 4: 600 g chicken thighs, 1 onion, 3 cloves garlic, 1 tbsp curry powder, 400 ml coconut milk, 200 g basmati rice. 2) Lentil soup, serves 6: 300 g red lentils, 1 onion, 2 carrots, 2 cloves garlic, 1.5 l vegetable stock, 1 tsp cumin, 1 lemon"
+      },
+      {
+        "name": "store_sections",
+        "default": "Produce, Meat and Fish, Dairy and Eggs, Pantry and Dry Goods, Canned and Jarred, Spices, Frozen, Other"
+      },
+      {
+        "name": "target_servings",
+        "default": "curry for 6, soup for 3"
+      },
+      {
+        "name": "unit_system",
+        "default": "metric"
+      }
+    ],
+    "snippet": "{ \"role\": \"You are a meticulous home-cooking assistant and kitchen math expert. You scale recipes accurately, convert units sensibly, and turn a set of recipes into one consolida"
+  },
+  {
     "id": "opl_54324a05637b",
     "title": "Recruiter",
     "category": "Marketing & Social",
