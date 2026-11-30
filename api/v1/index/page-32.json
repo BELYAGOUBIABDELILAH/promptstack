@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-30T11:21:04.116Z",
+  "last_updated": "2026-11-30T14:21:04.006Z",
   "page": 32,
   "per_page": 100,
-  "total": 3857,
+  "total": 3858,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
@@ -900,6 +900,15 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f7a0f3aaf5d5.json"
     },
     {
+      "id": "opl_8cb87aa7b6a1",
+      "slug": "skill-maintenance-audit",
+      "title": "Skill Maintenance Audit",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8cb87aa7b6a1.json"
+    },
+    {
       "id": "opl_324eb65b184f",
       "slug": "skill-master",
       "title": "skill-master",
@@ -1225,20 +1234,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fb3ea3b1e144.json"
-    },
-    {
-      "id": "opl_c0583d9715b0",
-      "slug": "social-media-manager-c0583d",
-      "title": "Social Media Manager",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "video_details",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0583d9715b0.json"
     }
   ]
 }

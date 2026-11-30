@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-11-30T11:21:04.116Z",
+  "last_updated": "2026-11-30T14:21:04.006Z",
   "page": 35,
   "per_page": 100,
-  "total": 3857,
+  "total": 3858,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_692fd2378be0",
+      "slug": "swap-menu-external-c",
+      "title": "SWAP MENU EXTERNAL C++",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_692fd2378be0.json"
+    },
     {
       "id": "opl_24c39a277224",
       "slug": "swiftui-ios-app-development-guide",
@@ -996,20 +1005,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_742541c15cac.json"
-    },
-    {
-      "id": "opl_b1b5994950e3",
-      "slug": "test-first-bug-fixing-approach",
-      "title": "Test-First Bug Fixing Approach",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "bug",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b1b5994950e3.json"
     }
   ]
 }

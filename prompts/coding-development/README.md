@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1358 prompts in this category**
+**1359 prompts in this category**
 
 ## Table of Contents
 
@@ -1115,6 +1115,7 @@
 - [Simple Text Anonymisation](simple-text-anonymisation.md)
 - [Simple Text Editor](simple-text-editor.md)
 - [Skill Creator](skill-creator.md)
+- [Skill Maintenance Audit](skill-maintenance-audit.md)
 - [skill-master](skill-master.md)
 - [Skills List Generator](skills-list-generator.md)
 - [Small Batch Prompt Generator](small-batch-prompt-generator.md)

@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-11-30T11:21:04.116Z",
+  "last_updated": "2026-11-30T14:21:04.006Z",
   "page": 36,
   "per_page": 100,
-  "total": 3857,
+  "total": 3858,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_b1b5994950e3",
+      "slug": "test-first-bug-fixing-approach",
+      "title": "Test-First Bug Fixing Approach",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "bug",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b1b5994950e3.json"
+    },
     {
       "id": "opl_6a2654f2e01b",
       "slug": "testing-taste",
@@ -1115,15 +1129,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2223ec24cea9.json"
-    },
-    {
-      "id": "opl_29bc158d0b2e",
-      "slug": "trendy-streetwear-cafe-portrait",
-      "title": "Trendy Streetwear Café Portrait",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_29bc158d0b2e.json"
     }
   ]
 }
