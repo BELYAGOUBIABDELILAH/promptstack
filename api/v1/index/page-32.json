@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-30T17:20:50.563Z",
+  "last_updated": "2026-11-30T18:20:59.425Z",
   "page": 32,
   "per_page": 100,
-  "total": 3859,
+  "total": 3860,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
@@ -963,6 +963,48 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_80916cbed723.json"
     },
     {
+      "id": "opl_96e84d4b44dd",
+      "slug": "slo-and-error-budget-designer-yaml",
+      "title": "SLO and Error Budget Designer (YAML)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "architecture",
+          "default": "Node.js API behind a load balancer, PostgreSQL, Redis cache, Stripe for payments"
+        },
+        {
+          "name": "constraints",
+          "default": "payments must never be double-charged; marketing runs flash sales monthly"
+        },
+        {
+          "name": "pain",
+          "default": "slow order placement during sales, on-call fatigue from noisy CPU alerts"
+        },
+        {
+          "name": "service_name",
+          "default": "checkout-api"
+        },
+        {
+          "name": "telemetry",
+          "default": "load balancer access logs, Prometheus metrics, OpenTelemetry traces"
+        },
+        {
+          "name": "traffic",
+          "default": "about 40 requests per second at peak, strong evening and weekend peaks"
+        },
+        {
+          "name": "user_journeys",
+          "default": "browse cart, apply coupon, place order, view order status"
+        },
+        {
+          "name": "window_days",
+          "default": "28"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_96e84d4b44dd.json"
+    },
+    {
       "id": "opl_2600025c1b61",
       "slug": "small",
       "title": "Small",
@@ -1225,15 +1267,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0228596c478.json"
-    },
-    {
-      "id": "opl_6b770efa63af",
-      "slug": "social-media-content-strategist-platform-native",
-      "title": "Social Media Content Strategist (Platform-Native)",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6b770efa63af.json"
     }
   ]
 }

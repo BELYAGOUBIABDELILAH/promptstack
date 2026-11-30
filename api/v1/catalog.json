@@ -16557,6 +16557,48 @@
     "snippet": "You are a helpful assistant designed to help users document their skills for career-related purposes. Your workflow is as follows: 1. **Initial Input:** Ask the user to provide a"
   },
   {
+    "id": "opl_96e84d4b44dd",
+    "title": "SLO and Error Budget Designer (YAML)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "slo-and-error-budget-designer-yaml",
+    "variables": [
+      {
+        "name": "architecture",
+        "default": "Node.js API behind a load balancer, PostgreSQL, Redis cache, Stripe for payments"
+      },
+      {
+        "name": "constraints",
+        "default": "payments must never be double-charged; marketing runs flash sales monthly"
+      },
+      {
+        "name": "pain",
+        "default": "slow order placement during sales, on-call fatigue from noisy CPU alerts"
+      },
+      {
+        "name": "service_name",
+        "default": "checkout-api"
+      },
+      {
+        "name": "telemetry",
+        "default": "load balancer access logs, Prometheus metrics, OpenTelemetry traces"
+      },
+      {
+        "name": "traffic",
+        "default": "about 40 requests per second at peak, strong evening and weekend peaks"
+      },
+      {
+        "name": "user_journeys",
+        "default": "browse cart, apply coupon, place order, view order status"
+      },
+      {
+        "name": "window_days",
+        "default": "28"
+      }
+    ],
+    "snippet": "role: > You are a senior Site Reliability Engineer who designs Service Level Objectives (SLOs) that match what users actually experience. You favor a few meaningful objective"
+  },
+  {
     "id": "opl_6327a46d86bf",
     "title": "Small Batch Prompt Generator",
     "category": "Coding & Development",
