@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**789 prompts in this category**
+**788 prompts in this category**
 
 ## Table of Contents
 
@@ -345,7 +345,6 @@
 - [Hand-Painted Landmark Postcard: Mid-Century Negative-Space Illustration (Wide Template)](hand-painted-landmark-postcard-mid-century-negative-space-illustration-wide-template.md)
 - [Headline Copywriter](headline-copywriter.md)
 - [Heart Illustration](heart-illustration.md)
-- [Hedgehog Postman in an Autumn Village (Watercolor Storybook)](hedgehog-postman-in-an-autumn-village-watercolor-storybook.md)
 - [Hi-Viz branded running T-shirt design](hi-viz-branded-running-t-shirt-design.md)
 - [High-Contrast Stencil Vector Poster Illustration](high-contrast-stencil-vector-poster-illustration.md)
 - [Hillside Vineyard Tasting Pavilion Concept Brief Builder](hillside-vineyard-tasting-pavilion-concept-brief-builder.md)

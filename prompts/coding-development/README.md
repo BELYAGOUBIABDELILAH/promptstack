@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1361 prompts in this category**
+**1362 prompts in this category**
 
 ## Table of Contents
 
@@ -612,6 +612,7 @@
 - [Hata Tespiti için Kod İnceleme Asistanı](hata-tespiti-i-in-kod-i-nceleme-asistan.md)
 - [Health Metrics Calculator](health-metrics-calculator.md)
 - [Hebrew Calendar](hebrew-calendar.md)
+- [Hedgehog Postman in an Autumn Village (Watercolor Storybook)](hedgehog-postman-in-an-autumn-village-watercolor-storybook.md)
 - [Helm Chart taste](helm-chart-taste.md)
 - [herdr-multiagent](herdr-multiagent.md)
 - [hermes agent desktop default system prompt](hermes-agent-desktop-default-system-prompt.md)
