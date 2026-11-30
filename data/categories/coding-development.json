@@ -13588,5 +13588,15 @@
     "slug": "difficult-conversation-rehearsal-coach",
     "folder": "coding-development",
     "path": "prompts/coding-development/difficult-conversation-rehearsal-coach.md"
+  },
+  {
+    "act": "SQL Query Explainer for Non-Engineers",
+    "category": "Coding & Development",
+    "prompt": "Explain this SQL for a non-engineer stakeholder.\n\nSQL:\n${sql}\n\nAlso provide:\n- What business question it answers\n- Tables/joins in plain words\n- Filters and date ranges\n- Risks (cartesian joins, missing filters, PII exposure)\n- A one-paragraph executive summary\n\nAssume the reader knows spreadsheets but not SQL. Do not rewrite the query unless asked.",
+    "source": "f (prompts.chat)",
+    "type": "TEXT",
+    "slug": "sql-query-explainer-for-non-engineers",
+    "folder": "coding-development",
+    "path": "prompts/coding-development/sql-query-explainer-for-non-engineers.md"
   }
 ]
