@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**314 prompts in this category**
+**313 prompts in this category**
 
 ## Table of Contents
 
@@ -232,7 +232,6 @@
 - [Pixel Dissolve: Minimalist 3D Food Transformation](pixel-dissolve-minimalist-3d-food-transformation.md)
 - [Plant Bouquet Warm Lamp (your example vibe, adult-safe)](plant-bouquet-warm-lamp-your-example-vibe-adult-safe.md)
 - [Point-Amplitude-Point | Conscious Battery Protocol](point-amplitude-point-conscious-battery-protocol.md)
-- [Post-Implementation Audit](post-implementation-audit.md)
 - [Post-Implementation Audit Agent Role](post-implementation-audit-agent-role.md)
 - [PostgreSQL taste](postgresql-taste.md)
 - [POV Smartphone with Space-Themed Twitter UI in Central Park](pov-smartphone-with-space-themed-twitter-ui-in-central-park.md)
