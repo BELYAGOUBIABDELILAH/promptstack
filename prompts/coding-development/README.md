@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1355 prompts in this category**
+**1356 prompts in this category**
 
 ## Table of Contents
 
@@ -449,6 +449,7 @@
 - [Dictated Data Formatter](dictated-data-formatter.md)
 - [Dictated System Prompt Editor](dictated-system-prompt-editor.md)
 - [Diff Security Auditor Agent Role](diff-security-auditor-agent-role.md)
+- [Difficult Conversation Rehearsal Coach](difficult-conversation-rehearsal-coach.md)
 - [Digital Art Gallery Guide](digital-art-gallery-guide.md)
 - [Digital Assistants](digital-assistants.md)
 - [Digital Marketing Project Ideas for Students](digital-marketing-project-ideas-for-students.md)

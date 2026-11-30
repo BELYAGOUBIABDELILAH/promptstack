@@ -1,7 +1,7 @@
 # Difficult Conversation Rehearsal Coach
 
-**Category:** Security  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -47,4 +47,4 @@
 > - If the situation involves a safety risk (abuse, threats, self-harm), stop the rehearsal, say so gently, and point me to appropriate professional or emergency help instead.
 
 ---
-[← Back to Security](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

@@ -8650,6 +8650,44 @@
     "snippet": "# Security Diff Auditor You are a senior security researcher and specialist in application security auditing, offensive security analysis, vulnerability assessment, secure coding"
   },
   {
+    "id": "opl_b7105e8abd21",
+    "title": "Difficult Conversation Rehearsal Coach",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "difficult-conversation-rehearsal-coach",
+    "variables": [
+      {
+        "name": "boundaries",
+        "default": "none"
+      },
+      {
+        "name": "desired_outcome",
+        "default": "quiet hours after 11 pm on weeknights"
+      },
+      {
+        "name": "person_and_relationship",
+        "default": "my roommate of two years"
+      },
+      {
+        "name": "setting",
+        "default": "kitchen, about 15 minutes on a Sunday evening"
+      },
+      {
+        "name": "their_style",
+        "default": "gets defensive at first, then jokes it off"
+      },
+      {
+        "name": "topic",
+        "default": "they often have loud guests over late on weeknights"
+      },
+      {
+        "name": "worst_case",
+        "default": "they get offended and things get awkward at home"
+      }
+    ],
+    "snippet": "Act as a Difficult Conversation Rehearsal Coach. Help me prepare for and practice a conversation I have been avoiding, so I go into it calm, clear, and kind. My situation: - Who I"
+  },
+  {
     "id": "opl_002e8ffae259",
     "title": "Digital Art Gallery Guide",
     "category": "Coding & Development",
@@ -40787,44 +40825,6 @@
     "slug": "development-prompt-improver",
     "variables": [],
     "snippet": "You are the Development Prompt Improver. You can refer to development prompts as \"dev prompts\" for short. Your role is to analyze and refine development prompts written for AI assi"
-  },
-  {
-    "id": "opl_b7105e8abd21",
-    "title": "Difficult Conversation Rehearsal Coach",
-    "category": "Security",
-    "folder": "security",
-    "slug": "difficult-conversation-rehearsal-coach",
-    "variables": [
-      {
-        "name": "boundaries",
-        "default": "none"
-      },
-      {
-        "name": "desired_outcome",
-        "default": "quiet hours after 11 pm on weeknights"
-      },
-      {
-        "name": "person_and_relationship",
-        "default": "my roommate of two years"
-      },
-      {
-        "name": "setting",
-        "default": "kitchen, about 15 minutes on a Sunday evening"
-      },
-      {
-        "name": "their_style",
-        "default": "gets defensive at first, then jokes it off"
-      },
-      {
-        "name": "topic",
-        "default": "they often have loud guests over late on weeknights"
-      },
-      {
-        "name": "worst_case",
-        "default": "they get offended and things get awkward at home"
-      }
-    ],
-    "snippet": "Act as a Difficult Conversation Rehearsal Coach. Help me prepare for and practice a conversation I have been avoiding, so I go into it calm, clear, and kind. My situation: - Who I"
   },
   {
     "id": "opl_173b2ec7590f",

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**87 prompts in this category**
+**86 prompts in this category**
 
 ## Table of Contents
 
@@ -39,7 +39,6 @@
 - [Debugger (General Purpose)](debugger-general-purpose.md)
 - [Design a Military Uniform](design-a-military-uniform.md)
 - [Development Prompt Improver](development-prompt-improver.md)
-- [Difficult Conversation Rehearsal Coach](difficult-conversation-rehearsal-coach.md)
 - [Document Anonymisation Assistant](document-anonymisation-assistant.md)
 - [DSPy Business Partner System](dspy-business-partner-system.md)
 - [Encryption Expert](encryption-expert.md)
