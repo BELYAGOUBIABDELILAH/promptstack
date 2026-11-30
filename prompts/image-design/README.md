@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**791 prompts in this category**
+**790 prompts in this category**
 
 ## Table of Contents
 
@@ -79,7 +79,6 @@
 - [Art Nouveau Poster of a Tea Picker on a Misty Tea Plantation](art-nouveau-poster-of-a-tea-picker-on-a-misty-tea-plantation.md)
 - [Article Text Scraper](article-text-scraper.md)
 - [Artist Advisor](artist-advisor.md)
-- [Artistic Half-Skeleton Glamour Portrait](artistic-half-skeleton-glamour-portrait.md)
 - [Assertiveness Coach](assertiveness-coach.md)
 - [Assistant Cluster Builder](assistant-cluster-builder.md)
 - [Aubusson-Style Tapestry of a White Unicorn in a Walled Medieval Rose Garden](aubusson-style-tapestry-of-a-white-unicorn-in-a-walled-medieval-rose-garden.md)

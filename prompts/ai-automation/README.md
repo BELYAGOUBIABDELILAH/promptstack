@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**189 prompts in this category**
+**190 prompts in this category**
 
 ## Table of Contents
 
@@ -25,6 +25,7 @@
 - [Anaelle Medical AI Triage Assistant Logo](anaelle-medical-ai-triage-assistant-logo.md)
 - [Animated Weather Radar Map: Brescia Storm](animated-weather-radar-map-brescia-storm.md)
 - [Artificial Intelligence Paper Analysis](artificial-intelligence-paper-analysis.md)
+- [Artistic Half-Skeleton Glamour Portrait](artistic-half-skeleton-glamour-portrait.md)
 - [Assistant Description Text Generator](assistant-description-text-generator.md)
 - [Assistant Ideator - User-Defined Topic](assistant-ideator-user-defined-topic.md)
 - [Assistant to Agent System Prompt Converter](assistant-to-agent-system-prompt-converter.md)
