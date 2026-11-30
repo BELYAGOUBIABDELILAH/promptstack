@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**790 prompts in this category**
+**789 prompts in this category**
 
 ## Table of Contents
 
@@ -323,7 +323,6 @@
 - [Glacier Calving into a Turquoise Arctic Fjord (Image-to-Video Animation)](glacier-calving-into-a-turquoise-arctic-fjord-image-to-video-animation.md)
 - [Glass Igloos Glowing Under a Green and Violet Aurora in Snowy Lapland](glass-igloos-glowing-under-a-green-and-violet-aurora-in-snowy-lapland.md)
 - [Glass Igloos Under the Northern Lights (Image-to-Video Animation)](glass-igloos-under-the-northern-lights-image-to-video-animation.md)
-- [Glassblower Shaping a Cobalt Vase at Golden Hour](glassblower-shaping-a-cobalt-vase-at-golden-hour.md)
 - [Gloomy Urban Skyscraper Portrait](gloomy-urban-skyscraper-portrait.md)
 - [Gnomist](gnomist.md)
 - [Golden Hour Car Interior Portrait](golden-hour-car-interior-portrait.md)

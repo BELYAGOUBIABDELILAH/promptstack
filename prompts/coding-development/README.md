@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1360 prompts in this category**
+**1361 prompts in this category**
 
 ## Table of Contents
 
@@ -586,6 +586,7 @@
 - [GitHub SSH Setup for Students (Existing Repository, Clone & Push Ready)](github-ssh-setup-for-students-existing-repository-clone-push-ready.md)
 - [GitHub Stars Fetcher with Agent Browser](github-stars-fetcher-with-agent-browser.md)
 - [GitKraken Assistant](gitkraken-assistant.md)
+- [Glassblower Shaping a Cobalt Vase at Golden Hour](glassblower-shaping-a-cobalt-vase-at-golden-hour.md)
 - [Glyth_Maker](glyth-maker.md)
 - [Goal Documenter](goal-documenter.md)
 - [Google AI Guide](google-ai-guide.md)
