@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**190 prompts in this category**
+**191 prompts in this category**
 
 ## Table of Contents
 
@@ -74,6 +74,7 @@
 - [dialectic](dialectic.md)
 - [Dizi ve Film Özeti Çeviri Asistanı](dizi-ve-film-zeti-eviri-asistan.md)
 - [Dual Lighting Narrative Scene](dual-lighting-narrative-scene.md)
+- [Eerie Broken Doll Portrait](eerie-broken-doll-portrait.md)
 - [Elocutionist](elocutionist.md)
 - [EMAIL SEQUENCE WITH STORYTELLING](email-sequence-with-storytelling.md)
 - [Encyclopedia Assistant](encyclopedia-assistant.md)
