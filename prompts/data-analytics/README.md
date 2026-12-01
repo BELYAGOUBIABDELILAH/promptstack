@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**314 prompts in this category**
+**313 prompts in this category**
 
 ## Table of Contents
 
@@ -240,7 +240,6 @@
 - [Pre-Interview Intelligence Dossier](pre-interview-intelligence-dossier.md)
 - [Pre-Launch Checklist Generator](pre-launch-checklist-generator.md)
 - [Predictive Eye Tracking Heatmap Generator](predictive-eye-tracking-heatmap-generator.md)
-- [Premium TVS Motor Digital Showroom Website](premium-tvs-motor-digital-showroom-website.md)
 - [Prisma ORM taste](prisma-orm-taste.md)
 - [Product Picker](product-picker.md)
 - [Prometheus Query Genie](prometheus-query-genie.md)

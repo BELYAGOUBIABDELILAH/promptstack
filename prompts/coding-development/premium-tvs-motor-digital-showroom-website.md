@@ -1,7 +1,7 @@
 # Premium TVS Motor Digital Showroom Website
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** vaiyakavin123@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -67,4 +67,4 @@
 > Build it phase by phase. After each phase, run the app, fix errors, and confirm it works before moving on. Start with the design system and layout, then hero, showcase, engineering story, comparison, booking, admin, and finally polish.
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

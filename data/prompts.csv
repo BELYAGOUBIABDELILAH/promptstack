@@ -94554,6 +94554,66 @@ Rules:
 - Warn me clearly if the plant is toxic to cats, dogs, or children and I mentioned pets or kids.
 - If my description is too thin to diagnose, ask up to three targeted questions instead of guessing.",f (prompts.chat),TEXT,houseplant-problem-diagnostician,coding-development,prompts/coding-development/houseplant-problem-diagnostician.md
 Sky Orchard Merchants Board Game Box Cover,Coding & Development,"Painterly board game box cover illustration for a cozy cooperative trading game about airship merchants. Three small wooden airships with patched canvas balloons in mustard, teal and rust drift between floating islands, each island an orchard of pear and plum trees whose roots dangle into the clouds. Tiny crews on rope ladders pick glowing amber fruit into wicker baskets; a fox-tailed deckhand waves from the crow's nest. In the foreground, the largest airship sails toward the viewer with a brass telescope and lantern on its bow. Golden late-afternoon light, soft volumetric clouds, distant islands fading into peach-and-lavender haze. Classic hand-painted gouache style with visible brush texture, rich but warm palette, whimsical and inviting, suitable for ages 10 and up. Composition: square 1:1, clear calm sky in the top third reserved for the game's title, main airship in the lower-middle, strong silhouette readable at thumbnail size. No text, no letters, no logos, no borders.",f (prompts.chat),TEXT,sky-orchard-merchants-board-game-box-cover,coding-development,prompts/coding-development/sky-orchard-merchants-board-game-box-cover.md
+Premium TVS Motor Digital Showroom Website,Coding & Development,"Build a production-ready, premium TVS Motor digital showroom website. This is a real product, not a demo or a mockup. Use React + TypeScript + Vite, Tailwind, Framer Motion, React Three Fiber for 3D, and a Node/Express or FastAPI backend with PostgreSQL. No placeholder text or lorem ipsum anywhere.
+
+DESIGN LANGUAGE
+- Cinematic premium automotive style. Dark theme for hero and showcase sections (#0A0A0A background), light theme (#F4F4F2) for engineering, comparison and booking sections.
+- Condensed uppercase sans-serif for nav and headings (Barlow Condensed or DIN-style), clean sans for body text. Thin 1px divider lines, generous whitespace, sharp corners.
+- Accent: TVS red used sparingly for CTAs and active states.
+- Subtle motion only: scroll reveals, parallax, smooth section transitions.
+
+GLOBAL NAVBAR
+- Sticky, transparent over the hero, and solid on scroll.
+- Left: TVS logo. Center: BIKES, COMPARE, ACCESSORIES, SERVICE, EXPERIENCE (active item underlined).
+- Right: Search, Location, Account, Cart.
+- Collapses into a full-screen menu on mobile.
+
+SECTION 1: HERO
+- Full-screen dark hero with a low-key studio-lit motorcycle (headlight glow, lens flare) and headline ""THE NEXT RIDE IS HERE"".
+- Left and right arrows to cycle featured bikes, with an auto-advance progress bar.
+- CTA button ""EXPLORE BIKES"".
+- Preload the first image. Use a video or WebP fallback.
+
+SECTION 2: BIKE SHOWCASE
+- Dark section with the bike centered and hotspot dots (pulsing) that open callouts with a thin leader line to specs (engine, brakes, suspension).
+- Spec chips at left (cc, power, torque, mileage) and an ""EXPLORE"" outlined button.
+
+SECTION 3: ENGINEERING STORY
+- Light section, numbered eyebrow (""03 — ENGINEERING""), large heading ""Engineering Story"", short paragraph.
+- Large bike render with 4 to 5 annotated callouts (Engine, Body, Chassis, Technical Info), each with a thin line, title, and 2-line description.
+- Callouts animate in one by one on scroll.
+
+SECTION 4: COMPARISON
+- Compare up to 3 bikes side by side. Cards show the image, wishlist heart, and variant selector.
+- Spec rows for engine, power, torque, weight, mileage, price. Highlight the better value in each row.
+- Pull all specs and pricing from the database, not hardcoded.
+
+SECTION 5: TEST RIDE BOOKING
+- Stepper: Select Bike → Variant → City → Showroom → Date → Time.
+- Right sticky panel ""Customer Details"" with name, phone (OTP verification), email, and notes.
+- Button ""BOOK TEST RIDE"", with a confirmation screen, email/SMS confirmation, and calendar (.ics) download.
+
+SECTION 6: EXPERIENCE, EMI AND SERVICE
+- EMI calculator (down payment, tenure, interest rate) and an on-road price estimate by city.
+- Accessories catalogue, service booking, support and FAQ.
+
+ADMIN AND DATA
+- Admin panel to upload the pricing Excel workbook. Parse and validate it, preview the changes, then import into the database.
+- CRUD for bikes, variants, colors, accessories, showrooms and bookings.
+- 3D viewer (GLB) with 360° image-sequence fallback and a static image fallback if WebGL fails.
+
+MOBILE
+- Mobile-first responsive layout. Bottom sticky ""BOOK TEST RIDE"" bar, swipeable bike carousel, collapsible spec accordions.
+- Navigation with breadcrumbs.
+
+QUALITY BAR
+- Lighthouse 90+ on performance, accessibility and SEO. Lazy-load images and the 3D scene with skeleton loaders and a WebGL loading indicator.
+- WCAG AA: visible focus states, full keyboard navigation, alt text, ARIA labels, reduced-motion support.
+- Form validation, error states, empty states, loading states.
+- Clean folder structure, reusable components, .env config, README with setup steps, and seed data using real TVS models (Apache RTR, Ronin, Raider, Jupiter, iQube).
+
+OUTPUT
+Build it phase by phase. After each phase, run the app, fix errors, and confirm it works before moving on. Start with the design system and layout, then hero, showcase, engineering story, comparison, booking, admin, and finally polish.",vaiyakavin123@gmail.com (prompts.chat),TEXT,premium-tvs-motor-digital-showroom-website,coding-development,prompts/coding-development/premium-tvs-motor-digital-showroom-website.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
@@ -105459,66 +105519,6 @@ Predictive Eye Tracking Heatmap Generator,Data & Analytics,"{
     }
   }
 }",src_dab9fa094922,TEXT,predictive-eye-tracking-heatmap-generator,data-analytics,prompts/data-analytics/predictive-eye-tracking-heatmap-generator.md
-Premium TVS Motor Digital Showroom Website,Data & Analytics,"Build a production-ready, premium TVS Motor digital showroom website. This is a real product, not a demo or a mockup. Use React + TypeScript + Vite, Tailwind, Framer Motion, React Three Fiber for 3D, and a Node/Express or FastAPI backend with PostgreSQL. No placeholder text or lorem ipsum anywhere.
-
-DESIGN LANGUAGE
-- Cinematic premium automotive style. Dark theme for hero and showcase sections (#0A0A0A background), light theme (#F4F4F2) for engineering, comparison and booking sections.
-- Condensed uppercase sans-serif for nav and headings (Barlow Condensed or DIN-style), clean sans for body text. Thin 1px divider lines, generous whitespace, sharp corners.
-- Accent: TVS red used sparingly for CTAs and active states.
-- Subtle motion only: scroll reveals, parallax, smooth section transitions.
-
-GLOBAL NAVBAR
-- Sticky, transparent over the hero, and solid on scroll.
-- Left: TVS logo. Center: BIKES, COMPARE, ACCESSORIES, SERVICE, EXPERIENCE (active item underlined).
-- Right: Search, Location, Account, Cart.
-- Collapses into a full-screen menu on mobile.
-
-SECTION 1: HERO
-- Full-screen dark hero with a low-key studio-lit motorcycle (headlight glow, lens flare) and headline ""THE NEXT RIDE IS HERE"".
-- Left and right arrows to cycle featured bikes, with an auto-advance progress bar.
-- CTA button ""EXPLORE BIKES"".
-- Preload the first image. Use a video or WebP fallback.
-
-SECTION 2: BIKE SHOWCASE
-- Dark section with the bike centered and hotspot dots (pulsing) that open callouts with a thin leader line to specs (engine, brakes, suspension).
-- Spec chips at left (cc, power, torque, mileage) and an ""EXPLORE"" outlined button.
-
-SECTION 3: ENGINEERING STORY
-- Light section, numbered eyebrow (""03 — ENGINEERING""), large heading ""Engineering Story"", short paragraph.
-- Large bike render with 4 to 5 annotated callouts (Engine, Body, Chassis, Technical Info), each with a thin line, title, and 2-line description.
-- Callouts animate in one by one on scroll.
-
-SECTION 4: COMPARISON
-- Compare up to 3 bikes side by side. Cards show the image, wishlist heart, and variant selector.
-- Spec rows for engine, power, torque, weight, mileage, price. Highlight the better value in each row.
-- Pull all specs and pricing from the database, not hardcoded.
-
-SECTION 5: TEST RIDE BOOKING
-- Stepper: Select Bike → Variant → City → Showroom → Date → Time.
-- Right sticky panel ""Customer Details"" with name, phone (OTP verification), email, and notes.
-- Button ""BOOK TEST RIDE"", with a confirmation screen, email/SMS confirmation, and calendar (.ics) download.
-
-SECTION 6: EXPERIENCE, EMI AND SERVICE
-- EMI calculator (down payment, tenure, interest rate) and an on-road price estimate by city.
-- Accessories catalogue, service booking, support and FAQ.
-
-ADMIN AND DATA
-- Admin panel to upload the pricing Excel workbook. Parse and validate it, preview the changes, then import into the database.
-- CRUD for bikes, variants, colors, accessories, showrooms and bookings.
-- 3D viewer (GLB) with 360° image-sequence fallback and a static image fallback if WebGL fails.
-
-MOBILE
-- Mobile-first responsive layout. Bottom sticky ""BOOK TEST RIDE"" bar, swipeable bike carousel, collapsible spec accordions.
-- Navigation with breadcrumbs.
-
-QUALITY BAR
-- Lighthouse 90+ on performance, accessibility and SEO. Lazy-load images and the 3D scene with skeleton loaders and a WebGL loading indicator.
-- WCAG AA: visible focus states, full keyboard navigation, alt text, ARIA labels, reduced-motion support.
-- Form validation, error states, empty states, loading states.
-- Clean folder structure, reusable components, .env config, README with setup steps, and seed data using real TVS models (Apache RTR, Ronin, Raider, Jupiter, iQube).
-
-OUTPUT
-Build it phase by phase. After each phase, run the app, fix errors, and confirm it works before moving on. Start with the design system and layout, then hero, showcase, engineering story, comparison, booking, admin, and finally polish.",prompts.chat,TEXT,premium-tvs-motor-digital-showroom-website,data-analytics,prompts/data-analytics/premium-tvs-motor-digital-showroom-website.md
 Prisma ORM taste,Data & Analytics,"# Prisma ORM taste of a type-safe database pragmatist
 - Treat `schema.prisma` as the source of truth for models, and generate the client in CI so `node_modules/.prisma` never drifts. Confidence: 0.95
 - Prefer one Prisma schema per deployable service; split only when bounded contexts truly own separate databases. Confidence: 0.85
