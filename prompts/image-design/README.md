@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**784 prompts in this category**
+**783 prompts in this category**
 
 ## Table of Contents
 
@@ -653,7 +653,6 @@
 - [Shadows of the Cold War: The 1962 Exchange](shadows-of-the-cold-war-the-1962-exchange.md)
 - [shipping stamp](shipping-stamp.md)
 - [Skill acquisition](skill-acquisition.md)
-- [Sky Orchard Merchants Board Game Box Cover](sky-orchard-merchants-board-game-box-cover.md)
 - [Slap Game Challenge: Act as the Ultimate Slap Game Master](slap-game-challenge-act-as-the-ultimate-slap-game-master.md)
 - [Smart Home DIY Solutions](smart-home-diy-solutions.md)
 - [Snowy Mountain Onsen at Dusk (Image-to-Video Animation)](snowy-mountain-onsen-at-dusk-image-to-video-animation.md)

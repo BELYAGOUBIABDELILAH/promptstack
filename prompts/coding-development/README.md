@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1364 prompts in this category**
+**1365 prompts in this category**
 
 ## Table of Contents
 
@@ -1121,6 +1121,7 @@
 - [Skill Maintenance Audit](skill-maintenance-audit.md)
 - [skill-master](skill-master.md)
 - [Skills List Generator](skills-list-generator.md)
+- [Sky Orchard Merchants Board Game Box Cover](sky-orchard-merchants-board-game-box-cover.md)
 - [SLO and Error Budget Designer (YAML)](slo-and-error-budget-designer-yaml.md)
 - [Small Batch Prompt Generator](small-batch-prompt-generator.md)
 - [Small Business Loan Broker Agent](small-business-loan-broker-agent.md)
