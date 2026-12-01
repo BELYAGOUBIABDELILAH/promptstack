@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**313 prompts in this category**
+**314 prompts in this category**
 
 ## Table of Contents
 
@@ -199,6 +199,7 @@
 - [MoltPass Client -- Cryptographic Passport for AI Agents](moltpass-client-cryptographic-passport-for-ai-agents.md)
 - [Mom and boy](mom-and-boy.md)
 - [MongoDB taste](mongodb-taste.md)
+- [Mountain Observatory Cabin Concept Brief Builder](mountain-observatory-cabin-concept-brief-builder.md)
 - [nanobanana try clothing](nanobanana-try-clothing.md)
 - [Natural Language To CSV](natural-language-to-csv.md)
 - [Natural Language To JSON](natural-language-to-json.md)

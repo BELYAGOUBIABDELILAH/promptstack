@@ -1,7 +1,7 @@
 # Mountain Observatory Cabin Concept Brief Builder
 
-**Category:** Image & Design  
-**Source:** prompts.chat
+**Category:** Data & Analytics  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -23,4 +23,4 @@
 > Keep it concise, practical, and buildable. Avoid naming real architects or brands. Flag anything that would be unsafe or impractical in a high mountain climate.
 
 ---
-[← Back to Image & Design](README.md) · [Main index](../../README.md)
+[← Back to Data & Analytics](README.md) · [Main index](../../README.md)

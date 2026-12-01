@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**787 prompts in this category**
+**786 prompts in this category**
 
 ## Table of Contents
 
@@ -475,7 +475,6 @@
 - [Monochrome Chiaroscuro Portrait](monochrome-chiaroscuro-portrait.md)
 - [Moody Editorial Fashion Collage](moody-editorial-fashion-collage.md)
 - [Moody Golden Hour Close-Up](moody-golden-hour-close-up.md)
-- [Mountain Observatory Cabin Concept Brief Builder](mountain-observatory-cabin-concept-brief-builder.md)
 - [Multimodal AI Questions](multimodal-ai-questions.md)
 - [Music Video Designer](music-video-designer.md)
 - [My Ideal Job Documenter](my-ideal-job-documenter.md)
