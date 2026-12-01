@@ -1,7 +1,7 @@
 # Act as a Slow Travel Rail Journey Planner
 
-**Category:** Travel & Places  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -31,4 +31,4 @@
 > - Ask up to three clarifying questions first only if something essential is missing; otherwise make reasonable assumptions and list them at the top.
 
 ---
-[← Back to Travel & Places](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)
