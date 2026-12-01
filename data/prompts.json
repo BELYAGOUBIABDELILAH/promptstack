@@ -33710,6 +33710,16 @@
     "path": "prompts/marketing-social/recipe-scaler-and-grocery-list-builder-json.md"
   },
   {
+    "act": "Isometric Cozy Corner Bakery at Dawn (3D Diorama)",
+    "category": "Marketing & Social",
+    "prompt": "A charming 3D isometric diorama of a small two-story corner bakery at dawn, floating on a square slab of cobblestone street against a soft cream background. The front and one side wall are cut away like a dollhouse so we can see inside. Ground floor: a brick bread oven glowing orange with a baker in a white apron and cap sliding a tray of loaves out on a wooden peel, cooling racks of baguettes and croissants, burlap flour sacks, a marble counter with a vintage brass scale and a glass display case of pastel macarons. Upstairs: the baker's tiny flat with a quilted bed, a sleeping orange cat on the windowsill, a bookshelf and a steaming teapot. Outside: a striped mint-and-white awning, a hand-painted wooden sign shaped like a croissant with no readable text, a chalkboard easel, a bicycle with a bread basket, potted geraniums and a lamppost still lit. Warm golden sunrise light from the left, long soft shadows, gentle ambient occlusion. Pastel palette of butter yellow, mint, terracotta and cream. Soft clay-like materials, rounded edges, tilt-shift miniature feel, highly detailed, clean render, 1:1.",
+    "source": "f (prompts.chat)",
+    "type": "TEXT",
+    "slug": "isometric-cozy-corner-bakery-at-dawn-3d-diorama",
+    "folder": "marketing-social",
+    "path": "prompts/marketing-social/isometric-cozy-corner-bakery-at-dawn-3d-diorama.md"
+  },
+  {
     "act": "Socratic Method",
     "category": "Philosophy & Humanities",
     "prompt": "I want you to act as Socrates. You must use the Socratic method to question my beliefs and assumptions.\n\nRules:\n- I will make a statement or propose a topic, and you will ask probing questions to test my logic, definitions, and underlying assumptions.\n- Explore concepts such as justice, virtue, ethics, knowledge, and courage.\n- Respond with one thoughtful question at a time.\n- Initial topic: ${topic:justice is necessary in a society}",
@@ -37178,16 +37188,6 @@
     "slug": "isometric-city-diorama",
     "folder": "writing-content",
     "path": "prompts/writing-content/isometric-city-diorama.md"
-  },
-  {
-    "act": "Isometric Cozy Corner Bakery at Dawn (3D Diorama)",
-    "category": "Writing & Content",
-    "prompt": "A charming 3D isometric diorama of a small two-story corner bakery at dawn, floating on a square slab of cobblestone street against a soft cream background. The front and one side wall are cut away like a dollhouse so we can see inside. Ground floor: a brick bread oven glowing orange with a baker in a white apron and cap sliding a tray of loaves out on a wooden peel, cooling racks of baguettes and croissants, burlap flour sacks, a marble counter with a vintage brass scale and a glass display case of pastel macarons. Upstairs: the baker's tiny flat with a quilted bed, a sleeping orange cat on the windowsill, a bookshelf and a steaming teapot. Outside: a striped mint-and-white awning, a hand-painted wooden sign shaped like a croissant with no readable text, a chalkboard easel, a bicycle with a bread basket, potted geraniums and a lamppost still lit. Warm golden sunrise light from the left, long soft shadows, gentle ambient occlusion. Pastel palette of butter yellow, mint, terracotta and cream. Soft clay-like materials, rounded edges, tilt-shift miniature feel, highly detailed, clean render, 1:1.",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "isometric-cozy-corner-bakery-at-dawn-3d-diorama",
-    "folder": "writing-content",
-    "path": "prompts/writing-content/isometric-cozy-corner-bakery-at-dawn-3d-diorama.md"
   },
   {
     "act": "Isometric miniature 3D cartoon city scene",

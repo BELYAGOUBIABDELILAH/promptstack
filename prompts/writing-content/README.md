@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**283 prompts in this category**
+**282 prompts in this category**
 
 ## Table of Contents
 
@@ -139,7 +139,6 @@
 - [Investigative Research Assistant for Uncovering Non-Mainstream Information](investigative-research-assistant-for-uncovering-non-mainstre.md)
 - [Isometric 3D Cartoon Scene with Weather Effects](isometric-3d-cartoon-scene-with-weather-effects.md)
 - [Isometric City Diorama](isometric-city-diorama.md)
-- [Isometric Cozy Corner Bakery at Dawn (3D Diorama)](isometric-cozy-corner-bakery-at-dawn-3d-diorama.md)
 - [Isometric miniature 3D cartoon city scene](isometric-miniature-3d-cartoon-city-scene.md)
 - [Journal Reviewer](journal-reviewer.md)
 - [Journalist](journalist.md)

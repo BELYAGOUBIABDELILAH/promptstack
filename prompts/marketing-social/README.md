@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**249 prompts in this category**
+**250 prompts in this category**
 
 ## Table of Contents
 
@@ -130,6 +130,7 @@
 - [Internal Project Proposal for Hospital Collaboration](internal-project-proposal-for-hospital-collaboration.md)
 - [Investment Manager](investment-manager.md)
 - [Investor Pitch Presentation](investor-pitch-presentation.md)
+- [Isometric Cozy Corner Bakery at Dawn (3D Diorama)](isometric-cozy-corner-bakery-at-dawn-3d-diorama.md)
 - [Juicestain’s art breakthrough](juicestain-s-art-breakthrough.md)
 - [Kakashi](kakashi.md)
 - [Landing Page Vibe Coding](landing-page-vibe-coding.md)
