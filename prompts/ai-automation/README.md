@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**191 prompts in this category**
+**192 prompts in this category**
 
 ## Table of Contents
 
@@ -24,6 +24,7 @@
 - [Amateur Mirror Selfie with Natural Look](amateur-mirror-selfie-with-natural-look.md)
 - [Anaelle Medical AI Triage Assistant Logo](anaelle-medical-ai-triage-assistant-logo.md)
 - [Animated Weather Radar Map: Brescia Storm](animated-weather-radar-map-brescia-storm.md)
+- [Arctic Research Station Under a Green Aurora](arctic-research-station-under-a-green-aurora.md)
 - [Artificial Intelligence Paper Analysis](artificial-intelligence-paper-analysis.md)
 - [Artistic Half-Skeleton Glamour Portrait](artistic-half-skeleton-glamour-portrait.md)
 - [Assistant Description Text Generator](assistant-description-text-generator.md)
