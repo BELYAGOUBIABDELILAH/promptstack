@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**788 prompts in this category**
+**787 prompts in this category**
 
 ## Table of Contents
 
@@ -777,7 +777,6 @@
 - [Watercolor Cutaway of a Busy Harbor Fish Market at Dawn](watercolor-cutaway-of-a-busy-harbor-fish-market-at-dawn.md)
 - [Web Accessibility taste](web-accessibility-taste.md)
 - [Website Creation Command](website-creation-command.md)
-- [Wednesday-Inspired Gothic Cemetery Selfie](wednesday-inspired-gothic-cemetery-selfie.md)
 - [Wet Plate Collodion Tintype of a Village Cobbler at His Workbench](wet-plate-collodion-tintype-of-a-village-cobbler-at-his-workbench.md)
 - [Where the Kami Still Walk](where-the-kami-still-walk.md)
 - [Whimsical 3D Brand Miniatures](whimsical-3d-brand-miniatures.md)

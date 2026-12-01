@@ -1,7 +1,7 @@
 # Wednesday-Inspired Gothic Cemetery Selfie
 
-**Category:** Image & Design  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** alejandro.garcia.garay@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -34,4 +34,4 @@
 > Quality: Ultra-realistic, high-quality, sharp 8K photograph, natural skin texture, no artificial or plastic AI look, shot on an iPhone 16 Pro.
 
 ---
-[← Back to Image & Design](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

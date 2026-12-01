@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1362 prompts in this category**
+**1363 prompts in this category**
 
 ## Table of Contents
 
@@ -1347,6 +1347,7 @@
 - [WebGL VFX & Fluid Interaction Specialist](webgl-vfx-fluid-interaction-specialist.md)
 - [Website Design System Builder](website-design-system-builder.md)
 - [Website Security Vulnerability Checker](website-security-vulnerability-checker.md)
+- [Wednesday-Inspired Gothic Cemetery Selfie](wednesday-inspired-gothic-cemetery-selfie.md)
 - [WFGY 2.0 Core Flagship · Self-Healing Reasoning OS for Any LLM](wfgy-2-0-core-flagship-self-healing-reasoning-os-for-any-llm.md)
 - [When to clear the snow (generic)](when-to-clear-the-snow-generic.md)
 - [Whispers in Light Trails](whispers-in-light-trails.md)
