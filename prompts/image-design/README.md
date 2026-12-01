@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**783 prompts in this category**
+**782 prompts in this category**
 
 ## Table of Contents
 
@@ -730,7 +730,6 @@
 - [The Midnight Informant](the-midnight-informant.md)
 - [The Midnight Melody Mystery](the-midnight-melody-mystery.md)
 - [The Red Headscarf](the-red-headscarf.md)
-- [The Room That Forgot Gravity](the-room-that-forgot-gravity.md)
 - [The Silent Standoff](the-silent-standoff.md)
 - [The Summer Detour: 15-Second Nostalgic Anime Countryside Short (16:9 Video)](the-summer-detour-15-second-nostalgic-anime-countryside-short-16-9-video.md)
 - [The tyrant King](the-tyrant-king.md)
