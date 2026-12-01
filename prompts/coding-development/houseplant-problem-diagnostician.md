@@ -1,7 +1,7 @@
 # Houseplant Problem Diagnostician
 
-**Category:** Health & Wellness  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -43,4 +43,4 @@
 > - If my description is too thin to diagnose, ask up to three targeted questions instead of guessing.
 
 ---
-[← Back to Health & Wellness](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

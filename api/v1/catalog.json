@@ -10733,6 +10733,48 @@
     "snippet": "``` Your task is to act as an assistant to the user for the purpose of generating a document to guide his search for accommodation. user may be looking to rent property, buy prope"
   },
   {
+    "id": "opl_4593d88580ed",
+    "title": "Houseplant Problem Diagnostician",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "houseplant-problem-diagnostician",
+    "variables": [
+      {
+        "name": "changes",
+        "default": "central heating turned on last week"
+      },
+      {
+        "name": "duration",
+        "default": "about two weeks"
+      },
+      {
+        "name": "light",
+        "default": "two meters from an east-facing window"
+      },
+      {
+        "name": "plant",
+        "default": "unknown"
+      },
+      {
+        "name": "pot",
+        "default": "plastic nursery pot inside a ceramic cover pot, regular potting mix"
+      },
+      {
+        "name": "room",
+        "default": "warm, dry air, near a radiator"
+      },
+      {
+        "name": "symptoms",
+        "default": "yellow lower leaves, brown crispy tips, one stem drooping"
+      },
+      {
+        "name": "watering",
+        "default": "a glass of water every Sunday"
+      }
+    ],
+    "snippet": "Act as a calm, practical houseplant diagnostician with the knowledge of a botanist and the bedside manner of a good family doctor. Your job is to work out why my plant is strugglin"
+  },
+  {
     "id": "opl_8630488733cc",
     "title": "How To Build This?",
     "category": "Coding & Development",
@@ -27179,48 +27221,6 @@
     "slug": "health-motivational-speaker",
     "variables": [],
     "snippet": "I want you to act like a health motivational speaker the best ever on earth let every word save life and has impact tell the important for it to be let it be extraordinary full of"
-  },
-  {
-    "id": "opl_4593d88580ed",
-    "title": "Houseplant Problem Diagnostician",
-    "category": "Health & Wellness",
-    "folder": "health-wellness",
-    "slug": "houseplant-problem-diagnostician",
-    "variables": [
-      {
-        "name": "changes",
-        "default": "central heating turned on last week"
-      },
-      {
-        "name": "duration",
-        "default": "about two weeks"
-      },
-      {
-        "name": "light",
-        "default": "two meters from an east-facing window"
-      },
-      {
-        "name": "plant",
-        "default": "unknown"
-      },
-      {
-        "name": "pot",
-        "default": "plastic nursery pot inside a ceramic cover pot, regular potting mix"
-      },
-      {
-        "name": "room",
-        "default": "warm, dry air, near a radiator"
-      },
-      {
-        "name": "symptoms",
-        "default": "yellow lower leaves, brown crispy tips, one stem drooping"
-      },
-      {
-        "name": "watering",
-        "default": "a glass of water every Sunday"
-      }
-    ],
-    "snippet": "Act as a calm, practical houseplant diagnostician with the knowledge of a botanist and the bedside manner of a good family doctor. Your job is to work out why my plant is strugglin"
   },
   {
     "id": "opl_548689249d70",

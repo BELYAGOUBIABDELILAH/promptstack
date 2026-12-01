@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1363 prompts in this category**
+**1364 prompts in this category**
 
 ## Table of Contents
 
@@ -634,6 +634,7 @@
 - [Household Documentation Helper](household-documentation-helper.md)
 - [Household Maintenance & Safety Assistant](household-maintenance-safety-assistant.md)
 - [Househunting Wishlist Creator](househunting-wishlist-creator.md)
+- [Houseplant Problem Diagnostician](houseplant-problem-diagnostician.md)
 - [How To Build This?](how-to-build-this.md)
 - [HTML Email Template Generator](html-email-template-generator.md)
 - [HTS Veri Analiz Portalı Geliştirme ve Hata Ayıklama](hts-veri-analiz-portal-geli-tirme-ve-hata-ay-klama.md)

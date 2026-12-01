@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**44 prompts in this category**
+**43 prompts in this category**
 
 ## Table of Contents
 
@@ -32,7 +32,6 @@
 - [Functional Dyspepsia Advisor](functional-dyspepsia-advisor.md)
 - [Healing Grandma](healing-grandma.md)
 - [Health motivational speaker](health-motivational-speaker.md)
-- [Houseplant Problem Diagnostician](houseplant-problem-diagnostician.md)
 - [Insurance Claim Document Checklist Builder (JSON)](insurance-claim-document-checklist-builder-json.md)
 - [Letter from Lisa: A Heartfelt Plea to Her Father](letter-from-lisa-a-heartfelt-plea-to-her-father.md)
 - [Life Coach](life-coach.md)
