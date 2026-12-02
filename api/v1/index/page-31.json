@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-01T19:20:59.405Z",
+  "last_updated": "2026-12-02T10:20:55.392Z",
   "page": 31,
   "per_page": 100,
-  "total": 3860,
+  "total": 3861,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_f9726b9a2f65",
+      "slug": "rick-and-morty",
+      "title": "Rick And Morty",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f9726b9a2f65.json"
+    },
     {
       "id": "opl_94e1b305e346",
       "slug": "ridiculous-conspiracy-theory",
@@ -1211,20 +1220,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a2d139c2ac3b.json"
-    },
-    {
-      "id": "opl_8f94946c38ea",
-      "slug": "semantic-intent-analysis-for-report-generation",
-      "title": "Semantic Intent Analysis for Report Generation",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "input",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8f94946c38ea.json"
     }
   ]
 }

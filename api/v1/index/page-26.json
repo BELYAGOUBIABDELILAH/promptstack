@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-01T19:20:59.405Z",
+  "last_updated": "2026-12-02T10:20:55.392Z",
   "page": 26,
   "per_page": 100,
-  "total": 3860,
+  "total": 3861,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_d0e5b95a3ece",
+      "slug": "osint-threat-intelligence-analysis-workflow",
+      "title": "OSINT Threat Intelligence Analysis Workflow",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d0e5b95a3ece.json"
+    },
     {
       "id": "opl_54289b87b224",
       "slug": "osint-tools-explorer",
@@ -1140,15 +1149,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ecd1d0992253.json"
-    },
-    {
-      "id": "opl_59debfdecd0b",
-      "slug": "photoreal-arctic-fox-curled-up-in-the-snow-at-blue-hour",
-      "title": "Photoreal Arctic Fox Curled Up in the Snow at Blue Hour",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_59debfdecd0b.json"
     }
   ]
 }

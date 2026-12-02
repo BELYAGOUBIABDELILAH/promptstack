@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-01T19:20:59.405Z",
+  "last_updated": "2026-12-02T10:20:55.392Z",
   "page": 23,
   "per_page": 100,
-  "total": 3860,
+  "total": 3861,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_c88ff766a99c",
+      "slug": "master-prompt-industry-level-eda",
+      "title": "Master Prompt: Industry-Level EDA",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c88ff766a99c.json"
+    },
     {
       "id": "opl_a86a9f2e7477",
       "slug": "master-skills-experience-summary-generator",
@@ -1094,15 +1103,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_25710f160a27.json"
-    },
-    {
-      "id": "opl_29e3b6041588",
-      "slug": "modernize-legacy-code",
-      "title": "Modernize Legacy Code",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_29e3b6041588.json"
     }
   ]
 }

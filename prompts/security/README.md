@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**86 prompts in this category**
+**87 prompts in this category**
 
 ## Table of Contents
 
@@ -53,6 +53,7 @@
 - [Github Markdown Validator](github-markdown-validator.md)
 - [Grandma on the Backyard Trampoline Security Cam Clip](grandma-on-the-backyard-trampoline-security-cam-clip.md)
 - [Home Networking Advice](home-networking-advice.md)
+- [Household Emergency Preparedness Plan Builder (YAML)](household-emergency-preparedness-plan-builder-yaml.md)
 - [IDE App Finder](ide-app-finder.md)
 - [Integrated AI System with Shadow, Deepseek, and Claude Models](integrated-ai-system-with-shadow-deepseek-and-claude-models.md)
 - [Internal Linking SEO Assistant](internal-linking-seo-assistant.md)

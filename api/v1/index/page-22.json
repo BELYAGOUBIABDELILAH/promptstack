@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-01T19:20:59.405Z",
+  "last_updated": "2026-12-02T10:20:55.392Z",
   "page": 22,
   "per_page": 100,
-  "total": 3860,
+  "total": 3861,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_a44a5e13e1b5",
+      "slug": "live-scam-threat-briefing",
+      "title": "Live Scam Threat Briefing",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a44a5e13e1b5.json"
+    },
     {
       "id": "opl_0d93a7243452",
       "slug": "live-stock-market-analysis",
@@ -1178,15 +1187,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4222ef40899c.json"
-    },
-    {
-      "id": "opl_c88ff766a99c",
-      "slug": "master-prompt-industry-level-eda",
-      "title": "Master Prompt: Industry-Level EDA",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c88ff766a99c.json"
     }
   ]
 }

@@ -1,12 +1,46 @@
 {
-  "last_updated": "2026-12-01T19:20:59.405Z",
+  "last_updated": "2026-12-02T10:20:55.392Z",
   "page": 34,
   "per_page": 100,
-  "total": 3860,
+  "total": 3861,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_28caa879e7eb",
+      "slug": "steam-locomotive-on-a-stone-viaduct-scene-concept-brief-builder",
+      "title": "Steam Locomotive on a Stone Viaduct Scene Concept Brief Builder",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "mood",
+          "default": "nostalgic, peaceful, golden, timeless"
+        },
+        {
+          "name": "setting",
+          "default": "deep river valley with wooded hillsides and distant hazy hills"
+        },
+        {
+          "name": "style",
+          "default": "photoreal landscape and railway photography"
+        },
+        {
+          "name": "time",
+          "default": "autumn, early morning, light river mist, mostly clear sky"
+        },
+        {
+          "name": "train",
+          "default": "black steam locomotive pulling four maroon passenger carriages"
+        },
+        {
+          "name": "viaduct",
+          "default": "weathered grey stone viaduct with many tall arches"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_28caa879e7eb.json"
+    },
     {
       "id": "opl_cf14ec9a7907",
       "slug": "steamdiscount",
@@ -1134,15 +1168,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f4aecc53d481.json"
-    },
-    {
-      "id": "opl_435cf270347e",
-      "slug": "svg-designer",
-      "title": "SVG designer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_435cf270347e.json"
     }
   ]
 }

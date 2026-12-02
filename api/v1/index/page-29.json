@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-01T19:20:59.405Z",
+  "last_updated": "2026-12-02T10:20:55.392Z",
   "page": 29,
   "per_page": 100,
-  "total": 3860,
+  "total": 3861,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_5f0af4935a28",
+      "slug": "4-optimized-versions-of-a-prompt-in-arabic",
+      "title": "Prompt Optimizer for Arabic Content",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5f0af4935a28.json"
+    },
     {
       "id": "opl_45e3d3ce4558",
       "slug": "prompt-refiner",
@@ -1025,24 +1034,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_636b4436d7ff.json"
-    },
-    {
-      "id": "opl_e52e720c5580",
-      "slug": "real-time-screen-translation-assistant",
-      "title": "Real-Time Screen Translation Assistant",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "sourceLanguage",
-          "default": "English"
-        },
-        {
-          "name": "targetLanguage",
-          "default": "Spanish"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e52e720c5580.json"
     }
   ]
 }

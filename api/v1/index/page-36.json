@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-01T19:20:59.405Z",
+  "last_updated": "2026-12-02T10:20:55.392Z",
   "page": 36,
   "per_page": 100,
-  "total": 3860,
+  "total": 3861,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_f95bf8091cee",
+      "slug": "test-prompt-generator",
+      "title": "Test Prompt Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f95bf8091cee.json"
+    },
     {
       "id": "opl_01ffba7d9f94",
       "slug": "test-python-algorithmic-trading-project",
@@ -1032,48 +1041,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_29735b81b19b.json"
-    },
-    {
-      "id": "opl_e3561d6a7c6c",
-      "slug": "treehouse-retreat-concept-brief-builder",
-      "title": "Treehouse Retreat Concept Brief Builder",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "budget",
-          "default": "self-build with a carpenter's help, mid-range materials"
-        },
-        {
-          "name": "must_have",
-          "default": "a big window facing the forest, a covered deck, a small wood stove, a rope swing"
-        },
-        {
-          "name": "site",
-          "default": "a single huge old oak in a sloping meadow at the edge of a beech forest, trunk about 1.2 m wide, splitting into three main limbs about 5 m up"
-        },
-        {
-          "name": "size",
-          "default": "a small cabin about 3 x 4 m on a deck about 3.5 m above the ground"
-        },
-        {
-          "name": "style",
-          "default": "warm natural timber, a little storybook but not cartoonish, simple modern details"
-        },
-        {
-          "name": "use",
-          "default": "a family retreat for reading, sleepovers for two kids, and quiet evenings for the adults"
-        },
-        {
-          "name": "view_a",
-          "default": "summer afternoon, full green canopy, seen from the meadow at the front left"
-        },
-        {
-          "name": "view_b",
-          "default": "snowy winter evening, bare branches, windows glowing, seen from the front right"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e3561d6a7c6c.json"
     }
   ]
 }

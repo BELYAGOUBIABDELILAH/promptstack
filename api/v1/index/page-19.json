@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-01T19:20:59.405Z",
+  "last_updated": "2026-12-02T10:20:55.392Z",
   "page": 19,
   "per_page": 100,
-  "total": 3860,
+  "total": 3861,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_3e1212521fcc",
+      "slug": "idea-validation-and-scoring-market-research-prompt",
+      "title": "Idea Validation and Scoring Market Research Prompt",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "idea",
+          "default": null
+        },
+        {
+          "name": "industry",
+          "default": null
+        },
+        {
+          "name": "region",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3e1212521fcc.json"
+    },
     {
       "id": "opl_4b68d84928be",
       "slug": "identify-breaking-changes-in-mr",
@@ -1141,28 +1163,6 @@
       "folder": "sales-business",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ec2f9b97481b.json"
-    },
-    {
-      "id": "opl_df05817abd42",
-      "slug": "investor-pitch-presentation",
-      "title": "Investor Pitch Presentation",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "investmentAmount",
-          "default": null
-        },
-        {
-          "name": "keySlide",
-          "default": null
-        },
-        {
-          "name": "startupName",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_df05817abd42.json"
     }
   ]
 }

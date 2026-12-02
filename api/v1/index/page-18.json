@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-01T19:20:59.405Z",
+  "last_updated": "2026-12-02T10:20:55.392Z",
   "page": 18,
   "per_page": 100,
-  "total": 3860,
+  "total": 3861,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
@@ -599,6 +599,15 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_54c3c854e798.json"
     },
     {
+      "id": "opl_7412b0585e2a",
+      "slug": "household-emergency-preparedness-plan-builder-yaml",
+      "title": "Household Emergency Preparedness Plan Builder (YAML)",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7412b0585e2a.json"
+    },
+    {
       "id": "opl_4b004a67b052",
       "slug": "household-maintenance-safety-assistant",
       "title": "Household Maintenance & Safety Assistant",
@@ -1156,28 +1165,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c9434ad2e106.json"
-    },
-    {
-      "id": "opl_3e1212521fcc",
-      "slug": "idea-validation-and-scoring-market-research-prompt",
-      "title": "Idea Validation and Scoring Market Research Prompt",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "idea",
-          "default": null
-        },
-        {
-          "name": "industry",
-          "default": null
-        },
-        {
-          "name": "region",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3e1212521fcc.json"
     }
   ]
 }
