@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1366 prompts in this category**
+**1367 prompts in this category**
 
 ## Table of Contents
 
@@ -367,6 +367,7 @@
 - [Cryptic Messenger](cryptic-messenger.md)
 - [Crypto Whitepaper Writer](crypto-whitepaper-writer.md)
 - [CSS taste](css-taste.md)
+- [CSV Data Quality Profiler](csv-data-quality-profiler.md)
 - [CSV Sample Row Document](csv-sample-row-document.md)
 - [CSV To JSON](csv-to-json.md)
 - [CSV To Natural Language](csv-to-natural-language.md)

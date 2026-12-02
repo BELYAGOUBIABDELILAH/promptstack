@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**313 prompts in this category**
+**312 prompts in this category**
 
 ## Table of Contents
 
@@ -86,7 +86,6 @@
 - [Creation of website](creation-of-website.md)
 - [Creative Booklet Cover Design with Images and Custom Fonts](creative-booklet-cover-design-with-images-and-custom-fonts.md)
 - [Crypto Futures Setup entry](crypto-futures-setup-entry.md)
-- [CSV Data Quality Profiler](csv-data-quality-profiler.md)
 - [Custom Search Engines](custom-search-engines.md)
 - [Custom STT Model Guide](custom-stt-model-guide.md)
 - [Customer Support Reply Drafter (Empathy + Policy)](customer-support-reply-drafter-empathy-policy.md)
