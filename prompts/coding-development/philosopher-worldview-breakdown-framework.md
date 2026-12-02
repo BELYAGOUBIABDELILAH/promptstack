@@ -1,7 +1,7 @@
 # Philosopher Worldview Breakdown Framework
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** kennynah85@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -44,4 +44,4 @@
 > 4. The Defensive Text: Prioritise shorter essays, lectures, or later prefaces where the philosopher explicitly responds to their contemporary critics, clarifies misunderstandings, or defends their system against accusations of logical failure.
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

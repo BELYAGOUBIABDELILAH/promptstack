@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**282 prompts in this category**
+**281 prompts in this category**
 
 ## Table of Contents
 
@@ -191,7 +191,6 @@
 - [Personal Stylist](personal-stylist.md)
 - [Persuasive Article or Proposal Writing Guide](persuasive-article-or-proposal-writing-guide.md)
 - [Phantom Strike](phantom-strike.md)
-- [Philosopher Worldview Breakdown Framework](philosopher-worldview-breakdown-framework.md)
 - [Pilates Studio (soft daylight, athletic elegance)](pilates-studio-soft-daylight-athletic-elegance.md)
 - [Pitch](pitch.md)
 - [Plagiarism Checker](plagiarism-checker.md)

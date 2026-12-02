@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1367 prompts in this category**
+**1368 prompts in this category**
 
 ## Table of Contents
 
@@ -914,6 +914,7 @@
 - [Personalized Exam Preparation Tutor](personalized-exam-preparation-tutor.md)
 - [Personalized Technical Intelligence Briefing for Edge AI in Defense](personalized-technical-intelligence-briefing-for-edge-ai-in.md)
 - [Pharmacy chronic patient crm](pharmacy-chronic-patient-crm.md)
+- [Philosopher Worldview Breakdown Framework](philosopher-worldview-breakdown-framework.md)
 - [Photography Trip Planning — Research-Backed Itinerary Builder](photography-trip-planning-research-backed-itinerary-builder.md)
 - [Photorealistic 4K Reference Image Enhancement](photorealistic-4k-reference-image-enhancement.md)
 - [Photorealistic Selfie Portrait Description](photorealistic-selfie-portrait-description.md)
