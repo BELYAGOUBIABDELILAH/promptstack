@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**31 prompts in this category**
+**30 prompts in this category**
 
 ## Table of Contents
 
@@ -27,7 +27,6 @@
 - [Martin Lazzari vs. Giant Pitcher Plant Swallowed Whole](martin-lazzari-vs-giant-pitcher-plant-swallowed-whole.md)
 - [Objection Handling](objection-handling.md)
 - [RPA Guide](rpa-guide.md)
-- [sales and marketing strategy](sales-and-marketing-strategy.md)
 - [Sales Enablement Writer](sales-enablement-writer.md)
 - [search for clients](search-for-clients.md)
 - [Self Hostable Tech Finder](self-hostable-tech-finder.md)

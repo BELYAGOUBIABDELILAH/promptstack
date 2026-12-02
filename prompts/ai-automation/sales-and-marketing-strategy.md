@@ -1,7 +1,7 @@
 # sales and marketing strategy
 
-**Category:** Sales & Business  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** dhruveshbpatna@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -20,4 +20,4 @@
 > - Step 2: ...
 
 ---
-[← Back to Sales & Business](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)
