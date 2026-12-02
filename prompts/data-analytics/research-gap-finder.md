@@ -1,7 +1,7 @@
 # Research Gap Finder
 
-**Category:** Research & Analysis  
-**Source:** prompts.chat
+**Category:** Data & Analytics  
+**Source:** Priyanshu3221 (prompts.chat)
 
 ## Prompt
 
@@ -72,4 +72,4 @@
 > Your objective is not to guarantee a novel discovery. It is to help me move from existing evidence to a defensible, specific, and feasible research question.
 
 ---
-[← Back to Research & Analysis](README.md) · [Main index](../../README.md)
+[← Back to Data & Analytics](README.md) · [Main index](../../README.md)

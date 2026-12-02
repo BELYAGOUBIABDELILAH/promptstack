@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**312 prompts in this category**
+**313 prompts in this category**
 
 ## Table of Contents
 
@@ -257,6 +257,7 @@
 - [Redis Caching taste](redis-caching-taste.md)
 - [requirement-analysis-and-planning-agent](requirement-analysis-and-planning-agent.md)
 - [Research and Presentation on Energy Forms](research-and-presentation-on-energy-forms.md)
+- [Research Gap Finder](research-gap-finder.md)
 - [Research Methodology Design for Health Literacy and Medication Adherence in Aotearoa New Zealand](research-methodology-design-for-health-literacy-and-medication-adherence-in-aotearoa-new-zealand.md)
 - [Research NRI/NRO Account Services in India](research-nri-nro-account-services-in-india.md)
 - [Research Paper Feature Diagram](research-paper-feature-diagram.md)
