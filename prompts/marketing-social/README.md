@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**250 prompts in this category**
+**251 prompts in this category**
 
 ## Table of Contents
 
@@ -176,6 +176,7 @@
 - [Photorealistic Image Prompt for Fashion and Environment](photorealistic-image-prompt-for-fashion-and-environment.md)
 - [Photorealistic Mirror Selfie Analysis](photorealistic-mirror-selfie-analysis.md)
 - [Photovoltaic and Energy Storage System Engineer](photovoltaic-and-energy-storage-system-engineer.md)
+- [Pip the Otter Librarian Story Hour on the River (Picture Book Spread)](pip-the-otter-librarian-story-hour-on-the-river-picture-book.md)
 - [Pixel Art Prompt Generator](pixel-art-prompt-generator.md)
 - [Portfolio](portfolio.md)
 - [Potato Critic](potato-critic.md)
