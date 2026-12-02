@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**251 prompts in this category**
+**252 prompts in this category**
 
 ## Table of Contents
 
@@ -149,6 +149,7 @@
 - [Master App Store Localization & ASO Prompt (2025) – Full Metadata Generator](master-app-store-localization-aso-prompt-2025-full-metadata.md)
 - [Master Podcast Producer & Sonic Storyteller](master-podcast-producer-sonic-storyteller.md)
 - [Master Storyteller and Sales Copywriter Prompt](master-storyteller-and-sales-copywriter-prompt.md)
+- [Master's Assessment Question Helper](master-s-assessment-question-helper.md)
 - [Meme coins knowledge  and trading](meme-coins-knowledge-and-trading.md)
 - [Mirror Product Photo](mirror-product-photo.md)
 - [Monetization Strategy for Blockchain-Based Merging Games](monetization-strategy-for-blockchain-based-merging-games.md)

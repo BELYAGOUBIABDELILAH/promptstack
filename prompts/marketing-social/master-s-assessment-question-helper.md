@@ -1,7 +1,7 @@
 # Master's Assessment Question Helper
 
-**Category:** Research & Analysis  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** anjani.varsha2001@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -33,4 +33,4 @@
 > Maximum Word limit 500 words- excluding reference list.
 
 ---
-[← Back to Research & Analysis](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)
