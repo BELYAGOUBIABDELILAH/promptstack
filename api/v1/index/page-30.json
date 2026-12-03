@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T17:21:16.534Z",
+  "last_updated": "2026-12-03T18:21:00.648Z",
   "page": 30,
   "per_page": 100,
-  "total": 3864,
+  "total": 3865,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_e277e76e26c7",
+      "slug": "real-time-airfare-price-index-landing-page",
+      "title": "Real-Time Airfare Price Index Landing Page",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e277e76e26c7.json"
+    },
     {
       "id": "opl_f9ba627ff8ed",
       "slug": "real-time-geological-disaster-information-query",
@@ -1091,15 +1100,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97d4a7bbd971.json"
-    },
-    {
-      "id": "opl_93001ec1be7d",
-      "slug": "revise-a-research-proposal-based-on-supervisor-feedback",
-      "title": "Revise a Research Proposal Based on Supervisor Feedback",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93001ec1be7d.json"
     }
   ]
 }

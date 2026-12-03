@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03T17:21:16.534Z",
+  "last_updated": "2026-12-03T18:21:00.648Z",
   "page": 22,
   "per_page": 100,
-  "total": 3864,
+  "total": 3865,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
@@ -343,6 +343,15 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_61c42a7d0d66.json"
+    },
+    {
+      "id": "opl_6e4f0d2d7170",
+      "slug": "log-error-pattern-triage",
+      "title": "Log Error Pattern Triage",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e4f0d2d7170.json"
     },
     {
       "id": "opl_0668a61921ac",
@@ -1173,28 +1182,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93f7d1dac9e1.json"
-    },
-    {
-      "id": "opl_21da996e989c",
-      "slug": "master-podcast-producer-sonic-storyteller",
-      "title": "Master Podcast Producer & Sonic Storyteller",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "Guest_Profile",
-          "default": "None (Solo Episode)"
-        },
-        {
-          "name": "Target_Audience",
-          "default": null
-        },
-        {
-          "name": "Topic",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_21da996e989c.json"
     }
   ]
 }

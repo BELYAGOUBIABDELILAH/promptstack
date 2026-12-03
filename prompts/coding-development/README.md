@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1373 prompts in this category**
+**1374 prompts in this category**
 
 ## Table of Contents
 
@@ -769,6 +769,7 @@
 - [Loan Amortization Planner](loan-amortization-planner.md)
 - [Local Business Management MVP Phase 1 Foundation](local-business-management-mvp-phase-1-foundation.md)
 - [Local TTS Guide](local-tts-guide.md)
+- [Log Error Pattern Triage](log-error-pattern-triage.md)
 - [Logistician](logistician.md)
 - [Logo Refinement for "KERNPUNT" Corporate Identity](logo-refinement-for-kernpunt-corporate-identity.md)
 - [Lookup Table Generator (CSV)](lookup-table-generator-csv.md)

@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-03T17:21:16.534Z",
+  "last_updated": "2026-12-03T18:21:00.648Z",
   "page": 23,
   "per_page": 100,
-  "total": 3864,
+  "total": 3865,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_21da996e989c",
+      "slug": "master-podcast-producer-sonic-storyteller",
+      "title": "Master Podcast Producer & Sonic Storyteller",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "Guest_Profile",
+          "default": "None (Solo Episode)"
+        },
+        {
+          "name": "Target_Audience",
+          "default": null
+        },
+        {
+          "name": "Topic",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_21da996e989c.json"
+    },
     {
       "id": "opl_39843f3e845a",
       "slug": "master-prompt-architect-context-engineer",
@@ -1099,15 +1121,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b6d9e1302aee.json"
-    },
-    {
-      "id": "opl_a6910c13f54b",
-      "slug": "modern-plaza-office-selfie-corporate-aesthetic-in-istanbul",
-      "title": "Modern Plaza Office Selfie — Corporate Aesthetic in Istanbul",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a6910c13f54b.json"
     }
   ]
 }

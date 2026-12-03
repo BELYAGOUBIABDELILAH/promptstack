@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T17:21:16.534Z",
+  "last_updated": "2026-12-03T18:21:00.648Z",
   "page": 38,
   "per_page": 100,
-  "total": 3864,
+  "total": 3865,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_8254c6ba3c0b",
+      "slug": "using-stanfordvl-behavior-1k-for-robotics-and-ai-tasks",
+      "title": "Using StanfordVL/BEHAVIOR-1K for Robotics and AI Tasks",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8254c6ba3c0b.json"
+    },
     {
       "id": "opl_30b6db5059f0",
       "slug": "ux-conversion-deconstruction-engine",
@@ -1102,24 +1111,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b19864285531.json"
-    },
-    {
-      "id": "opl_7529aaa56475",
-      "slug": "whimsical-3d-brand-miniatures",
-      "title": "Whimsical 3D Brand Miniatures",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "Brand Name",
-          "default": "Mc Donalds"
-        },
-        {
-          "name": "Brand's core product",
-          "default": "chicken bucket, hamburger, donut, roast duck"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7529aaa56475.json"
     }
   ]
 }

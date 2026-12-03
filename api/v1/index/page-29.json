@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T17:21:16.534Z",
+  "last_updated": "2026-12-03T18:21:00.648Z",
   "page": 29,
   "per_page": 100,
-  "total": 3864,
+  "total": 3865,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_e2a8a8050eeb",
+      "slug": "prompt-improvement-agent",
+      "title": "Prompt Improvement Agent",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e2a8a8050eeb.json"
+    },
     {
       "id": "opl_7f5b17b400de",
       "slug": "prompt-length-analyst",
@@ -1016,15 +1025,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e0a7da6bc9ef.json"
-    },
-    {
-      "id": "opl_e277e76e26c7",
-      "slug": "real-time-airfare-price-index-landing-page",
-      "title": "Real-Time Airfare Price Index Landing Page",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e277e76e26c7.json"
     }
   ]
 }

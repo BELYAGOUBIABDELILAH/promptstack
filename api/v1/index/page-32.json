@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T17:21:16.534Z",
+  "last_updated": "2026-12-03T18:21:00.648Z",
   "page": 32,
   "per_page": 100,
-  "total": 3864,
+  "total": 3865,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_7a98c17464c1",
+      "slug": "self-summary",
+      "title": "Self-summary",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7a98c17464c1.json"
+    },
     {
       "id": "opl_df544647d1cb",
       "slug": "selfie-in-the-alps",
@@ -1222,56 +1231,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_978ea0308f03.json"
-    },
-    {
-      "id": "opl_fc7e41048ce6",
-      "slug": "snowy-mountain-onsen-at-dusk-scene-concept-brief-builder",
-      "title": "Snowy Mountain Onsen at Dusk Scene Concept Brief Builder",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "idea",
-          "default": "a steaming rock-lined hot spring in the snow next to an old wooden inn, at blue hour, with stone lanterns"
-        },
-        {
-          "name": "inn",
-          "default": "a two-storey traditional Japanese wooden inn on the right with snow-covered tiled roofs and rows of warmly lit windows"
-        },
-        {
-          "name": "lanterns",
-          "default": "two snow-capped stone lanterns glowing softly, one small on the left rocks and one larger near the inn"
-        },
-        {
-          "name": "mood",
-          "default": "quiet, warm, peaceful, wintry, inviting"
-        },
-        {
-          "name": "pool",
-          "default": "a natural outdoor pool of clear teal water framed by dark volcanic rocks capped with snow, filling the center and foreground"
-        },
-        {
-          "name": "steam",
-          "default": "thick white steam rising from the water and drifting to one side"
-        },
-        {
-          "name": "style",
-          "default": "photoreal travel and landscape photography, natural colors"
-        },
-        {
-          "name": "time",
-          "default": "deep blue twilight just after sunset, warm amber light from the inn and lanterns"
-        },
-        {
-          "name": "trees",
-          "default": "snow-laden pine trees behind the pool and a dark forested mountain slope on the left"
-        },
-        {
-          "name": "weather",
-          "default": "large soft snowflakes falling slowly"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fc7e41048ce6.json"
     }
   ]
 }

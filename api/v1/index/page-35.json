@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T17:21:16.534Z",
+  "last_updated": "2026-12-03T18:21:00.648Z",
   "page": 35,
   "per_page": 100,
-  "total": 3864,
+  "total": 3865,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_73b6f1f14d13",
+      "slug": "surrealist-painting-description-a-study-of-ren-magritte-s-st",
+      "title": "Surrealist Painting Description: A Study of René Magritte's Style",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_73b6f1f14d13.json"
+    },
     {
       "id": "opl_6d36eaf3a584",
       "slug": "sustainable-living-advisor",
@@ -991,15 +1000,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b05bc2d06322.json"
-    },
-    {
-      "id": "opl_85d0a32a1631",
-      "slug": "test-analyzer-agent-role",
-      "title": "Test Analyzer Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_85d0a32a1631.json"
     }
   ]
 }

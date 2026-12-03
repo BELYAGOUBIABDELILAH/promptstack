@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T17:21:16.534Z",
+  "last_updated": "2026-12-03T18:21:00.648Z",
   "page": 31,
   "per_page": 100,
-  "total": 3864,
+  "total": 3865,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_93001ec1be7d",
+      "slug": "revise-a-research-proposal-based-on-supervisor-feedback",
+      "title": "Revise a Research Proposal Based on Supervisor Feedback",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93001ec1be7d.json"
+    },
     {
       "id": "opl_872a6625c5f6",
       "slug": "rewrite-in-third-person",
@@ -1211,15 +1220,6 @@
       "folder": "business-career",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_19795197a811.json"
-    },
-    {
-      "id": "opl_7a98c17464c1",
-      "slug": "self-summary",
-      "title": "Self-summary",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7a98c17464c1.json"
     }
   ]
 }

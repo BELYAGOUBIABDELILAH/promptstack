@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-03T17:21:16.534Z",
+  "last_updated": "2026-12-03T18:21:00.648Z",
   "page": 39,
   "per_page": 100,
-  "total": 3864,
+  "total": 3865,
   "total_pages": 39,
   "next": null,
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_7529aaa56475",
+      "slug": "whimsical-3d-brand-miniatures",
+      "title": "Whimsical 3D Brand Miniatures",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "Brand Name",
+          "default": "Mc Donalds"
+        },
+        {
+          "name": "Brand's core product",
+          "default": "chicken bucket, hamburger, donut, roast duck"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7529aaa56475.json"
+    },
     {
       "id": "opl_eb35abf6f3ad",
       "slug": "whispers-in-light-trails",
