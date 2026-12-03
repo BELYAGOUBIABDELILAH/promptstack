@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**780 prompts in this category**
+**779 prompts in this category**
 
 ## Table of Contents
 
@@ -668,7 +668,6 @@
 - [Spending Analyst](spending-analyst.md)
 - [Sponsor Hall of Fame](sponsor-hall-of-fame.md)
 - [Stack Research Prompt Optimiser](stack-research-prompt-optimiser.md)
-- [Stained Glass Window of a Fox Under a Harvest Moon](stained-glass-window-of-a-fox-under-a-harvest-moon.md)
 - [Statement Of Work Generator](statement-of-work-generator.md)
 - [Statistics Guru On Call](statistics-guru-on-call.md)
 - [Steam Locomotive Crossing a Stone Viaduct (Image-to-Video Animation)](steam-locomotive-crossing-a-stone-viaduct-image-to-video-animation.md)
