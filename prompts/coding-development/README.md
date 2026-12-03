@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1370 prompts in this category**
+**1371 prompts in this category**
 
 ## Table of Contents
 
@@ -245,6 +245,7 @@
 - [Chore List Generator](chore-list-generator.md)
 - [CI/CD Strategy for SpringBoot REST APIs Deployment](ci-cd-strategy-for-springboot-rest-apis-deployment.md)
 - [Cinematic Badminton Championship Sports Commercial (Vertical Video)](cinematic-badminton-championship-sports-commercial-vertical-video.md)
+- [Cinematic Cafe Hangout Portrait](cinematic-cafe-hangout-portrait.md)
 - [Cinematic Ink & Color Illustration Generator — Gary Frank Style](cinematic-ink-color-illustration-generator-gary-frank-style.md)
 - [Cinematic Neo-Noir Triptych in Digital Art](cinematic-neo-noir-triptych-in-digital-art.md)
 - [Cinematic Street Photography Prompt](cinematic-street-photography-prompt.md)

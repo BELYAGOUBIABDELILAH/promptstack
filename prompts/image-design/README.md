@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**781 prompts in this category**
+**780 prompts in this category**
 
 ## Table of Contents
 
@@ -153,7 +153,6 @@
 - [Cinematic AI Image Prompt Builder](cinematic-ai-image-prompt-builder.md)
 - [Cinematic B&W Night Candid Portrait](cinematic-b-w-night-candid-portrait.md)
 - [Cinematic BTS](cinematic-bts.md)
-- [Cinematic Cafe Hangout Portrait](cinematic-cafe-hangout-portrait.md)
 - [Cinematic Chucky-Inspired Night Portrait](cinematic-chucky-inspired-night-portrait.md)
 - [Cinematic Cliffside Travel Portrait](cinematic-cliffside-travel-portrait.md)
 - [Cinematic Fashion](cinematic-fashion.md)

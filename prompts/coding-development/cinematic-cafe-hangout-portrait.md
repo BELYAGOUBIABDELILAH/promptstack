@@ -1,7 +1,7 @@
 # Cinematic Cafe Hangout Portrait
 
-**Category:** Image & Design  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** jridho81@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -20,4 +20,4 @@
 > Highly accurate proportions and anatomy, professional photography, photorealistic, deep depth of field, 9:16 aspect ratio, cinematic lighting, and 8K quality. The final image must be clean, low-noise, and fully detailed.
 
 ---
-[← Back to Image & Design](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
