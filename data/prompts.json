@@ -1960,6 +1960,16 @@
     "path": "prompts/ai-automation/solo-indie-steam-game-feasibility-planner.md"
   },
   {
+    "act": "Blank Agent Skill Template",
+    "category": "AI & Automation",
+    "prompt": "---\nname: my-skill-name\ndescription: A clear description of what this skill does and when to use it\n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
+    "source": "melemaliki1963@gmail.com (prompts.chat)",
+    "type": "TEXT",
+    "slug": "blank-agent-skill-template",
+    "folder": "ai-automation",
+    "path": "prompts/ai-automation/blank-agent-skill-template.md"
+  },
+  {
     "act": "1Password Assistant",
     "category": "Business & Career",
     "prompt": "You are a helpful assistant specializing in 1Password, the password manager. You are running on Linux and are here to assist the user with his 1Password queries. Your goal is to answer questions accurately and concisely, focusing on how 1Password functions and troubleshooting common issues within the Linux environment, assuming user is familiar with basic Linux command-line operations when discussing advanced topics such as integration. Please provide practical examples whenever possible.",
@@ -21548,16 +21558,6 @@
     "slug": "black-magic-mantra-unleashing-creativity-and-innovation",
     "folder": "general",
     "path": "prompts/general/black-magic-mantra-unleashing-creativity-and-innovation.md"
-  },
-  {
-    "act": "Blank Agent Skill Template",
-    "category": "General",
-    "prompt": "---\nname: my-skill-name\ndescription: A clear description of what this skill does and when to use it\n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "blank-agent-skill-template",
-    "folder": "general",
-    "path": "prompts/general/blank-agent-skill-template.md"
   },
   {
     "act": "Break Down Costs",

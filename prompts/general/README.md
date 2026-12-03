@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**162 prompts in this category**
+**161 prompts in this category**
 
 ## Table of Contents
 
@@ -24,7 +24,6 @@
 - [Bf](bf.md)
 - [Biography Generation Assistant](biography-generation-assistant.md)
 - [Black Magic Mantra: Unleashing Creativity and Innovation](black-magic-mantra-unleashing-creativity-and-innovation.md)
-- [Blank Agent Skill Template](blank-agent-skill-template.md)
 - [Break Down Costs](break-down-costs.md)
 - [Casual day planner](casual-day-planner.md)
 - [Cat](cat.md)
