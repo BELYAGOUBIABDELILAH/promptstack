@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 20,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_f61ad302dc68",
+      "slug": "investment-tracking-dashboard",
+      "title": "Investment Tracking Dashboard",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "framework",
+          "default": "React"
+        },
+        {
+          "name": "language",
+          "default": "JavaScript"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f61ad302dc68.json"
+    },
     {
       "id": "opl_ec2f9b97481b",
       "slug": "investor-pitch-coach",
@@ -1050,15 +1068,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_12ca7ffdfb26.json"
-    },
-    {
-      "id": "opl_e35add2d1cc8",
-      "slug": "kp-prompting",
-      "title": "KP Prompting",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e35add2d1cc8.json"
     }
   ]
 }

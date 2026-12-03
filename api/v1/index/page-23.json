@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 23,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_39843f3e845a",
+      "slug": "master-prompt-architect-context-engineer",
+      "title": "Master Prompt Architect & Context Engineer",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [
+        {
+          "name": "prompt_block",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_39843f3e845a.json"
+    },
     {
       "id": "opl_4222ef40899c",
       "slug": "master-prompt-engineer",
@@ -1094,15 +1108,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a6910c13f54b.json"
-    },
-    {
-      "id": "opl_82354ac950c4",
-      "slug": "modern-video-player-with-sharp-ui",
-      "title": "Modern Video Player with Sharp UI",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_82354ac950c4.json"
     }
   ]
 }

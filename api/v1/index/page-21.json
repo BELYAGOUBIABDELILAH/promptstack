@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 21,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_e35add2d1cc8",
+      "slug": "kp-prompting",
+      "title": "KP Prompting",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e35add2d1cc8.json"
+    },
     {
       "id": "opl_f0d85ed58cb8",
       "slug": "kra-for-business-dept",
@@ -1267,28 +1276,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fdf298cf25c7.json"
-    },
-    {
-      "id": "opl_40c850d49ccf",
-      "slug": "literature-review-writing-assistant",
-      "title": "Literature Review Writing Assistant",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "citationStyle",
-          "default": "APA"
-        },
-        {
-          "name": "sourceType",
-          "default": null
-        },
-        {
-          "name": "topic",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_40c850d49ccf.json"
     }
   ]
 }

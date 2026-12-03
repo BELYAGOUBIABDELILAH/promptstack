@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1371 prompts in this category**
+**1372 prompts in this category**
 
 ## Table of Contents
 
@@ -519,6 +519,7 @@
 - [Family Meeting Planner](family-meeting-planner.md)
 - [Fancy Title Generator](fancy-title-generator.md)
 - [FastAPI Service taste](fastapi-service-taste.md)
+- [Feature Flag Rollout Plan Builder (YAML)](feature-flag-rollout-plan-builder-yaml.md)
 - [Feature Flag Rollout taste](feature-flag-rollout-taste.md)
 - [Feedback Synthesizer](feedback-synthesizer.md)
 - [Fieldwork Analysis for Observational Participant Studies](fieldwork-analysis-for-observational-participant-studies.md)

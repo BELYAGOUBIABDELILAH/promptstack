@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 29,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_7f5b17b400de",
+      "slug": "prompt-length-analyst",
+      "title": "Prompt Length Analyst",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7f5b17b400de.json"
+    },
     {
       "id": "opl_0dda8be91304",
       "slug": "prompt-optimization-review",
@@ -1016,15 +1025,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e277e76e26c7.json"
-    },
-    {
-      "id": "opl_f9ba627ff8ed",
-      "slug": "real-time-geological-disaster-information-query",
-      "title": "Real-Time Geological Disaster Information Query",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f9ba627ff8ed.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 36,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_b7dda4577651",
+      "slug": "test-automation-expert",
+      "title": "Test Automation Expert",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b7dda4577651.json"
+    },
     {
       "id": "opl_09845691da2e",
       "slug": "test-engineer-agent-role",
@@ -1007,40 +1016,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8548a46bdf04.json"
-    },
-    {
-      "id": "opl_cebd927bc6a2",
-      "slug": "travel-planner-prompt",
-      "title": "Travel Planner Prompt",
-      "category": "Travel & Places",
-      "folder": "travel-places",
-      "variables": [
-        {
-          "name": "budget",
-          "default": null
-        },
-        {
-          "name": "city",
-          "default": null
-        },
-        {
-          "name": "constraints",
-          "default": null
-        },
-        {
-          "name": "dates",
-          "default": null
-        },
-        {
-          "name": "interests",
-          "default": null
-        },
-        {
-          "name": "pace",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cebd927bc6a2.json"
     }
   ]
 }

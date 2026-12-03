@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 25,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_96084caba056",
+      "slug": "next-js-app-router-taste",
+      "title": "Next.js App Router taste",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_96084caba056.json"
+    },
     {
       "id": "opl_97a71f0f34fd",
       "slug": "next-js-app-taste",
@@ -1061,15 +1070,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_05890a845e5a.json"
-    },
-    {
-      "id": "opl_13245469ef01",
-      "slug": "os2-0-safe-delivery-context-master",
-      "title": "OS2.0 SAFe Delivery Context (Master)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_13245469ef01.json"
     }
   ]
 }

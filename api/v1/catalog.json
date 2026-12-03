@@ -9609,6 +9609,48 @@
     "snippet": "# FastAPI Service taste of a Python API engineer - Define request and response bodies with Pydantic v2 models and always set response_model so nothing leaks by accident. Confidence"
   },
   {
+    "id": "opl_96ba3033c4a3",
+    "title": "Feature Flag Rollout Plan Builder (YAML)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "feature-flag-rollout-plan-builder-yaml",
+    "variables": [
+      {
+        "name": "deadline",
+        "default": "fully launched in 4 weeks, avoiding the last week of the month sales campaign"
+      },
+      {
+        "name": "dependencies",
+        "default": "payment provider API v3, new orders table column, mobile release 5.2"
+      },
+      {
+        "name": "feature",
+        "default": "new checkout flow with saved payment methods and one-click reorder"
+      },
+      {
+        "name": "flag_system",
+        "default": "LaunchDarkly-style flag service with percentage and attribute targeting"
+      },
+      {
+        "name": "metrics",
+        "default": "checkout conversion, payment error rate, p95 checkout latency, support tickets tagged checkout"
+      },
+      {
+        "name": "product",
+        "default": "e-commerce web and mobile app, about 400k monthly active users in 3 regions"
+      },
+      {
+        "name": "risks",
+        "default": "payments, order totals, mobile app versions that cannot be force-updated"
+      },
+      {
+        "name": "team",
+        "default": "2 backend, 1 web, 2 mobile engineers, one on-call rotation, QA shared with another team"
+      }
+    ],
+    "snippet": "role: > You are a senior release engineer who has shipped risky features to large user bases behind feature flags. You plan progressive rollouts that limit the blast radius,"
+  },
+  {
     "id": "opl_5e39b548c97d",
     "title": "Feature Flag Rollout taste",
     "category": "Coding & Development",

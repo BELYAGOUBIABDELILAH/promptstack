@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 22,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_40c850d49ccf",
+      "slug": "literature-review-writing-assistant",
+      "title": "Literature Review Writing Assistant",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "citationStyle",
+          "default": "APA"
+        },
+        {
+          "name": "sourceType",
+          "default": null
+        },
+        {
+          "name": "topic",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_40c850d49ccf.json"
+    },
     {
       "id": "opl_fb2b5ae93e55",
       "slug": "live-minutes-taker",
@@ -1173,20 +1195,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_21da996e989c.json"
-    },
-    {
-      "id": "opl_39843f3e845a",
-      "slug": "master-prompt-architect-context-engineer",
-      "title": "Master Prompt Architect & Context Engineer",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [
-        {
-          "name": "prompt_block",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_39843f3e845a.json"
     }
   ]
 }

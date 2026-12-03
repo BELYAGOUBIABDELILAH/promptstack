@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 34,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_7702b8797561",
+      "slug": "steam-locomotive-crossing-a-stone-viaduct-image-to-video-animation",
+      "title": "Steam Locomotive Crossing a Stone Viaduct (Image-to-Video Animation)",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "duration",
+          "default": "6"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7702b8797561.json"
+    },
     {
       "id": "opl_679eeacdba90",
       "slug": "steam-locomotive-crossing-a-stone-viaduct-over-an-autumn-river-valley",
@@ -1159,15 +1173,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_73b6f1f14d13.json"
-    },
-    {
-      "id": "opl_6d36eaf3a584",
-      "slug": "sustainable-living-advisor",
-      "title": "Sustainable Living Advisor",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d36eaf3a584.json"
     }
   ]
 }

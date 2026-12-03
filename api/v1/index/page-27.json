@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 27,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_fd35000200e1",
+      "slug": "photogrammetery-modelling-tools",
+      "title": "Photogrammetery & Modelling Tools",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fd35000200e1.json"
+    },
     {
       "id": "opl_ecd1d0992253",
       "slug": "photography-trip-planning-research-backed-itinerary-builder",
@@ -1186,20 +1195,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c936cf6c943d.json"
-    },
-    {
-      "id": "opl_072ee8a040d8",
-      "slug": "powershell-script-to-move-disabled-ad-users-to-specific-ou",
-      "title": "PowerShell Script to Move Disabled AD Users to Specific OU",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "targetOU",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_072ee8a040d8.json"
     }
   ]
 }

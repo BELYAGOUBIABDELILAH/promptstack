@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 18,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_e58392cb74af",
+      "slug": "hebrew-calendar",
+      "title": "Hebrew Calendar",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e58392cb74af.json"
+    },
     {
       "id": "opl_07919e5780ad",
       "slug": "hebrew-learning-coach",
@@ -1151,15 +1160,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_41c128241d81.json"
-    },
-    {
-      "id": "opl_e5e27f96323c",
-      "slug": "idea-notepad",
-      "title": "Idea Notepad",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e5e27f96323c.json"
     }
   ]
 }

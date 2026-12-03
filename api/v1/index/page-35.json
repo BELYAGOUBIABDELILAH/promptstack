@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 35,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_6d36eaf3a584",
+      "slug": "sustainable-living-advisor",
+      "title": "Sustainable Living Advisor",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d36eaf3a584.json"
+    },
     {
       "id": "opl_f4aecc53d481",
       "slug": "sveltekit-app-taste",
@@ -991,15 +1000,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_85d0a32a1631.json"
-    },
-    {
-      "id": "opl_b7dda4577651",
-      "slug": "test-automation-expert",
-      "title": "Test Automation Expert",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b7dda4577651.json"
     }
   ]
 }

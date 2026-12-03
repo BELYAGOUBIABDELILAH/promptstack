@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 33,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_aab664c3ad43",
+      "slug": "snowy-street-cozy-winter-fit-cinematic",
+      "title": "Snowy Street Cozy (winter fit, cinematic)",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aab664c3ad43.json"
+    },
     {
       "id": "opl_964a140b7f9f",
       "slug": "snw-level-5-transporter-accident",
@@ -967,20 +976,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_058707f39379.json"
-    },
-    {
-      "id": "opl_7702b8797561",
-      "slug": "steam-locomotive-crossing-a-stone-viaduct-image-to-video-animation",
-      "title": "Steam Locomotive Crossing a Stone Viaduct (Image-to-Video Animation)",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "duration",
-          "default": "6"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7702b8797561.json"
     }
   ]
 }

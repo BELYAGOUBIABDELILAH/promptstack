@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 26,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_13245469ef01",
+      "slug": "os2-0-safe-delivery-context-master",
+      "title": "OS2.0 SAFe Delivery Context (Master)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_13245469ef01.json"
+    },
     {
       "id": "opl_bdbf0454a5d8",
       "slug": "osint-navigator",
@@ -1140,15 +1149,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d9c92d684336.json"
-    },
-    {
-      "id": "opl_fd35000200e1",
-      "slug": "photogrammetery-modelling-tools",
-      "title": "Photogrammetery & Modelling Tools",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fd35000200e1.json"
     }
   ]
 }

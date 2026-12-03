@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 38,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_30b6db5059f0",
+      "slug": "ux-conversion-deconstruction-engine",
+      "title": "UX Conversion Deconstruction Engine",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_30b6db5059f0.json"
+    },
     {
       "id": "opl_f3880529ab96",
       "slug": "ux-ui-developer",
@@ -1111,15 +1120,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7529aaa56475.json"
-    },
-    {
-      "id": "opl_eb35abf6f3ad",
-      "slug": "whispers-in-light-trails",
-      "title": "Whispers in Light Trails",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eb35abf6f3ad.json"
     }
   ]
 }

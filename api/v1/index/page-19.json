@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 19,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_e5e27f96323c",
+      "slug": "idea-notepad",
+      "title": "Idea Notepad",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e5e27f96323c.json"
+    },
     {
       "id": "opl_c9434ad2e106",
       "slug": "idea-reality-check-am-i-actually-onto-something",
@@ -1150,24 +1159,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4a60f7216f27.json"
-    },
-    {
-      "id": "opl_f61ad302dc68",
-      "slug": "investment-tracking-dashboard",
-      "title": "Investment Tracking Dashboard",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "framework",
-          "default": "React"
-        },
-        {
-          "name": "language",
-          "default": "JavaScript"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f61ad302dc68.json"
     }
   ]
 }

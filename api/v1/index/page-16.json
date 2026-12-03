@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 16,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_c16662138fbb",
+      "slug": "fonts-and-accessibility",
+      "title": "Fonts And Accessibility",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c16662138fbb.json"
+    },
     {
       "id": "opl_cfb264f13b73",
       "slug": "food-critic",
@@ -1052,15 +1061,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_196f83dd9140.json"
-    },
-    {
-      "id": "opl_839a58835e2f",
-      "slug": "github-stars-fetcher-with-agent-browser",
-      "title": "GitHub Stars Fetcher with Agent Browser",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_839a58835e2f.json"
     }
   ]
 }

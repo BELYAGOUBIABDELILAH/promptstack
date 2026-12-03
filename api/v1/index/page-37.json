@@ -1,12 +1,46 @@
 {
-  "last_updated": "2026-12-03T14:21:05.753Z",
+  "last_updated": "2026-12-03T15:21:06.619Z",
   "page": 37,
   "per_page": 100,
-  "total": 3863,
+  "total": 3864,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_cebd927bc6a2",
+      "slug": "travel-planner-prompt",
+      "title": "Travel Planner Prompt",
+      "category": "Travel & Places",
+      "folder": "travel-places",
+      "variables": [
+        {
+          "name": "budget",
+          "default": null
+        },
+        {
+          "name": "city",
+          "default": null
+        },
+        {
+          "name": "constraints",
+          "default": null
+        },
+        {
+          "name": "dates",
+          "default": null
+        },
+        {
+          "name": "interests",
+          "default": null
+        },
+        {
+          "name": "pace",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cebd927bc6a2.json"
+    },
     {
       "id": "opl_29735b81b19b",
       "slug": "travel-poster",
@@ -1276,15 +1310,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8254c6ba3c0b.json"
-    },
-    {
-      "id": "opl_30b6db5059f0",
-      "slug": "ux-conversion-deconstruction-engine",
-      "title": "UX Conversion Deconstruction Engine",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_30b6db5059f0.json"
     }
   ]
 }
