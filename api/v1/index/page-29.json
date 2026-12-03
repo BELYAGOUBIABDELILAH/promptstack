@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T09:21:00.710Z",
+  "last_updated": "2026-12-03T10:21:02.238Z",
   "page": 29,
   "per_page": 100,
-  "total": 3861,
+  "total": 3862,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_0dda8be91304",
+      "slug": "prompt-optimization-review",
+      "title": "Prompt Optimization Review",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0dda8be91304.json"
+    },
     {
       "id": "opl_5f0af4935a28",
       "slug": "4-optimized-versions-of-a-prompt-in-arabic",
@@ -1016,24 +1025,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f9ba627ff8ed.json"
-    },
-    {
-      "id": "opl_636b4436d7ff",
-      "slug": "real-time-multiplayer-defense-game",
-      "title": "Real-Time Multiplayer Defense Game",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "clientTechnology",
-          "default": "JavaScript"
-        },
-        {
-          "name": "serverTechnology",
-          "default": "Node.js"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_636b4436d7ff.json"
     }
   ]
 }

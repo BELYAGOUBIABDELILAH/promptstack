@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T09:21:00.710Z",
+  "last_updated": "2026-12-03T10:21:02.238Z",
   "page": 18,
   "per_page": 100,
-  "total": 3861,
+  "total": 3862,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_07919e5780ad",
+      "slug": "hebrew-learning-coach",
+      "title": "Hebrew Learning Coach",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_07919e5780ad.json"
+    },
     {
       "id": "opl_0e7d864fac51",
       "slug": "hebrew-message-writer",
@@ -1151,20 +1160,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e5e27f96323c.json"
-    },
-    {
-      "id": "opl_c9434ad2e106",
-      "slug": "idea-reality-check-am-i-actually-onto-something",
-      "title": "Idea Reality Check - Am I Actually Onto Something?",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "idea",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c9434ad2e106.json"
     }
   ]
 }

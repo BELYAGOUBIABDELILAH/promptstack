@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**312 prompts in this category**
+**313 prompts in this category**
 
 ## Table of Contents
 
@@ -140,6 +140,7 @@
 - [Generate a infographic image](generate-a-infographic-image.md)
 - [Generate a Plan for Building the Best UI/UX](generate-a-plan-for-building-the-best-ui-ux.md)
 - [GG+2 SPORT ANALYSIS](gg-2-sport-analysis.md)
+- [Give me a prompt to use in creating an interactive data analysis dashboard](give-me-a-prompt-to-use-in-creating-an-interactive-data-anal.md)
 - [GLaDOS](glados.md)
 - [Go Service taste](go-service-taste.md)
 - [görsel](g-rsel.md)

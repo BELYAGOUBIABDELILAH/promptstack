@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T09:21:00.710Z",
+  "last_updated": "2026-12-03T10:21:02.238Z",
   "page": 21,
   "per_page": 100,
-  "total": 3861,
+  "total": 3862,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_f0d85ed58cb8",
+      "slug": "kra-for-business-dept",
+      "title": "KRA for Business Dept",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f0d85ed58cb8.json"
+    },
     {
       "id": "opl_3a2d68122fec",
       "slug": "kubernetes-docker-rpg-learning-engine",
@@ -1280,15 +1289,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_40c850d49ccf.json"
-    },
-    {
-      "id": "opl_fb2b5ae93e55",
-      "slug": "live-minutes-taker",
-      "title": "Live Minutes Taker",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fb2b5ae93e55.json"
     }
   ]
 }

@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-03T09:21:00.710Z",
+  "last_updated": "2026-12-03T10:21:02.238Z",
   "page": 19,
   "per_page": 100,
-  "total": 3861,
+  "total": 3862,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_c9434ad2e106",
+      "slug": "idea-reality-check-am-i-actually-onto-something",
+      "title": "Idea Reality Check - Am I Actually Onto Something?",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "idea",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c9434ad2e106.json"
+    },
     {
       "id": "opl_3e1212521fcc",
       "slug": "idea-validation-and-scoring-market-research-prompt",
@@ -1154,15 +1168,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f61ad302dc68.json"
-    },
-    {
-      "id": "opl_ec2f9b97481b",
-      "slug": "investor-pitch-coach",
-      "title": "Investor Pitch Coach",
-      "category": "Sales & Business",
-      "folder": "sales-business",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ec2f9b97481b.json"
     }
   ]
 }

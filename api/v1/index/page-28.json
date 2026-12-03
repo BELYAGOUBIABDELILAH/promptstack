@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-03T09:21:00.710Z",
+  "last_updated": "2026-12-03T10:21:02.238Z",
   "page": 28,
   "per_page": 100,
-  "total": 3861,
+  "total": 3862,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_2c37431f6a7b",
+      "slug": "ppt-generation-assistant",
+      "title": "PPT Generation Assistant",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "language",
+          "default": "English"
+        },
+        {
+          "name": "slideLimit",
+          "default": "20"
+        },
+        {
+          "name": "topic",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2c37431f6a7b.json"
+    },
     {
       "id": "opl_2bb63963c304",
       "slug": "praetor-v7-1-privacy-first-cv-self-assessment-system-prompt",
@@ -1226,15 +1248,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7f5b17b400de.json"
-    },
-    {
-      "id": "opl_0dda8be91304",
-      "slug": "prompt-optimization-review",
-      "title": "Prompt Optimization Review",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0dda8be91304.json"
     }
   ]
 }

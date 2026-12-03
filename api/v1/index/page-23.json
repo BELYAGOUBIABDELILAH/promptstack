@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T09:21:00.710Z",
+  "last_updated": "2026-12-03T10:21:02.238Z",
   "page": 23,
   "per_page": 100,
-  "total": 3861,
+  "total": 3862,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_4222ef40899c",
+      "slug": "master-prompt-engineer",
+      "title": "Master Prompt Engineer",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4222ef40899c.json"
+    },
     {
       "id": "opl_c88ff766a99c",
       "slug": "master-prompt-industry-level-eda",
@@ -1094,15 +1103,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_82354ac950c4.json"
-    },
-    {
-      "id": "opl_25710f160a27",
-      "slug": "modern-web-development-assistant",
-      "title": "Modern Web Development Assistant",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_25710f160a27.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T09:21:00.710Z",
+  "last_updated": "2026-12-03T10:21:02.238Z",
   "page": 27,
   "per_page": 100,
-  "total": 3861,
+  "total": 3862,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_ecd1d0992253",
+      "slug": "photography-trip-planning-research-backed-itinerary-builder",
+      "title": "Photography Trip Planning — Research-Backed Itinerary Builder",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ecd1d0992253.json"
+    },
     {
       "id": "opl_59debfdecd0b",
       "slug": "photoreal-arctic-fox-curled-up-in-the-snow-at-blue-hour",
@@ -1191,28 +1200,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_072ee8a040d8.json"
-    },
-    {
-      "id": "opl_2c37431f6a7b",
-      "slug": "ppt-generation-assistant",
-      "title": "PPT Generation Assistant",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "language",
-          "default": "English"
-        },
-        {
-          "name": "slideLimit",
-          "default": "20"
-        },
-        {
-          "name": "topic",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2c37431f6a7b.json"
     }
   ]
 }

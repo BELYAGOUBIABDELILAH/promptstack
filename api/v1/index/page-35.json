@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T09:21:00.710Z",
+  "last_updated": "2026-12-03T10:21:02.238Z",
   "page": 35,
   "per_page": 100,
-  "total": 3861,
+  "total": 3862,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_f4aecc53d481",
+      "slug": "sveltekit-app-taste",
+      "title": "SvelteKit App taste",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f4aecc53d481.json"
+    },
     {
       "id": "opl_435cf270347e",
       "slug": "svg-designer",
@@ -991,15 +1000,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b7dda4577651.json"
-    },
-    {
-      "id": "opl_09845691da2e",
-      "slug": "test-engineer-agent-role",
-      "title": "Test Engineer Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_09845691da2e.json"
     }
   ]
 }
