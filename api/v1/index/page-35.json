@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T21:21:05.105Z",
+  "last_updated": "2026-12-03T22:21:04.670Z",
   "page": 35,
   "per_page": 100,
-  "total": 3865,
+  "total": 3866,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_bf0388e0f384",
+      "slug": "surrealist-nested-arch-travel-art-fill-in-template-that-frames-any-landmark-through-infinite-portals-4-5",
+      "title": "Surrealist Nested-Arch Travel Art: Fill-in Template That Frames Any Landmark Through Infinite Portals (4:5)",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf0388e0f384.json"
+    },
     {
       "id": "opl_73b6f1f14d13",
       "slug": "surrealist-painting-description-a-study-of-ren-magritte-s-st",
@@ -986,20 +995,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf4fca87ecd7.json"
-    },
-    {
-      "id": "opl_b05bc2d06322",
-      "slug": "test",
-      "title": "test",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "名称",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b05bc2d06322.json"
     }
   ]
 }

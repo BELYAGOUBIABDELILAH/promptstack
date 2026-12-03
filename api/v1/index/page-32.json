@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T21:21:05.105Z",
+  "last_updated": "2026-12-03T22:21:04.670Z",
   "page": 32,
   "per_page": 100,
-  "total": 3865,
+  "total": 3866,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_19795197a811",
+      "slug": "self-help-book",
+      "title": "Self-Help Book",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_19795197a811.json"
+    },
     {
       "id": "opl_7a98c17464c1",
       "slug": "self-summary",
@@ -1217,20 +1226,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_02f500654515.json"
-    },
-    {
-      "id": "opl_978ea0308f03",
-      "slug": "snowy-mountain-onsen-at-dusk-image-to-video-animation",
-      "title": "Snowy Mountain Onsen at Dusk (Image-to-Video Animation)",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "duration",
-          "default": "6"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_978ea0308f03.json"
     }
   ]
 }

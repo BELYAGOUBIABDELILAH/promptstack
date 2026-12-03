@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-03T21:21:05.105Z",
+  "last_updated": "2026-12-03T22:21:04.670Z",
   "page": 33,
   "per_page": 100,
-  "total": 3865,
+  "total": 3866,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_978ea0308f03",
+      "slug": "snowy-mountain-onsen-at-dusk-image-to-video-animation",
+      "title": "Snowy Mountain Onsen at Dusk (Image-to-Video Animation)",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "duration",
+          "default": "6"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_978ea0308f03.json"
+    },
     {
       "id": "opl_fc7e41048ce6",
       "slug": "snowy-mountain-onsen-at-dusk-scene-concept-brief-builder",
@@ -1008,15 +1022,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f1877c03e08f.json"
-    },
-    {
-      "id": "opl_128b692b759b",
-      "slug": "status-update-email-drafter",
-      "title": "Status Update Email Drafter",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_128b692b759b.json"
     }
   ]
 }

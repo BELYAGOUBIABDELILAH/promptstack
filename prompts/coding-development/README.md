@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1374 prompts in this category**
+**1375 prompts in this category**
 
 ## Table of Contents
 
@@ -1063,6 +1063,7 @@
 - [Root Cause Architect (5 Whys Technique)](root-cause-architect-5-whys-technique.md)
 - [RPA/Agentic AI Process Developer Portfolio Design for Claude](rpa-agentic-ai-process-developer-portfolio-design-for-claude.md)
 - [Rubber Duck Debugging with AI](rubber-duck-debugging-with-ai.md)
+- [Running Training Plan Load Checker](running-training-plan-load-checker.md)
 - [Rust CLI taste](rust-cli-taste.md)
 - [Rust Recoil Script with ImGui Menu](rust-recoil-script-with-imgui-menu.md)
 - [Rustic Farm](rustic-farm.md)
