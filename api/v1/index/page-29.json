@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-03T22:21:04.670Z",
+  "last_updated": "2026-12-03T23:21:03.504Z",
   "page": 29,
   "per_page": 100,
-  "total": 3866,
+  "total": 3867,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_cb0e666a332b",
+      "slug": "prompt-generator-for-language-models",
+      "title": "Prompt Generator for Language Models",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "variableName",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cb0e666a332b.json"
+    },
     {
       "id": "opl_e2a8a8050eeb",
       "slug": "prompt-improvement-agent",
@@ -1016,15 +1030,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0177dc22c47d.json"
-    },
-    {
-      "id": "opl_e0a7da6bc9ef",
-      "slug": "real-time-and-news-data",
-      "title": "Real time and news data",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e0a7da6bc9ef.json"
     }
   ]
 }

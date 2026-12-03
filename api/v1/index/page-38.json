@@ -1,12 +1,50 @@
 {
-  "last_updated": "2026-12-03T22:21:04.670Z",
+  "last_updated": "2026-12-03T23:21:03.504Z",
   "page": 38,
   "per_page": 100,
-  "total": 3866,
+  "total": 3867,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_f5d410f688e5",
+      "slug": "used-car-listing-red-flag-analyzer-json",
+      "title": "Used Car Listing Red Flag Analyzer (JSON)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "budget",
+          "default": "9000"
+        },
+        {
+          "name": "currency",
+          "default": "EUR"
+        },
+        {
+          "name": "experience",
+          "default": "first time buying from a private seller"
+        },
+        {
+          "name": "listing",
+          "default": "Paste the full listing here: title, price, mileage, year, description, seller notes, and anything else shown on the page"
+        },
+        {
+          "name": "region",
+          "default": "Germany"
+        },
+        {
+          "name": "seller",
+          "default": "private seller"
+        },
+        {
+          "name": "usage",
+          "default": "daily commute of 40 km plus weekend trips, two kids in the back"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f5d410f688e5.json"
+    },
     {
       "id": "opl_f46e4a091584",
       "slug": "user-acquisition-data-analysis",
@@ -1102,15 +1140,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e7ade5b3056.json"
-    },
-    {
-      "id": "opl_0ec7b94e3618",
-      "slug": "when-to-clear-the-snow-generic",
-      "title": "When to clear the snow (generic)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0ec7b94e3618.json"
     }
   ]
 }

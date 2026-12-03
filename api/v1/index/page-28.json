@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T22:21:04.670Z",
+  "last_updated": "2026-12-03T23:21:03.504Z",
   "page": 28,
   "per_page": 100,
-  "total": 3866,
+  "total": 3867,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_4376d1b5d78c",
+      "slug": "power-in-the-shadows",
+      "title": "Power in the Shadows",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4376d1b5d78c.json"
+    },
     {
       "id": "opl_c936cf6c943d",
       "slug": "powershell-script-for-managing-disabled-ad-users",
@@ -1239,20 +1248,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_32c22dd2f4a8.json"
-    },
-    {
-      "id": "opl_cb0e666a332b",
-      "slug": "prompt-generator-for-language-models",
-      "title": "Prompt Generator for Language Models",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "variableName",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cb0e666a332b.json"
     }
   ]
 }

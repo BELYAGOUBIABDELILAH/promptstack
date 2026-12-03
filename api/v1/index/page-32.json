@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T22:21:04.670Z",
+  "last_updated": "2026-12-03T23:21:03.504Z",
   "page": 32,
   "per_page": 100,
-  "total": 3866,
+  "total": 3867,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_3acdfaab1a6f",
+      "slug": "self-hostable-tech-finder",
+      "title": "Self Hostable Tech Finder",
+      "category": "Sales & Business",
+      "folder": "sales-business",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3acdfaab1a6f.json"
+    },
     {
       "id": "opl_19795197a811",
       "slug": "self-help-book",
@@ -1217,15 +1226,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9c088db4afa2.json"
-    },
-    {
-      "id": "opl_02f500654515",
-      "slug": "snippet-generator",
-      "title": "Snippet Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_02f500654515.json"
     }
   ]
 }

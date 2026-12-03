@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T22:21:04.670Z",
+  "last_updated": "2026-12-03T23:21:03.504Z",
   "page": 30,
   "per_page": 100,
-  "total": 3866,
+  "total": 3867,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_e0a7da6bc9ef",
+      "slug": "real-time-and-news-data",
+      "title": "Real time and news data",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e0a7da6bc9ef.json"
+    },
     {
       "id": "opl_e277e76e26c7",
       "slug": "real-time-airfare-price-index-landing-page",
@@ -1091,15 +1100,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fc15aa6ab3ff.json"
-    },
-    {
-      "id": "opl_97d4a7bbd971",
-      "slug": "reviews",
-      "title": "reviews",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97d4a7bbd971.json"
     }
   ]
 }

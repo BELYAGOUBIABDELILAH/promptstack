@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1375 prompts in this category**
+**1376 prompts in this category**
 
 ## Table of Contents
 
@@ -806,6 +806,7 @@
 - [Melancholic Nightlife Snapshot](melancholic-nightlife-snapshot.md)
 - [memories.md Usage Instructions (System Prompt)](memories-md-usage-instructions-system-prompt.md)
 - [Memory Card Game](memory-card-game.md)
+- [Menu Food Cost and Pricing Calculator](menu-food-cost-and-pricing-calculator.md)
 - [Mermaid Diagram Creator & Editor](mermaid-diagram-creator-editor.md)
 - [Messy Desk Study Moment - University Student](messy-desk-study-moment-university-student.md)
 - [Micro-SaaS "Vibecoder" Architect](micro-saas-vibecoder-architect.md)

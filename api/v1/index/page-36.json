@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T22:21:04.670Z",
+  "last_updated": "2026-12-03T23:21:03.504Z",
   "page": 36,
   "per_page": 100,
-  "total": 3866,
+  "total": 3867,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_bf4fca87ecd7",
+      "slug": "terraform-taste",
+      "title": "Terraform taste",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf4fca87ecd7.json"
+    },
     {
       "id": "opl_b05bc2d06322",
       "slug": "test",
@@ -1007,20 +1016,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2a23cfa9430e.json"
-    },
-    {
-      "id": "opl_390c46b9c1c8",
-      "slug": "transmute-edgy",
-      "title": "Transmute edgy",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "insert_your_idea_here",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_390c46b9c1c8.json"
     }
   ]
 }
