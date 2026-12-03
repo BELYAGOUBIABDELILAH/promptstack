@@ -1958,5 +1958,15 @@
     "slug": "solo-indie-steam-game-feasibility-planner",
     "folder": "ai-automation",
     "path": "prompts/ai-automation/solo-indie-steam-game-feasibility-planner.md"
+  },
+  {
+    "act": "Blank Agent Skill Template",
+    "category": "AI & Automation",
+    "prompt": "---\nname: my-skill-name\ndescription: A clear description of what this skill does and when to use it\n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
+    "source": "melemaliki1963@gmail.com (prompts.chat)",
+    "type": "TEXT",
+    "slug": "blank-agent-skill-template",
+    "folder": "ai-automation",
+    "path": "prompts/ai-automation/blank-agent-skill-template.md"
   }
 ]
