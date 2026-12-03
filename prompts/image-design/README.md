@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**778 prompts in this category**
+**777 prompts in this category**
 
 ## Table of Contents
 
@@ -337,7 +337,6 @@
 - [Halloween Horror Short: The Witch at the Bus Stop (Cinematic Video)](halloween-horror-short-the-witch-at-the-bus-stop-cinematic-video.md)
 - [Halloween T-Shirt Design for a NYC Boxing Gym](halloween-t-shirt-design-for-a-nyc-boxing-gym.md)
 - [Hand-Drawn Batik Cloth of a Javanese Peacock](hand-drawn-batik-cloth-of-a-javanese-peacock.md)
-- [Hand-Embroidered Hoop Art of a Wildflower Beekeeping Meadow](hand-embroidered-hoop-art-of-a-wildflower-beekeeping-meadow.md)
 - [Hand-Painted Landmark Postcard: Mid-Century Negative-Space Illustration (Wide Template)](hand-painted-landmark-postcard-mid-century-negative-space-illustration-wide-template.md)
 - [Headline Copywriter](headline-copywriter.md)
 - [Heart Illustration](heart-illustration.md)

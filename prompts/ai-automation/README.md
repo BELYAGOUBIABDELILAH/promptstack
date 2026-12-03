@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**199 prompts in this category**
+**200 prompts in this category**
 
 ## Table of Contents
 
@@ -101,6 +101,7 @@
 - [Golden Hour Backlit Profile Portrait](golden-hour-backlit-profile-portrait.md)
 - [Google Sheets Wizard](google-sheets-wizard.md)
 - [GRAPHICS](graphics.md)
+- [Hand-Embroidered Hoop Art of a Wildflower Beekeeping Meadow](hand-embroidered-hoop-art-of-a-wildflower-beekeeping-meadow.md)
 - [How To AI This?](how-to-ai-this.md)
 - [Human-Like Creative Writing Challenge](human-like-creative-writing-challenge.md)
 - [Humanize AI Text](humanize-ai-text.md)
