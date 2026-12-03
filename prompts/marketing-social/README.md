@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**252 prompts in this category**
+**253 prompts in this category**
 
 ## Table of Contents
 
@@ -28,6 +28,7 @@
 - [alfa](alfa.md)
 - [All About DNS](all-about-dns.md)
 - [Android App Finder](android-app-finder.md)
+- [Animation Style Master Prompt from a Reference Video](animation-style-master-prompt-from-a-reference-video.md)
 - [Assistente de Geração de Imagens com Identidade Visual Padrão](assistente-de-gera-o-de-imagens-com-identidade-visual-padr-o.md)
 - [Augmented Reality Real Estate Staging](augmented-reality-real-estate-staging.md)
 - [Balcony Coffee (morning haze, plant vibe)](balcony-coffee-morning-haze-plant-vibe.md)

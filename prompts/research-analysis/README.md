@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**49 prompts in this category**
+**48 prompts in this category**
 
 ## Table of Contents
 
@@ -10,7 +10,6 @@
 - [Accounting Information System](accounting-information-system.md)
 - [AI Research Tools](ai-research-tools.md)
 - [Airtable Assistant](airtable-assistant.md)
-- [Animation Style Master Prompt from a Reference Video](animation-style-master-prompt-from-a-reference-video.md)
 - [Business Risk & Scenario Analyzer](business-risk-scenario-analyzer.md)
 - [Competitive Intelligence Analyst](competitive-intelligence-analyst.md)
 - [Customer Feedback Analysis](customer-feedback-analysis.md)
