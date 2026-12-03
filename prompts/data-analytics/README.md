@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**313 prompts in this category**
+**312 prompts in this category**
 
 ## Table of Contents
 
@@ -250,7 +250,6 @@
 - [RAG Pipeline taste](rag-pipeline-taste.md)
 - [React State Management taste](react-state-management-taste.md)
 - [Real time and news data](real-time-and-news-data.md)
-- [Real-Time Airfare Price Index Landing Page](real-time-airfare-price-index-landing-page.md)
 - [Realistic Mirror-Selfie Scene Creation](realistic-mirror-selfie-scene-creation.md)
 - [Realtime WebSocket taste](realtime-websocket-taste.md)
 - [Recruiter for Hiring Sales Professionals with Databricks Experience](recruiter-for-hiring-sales-professionals-with-databricks-experience.md)

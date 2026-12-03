@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1368 prompts in this category**
+**1369 prompts in this category**
 
 ## Table of Contents
 
@@ -1018,6 +1018,7 @@
 - [Reactivating Suspended Amazon Seller Account](reactivating-suspended-amazon-seller-account.md)
 - [Readability Logic Simulator](readability-logic-simulator.md)
 - [README Page Generator](readme-page-generator.md)
+- [Real-Time Airfare Price Index Landing Page](real-time-airfare-price-index-landing-page.md)
 - [Real-Time Geological Disaster Information Query](real-time-geological-disaster-information-query.md)
 - [Real-Time Multiplayer Defense Game](real-time-multiplayer-defense-game.md)
 - [Realistic İmage JSON Prompt](realistic-i-mage-json-prompt.md)

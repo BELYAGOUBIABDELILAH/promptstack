@@ -1,7 +1,7 @@
 # Real-Time Airfare Price Index Landing Page
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** rahulharsha3131@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -12,4 +12,4 @@
 > ### Mini prompt for creating the AeroCPI landing page
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
