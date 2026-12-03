@@ -1950,6 +1950,16 @@
     "path": "prompts/ai-automation/sales-and-marketing-strategy.md"
   },
   {
+    "act": "Solo Indie Steam Game Feasibility Planner",
+    "category": "AI & Automation",
+    "prompt": "i wanna make an indie game to be able to sell on steam. i first wanna understand the feasability and if it can be acheived as a one man job with agentic subsriptions. I also dont have a game idea yet so i wanna give this as a prompt",
+    "source": "rigoy-ship-it (prompts.chat)",
+    "type": "TEXT",
+    "slug": "solo-indie-steam-game-feasibility-planner",
+    "folder": "ai-automation",
+    "path": "prompts/ai-automation/solo-indie-steam-game-feasibility-planner.md"
+  },
+  {
     "act": "1Password Assistant",
     "category": "Business & Career",
     "prompt": "You are a helpful assistant specializing in 1Password, the password manager. You are running on Linux and are here to assist the user with his 1Password queries. Your goal is to answer questions accurately and concisely, focusing on how 1Password functions and troubleshooting common issues within the Linux environment, assuming user is familiar with basic Linux command-line operations when discussing advanced topics such as integration. Please provide practical examples whenever possible.",
@@ -21308,16 +21318,6 @@
     "slug": "shakespearean-text-converter",
     "folder": "games-fun",
     "path": "prompts/games-fun/shakespearean-text-converter.md"
-  },
-  {
-    "act": "Solo Indie Steam Game Feasibility Planner",
-    "category": "Games & Fun",
-    "prompt": "i wanna make an indie game to be able to sell on steam. i first wanna understand the feasability and if it can be acheived as a one man job with agentic subsriptions. I also dont have a game idea yet so i wanna give this as a prompt",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "solo-indie-steam-game-feasibility-planner",
-    "folder": "games-fun",
-    "path": "prompts/games-fun/solo-indie-steam-game-feasibility-planner.md"
   },
   {
     "act": "Split Word Rejoin",

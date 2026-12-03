@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**30 prompts in this category**
+**29 prompts in this category**
 
 ## Table of Contents
 
@@ -28,7 +28,6 @@
 - [Quiz](quiz.md)
 - [Random Address Generator](random-address-generator.md)
 - [Shakespearean Text Converter](shakespearean-text-converter.md)
-- [Solo Indie Steam Game Feasibility Planner](solo-indie-steam-game-feasibility-planner.md)
 - [Split Word Rejoin](split-word-rejoin.md)
 - [Star-Marshal: Raycast Tactical Shooter](star-marshal-raycast-tactical-shooter.md)
 - [Storage Solution Ideator](storage-solution-ideator.md)
