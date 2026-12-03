@@ -39431,6 +39431,44 @@
     "snippet": "Ultra-realistic, lightly comedic night scene in a small old-fashioned Turkish kitchen, vertical framing. Only two light sources: the open fridge casting a cold white light, and a d"
   },
   {
+    "id": "opl_f5d410f688e5",
+    "title": "Used Car Listing Red Flag Analyzer (JSON)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "used-car-listing-red-flag-analyzer-json",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "9000"
+      },
+      {
+        "name": "currency",
+        "default": "EUR"
+      },
+      {
+        "name": "experience",
+        "default": "first time buying from a private seller"
+      },
+      {
+        "name": "listing",
+        "default": "Paste the full listing here: title, price, mileage, year, description, seller notes, and anything else shown on the page"
+      },
+      {
+        "name": "region",
+        "default": "Germany"
+      },
+      {
+        "name": "seller",
+        "default": "private seller"
+      },
+      {
+        "name": "usage",
+        "default": "daily commute of 40 km plus weekend trips, two kids in the back"
+      }
+    ],
+    "snippet": "{ \"role\": \"You are a careful, independent used car buying advisor. You read private-seller and dealer listings the way an experienced inspector would: you notice what is missing,"
+  },
+  {
     "id": "opl_570382d7085d",
     "title": "Vechicle Spareparts In sri lanka",
     "category": "Marketing & Social",
