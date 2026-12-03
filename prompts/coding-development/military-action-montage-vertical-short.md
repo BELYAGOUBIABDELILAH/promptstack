@@ -1,7 +1,7 @@
 # Military Action Montage Vertical Short
 
-**Category:** Image & Design  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** thigaemmanuel@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -66,4 +66,4 @@
 > Want me to also draft 3-4 alternate hook/title text options to test for the thumbnail or opening caption?
 
 ---
-[← Back to Image & Design](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

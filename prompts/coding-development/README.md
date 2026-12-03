@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1369 prompts in this category**
+**1370 prompts in this category**
 
 ## Table of Contents
 
@@ -807,6 +807,7 @@
 - [Micro-SaaS "Vibecoder" Architect](micro-saas-vibecoder-architect.md)
 - [Midjourney](midjourney.md)
 - [Migrate from Legacy Framework](migrate-from-legacy-framework.md)
+- [Military Action Montage Vertical Short](military-action-montage-vertical-short.md)
 - [Mindful Mandala & Zen Geometric Patterns](mindful-mandala-zen-geometric-patterns.md)
 - [Mine](mine.md)
 - [Miniature Claymation Adventures on the Mushroom Cap](miniature-claymation-adventures-on-the-mushroom-cap.md)

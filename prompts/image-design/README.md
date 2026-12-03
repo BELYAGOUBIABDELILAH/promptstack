@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**782 prompts in this category**
+**781 prompts in this category**
 
 ## Table of Contents
 
@@ -460,7 +460,6 @@
 - [Mid-Century Gouache Illustration of a Desert Observatory at Dusk](mid-century-gouache-illustration-of-a-desert-observatory-at-dusk.md)
 - [Mid-Century Travel Poster of a Norwegian Fjord with a Red Ferry](mid-century-travel-poster-of-a-norwegian-fjord-with-a-red-ferry.md)
 - [Midjourney Prompt Generator](midjourney-prompt-generator.md)
-- [Military Action Montage Vertical Short](military-action-montage-vertical-short.md)
 - [Minecraft image](minecraft-image.md)
 - [Miniature World Inside a Vintage Pocket Watch](miniature-world-inside-a-vintage-pocket-watch.md)
 - [Minimal Studio Portrait — باشه، هرچی تو بگی](minimal-studio-portrait.md)
