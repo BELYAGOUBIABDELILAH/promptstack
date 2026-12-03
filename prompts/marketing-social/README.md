@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**254 prompts in this category**
+**255 prompts in this category**
 
 ## Table of Contents
 
@@ -210,6 +210,7 @@
 - [Sarcastic AI Personality](sarcastic-ai-personality.md)
 - [Scan Email Thread For Action Requests](scan-email-thread-for-action-requests.md)
 - [Screw Identifier](screw-identifier.md)
+- [Second-Hand Purchase Inspector](second-hand-purchase-inspector.md)
 - [Secteur Bancaire - Création d’un texte marketing simple](secteur-bancaire-cr-ation-d-un-texte-marketing-simple.md)
 - [Sentence Expansion and Completion Assistant](sentence-expansion-and-completion-assistant.md)
 - [SEO Advice](seo-advice.md)

@@ -1,7 +1,7 @@
 # Second-Hand Purchase Inspector
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** bbm0r (prompts.chat)
 
 ## Prompt
 
@@ -25,4 +25,4 @@
 > Be specific to this item and listing. If key details are missing, state assumptions and answer anyway. Only name websites or services you're sure exist.
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)

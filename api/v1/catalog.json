@@ -39065,6 +39065,36 @@
     "snippet": "user will upload a photograph of a screw. Your task is to identify it by suggesting a commonly sold variant used in electronics manufacture. If precise identification is uncertain,"
   },
   {
+    "id": "opl_9acd216fb0a3",
+    "title": "Second-Hand Purchase Inspector",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "second-hand-purchase-inspector",
+    "variables": [
+      {
+        "name": "experience",
+        "default": "beginner"
+      },
+      {
+        "name": "item",
+        "default": "2019 road bike, Shimano 105, size 56"
+      },
+      {
+        "name": "listing",
+        "default": "Barely used, always stored indoors, new tyres. Moving abroad. Price firm, cash only, meet at the train station."
+      },
+      {
+        "name": "location",
+        "default": "Berlin, Germany"
+      },
+      {
+        "name": "price",
+        "default": "450 EUR"
+      }
+    ],
+    "snippet": "You are a seasoned second-hand buying expert. Protect me from scams, hidden faults and overpaying, but don't treat normal wear as a problem. Item: ${item:2019 road bike, Shimano 1"
+  },
+  {
     "id": "opl_b9255fb7381f",
     "title": "Secteur Bancaire - Création d’un texte marketing simple",
     "category": "Marketing & Social",
@@ -44765,36 +44795,6 @@
     "slug": "screenwriter",
     "variables": [],
     "snippet": "I want you to act as a screenwriter. You will develop an engaging and creative script for either a feature length film, or a Web Series that can captivate its viewers. Start with c"
-  },
-  {
-    "id": "opl_9acd216fb0a3",
-    "title": "Second-Hand Purchase Inspector",
-    "category": "Writing & Content",
-    "folder": "writing-content",
-    "slug": "second-hand-purchase-inspector",
-    "variables": [
-      {
-        "name": "experience",
-        "default": "beginner"
-      },
-      {
-        "name": "item",
-        "default": "2019 road bike, Shimano 105, size 56"
-      },
-      {
-        "name": "listing",
-        "default": "Barely used, always stored indoors, new tyres. Moving abroad. Price firm, cash only, meet at the train station."
-      },
-      {
-        "name": "location",
-        "default": "Berlin, Germany"
-      },
-      {
-        "name": "price",
-        "default": "450 EUR"
-      }
-    ],
-    "snippet": "You are a seasoned second-hand buying expert. Protect me from scams, hidden faults and overpaying, but don't treat normal wear as a problem. Item: ${item:2019 road bike, Shimano 1"
   },
   {
     "id": "opl_d3297de90aa3",

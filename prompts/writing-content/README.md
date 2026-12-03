@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**281 prompts in this category**
+**280 prompts in this category**
 
 ## Table of Contents
 
@@ -221,7 +221,6 @@
 - [SaaS Landing Page Builder](saas-landing-page-builder.md)
 - [Screenplay Script with Cinematography Details](screenplay-script-with-cinematography-details.md)
 - [Screenwriter](screenwriter.md)
-- [Second-Hand Purchase Inspector](second-hand-purchase-inspector.md)
 - [Senior Academic Advisor](senior-academic-advisor.md)
 - [SEO Prompt](seo-prompt.md)
 - [SEO Strategy for Container Tracking Keywords](seo-strategy-for-container-tracking-keywords.md)
