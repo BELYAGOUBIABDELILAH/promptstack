@@ -1,7 +1,7 @@
 # Anime Comic Cartoon Character Skill Template
 
-**Category:** General  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** yo465472@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -18,7 +18,7 @@
 > 
 > - Step 1: ...
 > - Step 2: ...
-> FILE:README.md
+> FILE:README.md
 
 ---
-[← Back to General](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)

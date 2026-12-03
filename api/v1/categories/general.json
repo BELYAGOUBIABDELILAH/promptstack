@@ -1,8 +1,8 @@
 {
   "folder": "general",
   "name": "General",
-  "last_updated": "2026-12-03T08:21:00.612Z",
-  "total": 159,
+  "last_updated": "2026-12-03T09:21:00.710Z",
+  "total": 158,
   "prompts": [
     {
       "id": "opl_7d540931a76a",
@@ -67,22 +67,6 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_54f277886cd1.json"
-    },
-    {
-      "id": "opl_3ae81cae04e8",
-      "slug": "anime-comic-cartoon-character-skill-template",
-      "title": "Anime Comic Cartoon Character Skill Template",
-      "prompt": "---\nname: anime-comic-cartoon-character-skill-template\ndescription: Anime comic cartoon\n---\n\n# Personnage comic\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...\n\u001fFILE:README.md\u001e",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "provenance_status": "needs-review",
-      "lifecycle_status": "draft",
-      "source_ids": [
-        "src_c7372fdd4131"
-      ],
-      "revision": 1,
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3ae81cae04e8.json"
     },
     {
       "id": "opl_825f8433d67a",

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**161 prompts in this category**
+**160 prompts in this category**
 
 ## Table of Contents
 
@@ -11,7 +11,6 @@
 - [Action video](action-video.md)
 - [ADHD Treatment News](adhd-treatment-news.md)
 - [AMD GPU Advisor (Linux)](amd-gpu-advisor-linux.md)
-- [Anime Comic Cartoon Character Skill Template](anime-comic-cartoon-character-skill-template.md)
 - [Answer Buyer Objections Honestly](answer-buyer-objections-honestly.md)
 - [API cost calculator](api-cost-calculator.md)
 - [automatic job apply](automatic-job-apply.md)
