@@ -2338,6 +2338,60 @@
     "snippet": "--- name: website-design-recreator-skill description: This skill enables AI agents to recreate website designs based on user-uploaded image inspirations, ensuring a blend of origin"
   },
   {
+    "id": "opl_3e24d4ec2d6b",
+    "title": "Wedding Budget Allocation and Payment Planner (YAML)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "wedding-budget-allocation-and-payment-planner-yaml",
+    "variables": [
+      {
+        "name": "booked",
+        "default": "venue deposit 1500 paid; venue fee 4200 including tables and chairs"
+      },
+      {
+        "name": "budget",
+        "default": "18000"
+      },
+      {
+        "name": "contributions",
+        "default": "3000 from parents, to be paid in March 2027"
+      },
+      {
+        "name": "currency",
+        "default": "EUR"
+      },
+      {
+        "name": "date",
+        "default": "Saturday in early June 2027"
+      },
+      {
+        "name": "diy",
+        "default": "a friend who bakes, we can do invitations and signs ourselves"
+      },
+      {
+        "name": "guests",
+        "default": "85 adults and 6 children"
+      },
+      {
+        "name": "location",
+        "default": "countryside venue two hours from the city, central Europe"
+      },
+      {
+        "name": "low",
+        "default": "flowers, wedding cake, favors"
+      },
+      {
+        "name": "priorities",
+        "default": "good food, photography, guests' comfort"
+      },
+      {
+        "name": "style",
+        "default": "relaxed garden party, long tables, live acoustic music, no formal dances"
+      }
+    ],
+    "snippet": "role: > You are an experienced, budget-minded wedding planner who has organized small and mid-size weddings at every price level. You turn a total budget into a realistic pla"
+  },
+  {
     "id": "opl_0f0fb4187da4",
     "title": "Western-Centric Bias Correction Prompt",
     "category": "AI & Automation",

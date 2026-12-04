@@ -4,7 +4,7 @@
 
 **A collection of reusable AI prompts organized by category, with a free static JSON API.**
 
-[![Prompts](https://img.shields.io/badge/prompts-3%2C868-orange?style=flat-square)](#browse-by-category)
+[![Prompts](https://img.shields.io/badge/prompts-3%2C869-orange?style=flat-square)](#browse-by-category)
 [![Categories](https://img.shields.io/badge/categories-19-blue?style=flat-square)](#browse-by-category)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
@@ -52,7 +52,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 | [Data & Analytics](prompts/data-analytics) | 312 | Data extraction, SQL queries, and metrics evaluation |
 | [Writing & Content](prompts/writing-content) | 280 | Editing, copywriting, storytelling, and translation |
 | [Marketing & Social](prompts/marketing-social) | 255 | Campaign copy, social posts, and audience research |
-| [AI & Automation](prompts/ai-automation) | 202 | Agent prompts, workflow scripts, and system setup |
+| [AI & Automation](prompts/ai-automation) | 203 | Agent prompts, workflow scripts, and system setup |
 | [General](prompts/general) | 160 | Everyday productivity, brainstorming, and utilities |
 | [Education & Learning](prompts/education-learning) | 99 | Explanations, study guides, and concept breakdowns |
 | [Security](prompts/security) | 88 | Code auditing, threat modeling, and security policy |

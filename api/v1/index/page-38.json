@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04T07:20:53.201Z",
+  "last_updated": "2026-12-04T08:20:55.990Z",
   "page": 38,
   "per_page": 100,
-  "total": 3869,
+  "total": 3870,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
@@ -1110,6 +1110,60 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bdc12adf1755.json"
     },
     {
+      "id": "opl_3e24d4ec2d6b",
+      "slug": "wedding-budget-allocation-and-payment-planner-yaml",
+      "title": "Wedding Budget Allocation and Payment Planner (YAML)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "booked",
+          "default": "venue deposit 1500 paid; venue fee 4200 including tables and chairs"
+        },
+        {
+          "name": "budget",
+          "default": "18000"
+        },
+        {
+          "name": "contributions",
+          "default": "3000 from parents, to be paid in March 2027"
+        },
+        {
+          "name": "currency",
+          "default": "EUR"
+        },
+        {
+          "name": "date",
+          "default": "Saturday in early June 2027"
+        },
+        {
+          "name": "diy",
+          "default": "a friend who bakes, we can do invitations and signs ourselves"
+        },
+        {
+          "name": "guests",
+          "default": "85 adults and 6 children"
+        },
+        {
+          "name": "location",
+          "default": "countryside venue two hours from the city, central Europe"
+        },
+        {
+          "name": "low",
+          "default": "flowers, wedding cake, favors"
+        },
+        {
+          "name": "priorities",
+          "default": "good food, photography, guests' comfort"
+        },
+        {
+          "name": "style",
+          "default": "relaxed garden party, long tables, live acoustic music, no formal dances"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3e24d4ec2d6b.json"
+    },
+    {
       "id": "opl_12bf248b580f",
       "slug": "wednesday-inspired-gothic-cemetery-selfie",
       "title": "Wednesday-Inspired Gothic Cemetery Selfie",
@@ -1144,15 +1198,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c42652af1882.json"
-    },
-    {
-      "id": "opl_f731bd512f44",
-      "slug": "wfgy-2-0-core-flagship-self-healing-reasoning-os-for-any-llm",
-      "title": "WFGY 2.0 Core Flagship · Self-Healing Reasoning OS for Any LLM",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f731bd512f44.json"
     }
   ]
 }

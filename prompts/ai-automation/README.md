@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**202 prompts in this category**
+**203 prompts in this category**
 
 ## Table of Contents
 
@@ -204,6 +204,7 @@
 - [Wary Bear in a Hostile Woodland](wary-bear-in-a-hostile-woodland.md)
 - [Website Design Recreation Workflow](website-design-recreation-workflow.md)
 - [Website Design Recreator Skill](website-design-recreator-skill.md)
+- [Wedding Budget Allocation and Payment Planner (YAML)](wedding-budget-allocation-and-payment-planner-yaml.md)
 - [Western-Centric Bias Correction Prompt](western-centric-bias-correction-prompt.md)
 - [Wickedsmaht.fun](wickedsmaht-fun.md)
 - [writer](writer.md)
