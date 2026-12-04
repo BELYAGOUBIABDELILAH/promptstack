@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**772 prompts in this category**
+**771 prompts in this category**
 
 ## Table of Contents
 
@@ -635,7 +635,6 @@
 - [Secteur Bancaire - Email Professionnel](secteur-bancaire-email-professionnel.md)
 - [Secteur Bancaire - Vérification de conformité de texte](secteur-bancaire-v-rification-de-conformit-de-texte.md)
 - [Security Guard Image Prompt](security-guard-image-prompt.md)
-- [Seductive Catwoman Leather Portrait](seductive-catwoman-leather-portrait.md)
 - [Selfie in the Alps](selfie-in-the-alps.md)
 - [Serene Mirror-Selfie Portrait in Sunlit Bedroom](serene-mirror-selfie-portrait-in-sunlit-bedroom.md)
 - [Serene Monochrome Knitwear Portrait](serene-monochrome-knitwear-portrait.md)
