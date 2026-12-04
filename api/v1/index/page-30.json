@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T12:21:04.922Z",
+  "last_updated": "2026-12-04T13:21:02.487Z",
   "page": 30,
   "per_page": 100,
-  "total": 3871,
+  "total": 3872,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_d26c5dc0fb8d",
+      "slug": "readability-logic-simulator",
+      "title": "Readability Logic Simulator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d26c5dc0fb8d.json"
+    },
     {
       "id": "opl_e75aed4db22e",
       "slug": "readme-page-generator",
@@ -1120,15 +1129,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_703c56cfc374.json"
-    },
-    {
-      "id": "opl_2e67f7ba441f",
-      "slug": "review-mr-for-logical-errors",
-      "title": "Review MR for Logical Errors",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2e67f7ba441f.json"
     }
   ]
 }

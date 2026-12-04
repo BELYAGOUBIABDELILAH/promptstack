@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-04T12:21:04.922Z",
+  "last_updated": "2026-12-04T13:21:02.487Z",
   "page": 23,
   "per_page": 100,
-  "total": 3871,
+  "total": 3872,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_6db64574ad34",
+      "slug": "master-chinese-web-novel-author",
+      "title": "Master Chinese Web Novel Author",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "genre",
+          "default": "Fantasy"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6db64574ad34.json"
+    },
     {
       "id": "opl_e78413734845",
       "slug": "master-one-prompt",
@@ -1125,15 +1139,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f104422907b1.json"
-    },
-    {
-      "id": "opl_1b4f876341f8",
-      "slug": "model-context-protocol-mcp-info",
-      "title": "Model Context Protocol (MCP) - Info",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1b4f876341f8.json"
     }
   ]
 }

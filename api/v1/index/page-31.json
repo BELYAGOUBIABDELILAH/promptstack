@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T12:21:04.922Z",
+  "last_updated": "2026-12-04T13:21:02.487Z",
   "page": 31,
   "per_page": 100,
-  "total": 3871,
+  "total": 3872,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_2e67f7ba441f",
+      "slug": "review-mr-for-logical-errors",
+      "title": "Review MR for Logical Errors",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2e67f7ba441f.json"
+    },
     {
       "id": "opl_236a63502e08",
       "slug": "review-test-coverage-gaps",
@@ -1211,15 +1220,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e47f6c62e33.json"
-    },
-    {
-      "id": "opl_07e63424ab44",
-      "slug": "security-fixes-cves",
-      "title": "security fixes cves",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_07e63424ab44.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T12:21:04.922Z",
+  "last_updated": "2026-12-04T13:21:02.487Z",
   "page": 36,
   "per_page": 100,
-  "total": 3871,
+  "total": 3872,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_cd3e1ea336b2",
+      "slug": "template-response-genie",
+      "title": "Template Response Genie",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd3e1ea336b2.json"
+    },
     {
       "id": "opl_db3e45387e14",
       "slug": "terminal-drift",
@@ -1002,15 +1011,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9c50769f66fa.json"
-    },
-    {
-      "id": "opl_b5e4be86fffe",
-      "slug": "translate-application-to-another-language",
-      "title": "Translate Application to Another Language",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b5e4be86fffe.json"
     }
   ]
 }

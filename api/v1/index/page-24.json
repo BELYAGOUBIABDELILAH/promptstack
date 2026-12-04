@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T12:21:04.922Z",
+  "last_updated": "2026-12-04T13:21:02.487Z",
   "page": 24,
   "per_page": 100,
-  "total": 3871,
+  "total": 3872,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_1b4f876341f8",
+      "slug": "model-context-protocol-mcp-info",
+      "title": "Model Context Protocol (MCP) - Info",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1b4f876341f8.json"
+    },
     {
       "id": "opl_1d9c99114eb3",
       "slug": "model-red-miau",
@@ -1047,15 +1056,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b59764a0925d.json"
-    },
-    {
-      "id": "opl_12c2ba5f12db",
-      "slug": "new-youtube-ideas",
-      "title": "New YouTube Ideas",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_12c2ba5f12db.json"
     }
   ]
 }

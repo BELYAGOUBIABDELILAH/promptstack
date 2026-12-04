@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T12:21:04.922Z",
+  "last_updated": "2026-12-04T13:21:02.487Z",
   "page": 32,
   "per_page": 100,
-  "total": 3871,
+  "total": 3872,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_07e63424ab44",
+      "slug": "security-fixes-cves",
+      "title": "security fixes cves",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_07e63424ab44.json"
+    },
     {
       "id": "opl_7905c862c3b7",
       "slug": "security-guard-image-prompt",
@@ -1212,20 +1221,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_773d07b20747.json"
-    },
-    {
-      "id": "opl_ac0142f11cd3",
-      "slug": "smart-rewriter-clarity-booster",
-      "title": "Smart Rewriter & Clarity Booster",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "content",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ac0142f11cd3.json"
     }
   ]
 }

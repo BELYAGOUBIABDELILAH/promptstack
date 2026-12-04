@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1381 prompts in this category**
+**1382 prompts in this category**
 
 ## Table of Contents
 
@@ -786,6 +786,7 @@
 - [Manimal](manimal.md)
 - [Manufacturing Workflow Optimization with OR-Tools](manufacturing-workflow-optimization-with-or-tools.md)
 - [Map Component Dependencies](map-component-dependencies.md)
+- [Markdown Accessibility and Alt Text Checker](markdown-accessibility-and-alt-text-checker.md)
 - [Markdown Notes](markdown-notes.md)
 - [Markdown Table Generator](markdown-table-generator.md)
 - [Marketing Speak Filter](marketing-speak-filter.md)

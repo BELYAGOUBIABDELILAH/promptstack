@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T12:21:04.922Z",
+  "last_updated": "2026-12-04T13:21:02.487Z",
   "page": 25,
   "per_page": 100,
-  "total": 3871,
+  "total": 3872,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_12c2ba5f12db",
+      "slug": "new-youtube-ideas",
+      "title": "New YouTube Ideas",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_12c2ba5f12db.json"
+    },
     {
       "id": "opl_ef47a924d490",
       "slug": "news-article-summary-generator",
@@ -1061,15 +1070,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fe4a0c2002b8.json"
-    },
-    {
-      "id": "opl_9756e9ed5b28",
-      "slug": "orchestration-agent-powerplatformsupervisor",
-      "title": "Orchestration Agent (PowerPlatformSupervisor)",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9756e9ed5b28.json"
     }
   ]
 }
