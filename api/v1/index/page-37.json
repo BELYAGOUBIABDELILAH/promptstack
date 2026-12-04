@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T06:20:51.730Z",
+  "last_updated": "2026-12-04T07:20:53.201Z",
   "page": 37,
   "per_page": 100,
-  "total": 3868,
+  "total": 3869,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_49e2d7f690b0",
+      "slug": "translation-dictionary",
+      "title": "Translation Dictionary",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_49e2d7f690b0.json"
+    },
     {
       "id": "opl_2a23cfa9430e",
       "slug": "transmute",
@@ -1269,15 +1278,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0a44bdd3e417.json"
-    },
-    {
-      "id": "opl_c49d166d1e2a",
-      "slug": "url-shortening-service-full-stack-application",
-      "title": "URL Shortening Service — Full-Stack Application",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c49d166d1e2a.json"
     }
   ]
 }

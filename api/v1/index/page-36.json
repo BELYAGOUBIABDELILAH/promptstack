@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T06:20:51.730Z",
+  "last_updated": "2026-12-04T07:20:53.201Z",
   "page": 36,
   "per_page": 100,
-  "total": 3868,
+  "total": 3869,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_6ef1fe484dfe",
+      "slug": "terminal-velocity",
+      "title": "Terminal Velocity",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6ef1fe484dfe.json"
+    },
     {
       "id": "opl_9f0224cf321a",
       "slug": "terraform-platform-engineer",
@@ -1002,15 +1011,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_36e891d57cf5.json"
-    },
-    {
-      "id": "opl_49e2d7f690b0",
-      "slug": "translation-dictionary",
-      "title": "Translation Dictionary",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_49e2d7f690b0.json"
     }
   ]
 }

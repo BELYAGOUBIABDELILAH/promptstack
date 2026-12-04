@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-04T06:20:51.730Z",
+  "last_updated": "2026-12-04T07:20:53.201Z",
   "page": 35,
   "per_page": 100,
-  "total": 3868,
+  "total": 3869,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_affc9ec672ff",
+      "slug": "surreal-city-scene",
+      "title": "Surreal City Scene",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "city_name",
+          "default": null
+        },
+        {
+          "name": "current_weather",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_affc9ec672ff.json"
+    },
     {
       "id": "opl_84bb7e5d24a3",
       "slug": "surreal-miniature-cityscape-with-giant-observer",
@@ -986,15 +1004,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_db3e45387e14.json"
-    },
-    {
-      "id": "opl_6ef1fe484dfe",
-      "slug": "terminal-velocity",
-      "title": "Terminal Velocity",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6ef1fe484dfe.json"
     }
   ]
 }

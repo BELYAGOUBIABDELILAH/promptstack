@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04T06:20:51.730Z",
+  "last_updated": "2026-12-04T07:20:53.201Z",
   "page": 30,
   "per_page": 100,
-  "total": 3868,
+  "total": 3869,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
@@ -624,6 +624,44 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_84c0e4105ea5.json"
     },
     {
+      "id": "opl_c599c0249f60",
+      "slug": "rental-lease-clause-review-for-tenants-json",
+      "title": "Rental Lease Clause Review for Tenants (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "currency",
+          "default": "EUR"
+        },
+        {
+          "name": "lease",
+          "default": "Paste the full lease or the relevant sections here, including any house rules and addenda"
+        },
+        {
+          "name": "location",
+          "default": "Berlin, Germany"
+        },
+        {
+          "name": "move_in",
+          "default": "2026-11-01"
+        },
+        {
+          "name": "priorities",
+          "default": "being able to leave early, getting the deposit back, keeping the dog"
+        },
+        {
+          "name": "situation",
+          "default": "one adult with a small dog, works from home, may need to move for work within 18 months"
+        },
+        {
+          "name": "verbal",
+          "default": "landlord said the old dishwasher will be replaced before move-in"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c599c0249f60.json"
+    },
+    {
       "id": "opl_bcc2951c7d8b",
       "slug": "rephraser-with-obfuscation",
       "title": "Rephraser with Obfuscation",
@@ -1091,15 +1129,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_236a63502e08.json"
-    },
-    {
-      "id": "opl_b19d00293443",
-      "slug": "review-the-social-media-content",
-      "title": "Review the social media content",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b19d00293443.json"
     }
   ]
 }

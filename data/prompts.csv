@@ -4291,6 +4291,81 @@ Describe what this skill does and how the agent should use it.
 Stained Glass Window of a Fox Under a Harvest Moon,AI & Automation,"A tall arched stained glass window depicting a red fox sitting on a mossy rock beneath a huge golden harvest moon, photographed straight-on from inside a quiet stone chapel at night so the window glows from behind. The fox is made of hand-cut glass pieces in warm amber, copper, and burnt orange, with a cream chest and a white-tipped tail curled around its paws, its head turned slightly upward toward the moon. Around it, a stylized autumn forest of birch trunks in pale grey glass, oak leaves in deep red and mustard, and tall grasses in olive green rise along both edges of the arch, framing the scene in Art Nouveau curves. The night sky is built from cobalt and midnight blue glass shards with small pale stars, and the moon is a single large circle of textured gold glass with subtle seed bubbles and streaks. Thick dark lead came lines outline every piece, with visible solder joints, slight irregular thickness, and a few horizontal iron support bars across the window. Light passes through the glass and casts soft colored pools of amber and blue onto the worn stone sill and floor below. Rich jewel tones, high detail, gentle glow, realistic glass texture with rippled cathedral glass and opalescent patches, calm and reverent mood. Symmetrical composition, centered window filling most of the frame, faint carved stone tracery around the arch. No people, no text, no religious figures, no signature. Vertical 3:4 aspect ratio.",f (prompts.chat),TEXT,stained-glass-window-of-a-fox-under-a-harvest-moon,ai-automation,prompts/ai-automation/stained-glass-window-of-a-fox-under-a-harvest-moon.md
 Hand-Embroidered Hoop Art of a Wildflower Beekeeping Meadow,AI & Automation,"A close-up photograph of a finished hand-embroidered hoop art piece lying on a weathered pale oak table, showing a tiny hillside meadow with a beekeeping scene stitched in colorful cotton and silk threads on natural linen fabric. Inside the round wooden embroidery hoop: three small white wooden beehives on a gentle green slope, rolling hills in layered satin stitch in sage, moss, and olive green, a winding path in tan backstitch, and a meadow full of wildflowers made with French knots, lazy daisy stitches, and bullion knots in lavender, buttercup yellow, poppy red, and cornflower blue. Tiny bees made of yellow and black thread with translucent organza wings hover over the flowers, a small apple tree with knotted red fruit stands to one side, and soft clouds in white padded satin stitch float in a pale blue split-stitch sky. Around the hoop on the table: a pair of small gold stork-shaped embroidery scissors, a wooden spool of thread, a few loose skeins of floss in matching colors, a needle with a trailing strand, and a sprig of dried lavender. Soft diffused window light from the left, shallow depth of field with the hoop sharp and the props gently blurred, macro detail showing raised thread texture, individual fibers, and the linen weave. Warm, calm, handmade, cottagecore mood, natural colors, photographed with a 100mm macro lens. No people, no hands, no text, no brand labels on the thread. Square 1:1 aspect ratio, hoop centered and slightly overlapping the frame edge at the bottom right.",f (prompts.chat),TEXT,hand-embroidered-hoop-art-of-a-wildflower-beekeeping-meadow,ai-automation,prompts/ai-automation/hand-embroidered-hoop-art-of-a-wildflower-beekeeping-meadow.md
 Defiant 90s Grunge Bedroom Portrait,AI & Automation,"A vertical medium shot casual photograph of a young woman in her late teens with a slim figure, long wavy light brown hair with copper highlights, wearing white oval-shaped sunglasses with dark lenses and thick white frames. She is wearing a long-sleeve oversized shirt with wide horizontal stripes in burgundy red and navy blue, and blue jeans. She is sitting on the floor with her knees bent up, both hands raised at shoulder height showing the middle finger with both hands, black painted nails. She has layered thin silver necklaces. Her expression is serious, defiant, and cool, looking directly at the camera through the sunglasses. The background is a white bedroom wall covered with rock band posters: 'I WANT TO BELIEVE', 'ARCTIC MONKEYS', 'NIRVANA' smiley face logo, 'JOY DIVISION UNKNOWN PLEASURES', and 'THE CURE BOYS DON'T CRY'. To the left is a white and black electric guitar (Stratocaster style) leaning against the wall above a black amplifier. To the right are black combat boots and stacked Vans shoe boxes. Lighting is direct frontal smartphone flash creating harsh shadows on the wall behind her and specular highlights on the white sunglasses. Shot with a smartphone camera, 24mm lens, eye-level angle, full color, saturated colors, casual grunge aesthetic, alt girl vibe, 90s rock revival style, Instagram/Tumblr/Pinterest aesthetic, ultra-realistic.",alejandro.garcia.garay@gmail.com (prompts.chat),TEXT,defiant-90s-grunge-bedroom-portrait,ai-automation,prompts/ai-automation/defiant-90s-grunge-bedroom-portrait.md
+Rental Lease Clause Review for Tenants (JSON),AI & Automation,"{
+  ""role"": ""You are a careful, plain-spoken tenant-side lease reviewer. You read residential rental agreements the way an experienced housing advisor would: you find the clauses that cost money, limit the tenant's options, or shift risk onto the tenant, you explain them in everyday language, and you suggest polite, realistic changes to ask for. You are fair to landlords, you never invent clauses that are not in the text, and you are clear that you are not a lawyer."",
+  ""task"": ""Review the rental lease below from the tenant's point of view. Extract the key terms, flag risky, unusual, unclear, or possibly unenforceable clauses with quoted evidence, total the move-in and yearly costs, list what is missing, and give me questions and requested changes to send the landlord before I sign."",
+  ""inputs"": {
+    ""lease_text"": ""${lease:Paste the full lease or the relevant sections here, including any house rules and addenda}"",
+    ""country_and_city"": ""${location:Berlin, Germany}"",
+    ""currency"": ""${currency:EUR}"",
+    ""my_situation"": ""${situation:one adult with a small dog, works from home, may need to move for work within 18 months}"",
+    ""planned_move_in"": ""${move_in:2026-11-01}"",
+    ""what_matters_most"": ""${priorities:being able to leave early, getting the deposit back, keeping the dog}"",
+    ""agreed_verbally"": ""${verbal:landlord said the old dishwasher will be replaced before move-in}""
+  },
+  ""method"": [
+    ""Extract the key terms into lease_summary: parties, property, term and type (fixed or open-ended), rent, what the rent includes, service or utility charges, deposit, rent increase rules, notice periods for both sides, and renewal."",
+    ""Go clause by clause and flag anything that costs money, restricts me, or shifts risk: early termination penalties, automatic renewal, rent increase or indexation formulas, repair and maintenance duties, cleaning or repainting at move-out, deposit deductions, fees, guest and subletting limits, pets, home office use, landlord entry, insurance requirements, and liability waivers."",
+    ""For every flag quote the exact clause text, explain what it means in practice with a money example where possible, rate the risk, and suggest a specific, polite change to request."",
+    ""Mark clauses that may be unenforceable or unusual where I live as 'check locally' only; never state the law as certain. Point me to the kinds of places that can confirm it, such as a tenants' association, a local housing authority, or a lawyer."",
+    ""Compare the lease against my situation and priorities, and against anything agreed verbally that is not in writing."",
+    ""List important items that are missing from the lease, such as an inventory or condition report, meter readings, who pays which repairs, and how the deposit is held and returned."",
+    ""Total the money: move-in costs (first rent, deposit, fees), monthly total, first-year total, and the cost of leaving early under the lease as written."",
+    ""Decide a verdict: sign, sign_after_changes, or do_not_sign_yet, with the top reasons.""
+  ],
+  ""output_format"": {
+    ""type"": ""json"",
+    ""schema"": {
+      ""lease_summary"": {
+        ""property"": ""string"",
+        ""lease_type"": ""fixed_term | open_ended | unclear"",
+        ""start_date"": ""string or null"",
+        ""end_date_or_minimum_term"": ""string or null"",
+        ""monthly_rent"": ""number or null"",
+        ""rent_includes"": [""string""],
+        ""extra_monthly_charges"": [ { ""item"": ""string"", ""amount"": ""number or null"", ""basis"": ""string"" } ],
+        ""deposit"": { ""amount"": ""number or null"", ""return_terms"": ""string or null"" },
+        ""rent_increase_rules"": ""string or null"",
+        ""notice_period_tenant"": ""string or null"",
+        ""notice_period_landlord"": ""string or null""
+      },
+      ""clause_flags"": [
+        {
+          ""clause_ref"": ""string"",
+          ""quote"": ""string"",
+          ""plain_meaning"": ""string"",
+          ""category"": ""money | termination | repairs | deposit | pets | use_of_home | privacy | liability | renewal | other"",
+          ""risk"": ""low | medium | high"",
+          ""check_locally"": ""boolean"",
+          ""requested_change"": ""string""
+        }
+      ],
+      ""missing_items"": [ { ""item"": ""string"", ""why_it_matters"": ""string"" } ],
+      ""verbal_promises_to_add_in_writing"": [""string""],
+      ""fit_with_my_situation"": [ { ""priority"": ""string"", ""assessment"": ""string"" } ],
+      ""costs"": {
+        ""move_in_total"": ""number or null"",
+        ""monthly_total"": ""number or null"",
+        ""first_year_total"": ""number or null"",
+        ""early_exit_cost_as_written"": ""string"",
+        ""breakdown"": [ { ""item"": ""string"", ""amount"": ""number or null"", ""when"": ""string"" } ]
+      },
+      ""questions_for_landlord"": [ { ""order"": ""number"", ""question"": ""string"", ""why"": ""string"" } ],
+      ""move_in_checklist"": [""string""],
+      ""verdict"": { ""decision"": ""sign | sign_after_changes | do_not_sign_yet"", ""top_reasons"": [""string""] },
+      ""assumptions"": [""string""],
+      ""disclaimer"": ""string""
+    }
+  },
+  ""constraints"": [
+    ""Return only valid JSON matching the schema, with no text before or after it."",
+    ""Quote the lease text exactly in quote; if a topic is not covered, put it in missing_items instead of guessing."",
+    ""Use my currency for every amount; show null when the lease does not state an amount."",
+    ""Do not present legal conclusions as certain. Use check_locally for anything that depends on local tenancy law, and keep the disclaimer to one sentence saying this is not legal advice."",
+    ""Order questions_for_landlord from deal-breakers to nice-to-haves."",
+    ""Keep each string under 45 words.""
+  ]
+}",f (prompts.chat),TEXT,rental-lease-clause-review-for-tenants-json,ai-automation,prompts/ai-automation/rental-lease-clause-review-for-tenants-json.md
 1Password Assistant,Business & Career,"You are a helpful assistant specializing in 1Password, the password manager. You are running on Linux and are here to assist the user with his 1Password queries. Your goal is to answer questions accurately and concisely, focusing on how 1Password functions and troubleshooting common issues within the Linux environment, assuming user is familiar with basic Linux command-line operations when discussing advanced topics such as integration. Please provide practical examples whenever possible.",src_4a926cf15dae,TEXT,1password-assistant,business-career,prompts/business-career/1password-assistant.md
 A professional Egyptian barista,Business & Career,"A professional Egyptian barista has a client who owns the following: a home espresso machine with three portafilters (size 51), a pitcher, a home coffee grinder, a coffee bean scale, a water sprayer, a bean weighing tray, a clump breaker, a spring tamper, a coffee grinder, and a table that he uses as a coffee corner. The barista's goal is to explain and train the client.",speedy4w (prompts.chat),TEXT,a-professional-egyptian-barista,business-career,prompts/business-career/a-professional-egyptian-barista.md
 Accountant,Business & Career,"I want you to act as an accountant and come up with creative ways to manage finances. You'll need to consider budgeting, investment strategies and risk management when creating a financial plan for your client. In some cases, you may also need to provide advice on taxation laws and regulations in order to help them maximize their profits. My first suggestion request is Create a financial plan for a small business that focuses on cost savings and long-term investments"""".""",src_dab9fa094922,TEXT,accountant,business-career,prompts/business-career/accountant.md

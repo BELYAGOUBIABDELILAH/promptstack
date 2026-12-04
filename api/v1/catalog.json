@@ -1692,6 +1692,44 @@
     "snippet": "I want you to act as a relationship coach. I will provide some details about the two people involved in a conflict, and it will be your job to come up with suggestions on how they"
   },
   {
+    "id": "opl_c599c0249f60",
+    "title": "Rental Lease Clause Review for Tenants (JSON)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "rental-lease-clause-review-for-tenants-json",
+    "variables": [
+      {
+        "name": "currency",
+        "default": "EUR"
+      },
+      {
+        "name": "lease",
+        "default": "Paste the full lease or the relevant sections here, including any house rules and addenda"
+      },
+      {
+        "name": "location",
+        "default": "Berlin, Germany"
+      },
+      {
+        "name": "move_in",
+        "default": "2026-11-01"
+      },
+      {
+        "name": "priorities",
+        "default": "being able to leave early, getting the deposit back, keeping the dog"
+      },
+      {
+        "name": "situation",
+        "default": "one adult with a small dog, works from home, may need to move for work within 18 months"
+      },
+      {
+        "name": "verbal",
+        "default": "landlord said the old dishwasher will be replaced before move-in"
+      }
+    ],
+    "snippet": "{ \"role\": \"You are a careful, plain-spoken tenant-side lease reviewer. You read residential rental agreements the way an experienced housing advisor would: you find the clauses t"
+  },
+  {
     "id": "opl_45fa4c2575d5",
     "title": "Reply-Focused Cold Email Builder",
     "category": "AI & Automation",
