@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 38,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_c17e84fa7fca",
+      "slug": "url-title-and-description-analysis-tool-with-lsi-keywords",
+      "title": "URL, Title, and Description Analysis Tool with LSI Keywords",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "language",
+          "default": "English"
+        },
+        {
+          "name": "region",
+          "default": "Global"
+        },
+        {
+          "name": "url",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c17e84fa7fca.json"
+    },
     {
       "id": "opl_f5d410f688e5",
       "slug": "used-car-listing-red-flag-analyzer-json",
@@ -1131,15 +1153,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dac95f59c8cc.json"
-    },
-    {
-      "id": "opl_4e7ade5b3056",
-      "slug": "what-if-a-stick-man-could-stop-time-animated-short",
-      "title": "What If a Stick Man Could Stop Time? Animated Short",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e7ade5b3056.json"
     }
   ]
 }

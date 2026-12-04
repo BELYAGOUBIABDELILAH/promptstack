@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 10,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-9.json",
   "prompts": [
+    {
+      "id": "opl_e7b9afd7fee2",
+      "slug": "context-aware-email-assistant",
+      "title": "Context-Aware Email Assistant",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "currentTabContent",
+          "default": null
+        },
+        {
+          "name": "goal",
+          "default": null
+        },
+        {
+          "name": "userConfirmation",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e7b9afd7fee2.json"
+    },
     {
       "id": "opl_e81a9613507a",
       "slug": "context7-documentation-expert-agent",
@@ -1233,28 +1255,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b6716ceb4714.json"
-    },
-    {
-      "id": "opl_5e21df68371c",
-      "slug": "cr-er-une-carte-mentale-pour-s-ance-d-id-ation",
-      "title": "Créer une Carte Mentale pour Séance d'Idéation",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "centralTopic",
-          "default": null
-        },
-        {
-          "name": "sessionDuration",
-          "default": "60"
-        },
-        {
-          "name": "visualStyle",
-          "default": "colorful"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5e21df68371c.json"
     }
   ]
 }

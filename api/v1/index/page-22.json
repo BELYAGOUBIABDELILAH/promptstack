@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 22,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_fdf298cf25c7",
+      "slug": "literature-reading-assistant",
+      "title": "Literature Reading Assistant",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "Language",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fdf298cf25c7.json"
+    },
     {
       "id": "opl_40c850d49ccf",
       "slug": "literature-review-writing-assistant",
@@ -1160,28 +1174,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e78413734845.json"
-    },
-    {
-      "id": "opl_93f7d1dac9e1",
-      "slug": "master-pitch-deck-creation",
-      "title": "Master Pitch Deck Creation",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "businessName",
-          "default": null
-        },
-        {
-          "name": "industry",
-          "default": null
-        },
-        {
-          "name": "targetAudience",
-          "default": "Investors"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93f7d1dac9e1.json"
     }
   ]
 }

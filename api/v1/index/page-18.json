@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 18,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_0fa6a2f1e40a",
+      "slug": "heart-illustration",
+      "title": "Heart Illustration",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0fa6a2f1e40a.json"
+    },
     {
       "id": "opl_e58392cb74af",
       "slug": "hebrew-calendar",
@@ -1146,20 +1155,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e4fd36b83c3e.json"
-    },
-    {
-      "id": "opl_41c128241d81",
-      "slug": "idea-generation",
-      "title": "Idea Generation",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "topic",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_41c128241d81.json"
     }
   ]
 }

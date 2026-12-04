@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 37,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_2a23cfa9430e",
+      "slug": "transmute",
+      "title": "Transmute",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "insert_your_idea_here",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2a23cfa9430e.json"
+    },
     {
       "id": "opl_390c46b9c1c8",
       "slug": "transmute-edgy",
@@ -1264,28 +1278,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c49d166d1e2a.json"
-    },
-    {
-      "id": "opl_c17e84fa7fca",
-      "slug": "url-title-and-description-analysis-tool-with-lsi-keywords",
-      "title": "URL, Title, and Description Analysis Tool with LSI Keywords",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "language",
-          "default": "English"
-        },
-        {
-          "name": "region",
-          "default": "Global"
-        },
-        {
-          "name": "url",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c17e84fa7fca.json"
     }
   ]
 }

@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 11,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prompts": [
+    {
+      "id": "opl_5e21df68371c",
+      "slug": "cr-er-une-carte-mentale-pour-s-ance-d-id-ation",
+      "title": "Créer une Carte Mentale pour Séance d'Idéation",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "centralTopic",
+          "default": null
+        },
+        {
+          "name": "sessionDuration",
+          "default": "60"
+        },
+        {
+          "name": "visualStyle",
+          "default": "colorful"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5e21df68371c.json"
+    },
     {
       "id": "opl_07da2668908a",
       "slug": "crew-ai-implementation-planner",
@@ -1268,15 +1290,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f06632cbf070.json"
-    },
-    {
-      "id": "opl_17784e38dc2d",
-      "slug": "data-visualization-and-storytelling",
-      "title": "Data Visualization and Storytelling",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_17784e38dc2d.json"
     }
   ]
 }

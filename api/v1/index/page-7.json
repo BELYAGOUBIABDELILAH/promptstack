@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 7,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-6.json",
   "prompts": [
+    {
+      "id": "opl_f6978559d1e6",
+      "slug": "business-context-informer",
+      "title": "Business Context Informer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f6978559d1e6.json"
+    },
     {
       "id": "opl_fbe8ca994cbd",
       "slug": "business-continuity-advisor",
@@ -1151,15 +1160,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_032ffe51f26b.json"
-    },
-    {
-      "id": "opl_4ebd3776c91b",
-      "slug": "chinese-ink-wash-painting-of-misty-karst-peaks-and-an-empty-sampan",
-      "title": "Chinese Ink Wash Painting of Misty Karst Peaks and an Empty Sampan",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ebd3776c91b.json"
     }
   ]
 }

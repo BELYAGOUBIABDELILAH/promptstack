@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 12,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prompts": [
+    {
+      "id": "opl_17784e38dc2d",
+      "slug": "data-visualization-and-storytelling",
+      "title": "Data Visualization and Storytelling",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_17784e38dc2d.json"
+    },
     {
       "id": "opl_55e747af78b9",
       "slug": "data-visualization-ideator",
@@ -1192,20 +1201,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d5ff2cb33dac.json"
-    },
-    {
-      "id": "opl_cd028d292628",
-      "slug": "dicompress-dual-language-semantic-compressor",
-      "title": "DiComPress: Dual-Language Semantic Compressor",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "text",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd028d292628.json"
     }
   ]
 }

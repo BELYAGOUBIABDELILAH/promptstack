@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 8,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-9.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-7.json",
   "prompts": [
+    {
+      "id": "opl_4ebd3776c91b",
+      "slug": "chinese-ink-wash-painting-of-misty-karst-peaks-and-an-empty-sampan",
+      "title": "Chinese Ink Wash Painting of Misty Karst Peaks and an Empty Sampan",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ebd3776c91b.json"
+    },
     {
       "id": "opl_92865b5ff4be",
       "slug": "chinese-to-english-translation-assistant",
@@ -1211,15 +1220,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e9a9f55256a.json"
-    },
-    {
-      "id": "opl_79227cf35d85",
-      "slug": "code-review-agent-role",
-      "title": "Code Review Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_79227cf35d85.json"
     }
   ]
 }

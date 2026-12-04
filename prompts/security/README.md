@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**87 prompts in this category**
+**88 prompts in this category**
 
 ## Table of Contents
 
@@ -21,6 +21,7 @@
 - [Babysitter](babysitter.md)
 - [Backblaze B2](backblaze-b2.md)
 - [Better Sufix Prompt](better-sufix-prompt.md)
+- [Book Club Season Planner (YAML)](book-club-season-planner-yaml.md)
 - [Business Continuity Advisor](business-continuity-advisor.md)
 - [Cinematic Robbery Scene at JPMorgan](cinematic-robbery-scene-at-jpmorgan.md)
 - [Cloud Hosting LLMs](cloud-hosting-llms.md)

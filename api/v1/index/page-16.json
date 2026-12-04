@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 16,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_b7639cd2b0e2",
+      "slug": "flutter-app-taste",
+      "title": "Flutter App taste",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b7639cd2b0e2.json"
+    },
     {
       "id": "opl_c16662138fbb",
       "slug": "fonts-and-accessibility",
@@ -1052,15 +1061,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a61007c3698f.json"
-    },
-    {
-      "id": "opl_196f83dd9140",
-      "slug": "github-ssh-setup-for-students-existing-repository-clone-push-ready",
-      "title": "GitHub SSH Setup for Students (Existing Repository, Clone & Push Ready)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_196f83dd9140.json"
     }
   ]
 }

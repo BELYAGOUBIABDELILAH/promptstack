@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 9,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prompts": [
+    {
+      "id": "opl_79227cf35d85",
+      "slug": "code-review-agent-role",
+      "title": "Code Review Agent Role",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_79227cf35d85.json"
+    },
     {
       "id": "opl_3cef3641836e",
       "slug": "code-review-assistant",
@@ -1292,28 +1301,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dc6e43ddd0d2.json"
-    },
-    {
-      "id": "opl_e7b9afd7fee2",
-      "slug": "context-aware-email-assistant",
-      "title": "Context-Aware Email Assistant",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "currentTabContent",
-          "default": null
-        },
-        {
-          "name": "goal",
-          "default": null
-        },
-        {
-          "name": "userConfirmation",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e7b9afd7fee2.json"
     }
   ]
 }

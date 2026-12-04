@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 34,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_4b393f96b46c",
+      "slug": "statistics-checker",
+      "title": "Statistics Checker",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4b393f96b46c.json"
+    },
     {
       "id": "opl_f1877c03e08f",
       "slug": "statistics-guru-on-call",
@@ -1164,15 +1173,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_affc9ec672ff.json"
-    },
-    {
-      "id": "opl_84bb7e5d24a3",
-      "slug": "surreal-miniature-cityscape-with-giant-observer",
-      "title": "Surreal Miniature Cityscape with Giant Observer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_84bb7e5d24a3.json"
     }
   ]
 }

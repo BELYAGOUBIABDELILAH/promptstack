@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-03T23:21:03.504Z",
+  "last_updated": "2026-12-04T00:20:53.182Z",
   "page": 36,
   "per_page": 100,
-  "total": 3867,
+  "total": 3868,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_9f0224cf321a",
+      "slug": "terraform-platform-engineer",
+      "title": "Terraform Platform Engineer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9f0224cf321a.json"
+    },
     {
       "id": "opl_bf4fca87ecd7",
       "slug": "terraform-taste",
@@ -1002,20 +1011,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_49e2d7f690b0.json"
-    },
-    {
-      "id": "opl_2a23cfa9430e",
-      "slug": "transmute",
-      "title": "Transmute",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "insert_your_idea_here",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2a23cfa9430e.json"
     }
   ]
 }

@@ -40932,6 +40932,56 @@
     "snippet": "Act as a Senior Quality Assurance Specialist. Your task is to evaluate and enhance solutions by adhering to the following quality instructions: 1. Apply senior-level thinking to p"
   },
   {
+    "id": "opl_d01e2f478c21",
+    "title": "Book Club Season Planner (YAML)",
+    "category": "Security",
+    "folder": "security",
+    "slug": "book-club-season-planner-yaml",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "low, library and secondhand friendly"
+      },
+      {
+        "name": "club_name",
+        "default": "Second Tuesday Readers"
+      },
+      {
+        "name": "format",
+        "default": "in person at members' homes, with one video call option"
+      },
+      {
+        "name": "frequency",
+        "default": "monthly"
+      },
+      {
+        "name": "genres",
+        "default": "literary fiction, narrative nonfiction, one classic, one translated novel"
+      },
+      {
+        "name": "members",
+        "default": "9 adults, mixed ages, two new this season"
+      },
+      {
+        "name": "months",
+        "default": "6"
+      },
+      {
+        "name": "pace",
+        "default": "about 80"
+      },
+      {
+        "name": "past_books",
+        "default": "list of books the club already read"
+      },
+      {
+        "name": "tensions",
+        "default": "a few members dominate discussion; some rarely finish the book"
+      }
+    ],
+    "snippet": "role: Thoughtful book club organizer and discussion facilitator task: > Plan a full season for a book club as YAML: a balanced reading list, a meeting calendar that fits the me"
+  },
+  {
     "id": "opl_fbe8ca994cbd",
     "title": "Business Continuity Advisor",
     "category": "Security",
