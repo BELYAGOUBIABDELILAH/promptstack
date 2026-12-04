@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**255 prompts in this category**
+**256 prompts in this category**
 
 ## Table of Contents
 
@@ -48,6 +48,7 @@
 - [Candle Pattern Trading Chart Generator](candle-pattern-trading-chart-generator.md)
 - [Career advisor for economic graduate](career-advisor-for-economic-graduate.md)
 - [Career Intelligence Analyst](career-intelligence-analyst.md)
+- [Cedar Treehouse Retreat on a Snowy Winter Evening (Front Right View)](cedar-treehouse-retreat-on-a-snowy-winter-evening-front-righ.md)
 - [Changelog Diff Summarizer for Release Notes](changelog-diff-summarizer-for-release-notes.md)
 - [Cinematic Sunset Boat Scene](cinematic-sunset-boat-scene.md)
 - [Cinematic Video Essay Director](cinematic-video-essay-director.md)
