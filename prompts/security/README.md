@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**88 prompts in this category**
+**89 prompts in this category**
 
 ## Table of Contents
 
@@ -34,6 +34,7 @@
 - [Creative Writing: Exploring Inner Desires](creative-writing-exploring-inner-desires.md)
 - [Cyberscam Survival Simulator](cyberscam-survival-simulator.md)
 - [Cybersecurity Advisor](cybersecurity-advisor.md)
+- [Daguerreotype of a Clockmaker's Workbench with Open Pocket Watches and Brass Gears](daguerreotype-of-a-clockmaker-s-workbench-with-open-pocket-w.md)
 - [Data Governance Background Checker](data-governance-background-checker.md)
 - [Data Safehouse](data-safehouse.md)
 - [Database Matchmaker](database-matchmaker.md)
