@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1379 prompts in this category**
+**1380 prompts in this category**
 
 ## Table of Contents
 
@@ -929,6 +929,7 @@
 - [PHP Microscope: Forensic Codebase Autopsy Protocol](php-microscope-forensic-codebase-autopsy-protocol.md)
 - [PII Filter List Creator](pii-filter-list-creator.md)
 - [Pipedream Automation Helper](pipedream-automation-helper.md)
+- [Pixel Art Alpine Railway Station at Sunset (16-Bit Game Scene)](pixel-art-alpine-railway-station-at-sunset-16-bit-game-scene.md)
 - [PlainTalk Style Guide](plaintalk-style-guide.md)
 - [Plan Database Schema Changes](plan-database-schema-changes.md)
 - [Planjedor de Tarefas](planjedor-de-tarefas.md)

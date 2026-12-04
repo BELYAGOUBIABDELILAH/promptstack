@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**773 prompts in this category**
+**772 prompts in this category**
 
 ## Table of Contents
 
@@ -554,7 +554,6 @@
 - [Pip the Otter Librarian Character Turnaround Sheet](pip-the-otter-librarian-character-turnaround-sheet.md)
 - [Pip the Otter Librarian Story Hour on the River (Picture Book Spread)](pip-the-otter-librarian-story-hour-on-the-river-picture-book-spread.md)
 - [Pitchside Tunnel Moment with Your Favorite Footballer](pitchside-tunnel-moment-with-your-favorite-footballer.md)
-- [Pixel Art Alpine Railway Station at Sunset (16-Bit Game Scene)](pixel-art-alpine-railway-station-at-sunset-16-bit-game-scene.md)
 - [Plant Hero Section Image](plant-hero-section-image.md)
 - [Playful Cat-Ear Flash Portrait](playful-cat-ear-flash-portrait.md)
 - [Playful Fisheye Candid Portrait](playful-fisheye-candid-portrait.md)
