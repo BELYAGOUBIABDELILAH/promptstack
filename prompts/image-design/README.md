@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**774 prompts in this category**
+**773 prompts in this category**
 
 ## Table of Contents
 
@@ -208,7 +208,6 @@
 - [Cut-Paper Shadow Box of a Coral Reef Aquarium](cut-paper-shadow-box-of-a-coral-reef-aquarium.md)
 - [Cutaway Illustration of a Cozy Three-Level Treehouse Library at Dusk](cutaway-illustration-of-a-cozy-three-level-treehouse-library-at-dusk.md)
 - [Cutaway Illustration of a Vintage Mobile Library Bus Under Autumn Trees at Dusk](cutaway-illustration-of-a-vintage-mobile-library-bus-under-autumn-trees-at-dusk.md)
-- [Cyanotype Sun Print of Coastal Ferns and Seaweed](cyanotype-sun-print-of-coastal-ferns-and-seaweed.md)
 - [Daguerreotype of a Clockmaker's Workbench with Open Pocket Watches and Brass Gears](daguerreotype-of-a-clockmaker-s-workbench-with-open-pocket-watches-and-brass-gears.md)
 - [Daiquiri Cocktail Cinematic Video](daiquiri-cocktail-cinematic-video.md)
 - [Dandelion Seed Head Scattering in a Summer Breeze](dandelion-seed-head-scattering-in-a-summer-breeze.md)
