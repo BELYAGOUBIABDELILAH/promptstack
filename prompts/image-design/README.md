@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**775 prompts in this category**
+**774 prompts in this category**
 
 ## Table of Contents
 
@@ -222,7 +222,6 @@
 - [Data Visualization Ideator](data-visualization-ideator.md)
 - [Debate Coach](debate-coach.md)
 - [Decision Filter](decision-filter.md)
-- [Defiant 90s Grunge Bedroom Portrait](defiant-90s-grunge-bedroom-portrait.md)
 - [Delft Blue Tile Panel of a Sailing Ship and Dutch Tulip Fields](delft-blue-tile-panel-of-a-sailing-ship-and-dutch-tulip-fields.md)
 - [Desert Caravanserai at Dusk (Image-to-Video Animation)](desert-caravanserai-at-dusk-image-to-video-animation.md)
 - [Desert Caravanserai at Dusk Scene Concept Brief Builder](desert-caravanserai-at-dusk-scene-concept-brief-builder.md)

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**200 prompts in this category**
+**201 prompts in this category**
 
 ## Table of Contents
 
@@ -74,6 +74,7 @@
 - [Debugging Oncall Tickets](debugging-oncall-tickets.md)
 - [deconstruct](deconstruct.md)
 - [Deep Learning Loop](deep-learning-loop.md)
+- [Defiant 90s Grunge Bedroom Portrait](defiant-90s-grunge-bedroom-portrait.md)
 - [Designing a Feature Testing Page for Enterprise WeChat/DingTalk](designing-a-feature-testing-page-for-enterprise-wechat-dingtalk.md)
 - [dialectic](dialectic.md)
 - [Dizi ve Film Özeti Çeviri Asistanı](dizi-ve-film-zeti-eviri-asistan.md)
