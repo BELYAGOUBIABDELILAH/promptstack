@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**204 prompts in this category**
+**205 prompts in this category**
 
 ## Table of Contents
 
@@ -199,6 +199,7 @@
 - [Urban Night Waterfront Portrait](urban-night-waterfront-portrait.md)
 - [Urban Streetwear Alley Portrait](urban-streetwear-alley-portrait.md)
 - [Viking](viking.md)
+- [Vintage Cutaway Illustration of a Deep-Sea Research Submarine](vintage-cutaway-illustration-of-a-deep-sea-research-submarin.md)
 - [Vintage Film Matchlight Portrait](vintage-film-matchlight-portrait.md)
 - [Viral YouTube Shorts Prompt Optimizer](viral-youtube-shorts-prompt-optimizer.md)
 - [Voice Conversation Coach](voice-conversation-coach.md)
