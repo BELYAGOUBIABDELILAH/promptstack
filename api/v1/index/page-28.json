@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T16:21:01.162Z",
+  "last_updated": "2026-12-04T17:21:08.954Z",
   "page": 28,
   "per_page": 100,
-  "total": 3872,
+  "total": 3873,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_3c599f702129",
+      "slug": "postmortem",
+      "title": "postmortem",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3c599f702129.json"
+    },
     {
       "id": "opl_9cdb7ad89489",
       "slug": "potato-critic",
@@ -1239,15 +1248,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97e19e52adb1.json"
-    },
-    {
-      "id": "opl_8dbe2a791531",
-      "slug": "prompt-for-powerpoint-slides-generation",
-      "title": "prompt for powerpoint slides generation",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8dbe2a791531.json"
     }
   ]
 }

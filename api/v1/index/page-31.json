@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T16:21:01.162Z",
+  "last_updated": "2026-12-04T17:21:08.954Z",
   "page": 31,
   "per_page": 100,
-  "total": 3872,
+  "total": 3873,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_703c56cfc374",
+      "slug": "review-code-for-security-issues",
+      "title": "Review Code for Security Issues",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_703c56cfc374.json"
+    },
     {
       "id": "opl_2e67f7ba441f",
       "slug": "review-mr-for-logical-errors",
@@ -1211,15 +1220,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_13d6ec75822c.json"
-    },
-    {
-      "id": "opl_4e47f6c62e33",
-      "slug": "security-fixes",
-      "title": "security fixes",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e47f6c62e33.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T16:21:01.162Z",
+  "last_updated": "2026-12-04T17:21:08.954Z",
   "page": 36,
   "per_page": 100,
-  "total": 3872,
+  "total": 3873,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_59566f37dd24",
+      "slug": "template-document-generation-context",
+      "title": "Template Document Generation (Context)",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_59566f37dd24.json"
+    },
     {
       "id": "opl_cd3e1ea336b2",
       "slug": "template-response-genie",
@@ -1002,15 +1011,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_60d3528019bc.json"
-    },
-    {
-      "id": "opl_9c50769f66fa",
-      "slug": "transition-to-professional-services-consultant",
-      "title": "Transition to Professional Services Consultant",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9c50769f66fa.json"
     }
   ]
 }

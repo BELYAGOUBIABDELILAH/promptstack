@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T16:21:01.162Z",
+  "last_updated": "2026-12-04T17:21:08.954Z",
   "page": 35,
   "per_page": 100,
-  "total": 3872,
+  "total": 3873,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_09216ed3e281",
+      "slug": "support-log-triage-show-only-the-problem-window-and-error-or-fatal-lines-quoted-exactly",
+      "title": "Support log triage: show only the problem window and ERROR or FATAL lines, quoted exactly",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_09216ed3e281.json"
+    },
     {
       "id": "opl_ad500f7a67f7",
       "slug": "surprise-point-and-click-game-generator",
@@ -995,15 +1004,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_84cd383b10ed.json"
-    },
-    {
-      "id": "opl_59566f37dd24",
-      "slug": "template-document-generation-context",
-      "title": "Template Document Generation (Context)",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_59566f37dd24.json"
     }
   ]
 }

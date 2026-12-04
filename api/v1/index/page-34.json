@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T16:21:01.162Z",
+  "last_updated": "2026-12-04T17:21:08.954Z",
   "page": 34,
   "per_page": 100,
-  "total": 3872,
+  "total": 3873,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_fa2c614aa356",
+      "slug": "statement-of-purpose",
+      "title": "Statement of Purpose",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fa2c614aa356.json"
+    },
     {
       "id": "opl_d6928de0896b",
       "slug": "statement-of-work-generator",
@@ -1155,15 +1164,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e650d1df6f90.json"
-    },
-    {
-      "id": "opl_09216ed3e281",
-      "slug": "support-log-triage-show-only-the-problem-window-and-error-or-fatal-lines-quoted-exactly",
-      "title": "Support log triage: show only the problem window and ERROR or FATAL lines, quoted exactly",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_09216ed3e281.json"
     }
   ]
 }

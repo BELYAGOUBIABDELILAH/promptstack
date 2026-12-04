@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1382 prompts in this category**
+**1383 prompts in this category**
 
 ## Table of Contents
 
@@ -802,6 +802,7 @@
 - [Medieval Illuminated Manuscript Page of a Beekeeper Tending Straw Skeps](medieval-illuminated-manuscript-page-of-a-beekeeper-tending-straw-skeps.md)
 - [Meditation Timer](meditation-timer.md)
 - [Meeting Agenda Generator](meeting-agenda-generator.md)
+- [Meeting Agenda Timeboxer](meeting-agenda-timeboxer.md)
 - [Meeting Notes to Action Items Extractor (JSON)](meeting-notes-to-action-items-extractor-json.md)
 - [Meeting Room Booking Web App Development](meeting-room-booking-web-app-development.md)
 - [Meeting Summary and Action Plan Generator](meeting-summary-and-action-plan-generator.md)
