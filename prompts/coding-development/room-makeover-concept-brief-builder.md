@@ -1,7 +1,7 @@
 # Room Makeover Concept Brief Builder
 
-**Category:** Image & Design  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -44,4 +44,4 @@
 > - If my description is missing something essential, make a sensible assumption and list it at the top.
 
 ---
-[← Back to Image & Design](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

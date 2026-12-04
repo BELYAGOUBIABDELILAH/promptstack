@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1376 prompts in this category**
+**1377 prompts in this category**
 
 ## Table of Contents
 
@@ -1059,6 +1059,7 @@
 - [reviewgod](reviewgod.md)
 - [reviews](reviews.md)
 - [Rock-Chic Nightlife Patio Portrait](rock-chic-nightlife-patio-portrait.md)
+- [Room Makeover Concept Brief Builder](room-makeover-concept-brief-builder.md)
 - [Room Paint Quantity Estimator](room-paint-quantity-estimator.md)
 - [Root Cause Analysis Agent Role](root-cause-analysis-agent-role.md)
 - [Root Cause Architect (5 Whys Technique)](root-cause-architect-5-whys-technique.md)

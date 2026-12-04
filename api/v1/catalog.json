@@ -15980,6 +15980,40 @@
     "snippet": "A candid nighttime photograph of a young woman in her mid-20s with a slim figure, long wavy dark brown hair with auburn highlights, wearing a black leather biker jacket open over a"
   },
   {
+    "id": "opl_7e4f9d9509f6",
+    "title": "Room Makeover Concept Brief Builder",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "room-makeover-concept-brief-builder",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "mid-range, mostly new furniture, no structural work"
+      },
+      {
+        "name": "keep",
+        "default": "the small wood-burning stove and the wide-plank floor"
+      },
+      {
+        "name": "room",
+        "default": "small living room in a timber cabin, about 3.5 x 4.5 meters, vaulted ceiling, one large window facing a pine forest"
+      },
+      {
+        "name": "second_view",
+        "default": "the reverse angle at dusk, looking from the window back toward the entry door, with the stove lit"
+      },
+      {
+        "name": "style",
+        "default": "warm Nordic cabin, calm and natural, a few bold earthy accents"
+      },
+      {
+        "name": "use",
+        "default": "a couple who read, work on a laptop now and then, and host two friends for board games"
+      }
+    ],
+    "snippet": "Act as an interior designer and visualization art director. I will describe a room I want to redesign. You will turn it into a clear design concept with fixed design details, plus"
+  },
+  {
     "id": "opl_a3dcc5427846",
     "title": "Room Paint Quantity Estimator",
     "category": "Coding & Development",
@@ -34682,40 +34716,6 @@
     "slug": "risograph-print-of-hot-air-balloons-over-cappadocia-s-fairy-chimneys-at-sunrise",
     "variables": [],
     "snippet": "A risograph print poster of hot air balloons drifting over the fairy chimneys of Cappadocia at sunrise, vertical portrait 3:4. Limited ink palette of sunflower yellow, fluorescent"
-  },
-  {
-    "id": "opl_7e4f9d9509f6",
-    "title": "Room Makeover Concept Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "room-makeover-concept-brief-builder",
-    "variables": [
-      {
-        "name": "budget",
-        "default": "mid-range, mostly new furniture, no structural work"
-      },
-      {
-        "name": "keep",
-        "default": "the small wood-burning stove and the wide-plank floor"
-      },
-      {
-        "name": "room",
-        "default": "small living room in a timber cabin, about 3.5 x 4.5 meters, vaulted ceiling, one large window facing a pine forest"
-      },
-      {
-        "name": "second_view",
-        "default": "the reverse angle at dusk, looking from the window back toward the entry door, with the stove lit"
-      },
-      {
-        "name": "style",
-        "default": "warm Nordic cabin, calm and natural, a few bold earthy accents"
-      },
-      {
-        "name": "use",
-        "default": "a couple who read, work on a laptop now and then, and host two friends for board games"
-      }
-    ],
-    "snippet": "Act as an interior designer and visualization art director. I will describe a room I want to redesign. You will turn it into a clear design concept with fixed design details, plus"
   },
   {
     "id": "opl_f41ae2e85f9a",

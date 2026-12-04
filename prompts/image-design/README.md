@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**777 prompts in this category**
+**776 prompts in this category**
 
 ## Table of Contents
 
@@ -627,7 +627,6 @@
 - [Risograph Print of a Crowded Night Train Carriage](risograph-print-of-a-crowded-night-train-carriage.md)
 - [Risograph Print of Hot Air Balloons over Cappadocia's Fairy Chimneys at Sunrise](risograph-print-of-hot-air-balloons-over-cappadocia-s-fairy-chimneys-at-sunrise.md)
 - [Romantic Evening Café Portrait](romantic-evening-cafe-portrait.md)
-- [Room Makeover Concept Brief Builder](room-makeover-concept-brief-builder.md)
 - [Rough Anime Crayon Doodle: Turn Any Character into a Scribbly Japanese-Style Sketch](rough-anime-crayon-doodle-turn-any-character-into-a-scribbly-japanese-style-sketch.md)
 - [SaaS Payment Plan Options](saas-payment-plan-options.md)
 - [Salary Research Sidekick](salary-research-sidekick.md)
