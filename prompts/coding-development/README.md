@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1378 prompts in this category**
+**1379 prompts in this category**
 
 ## Table of Contents
 
@@ -1286,6 +1286,7 @@
 - [Travel Poster](travel-poster.md)
 - [Trend Researcher](trend-researcher.md)
 - [Troubleshoot Production Issue](troubleshoot-production-issue.md)
+- [TrustShield](trustshield.md)
 - [Turkish woman in Ankara with a surreal twist](turkish-woman-in-ankara-with-a-surreal-twist.md)
 - [TV Wall Planner: Screen Size, Seating Distance, Mount Height and Materials](tv-wall-planner-screen-size-seating-distance-mount-height-and-materials.md)
 - [TypeScript Library taste](typescript-library-taste.md)

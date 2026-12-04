@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**313 prompts in this category**
+**312 prompts in this category**
 
 ## Table of Contents
 
@@ -305,7 +305,6 @@
 - [Tokio Async Rust taste](tokio-async-rust-taste.md)
 - [Top Failing Jobs](top-failing-jobs.md)
 - [Treehouse Retreat Concept Brief Builder](treehouse-retreat-concept-brief-builder.md)
-- [TrustShield](trustshield.md)
 - [Ultimate Inpainting / Reference Prompt](ultimate-inpainting-reference-prompt.md)
 - [URL Shortening Service — Full-Stack Application](url-shortening-service-full-stack-application.md)
 - [VFD Fault Code Explainer](vfd-fault-code-explainer.md)

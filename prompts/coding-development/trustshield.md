@@ -1,7 +1,7 @@
 # TrustShield
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** abhishekdubey8340@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -129,4 +129,4 @@
 > Persist the demo history locally using an appropriate storage mechanism. Clearly label all seeded records as sample data. Do not store real financial credentials or
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
