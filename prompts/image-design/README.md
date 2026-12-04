@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**776 prompts in this category**
+**775 prompts in this category**
 
 ## Table of Contents
 
@@ -489,7 +489,6 @@
 - [Night Balcony Scene in Ankara with Efes](night-balcony-scene-in-ankara-with-efes.md)
 - [Nightclub Mirror Selfie](nightclub-mirror-selfie.md)
 - [Non-Technical IT Help & Clarity Assistant](non-technical-it-help-clarity-assistant.md)
-- [Nordic Cabin Living Room Concept (Daytime View)](nordic-cabin-living-room-concept-daytime-view.md)
 - [North-Facing House Plan Following Hindu Vastu Guidelines](north-facing-house-plan-following-hindu-vastu-guidelines.md)
 - [Nostalgic Anime Development Board: Character Sheet + 8-Frame Storyboard (The Summer Detour)](nostalgic-anime-development-board-character-sheet-8-frame-storyboard-the-summer-detour.md)
 - [Ocean of Memories: 30-Second Dawn Beach with Glowing Bottles (16:9 Video)](ocean-of-memories-30-second-dawn-beach-with-glowing-bottles-16-9-video.md)

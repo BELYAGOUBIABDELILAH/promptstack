@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1377 prompts in this category**
+**1378 prompts in this category**
 
 ## Table of Contents
 
@@ -874,6 +874,7 @@
 - [Node Web App for Czech Invoice PDF Generation](node-web-app-for-czech-invoice-pdf-generation.md)
 - [Node.js Automation Script Developer](node-js-automation-script-developer.md)
 - [Non-Medical Expense Calculator for Hospital Bills](non-medical-expense-calculator-for-hospital-bills.md)
+- [Nordic Cabin Living Room Concept (Daytime View)](nordic-cabin-living-room-concept-daytime-view.md)
 - [Note Guru](note-guru.md)
 - [Observability taste](observability-taste.md)
 - [Omniroute bulk input key converter (cf)](omniroute-bulk-input-key-converter-cf.md)
