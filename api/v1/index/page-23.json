@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T11:21:03.522Z",
+  "last_updated": "2026-12-04T12:21:04.922Z",
   "page": 23,
   "per_page": 100,
-  "total": 3870,
+  "total": 3871,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_e78413734845",
+      "slug": "master-one-prompt",
+      "title": "master one prompt",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e78413734845.json"
+    },
     {
       "id": "opl_93f7d1dac9e1",
       "slug": "master-pitch-deck-creation",
@@ -1125,15 +1134,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1b4f876341f8.json"
-    },
-    {
-      "id": "opl_1d9c99114eb3",
-      "slug": "model-red-miau",
-      "title": "MODEL RED MIAU",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1d9c99114eb3.json"
     }
   ]
 }

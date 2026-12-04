@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1380 prompts in this category**
+**1381 prompts in this category**
 
 ## Table of Contents
 
@@ -421,6 +421,7 @@
 - [Deep Research Agent Role](deep-research-agent-role.md)
 - [Deep Research Architect](deep-research-architect.md)
 - [defuddle](defuddle.md)
+- [Dependency License Audit](dependency-license-audit.md)
 - [Dependency Management taste](dependency-management-taste.md)
 - [Dependency Manager Agent Role](dependency-manager-agent-role.md)
 - [Design API Endpoints](design-api-endpoints.md)

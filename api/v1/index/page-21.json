@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-04T11:21:03.522Z",
+  "last_updated": "2026-12-04T12:21:04.922Z",
   "page": 21,
   "per_page": 100,
-  "total": 3870,
+  "total": 3871,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_531222f1c92a",
+      "slug": "korean-hanji-paper-art-miniature-diorama-fill-in-template-for-any-subject-city-or-scene",
+      "title": "Korean Hanji Paper-Art Miniature Diorama: Fill-in Template for Any Subject, City or Scene",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_531222f1c92a.json"
+    },
     {
       "id": "opl_12ca7ffdfb26",
       "slug": "korean-slice-of-life-comedy-a-woman-and-her-tiger-hat-cat-16-9-video",
@@ -1257,20 +1266,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_acb4b6d18b73.json"
-    },
-    {
-      "id": "opl_2479001f0828",
-      "slug": "literature-reading-and-analysis-assistant",
-      "title": "Literature Reading and Analysis Assistant",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "language",
-          "default": "English"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2479001f0828.json"
     }
   ]
 }
