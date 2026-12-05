@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-05T07:21:07.424Z",
+  "last_updated": "2026-12-05T08:21:07.247Z",
   "page": 33,
   "per_page": 100,
-  "total": 3875,
+  "total": 3876,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
@@ -915,6 +915,64 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b4d7da0d505b.json"
     },
     {
+      "id": "opl_5e5c6d9f1e92",
+      "slug": "srt-subtitle-quality-checker",
+      "title": "SRT Subtitle Quality Checker",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "cps",
+          "default": null
+        },
+        {
+          "name": "duration",
+          "default": null
+        },
+        {
+          "name": "file_name",
+          "default": null
+        },
+        {
+          "name": "fps",
+          "default": null
+        },
+        {
+          "name": "gap",
+          "default": null
+        },
+        {
+          "name": "line",
+          "default": null
+        },
+        {
+          "name": "lines",
+          "default": null
+        },
+        {
+          "name": "max_dur",
+          "default": null
+        },
+        {
+          "name": "min_dur",
+          "default": null
+        },
+        {
+          "name": "source_of_limits",
+          "default": null
+        },
+        {
+          "name": "type",
+          "default": " translation / same-language captions / SDH"
+        },
+        {
+          "name": "video_title",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5e5c6d9f1e92.json"
+    },
+    {
       "id": "opl_dc4d0ecb6b68",
       "slug": "ssml-support",
       "title": "SSML Support",
@@ -1039,15 +1097,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_70716cf98ba2.json"
-    },
-    {
-      "id": "opl_5bf9c71268a1",
-      "slug": "startup-idea-generator",
-      "title": "Startup Idea Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5bf9c71268a1.json"
     }
   ]
 }

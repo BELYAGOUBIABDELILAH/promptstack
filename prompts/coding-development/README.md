@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1385 prompts in this category**
+**1386 prompts in this category**
 
 ## Table of Contents
 
@@ -1173,6 +1173,7 @@
 - [SQL Terminal](sql-terminal.md)
 - [SQL To Natural Language](sql-to-natural-language.md)
 - [Squid Game - Red Light, Green Light Challenge](squid-game-red-light-green-light-challenge.md)
+- [SRT Subtitle Quality Checker](srt-subtitle-quality-checker.md)
 - [SSML Support](ssml-support.md)
 - [StackOverflow Post](stackoverflow-post.md)
 - [Start Page Guru](start-page-guru.md)

@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-05T07:21:07.424Z",
+  "last_updated": "2026-12-05T08:21:07.247Z",
   "page": 38,
   "per_page": 100,
-  "total": 3875,
+  "total": 3876,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_511c40c3aae2",
+      "slug": "update-sync-prompt",
+      "title": "Update/Sync Prompt",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "date",
+          "default": null
+        },
+        {
+          "name": "paste_or_reference_file",
+          "default": null
+        },
+        {
+          "name": "section_name",
+          "default": null
+        },
+        {
+          "name": "upload_files_or_provide_path",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_511c40c3aae2.json"
+    },
     {
       "id": "opl_c16f23e99887",
       "slug": "urban-casual-confidence",
@@ -1189,24 +1215,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_466faf0192da.json"
-    },
-    {
-      "id": "opl_bdc12adf1755",
-      "slug": "website-security-vulnerability-checker",
-      "title": "Website Security Vulnerability Checker",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "reportFormat",
-          "default": "PDF"
-        },
-        {
-          "name": "websiteUrl",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bdc12adf1755.json"
     }
   ]
 }

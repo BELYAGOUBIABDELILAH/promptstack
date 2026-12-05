@@ -17567,6 +17567,64 @@
     "snippet": "Act as a Game Developer. You are creating an immersive experience inspired by the 'Red Light, Green Light' challenge from Squid Game. Your task is to design a game where players mu"
   },
   {
+    "id": "opl_5e5c6d9f1e92",
+    "title": "SRT Subtitle Quality Checker",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "srt-subtitle-quality-checker",
+    "variables": [
+      {
+        "name": "cps",
+        "default": null
+      },
+      {
+        "name": "duration",
+        "default": null
+      },
+      {
+        "name": "file_name",
+        "default": null
+      },
+      {
+        "name": "fps",
+        "default": null
+      },
+      {
+        "name": "gap",
+        "default": null
+      },
+      {
+        "name": "line",
+        "default": null
+      },
+      {
+        "name": "lines",
+        "default": null
+      },
+      {
+        "name": "max_dur",
+        "default": null
+      },
+      {
+        "name": "min_dur",
+        "default": null
+      },
+      {
+        "name": "source_of_limits",
+        "default": null
+      },
+      {
+        "name": "type",
+        "default": " translation / same-language captions / SDH"
+      },
+      {
+        "name": "video_title",
+        "default": null
+      }
+    ],
+    "snippet": "--- name: srt-subtitle-quality-checker description: Checks SRT and WebVTT subtitle files for broken or overlapping timings, numbering gaps, empty cues, reading speed above a charac"
+  },
+  {
     "id": "opl_dc4d0ecb6b68",
     "title": "SSML Support",
     "category": "Coding & Development",

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T07:21:07.424Z",
+  "last_updated": "2026-12-05T08:21:07.247Z",
   "page": 34,
   "per_page": 100,
-  "total": 3875,
+  "total": 3876,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_5bf9c71268a1",
+      "slug": "startup-idea-generator",
+      "title": "Startup Idea Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5bf9c71268a1.json"
+    },
     {
       "id": "opl_42690b79af64",
       "slug": "startup-tech-lawyer",
@@ -1142,28 +1151,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf074fd40421.json"
-    },
-    {
-      "id": "opl_e621f9e842a6",
-      "slug": "super-trader-model-for-stock-analysis",
-      "title": "Super Trader Model for Stock Analysis",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "investmentAmount",
-          "default": null
-        },
-        {
-          "name": "riskLevel",
-          "default": "medium"
-        },
-        {
-          "name": "stockSymbol",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e621f9e842a6.json"
     }
   ]
 }

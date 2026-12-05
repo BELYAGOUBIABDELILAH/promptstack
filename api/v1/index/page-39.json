@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-05T07:21:07.424Z",
+  "last_updated": "2026-12-05T08:21:07.247Z",
   "page": 39,
   "per_page": 100,
-  "total": 3875,
+  "total": 3876,
   "total_pages": 39,
   "next": null,
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_bdc12adf1755",
+      "slug": "website-security-vulnerability-checker",
+      "title": "Website Security Vulnerability Checker",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "reportFormat",
+          "default": "PDF"
+        },
+        {
+          "name": "websiteUrl",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bdc12adf1755.json"
+    },
     {
       "id": "opl_3e24d4ec2d6b",
       "slug": "wedding-budget-allocation-and-payment-planner-yaml",
