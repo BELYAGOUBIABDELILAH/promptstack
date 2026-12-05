@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 37,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_60d3528019bc",
+      "slug": "transforming-a-photo-into-a-post-apocalyptic-scene",
+      "title": "Transforming a Photo into a Post-Apocalyptic Scene",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_60d3528019bc.json"
+    },
     {
       "id": "opl_9c50769f66fa",
       "slug": "transition-to-professional-services-consultant",
@@ -1260,24 +1269,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_511c40c3aae2.json"
-    },
-    {
-      "id": "opl_c16f23e99887",
-      "slug": "urban-casual-confidence",
-      "title": "Urban Casual Confidence",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "gender",
-          "default": "man"
-        },
-        {
-          "name": "position",
-          "default": "leaning against weathered brick wall"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c16f23e99887.json"
     }
   ]
 }

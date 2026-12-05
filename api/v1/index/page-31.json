@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 31,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_6a0facb3ed90",
+      "slug": "reverse-engineering-vox-s-hybrid-video-strategy",
+      "title": "Reverse-Engineering Vox's Hybrid Video Strategy",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6a0facb3ed90.json"
+    },
     {
       "id": "opl_703c56cfc374",
       "slug": "review-code-for-security-issues",
@@ -1211,15 +1220,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f7937ac9e86.json"
-    },
-    {
-      "id": "opl_13d6ec75822c",
-      "slug": "security-analyst-for-vulnerability-triage",
-      "title": "Security Analyst for Vulnerability Triage",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_13d6ec75822c.json"
     }
   ]
 }

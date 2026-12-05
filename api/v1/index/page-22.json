@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 22,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_acb4b6d18b73",
+      "slug": "literary-critic",
+      "title": "Literary Critic",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_acb4b6d18b73.json"
+    },
     {
       "id": "opl_2479001f0828",
       "slug": "literature-reading-and-analysis-assistant",
@@ -1144,36 +1153,6 @@
       "folder": "sales-business",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e9ab4aa9bceb.json"
-    },
-    {
-      "id": "opl_0088ca5b92cf",
-      "slug": "master-app-store-localization-aso-prompt-2025-full-metadata",
-      "title": "Master App Store Localization & ASO Prompt (2025) – Full Metadata Generator",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "app_keywords",
-          "default": null
-        },
-        {
-          "name": "app_name",
-          "default": null
-        },
-        {
-          "name": "competitor_apps",
-          "default": null
-        },
-        {
-          "name": "describe_your_app",
-          "default": null
-        },
-        {
-          "name": "target_audience",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0088ca5b92cf.json"
     }
   ]
 }

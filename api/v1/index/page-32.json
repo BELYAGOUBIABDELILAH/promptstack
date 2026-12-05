@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 32,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_13d6ec75822c",
+      "slug": "security-analyst-for-vulnerability-triage",
+      "title": "Security Analyst for Vulnerability Triage",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_13d6ec75822c.json"
+    },
     {
       "id": "opl_4e47f6c62e33",
       "slug": "security-fixes",
@@ -1191,15 +1200,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ff0bb2e66d9.json"
-    },
-    {
-      "id": "opl_aff1db7f6e4b",
-      "slug": "smart-home-diy-solutions",
-      "title": "Smart Home DIY Solutions",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aff1db7f6e4b.json"
     }
   ]
 }

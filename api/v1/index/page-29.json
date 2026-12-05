@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 29,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_97e19e52adb1",
+      "slug": "prompt-for-humanizing-ai-text-english-version",
+      "title": "Prompt for Humanizing AI Text (English Version)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97e19e52adb1.json"
+    },
     {
       "id": "opl_8dbe2a791531",
       "slug": "prompt-for-powerpoint-slides-generation",
@@ -1021,15 +1030,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ded19277f3a5.json"
-    },
-    {
-      "id": "opl_e0680ff59b7e",
-      "slug": "react-state-management-taste",
-      "title": "React State Management taste",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e0680ff59b7e.json"
     }
   ]
 }

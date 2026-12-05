@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 24,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_4f254b2054c6",
+      "slug": "mock-data-generator-agent-role",
+      "title": "Mock Data Generator Agent Role",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4f254b2054c6.json"
+    },
     {
       "id": "opl_f104422907b1",
       "slug": "mockup-interview-using-gemini-live",
@@ -1052,15 +1061,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fe6d1f5b61e3.json"
-    },
-    {
-      "id": "opl_4d1e6cd9e7c1",
-      "slug": "new-language-creator",
-      "title": "New Language Creator",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4d1e6cd9e7c1.json"
     }
   ]
 }

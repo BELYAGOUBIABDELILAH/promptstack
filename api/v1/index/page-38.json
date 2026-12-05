@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 38,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_c16f23e99887",
+      "slug": "urban-casual-confidence",
+      "title": "Urban Casual Confidence",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "gender",
+          "default": "man"
+        },
+        {
+          "name": "position",
+          "default": "leaning against weathered brick wall"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c16f23e99887.json"
+    },
     {
       "id": "opl_810ea788d860",
       "slug": "urban-night-waterfront-portrait",
@@ -1189,15 +1207,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3e24d4ec2d6b.json"
-    },
-    {
-      "id": "opl_12bf248b580f",
-      "slug": "wednesday-inspired-gothic-cemetery-selfie",
-      "title": "Wednesday-Inspired Gothic Cemetery Selfie",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_12bf248b580f.json"
     }
   ]
 }

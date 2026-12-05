@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 19,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_014a73ad118b",
+      "slug": "ide-app-finder",
+      "title": "IDE App Finder",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_014a73ad118b.json"
+    },
     {
       "id": "opl_e4fd36b83c3e",
       "slug": "idea-clarifier-gpt",
@@ -1155,15 +1164,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8fbc7c93d9f3.json"
-    },
-    {
-      "id": "opl_e3d2c9c3a7eb",
-      "slug": "investigative-research-assistant",
-      "title": "Investigative Research Assistant",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e3d2c9c3a7eb.json"
     }
   ]
 }

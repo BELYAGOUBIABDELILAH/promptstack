@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 25,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_4d1e6cd9e7c1",
+      "slug": "new-language-creator",
+      "title": "New Language Creator",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4d1e6cd9e7c1.json"
+    },
     {
       "id": "opl_b59764a0925d",
       "slug": "new-year-celebration-video-for-antioch-textile",
@@ -1061,15 +1070,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ec95395315e.json"
-    },
-    {
-      "id": "opl_80fe12b3b3be",
-      "slug": "oracle-payroll-unsupported-localization-guide",
-      "title": "Oracle Payroll Unsupported Localization Guide",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_80fe12b3b3be.json"
     }
   ]
 }

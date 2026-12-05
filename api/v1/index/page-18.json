@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 18,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
@@ -458,6 +458,48 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ce6cf56a1c75.json"
+    },
+    {
+      "id": "opl_b3642c3c070e",
+      "slug": "home-renovation-contractor-quote-comparison-json",
+      "title": "Home Renovation Contractor Quote Comparison (JSON)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "budget",
+          "default": "14000"
+        },
+        {
+          "name": "currency",
+          "default": "EUR"
+        },
+        {
+          "name": "location",
+          "default": "Lyon, France"
+        },
+        {
+          "name": "priorities",
+          "default": "quality of waterproofing, a fixed price, a clean site because we live in the house"
+        },
+        {
+          "name": "project",
+          "default": "full bathroom renovation, 6 m2, replace tub with walk-in shower, new tiles floor to ceiling, new vanity and toilet, keep the existing window"
+        },
+        {
+          "name": "quotes",
+          "default": "Paste each quote here, labeled Quote A, Quote B, Quote C, with every line item, price, payment terms, warranty, and notes"
+        },
+        {
+          "name": "supply",
+          "default": "I buy the tiles and the vanity myself"
+        },
+        {
+          "name": "timeline",
+          "default": "work should start in January and finish within 4 weeks"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b3642c3c070e.json"
     },
     {
       "id": "opl_8d5f8e1408da",
@@ -1146,15 +1188,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_940b9026ef23.json"
-    },
-    {
-      "id": "opl_014a73ad118b",
-      "slug": "ide-app-finder",
-      "title": "IDE App Finder",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_014a73ad118b.json"
     }
   ]
 }

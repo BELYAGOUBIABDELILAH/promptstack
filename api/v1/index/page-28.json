@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 28,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_e2f6f1cc0e68",
+      "slug": "postgresql-taste",
+      "title": "PostgreSQL taste",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e2f6f1cc0e68.json"
+    },
     {
       "id": "opl_3c599f702129",
       "slug": "postmortem",
@@ -1239,15 +1248,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eb04521cb11e.json"
-    },
-    {
-      "id": "opl_97e19e52adb1",
-      "slug": "prompt-for-humanizing-ai-text-english-version",
-      "title": "Prompt for Humanizing AI Text (English Version)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97e19e52adb1.json"
     }
   ]
 }

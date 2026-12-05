@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T01:20:55.898Z",
+  "last_updated": "2026-12-05T02:21:02.054Z",
   "page": 27,
   "per_page": 100,
-  "total": 3873,
+  "total": 3874,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_edfe4d5989b5",
+      "slug": "phoenix-app-taste",
+      "title": "Phoenix App taste",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_edfe4d5989b5.json"
+    },
     {
       "id": "opl_7560136c647d",
       "slug": "photo-emhanced",
@@ -1186,15 +1195,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c2cbfba688dc.json"
-    },
-    {
-      "id": "opl_e2f6f1cc0e68",
-      "slug": "postgresql-taste",
-      "title": "PostgreSQL taste",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e2f6f1cc0e68.json"
     }
   ]
 }
