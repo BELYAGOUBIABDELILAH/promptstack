@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 30,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_ded19277f3a5",
+      "slug": "react-native-app-taste",
+      "title": "React Native App taste",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ded19277f3a5.json"
+    },
     {
       "id": "opl_e0680ff59b7e",
       "slug": "react-state-management-taste",
@@ -1145,15 +1154,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_661380492bdf.json"
-    },
-    {
-      "id": "opl_aca0c7cd6961",
-      "slug": "reverse-prompt",
-      "title": "Reverse Prompt",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aca0c7cd6961.json"
     }
   ]
 }

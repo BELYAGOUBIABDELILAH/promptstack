@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 24,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_bd2528abb32c",
+      "slug": "mobile-app-builder",
+      "title": "Mobile App Builder",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bd2528abb32c.json"
+    },
     {
       "id": "opl_4f254b2054c6",
       "slug": "mock-data-generator-agent-role",
@@ -1043,24 +1052,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3b9b2541e071.json"
-    },
-    {
-      "id": "opl_fe6d1f5b61e3",
-      "slug": "nevik-wright-x-7-gods-album",
-      "title": "Nevik Wright  x 7 Gods Album",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "https",
-          "default": "//www.meta.ai/share/m/mCbF2ZRRh8"
-        },
-        {
-          "name": "Seven_Gods_Album_presentation_video_snippet",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fe6d1f5b61e3.json"
     }
   ]
 }

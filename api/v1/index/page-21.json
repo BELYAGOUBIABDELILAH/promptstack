@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 21,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_391cb510a0ec",
+      "slug": "knowledge-base-documentation-software-finder",
+      "title": "Knowledge Base & Documentation Software Finder",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_391cb510a0ec.json"
+    },
     {
       "id": "opl_0249f3dd7a45",
       "slug": "knowledgeable-software-development-mentor",
@@ -1257,15 +1266,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5c01bd6e80f5.json"
-    },
-    {
-      "id": "opl_ae603fcbf739",
-      "slug": "lit-crit",
-      "title": "lit crit",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ae603fcbf739.json"
     }
   ]
 }

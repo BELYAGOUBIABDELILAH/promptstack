@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 22,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_ae603fcbf739",
+      "slug": "lit-crit",
+      "title": "lit crit",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ae603fcbf739.json"
+    },
     {
       "id": "opl_acb4b6d18b73",
       "slug": "literary-critic",
@@ -1144,15 +1153,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3ab6f6cb299b.json"
-    },
-    {
-      "id": "opl_e9ab4aa9bceb",
-      "slug": "martin-lazzari-vs-giant-pitcher-plant-swallowed-whole",
-      "title": "Martin Lazzari vs. Giant Pitcher Plant Swallowed Whole",
-      "category": "Sales & Business",
-      "folder": "sales-business",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e9ab4aa9bceb.json"
     }
   ]
 }

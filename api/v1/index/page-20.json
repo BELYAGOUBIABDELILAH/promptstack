@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 20,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_8fbc7c93d9f3",
+      "slug": "investigate-performance-bottleneck",
+      "title": "Investigate Performance Bottleneck",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8fbc7c93d9f3.json"
+    },
     {
       "id": "opl_e3d2c9c3a7eb",
       "slug": "investigative-research-assistant",
@@ -1059,15 +1068,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_24c242558fe5.json"
-    },
-    {
-      "id": "opl_391cb510a0ec",
-      "slug": "knowledge-base-documentation-software-finder",
-      "title": "Knowledge Base & Documentation Software Finder",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_391cb510a0ec.json"
     }
   ]
 }

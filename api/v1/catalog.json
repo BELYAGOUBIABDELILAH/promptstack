@@ -9209,6 +9209,60 @@
     "snippet": "# Dockerfile and CI taste - Use multi-stage builds and ship only the runtime artifacts in the final stage. Confidence: 0.95 - Pin base images to a specific version tag, and to a di"
   },
   {
+    "id": "opl_6f0c21758516",
+    "title": "Dockerfile Best Practices Reviewer",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "dockerfile-best-practices-reviewer",
+    "variables": [
+      {
+        "name": "high",
+        "default": null
+      },
+      {
+        "name": "image",
+        "default": null
+      },
+      {
+        "name": "info",
+        "default": null
+      },
+      {
+        "name": "info_after",
+        "default": null
+      },
+      {
+        "name": "language_and_framework",
+        "default": null
+      },
+      {
+        "name": "platform",
+        "default": null
+      },
+      {
+        "name": "port",
+        "default": null
+      },
+      {
+        "name": "service_name",
+        "default": null
+      },
+      {
+        "name": "start_command",
+        "default": null
+      },
+      {
+        "name": "warn",
+        "default": null
+      },
+      {
+        "name": "warn_after",
+        "default": null
+      }
+    ],
+    "snippet": "--- name: dockerfile-best-practices-reviewer description: Reviews Dockerfiles for security, image size, build cache, and runtime reliability: secrets baked into layers, running as"
+  },
+  {
     "id": "opl_5e91cea9eb9d",
     "title": "Docs Extraction Utility",
     "category": "Coding & Development",

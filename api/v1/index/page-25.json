@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 25,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_fe6d1f5b61e3",
+      "slug": "nevik-wright-x-7-gods-album",
+      "title": "Nevik Wright  x 7 Gods Album",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "https",
+          "default": "//www.meta.ai/share/m/mCbF2ZRRh8"
+        },
+        {
+          "name": "Seven_Gods_Album_presentation_video_snippet",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fe6d1f5b61e3.json"
+    },
     {
       "id": "opl_4d1e6cd9e7c1",
       "slug": "new-language-creator",
@@ -1061,15 +1079,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f070b2219de4.json"
-    },
-    {
-      "id": "opl_4ec95395315e",
-      "slug": "opus-driven-deep-thinking-system",
-      "title": "Opus-Driven Deep Thinking System",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ec95395315e.json"
     }
   ]
 }

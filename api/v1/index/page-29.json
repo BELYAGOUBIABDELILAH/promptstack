@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 29,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_eb04521cb11e",
+      "slug": "prompt-example-adder",
+      "title": "Prompt Example Adder",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eb04521cb11e.json"
+    },
     {
       "id": "opl_97e19e52adb1",
       "slug": "prompt-for-humanizing-ai-text-english-version",
@@ -1021,15 +1030,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eac70d17303e.json"
-    },
-    {
-      "id": "opl_ded19277f3a5",
-      "slug": "react-native-app-taste",
-      "title": "React Native App taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ded19277f3a5.json"
     }
   ]
 }

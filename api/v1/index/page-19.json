@@ -1,12 +1,50 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 19,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_940b9026ef23",
+      "slug": "icelandic-black-sand-beach-church-scene-concept-brief-builder",
+      "title": "Icelandic Black Sand Beach Church Scene Concept Brief Builder",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "beach",
+          "default": "a long curve of fine black volcanic sand"
+        },
+        {
+          "name": "church",
+          "default": "a small white wooden church with a red gabled roof and a short red steeple"
+        },
+        {
+          "name": "headland",
+          "default": "a rounded grassy green headland that drops to the beach"
+        },
+        {
+          "name": "mood",
+          "default": "remote, peaceful, dramatic, warm"
+        },
+        {
+          "name": "stacks",
+          "default": "a few dark basalt sea stacks offshore, one tall and jagged, the others smaller spires and a low rounded rock"
+        },
+        {
+          "name": "style",
+          "default": "photoreal landscape photography, natural colors"
+        },
+        {
+          "name": "time",
+          "default": "golden hour with a low sun near the horizon and scattered clouds lit orange, pink, and purple"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_940b9026ef23.json"
+    },
     {
       "id": "opl_014a73ad118b",
       "slug": "ide-app-finder",
@@ -1155,15 +1193,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7654b3647bfc.json"
-    },
-    {
-      "id": "opl_8fbc7c93d9f3",
-      "slug": "investigate-performance-bottleneck",
-      "title": "Investigate Performance Bottleneck",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8fbc7c93d9f3.json"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1386 prompts in this category**
+**1387 prompts in this category**
 
 ## Table of Contents
 
@@ -468,6 +468,7 @@
 - [Docker Compose Debugger](docker-compose-debugger.md)
 - [Docker Compose taste](docker-compose-taste.md)
 - [Dockerfile and CI taste](dockerfile-and-ci-taste.md)
+- [Dockerfile Best Practices Reviewer](dockerfile-best-practices-reviewer.md)
 - [Docs Extraction Utility](docs-extraction-utility.md)
 - [Docs Finder](docs-finder.md)
 - [Document My Stack](document-my-stack.md)

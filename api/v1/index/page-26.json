@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 26,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_4ec95395315e",
+      "slug": "opus-driven-deep-thinking-system",
+      "title": "Opus-Driven Deep Thinking System",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ec95395315e.json"
+    },
     {
       "id": "opl_80fe12b3b3be",
       "slug": "oracle-payroll-unsupported-localization-guide",
@@ -1140,15 +1149,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1dc998f66e8e.json"
-    },
-    {
-      "id": "opl_fd42dc46dc9a",
-      "slug": "philosophy-teacher",
-      "title": "Philosophy Teacher",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fd42dc46dc9a.json"
     }
   ]
 }

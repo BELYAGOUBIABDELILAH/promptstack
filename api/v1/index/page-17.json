@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 17,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_9855b4f64784",
+      "slug": "github-repository-analysis-and-enhancement",
+      "title": "GitHub Repository Analysis and Enhancement",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "repositoryName",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9855b4f64784.json"
+    },
     {
       "id": "opl_a61007c3698f",
       "slug": "github-repository-analyst",
@@ -1012,15 +1026,6 @@
       "folder": "health-wellness",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b4165b440a5d.json"
-    },
-    {
-      "id": "opl_5c4a2b100170",
-      "slug": "health-metrics-calculator",
-      "title": "Health Metrics Calculator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5c4a2b100170.json"
     }
   ]
 }

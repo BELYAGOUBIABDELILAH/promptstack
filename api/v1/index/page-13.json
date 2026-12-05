@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 13,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
@@ -373,6 +373,60 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_187a0be6e8ee.json"
+    },
+    {
+      "id": "opl_6f0c21758516",
+      "slug": "dockerfile-best-practices-reviewer",
+      "title": "Dockerfile Best Practices Reviewer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "high",
+          "default": null
+        },
+        {
+          "name": "image",
+          "default": null
+        },
+        {
+          "name": "info",
+          "default": null
+        },
+        {
+          "name": "info_after",
+          "default": null
+        },
+        {
+          "name": "language_and_framework",
+          "default": null
+        },
+        {
+          "name": "platform",
+          "default": null
+        },
+        {
+          "name": "port",
+          "default": null
+        },
+        {
+          "name": "service_name",
+          "default": null
+        },
+        {
+          "name": "start_command",
+          "default": null
+        },
+        {
+          "name": "warn",
+          "default": null
+        },
+        {
+          "name": "warn_after",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6f0c21758516.json"
     },
     {
       "id": "opl_5e91cea9eb9d",
@@ -1131,15 +1185,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ba03f2db4d26.json"
-    },
-    {
-      "id": "opl_4311cb62a74b",
-      "slug": "echoes-of-the-rust-age",
-      "title": "Echoes of the Rust Age",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4311cb62a74b.json"
     }
   ]
 }

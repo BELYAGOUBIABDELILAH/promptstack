@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 38,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_d3abd0c0b27f",
+      "slug": "update-checker",
+      "title": "Update checker",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d3abd0c0b27f.json"
+    },
     {
       "id": "opl_40841affb943",
       "slug": "update-documentation-after-code-changes",
@@ -1206,15 +1215,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aa8fcda2011a.json"
-    },
-    {
-      "id": "opl_dca1f78ac0b1",
-      "slug": "website-design-recreator-skill",
-      "title": "Website Design Recreator Skill",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dca1f78ac0b1.json"
     }
   ]
 }

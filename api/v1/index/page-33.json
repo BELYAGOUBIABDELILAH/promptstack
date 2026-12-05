@@ -1,12 +1,42 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 33,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_84285c45f20a",
+      "slug": "smart-application-developer-assistant",
+      "title": "Smart Application Developer Assistant",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "appType",
+          "default": null
+        },
+        {
+          "name": "budget",
+          "default": null
+        },
+        {
+          "name": "features",
+          "default": null
+        },
+        {
+          "name": "platform",
+          "default": null
+        },
+        {
+          "name": "timeline",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_84285c45f20a.json"
+    },
     {
       "id": "opl_5ff0bb2e66d9",
       "slug": "smart-domain-name-generator",
@@ -1079,15 +1109,6 @@
       "folder": "games-fun",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e332f5ca27db.json"
-    },
-    {
-      "id": "opl_83e0670869b5",
-      "slug": "start-page-guru",
-      "title": "Start Page Guru",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_83e0670869b5.json"
     }
   ]
 }

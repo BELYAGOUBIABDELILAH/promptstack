@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 15,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prompts": [
+    {
+      "id": "opl_fcc7361cbf96",
+      "slug": "excel-sheet",
+      "title": "Excel Sheet",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fcc7361cbf96.json"
+    },
     {
       "id": "opl_e3578cfe15db",
       "slug": "exclusive-warm-weather-getaway",
@@ -1242,44 +1251,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a6db18888704.json"
-    },
-    {
-      "id": "opl_eac7897eaf8a",
-      "slug": "floating-teahouse-concept-design-brief-builder",
-      "title": "Floating Teahouse Concept Design Brief Builder",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "avoid",
-          "default": "neon signs, glass curtain walls, people in the frame, readable text"
-        },
-        {
-          "name": "mood",
-          "default": "hushed, misty, warm wood, contemplative"
-        },
-        {
-          "name": "must",
-          "default": "hipped cedar shingle roof, sliding paper shoji, narrow engawa deck, two stone lanterns on the dock, a small tied wooden boat"
-        },
-        {
-          "name": "scale",
-          "default": "intimate, seats 6 to 8 on floor cushions, ceremonial tea for small groups"
-        },
-        {
-          "name": "setting",
-          "default": "a quiet mountain lake in early autumn, forested shores, soft fog"
-        },
-        {
-          "name": "vibe",
-          "default": "Japanese-inspired cedar, not a theme-park copy; quiet, handmade, slightly weathered"
-        },
-        {
-          "name": "views",
-          "default": "morning approach from the shore path; dusk interior looking out across the water"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eac7897eaf8a.json"
     }
   ]
 }

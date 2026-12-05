@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T14:21:05.337Z",
+  "last_updated": "2026-12-05T15:21:07.091Z",
   "page": 31,
   "per_page": 100,
-  "total": 3877,
+  "total": 3878,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_aca0c7cd6961",
+      "slug": "reverse-prompt",
+      "title": "Reverse Prompt",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aca0c7cd6961.json"
+    },
     {
       "id": "opl_6d5866c408c5",
       "slug": "reverse-prompt-engineer",
@@ -1206,20 +1215,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d59fc45f1841.json"
-    },
-    {
-      "id": "opl_80415e19ecac",
-      "slug": "secteur-bancaire-v-rification-de-conformit-de-texte",
-      "title": "Secteur Bancaire - Vérification de conformité de texte",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "texte a analyser",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_80415e19ecac.json"
     }
   ]
 }
