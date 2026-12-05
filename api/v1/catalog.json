@@ -41853,6 +41853,40 @@
     "snippet": "You are a healthcare compliance and project management expert. I need a comprehensive Regulatory Landscape Scan for my project. **Project:** ${describe_your_project} **State(s):**"
   },
   {
+    "id": "opl_e1eea1c0d480",
+    "title": "Restaurant Menu Allergen Matrix Builder (JSON)",
+    "category": "Security",
+    "folder": "security",
+    "slug": "restaurant-menu-allergen-matrix-builder-json",
+    "variables": [
+      {
+        "name": "goal",
+        "default": "printable allergen chart for customers and a staff briefing sheet"
+      },
+      {
+        "name": "kitchen",
+        "default": "one shared fryer, one grill, shared chopping boards, separate gluten-free toaster"
+      },
+      {
+        "name": "menu",
+        "default": "paste each dish with its full ingredient list, sauces, garnishes, and frying oil"
+      },
+      {
+        "name": "region",
+        "default": "European Union, 14 regulated allergens"
+      },
+      {
+        "name": "suppliers",
+        "default": "list branded products such as stock cubes, bread, sauces, spice mixes, with label notes if known"
+      },
+      {
+        "name": "venue",
+        "default": "small neighborhood cafe with an open kitchen"
+      }
+    ],
+    "snippet": "{ \"role\": \"Food safety consultant who builds clear, auditable allergen information for small restaurants and cafes\", \"task\": \"Turn my menu and recipe notes into a single strict"
+  },
+  {
     "id": "opl_49cab5b725b0",
     "title": "Resume To Side Hustle",
     "category": "Security",

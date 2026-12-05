@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**89 prompts in this category**
+**90 prompts in this category**
 
 ## Table of Contents
 
@@ -77,6 +77,7 @@
 - [Proxmox Virtualization Expert](proxmox-virtualization-expert.md)
 - [Python Environment Explainer](python-environment-explainer.md)
 - [Regulatory Landscape Scanner](regulatory-landscape-scanner.md)
+- [Restaurant Menu Allergen Matrix Builder (JSON)](restaurant-menu-allergen-matrix-builder-json.md)
 - [Resume To Side Hustle](resume-to-side-hustle.md)
 - [Scam Detection Conversation Helper](scam-detection-conversation-helper-930b5f.md)
 - [Security Analyst for Vulnerability Triage](security-analyst-for-vulnerability-triage.md)

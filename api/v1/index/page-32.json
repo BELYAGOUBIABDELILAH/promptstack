@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T12:20:58.982Z",
+  "last_updated": "2026-12-05T14:21:05.337Z",
   "page": 32,
   "per_page": 100,
-  "total": 3876,
+  "total": 3877,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_3f7937ac9e86",
+      "slug": "secure-password-generator-tool",
+      "title": "Secure Password Generator Tool",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f7937ac9e86.json"
+    },
     {
       "id": "opl_13d6ec75822c",
       "slug": "security-analyst-for-vulnerability-triage",
@@ -1191,15 +1200,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_84285c45f20a.json"
-    },
-    {
-      "id": "opl_5ff0bb2e66d9",
-      "slug": "smart-domain-name-generator",
-      "title": "Smart Domain Name Generator",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ff0bb2e66d9.json"
     }
   ]
 }

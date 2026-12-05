@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T12:20:58.982Z",
+  "last_updated": "2026-12-05T14:21:05.337Z",
   "page": 38,
   "per_page": 100,
-  "total": 3876,
+  "total": 3877,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_40841affb943",
+      "slug": "update-documentation-after-code-changes",
+      "title": "Update Documentation After Code Changes",
+      "category": "Documentation",
+      "folder": "documentation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_40841affb943.json"
+    },
     {
       "id": "opl_511c40c3aae2",
       "slug": "update-sync-prompt",
@@ -1206,15 +1215,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dca1f78ac0b1.json"
-    },
-    {
-      "id": "opl_466faf0192da",
-      "slug": "website-design-system-builder",
-      "title": "Website Design System Builder",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_466faf0192da.json"
     }
   ]
 }

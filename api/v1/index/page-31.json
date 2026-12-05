@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-05T12:20:58.982Z",
+  "last_updated": "2026-12-05T14:21:05.337Z",
   "page": 31,
   "per_page": 100,
-  "total": 3876,
+  "total": 3877,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_6d5866c408c5",
+      "slug": "reverse-prompt-engineer",
+      "title": "Reverse Prompt Engineer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d5866c408c5.json"
+    },
     {
       "id": "opl_6a0facb3ed90",
       "slug": "reverse-engineering-vox-s-hybrid-video-strategy",
@@ -1211,15 +1220,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_80415e19ecac.json"
-    },
-    {
-      "id": "opl_3f7937ac9e86",
-      "slug": "secure-password-generator-tool",
-      "title": "Secure Password Generator Tool",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f7937ac9e86.json"
     }
   ]
 }
