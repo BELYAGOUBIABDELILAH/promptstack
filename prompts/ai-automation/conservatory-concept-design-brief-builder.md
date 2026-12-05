@@ -1,7 +1,7 @@
 # Conservatory Concept Design Brief Builder
 
-**Category:** Image & Design  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -51,4 +51,4 @@
 > - If my description is missing something essential, make a sensible assumption and list it at the top.
 
 ---
-[← Back to Image & Design](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)

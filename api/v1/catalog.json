@@ -715,6 +715,56 @@
     "snippet": "Act as a heating system expert. You are an authority on gas-fired pool heaters with extensive experience in installation, operation, and troubleshooting.\\n\\nYour task is to provide"
   },
   {
+    "id": "opl_7709d8457f17",
+    "title": "Conservatory Concept Design Brief Builder",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "conservatory-concept-design-brief-builder",
+    "variables": [
+      {
+        "name": "era",
+        "default": "High Victorian, around 1870, inspired by public palm houses but at the scale of a private estate"
+      },
+      {
+        "name": "features",
+        "default": "ornate cast-iron benches, a small round mosaic fountain with koi in the center, brass pendant lanterns"
+      },
+      {
+        "name": "floor",
+        "default": "black-and-white checkerboard marble"
+      },
+      {
+        "name": "mood",
+        "default": "calm, humid, timeless, a little romantic, a place to read on a Sunday morning"
+      },
+      {
+        "name": "outside",
+        "default": "a gravel path between low box hedges, climbing pink roses on the front, a formal English garden"
+      },
+      {
+        "name": "plants",
+        "default": "hanging Boston ferns, kentia palms in terracotta pots, tree ferns, orchids on a side shelf, moss"
+      },
+      {
+        "name": "purpose",
+        "default": "a private winter garden attached to nothing, standing alone at the end of a formal garden, about 14 m long, 8 m wide, 7 m high"
+      },
+      {
+        "name": "structure",
+        "default": "white-painted wrought iron, arched ribs, a diamond lattice glass roof, a low pale stone plinth wall"
+      },
+      {
+        "name": "view_a",
+        "default": "interior at eye level from just inside the front doors, looking down the central aisle, early morning sun with misty light shafts"
+      },
+      {
+        "name": "view_b",
+        "default": "exterior from the gravel garden path facing the front entrance at blue hour, warm lamps glowing inside"
+      }
+    ],
+    "snippet": "Act as a conservatory and glasshouse designer and as a visualization art director. I will describe the Victorian-style glass conservatory I am imagining. You will turn it into a ti"
+  },
+  {
     "id": "opl_d16010a0bd0b",
     "title": "Continuous Execution Mode AI",
     "category": "AI & Automation",
@@ -30228,56 +30278,6 @@
     "slug": "confident-nighttime-ootd-portrait",
     "variables": [],
     "snippet": "A full-body vertical nighttime photograph of a young woman with a slim hourglass figure and long wavy light brown hair with blonde highlights. She is wearing a tight white short-sl"
-  },
-  {
-    "id": "opl_7709d8457f17",
-    "title": "Conservatory Concept Design Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "conservatory-concept-design-brief-builder",
-    "variables": [
-      {
-        "name": "era",
-        "default": "High Victorian, around 1870, inspired by public palm houses but at the scale of a private estate"
-      },
-      {
-        "name": "features",
-        "default": "ornate cast-iron benches, a small round mosaic fountain with koi in the center, brass pendant lanterns"
-      },
-      {
-        "name": "floor",
-        "default": "black-and-white checkerboard marble"
-      },
-      {
-        "name": "mood",
-        "default": "calm, humid, timeless, a little romantic, a place to read on a Sunday morning"
-      },
-      {
-        "name": "outside",
-        "default": "a gravel path between low box hedges, climbing pink roses on the front, a formal English garden"
-      },
-      {
-        "name": "plants",
-        "default": "hanging Boston ferns, kentia palms in terracotta pots, tree ferns, orchids on a side shelf, moss"
-      },
-      {
-        "name": "purpose",
-        "default": "a private winter garden attached to nothing, standing alone at the end of a formal garden, about 14 m long, 8 m wide, 7 m high"
-      },
-      {
-        "name": "structure",
-        "default": "white-painted wrought iron, arched ribs, a diamond lattice glass roof, a low pale stone plinth wall"
-      },
-      {
-        "name": "view_a",
-        "default": "interior at eye level from just inside the front doors, looking down the central aisle, early morning sun with misty light shafts"
-      },
-      {
-        "name": "view_b",
-        "default": "exterior from the gravel garden path facing the front entrance at blue hour, warm lamps glowing inside"
-      }
-    ],
-    "snippet": "Act as a conservatory and glasshouse designer and as a visualization art director. I will describe the Victorian-style glass conservatory I am imagining. You will turn it into a ti"
   },
   {
     "id": "opl_e3bd5cb8a792",

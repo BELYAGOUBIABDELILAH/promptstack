@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**769 prompts in this category**
+**768 prompts in this category**
 
 ## Table of Contents
 
@@ -181,7 +181,6 @@
 - [Comprehensive UI/UX Mobile App Analysis](comprehensive-ui-ux-mobile-app-analysis.md)
 - [Conference Finder](conference-finder.md)
 - [Confident Nighttime OOTD Portrait](confident-nighttime-ootd-portrait.md)
-- [Conservatory Concept Design Brief Builder](conservatory-concept-design-brief-builder.md)
 - [Context Data Development Helper](context-data-development-helper.md)
 - [Context Generation Prompter](context-generation-prompter.md)
 - [Contextual Email Responder](contextual-email-responder.md)

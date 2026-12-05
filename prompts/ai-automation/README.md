@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**211 prompts in this category**
+**212 prompts in this category**
 
 ## Table of Contents
 
@@ -60,6 +60,7 @@
 - [Close-up black and white portrait](close-up-black-and-white-portrait.md)
 - [Comprehensive Book Summarizer](comprehensive-book-summarizer.md)
 - [Comprehensive Guide to Gas-Fired Pool Heaters with Visuals](comprehensive-guide-to-gas-fired-pool-heaters-with-visuals.md)
+- [Conservatory Concept Design Brief Builder](conservatory-concept-design-brief-builder.md)
 - [Continuous Execution Mode AI](continuous-execution-mode-ai.md)
 - [Cozy Autumn Curb Lifestyle Portrait](cozy-autumn-curb-lifestyle-portrait.md)
 - [Cozy Autumn Park Profile](cozy-autumn-park-profile.md)
