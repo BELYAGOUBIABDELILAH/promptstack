@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1384 prompts in this category**
+**1385 prompts in this category**
 
 ## Table of Contents
 
@@ -814,6 +814,7 @@
 - [Mermaid Diagram Creator & Editor](mermaid-diagram-creator-editor.md)
 - [Messy Desk Study Moment - University Student](messy-desk-study-moment-university-student.md)
 - [Micro-SaaS "Vibecoder" Architect](micro-saas-vibecoder-architect.md)
+- [Mid-Century Gouache Illustration of a Desert Observatory at Dusk](mid-century-gouache-illustration-of-a-desert-observatory-at-.md)
 - [Midjourney](midjourney.md)
 - [Migrate from Legacy Framework](migrate-from-legacy-framework.md)
 - [Military Action Montage Vertical Short](military-action-montage-vertical-short.md)
