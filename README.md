@@ -52,14 +52,14 @@ Promptstack organizes prompts into 19 task-focused categories:
 | [Data & Analytics](prompts/data-analytics) | 312 | Data extraction, SQL queries, and metrics evaluation |
 | [Writing & Content](prompts/writing-content) | 280 | Editing, copywriting, storytelling, and translation |
 | [Marketing & Social](prompts/marketing-social) | 256 | Campaign copy, social posts, and audience research |
-| [AI & Automation](prompts/ai-automation) | 206 | Agent prompts, workflow scripts, and system setup |
+| [AI & Automation](prompts/ai-automation) | 207 | Agent prompts, workflow scripts, and system setup |
 | [General](prompts/general) | 160 | Everyday productivity, brainstorming, and utilities |
 | [Education & Learning](prompts/education-learning) | 99 | Explanations, study guides, and concept breakdowns |
 | [Security](prompts/security) | 89 | Code auditing, threat modeling, and security policy |
 | [Business & Career](prompts/business-career) | 67 | Resumes, cover letters, and workplace communication |
 | [Documentation](prompts/documentation) | 60 | Technical specs, README files, and API docs |
 | [Research & Analysis](prompts/research-analysis) | 48 | Literature review, synthesis, and comparative analysis |
-| [Health & Wellness](prompts/health-wellness) | 43 | Fitness planning, nutrition ideas, and habit tracking |
+| [Health & Wellness](prompts/health-wellness) | 42 | Fitness planning, nutrition ideas, and habit tracking |
 | [Sales & Business](prompts/sales-business) | 30 | Outreach emails, pitch decks, and discovery questions |
 | [Games & Fun](prompts/games-fun) | 29 | Interactive games, roleplay, and trivia |
 | [Product & Strategy](prompts/product-strategy) | 29 | Feature specs, roadmaps, and competitive analysis |

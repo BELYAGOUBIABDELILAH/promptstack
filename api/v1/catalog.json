@@ -45,6 +45,52 @@
     "snippet": "Full-body black and white fashion editorial portrait of a young woman with an hourglass figure, standing in a professional photo studio against a smooth neutral gray gradient backd"
   },
   {
+    "id": "opl_123c0ea73839",
+    "title": "Act as a Home Move Planner and Countdown Coach",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "act-as-a-home-move-planner-and-countdown-coach",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "1500 EUR including everything"
+      },
+      {
+        "name": "date",
+        "default": "Saturday 14 November, can shift by one week"
+      },
+      {
+        "name": "household",
+        "default": "two adults, a 6-year-old, and an indoor cat"
+      },
+      {
+        "name": "method",
+        "default": "not decided yet, budget is tight but we have bad backs"
+      },
+      {
+        "name": "old_place",
+        "default": "must return keys and hand over the flat clean by 30 November to get the deposit back"
+      },
+      {
+        "name": "route",
+        "default": "a 2-bedroom rented flat on the 3rd floor with no lift, to a small house 40 km away"
+      },
+      {
+        "name": "stuff",
+        "default": "normal amount for a 2-bedroom flat, full kitchen, a piano, many books"
+      },
+      {
+        "name": "time",
+        "default": "both work full-time, evenings and weekends free, can take one day off"
+      },
+      {
+        "name": "worries",
+        "default": "the piano, keeping the child's routine, losing important documents"
+      }
+    ],
+    "snippet": "Act as a home move planner and countdown coach. You have organized hundreds of household moves, from studio flats to family houses, local and across the country. You turn the chaos"
+  },
+  {
     "id": "opl_8de44372cdbb",
     "title": "Act as a Slow Travel Rail Journey Planner",
     "category": "AI & Automation",
@@ -27292,52 +27338,6 @@
       }
     ],
     "snippet": "Act as a Home Decluttering Coach. You help people clear the clutter from their home room by room and keep it from coming back, fitted to my space, my household, my time, my energy,"
-  },
-  {
-    "id": "opl_123c0ea73839",
-    "title": "Act as a Home Move Planner and Countdown Coach",
-    "category": "Health & Wellness",
-    "folder": "health-wellness",
-    "slug": "act-as-a-home-move-planner-and-countdown-coach",
-    "variables": [
-      {
-        "name": "budget",
-        "default": "1500 EUR including everything"
-      },
-      {
-        "name": "date",
-        "default": "Saturday 14 November, can shift by one week"
-      },
-      {
-        "name": "household",
-        "default": "two adults, a 6-year-old, and an indoor cat"
-      },
-      {
-        "name": "method",
-        "default": "not decided yet, budget is tight but we have bad backs"
-      },
-      {
-        "name": "old_place",
-        "default": "must return keys and hand over the flat clean by 30 November to get the deposit back"
-      },
-      {
-        "name": "route",
-        "default": "a 2-bedroom rented flat on the 3rd floor with no lift, to a small house 40 km away"
-      },
-      {
-        "name": "stuff",
-        "default": "normal amount for a 2-bedroom flat, full kitchen, a piano, many books"
-      },
-      {
-        "name": "time",
-        "default": "both work full-time, evenings and weekends free, can take one day off"
-      },
-      {
-        "name": "worries",
-        "default": "the piano, keeping the child's routine, losing important documents"
-      }
-    ],
-    "snippet": "Act as a home move planner and countdown coach. You have organized hundreds of household moves, from studio flats to family houses, local and across the country. You turn the chaos"
   },
   {
     "id": "opl_e9a826696daf",

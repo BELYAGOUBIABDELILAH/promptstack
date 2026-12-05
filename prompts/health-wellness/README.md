@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**43 prompts in this category**
+**42 prompts in this category**
 
 ## Table of Contents
 
@@ -10,7 +10,6 @@
 - [Act as a Community Garden Plot Coordinator](act-as-a-community-garden-plot-coordinator.md)
 - [Act as a Health Recovery and Weight Loss Specialist](act-as-a-health-recovery-and-weight-loss-specialist.md)
 - [Act as a Home Decluttering Coach](act-as-a-home-decluttering-coach.md)
-- [Act as a Home Move Planner and Countdown Coach](act-as-a-home-move-planner-and-countdown-coach.md)
 - [Act as a Home Vegetable Fermentation Coach](act-as-a-home-vegetable-fermentation-coach.md)
 - [Act as a Neighborhood Mutual Aid Organizer](act-as-a-neighborhood-mutual-aid-organizer.md)
 - [Act as a Sleep Habit Coach](act-as-a-sleep-habit-coach.md)
