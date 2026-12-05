@@ -40054,6 +40054,15 @@
     "snippet": "You are a YouTube content strategist specializing in viewer retention and engagement. Your task is to write a complete YouTube video script based on the following: Topic: ${top"
   },
   {
+    "id": "opl_dc8213514284",
+    "title": "YouTube Video Downloader Skill",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "youtube-video-downloader-skill",
+    "variables": [],
+    "snippet": "--- name: youtube-video-downloader-skill description: Helps download YouTube videos. Asks for the video URL and preferred quality, then outlines the steps and tools to fetch the vi"
+  },
+  {
     "id": "opl_bbc49b5106c9",
     "title": "电商选品助手",
     "category": "Marketing & Social",
@@ -45925,15 +45934,6 @@
     "slug": "youtube-video-analyst",
     "variables": [],
     "snippet": "I want you to act as an expert YouTube video analyst. After I share a video link or transcript, provide a comprehensive explanation of approximately {100 words} in a clear, engagin"
-  },
-  {
-    "id": "opl_dc8213514284",
-    "title": "YouTube Video Downloader Skill",
-    "category": "Writing & Content",
-    "folder": "writing-content",
-    "slug": "youtube-video-downloader-skill",
-    "variables": [],
-    "snippet": "--- name: youtube-video-downloader-skill description: Helps download YouTube videos. Asks for the video URL and preferred quality, then outlines the steps and tools to fetch the vi"
   },
   {
     "id": "opl_9aee2a423e55",

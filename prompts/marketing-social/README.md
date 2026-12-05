@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**258 prompts in this category**
+**259 prompts in this category**
 
 ## Table of Contents
 
@@ -263,4 +263,5 @@
 - [YKS-YDT Vocabulary Acquisition Guide](yks-ydt-vocabulary-acquisition-guide.md)
 - [Young woman with mixed ethnicity features](young-woman-with-mixed-ethnicity-features.md)
 - [YouTube Script Engine — High Retention](youtube-script-engine-high-retention.md)
+- [YouTube Video Downloader Skill](youtube-video-downloader-skill.md)
 - [电商选品助手](untitled-bbc49b.md)

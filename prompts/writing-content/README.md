@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**280 prompts in this category**
+**279 prompts in this category**
 
 ## Table of Contents
 
@@ -278,7 +278,6 @@
 - [Yapper Twitter Strategist 2026](yapper-twitter-strategist-2026.md)
 - [Yes or No answer](yes-or-no-answer.md)
 - [YouTube Video Analyst](youtube-video-analyst.md)
-- [YouTube Video Downloader Skill](youtube-video-downloader-skill.md)
 - [商业演示设计专家指南](untitled-9aee2a.md)
 - [小红书邮轮项目推广提示词](untitled-2-11a3ba.md)
 - [电商与社交平台内容创作提示词](untitled-3-0aec25.md)

@@ -1,7 +1,7 @@
 # YouTube Video Downloader Skill
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** difalonso@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -21,4 +21,4 @@
 > - Warn about copyright and terms of service.
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)

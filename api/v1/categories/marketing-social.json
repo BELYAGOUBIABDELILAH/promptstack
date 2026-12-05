@@ -1,8 +1,8 @@
 {
   "folder": "marketing-social",
   "name": "Marketing & Social",
-  "last_updated": "2026-12-05T15:21:07.091Z",
-  "total": 258,
+  "last_updated": "2026-12-05T16:21:02.034Z",
+  "total": 259,
   "prompts": [
     {
       "id": "opl_40dd44cf090d",
@@ -5251,6 +5251,22 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e116906ec90f.json"
+    },
+    {
+      "id": "opl_dc8213514284",
+      "slug": "youtube-video-downloader-skill",
+      "title": "YouTube Video Downloader Skill",
+      "prompt": "---\nname: youtube-video-downloader-skill\ndescription: Helps download YouTube videos. Asks for the video URL and preferred quality, then outlines the steps and tools to fetch the video safely.\n---\n\n# YouTube Video Downloader Skill\n\nDownload YouTube videos when the user provides a URL.\n\n## Instructions\n\n- Ask for the video URL and preferred quality or format.\n- Outline safe steps and tools to fetch the video.\n- Warn about copyright and terms of service.",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "provenance_status": "needs-review",
+      "lifecycle_status": "draft",
+      "source_ids": [
+        "src_ebcde142202f"
+      ],
+      "revision": 1,
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dc8213514284.json"
     },
     {
       "id": "opl_bbc49b5106c9",
