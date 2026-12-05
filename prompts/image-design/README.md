@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**768 prompts in this category**
+**767 prompts in this category**
 
 ## Table of Contents
 
@@ -498,7 +498,6 @@
 - [Outlandish Job Application Ideator](outlandish-job-application-ideator.md)
 - [Oversharing Bot Guy](oversharing-bot-guy.md)
 - [Painterly Impasto Rainy Kyoto Lantern Street at Dusk](painterly-impasto-rainy-kyoto-lantern-street-at-dusk.md)
-- [Paper Quilling Portrait of a Hummingbird and Hibiscus](paper-quilling-portrait-of-a-hummingbird-and-hibiscus.md)
 - [Paper-Craft Lighthouse in a Storm](paper-craft-lighthouse-in-a-storm.md)
 - [Paper-Craft Lighthouse Storm Animation](paper-craft-lighthouse-storm-animation.md)
 - [PARALLEL 17 R&D](parallel-17-r-d.md)

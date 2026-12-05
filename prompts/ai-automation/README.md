@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**212 prompts in this category**
+**213 prompts in this category**
 
 ## Table of Contents
 
@@ -144,6 +144,7 @@
 - [Odds daily](odds-daily.md)
 - [Ominous Clown Cosplay Duo Portrait](ominous-clown-cosplay-duo-portrait.md)
 - [Orchestrate Multi-Agent Workflows](orchestrate-multi-agent-workflows.md)
+- [Paper Quilling Portrait of a Hummingbird and Hibiscus](paper-quilling-portrait-of-a-hummingbird-and-hibiscus.md)
 - [Parallel Agents With Goal](parallel-agents-with-goal.md)
 - [pdfcount](pdfcount.md)
 - [Pet Behaviorist](pet-behaviorist.md)
