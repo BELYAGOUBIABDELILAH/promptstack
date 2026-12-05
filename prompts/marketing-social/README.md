@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**257 prompts in this category**
+**258 prompts in this category**
 
 ## Table of Contents
 
@@ -251,6 +251,7 @@
 - [Used Car Listing Red Flag Analyzer (JSON)](used-car-listing-red-flag-analyzer-json.md)
 - [Vechicle Spareparts In sri lanka](vechicle-spareparts-in-sri-lanka.md)
 - [Vector-Based Space Combat System](vector-based-space-combat-system.md)
+- [Vegetable Garden Planting Calendar Builder (YAML)](vegetable-garden-planting-calendar-builder-yaml.md)
 - [Verbatim Chat to Organized Notes](verbatim-chat-to-organized-notes.md)
 - [Video](video.md)
 - [Video scenario](video-scenario.md)

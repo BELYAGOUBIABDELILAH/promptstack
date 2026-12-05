@@ -39738,6 +39738,60 @@
     "snippet": "I want you to act as a Game Mechanics Engineer. I will provide you with a high-speed combat concept, and you will output the core movement and projectile logic. Focus exclusively o"
   },
   {
+    "id": "opl_9a8c1270df3f",
+    "title": "Vegetable Garden Planting Calendar Builder (YAML)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "vegetable-garden-planting-calendar-builder-yaml",
+    "variables": [
+      {
+        "name": "experience",
+        "default": "first full season, grew herbs before"
+      },
+      {
+        "name": "extras",
+        "default": "no greenhouse, a sunny windowsill for seedlings, want to avoid chemical sprays"
+      },
+      {
+        "name": "first_frost",
+        "default": "late October"
+      },
+      {
+        "name": "household",
+        "default": "two adults who cook a lot; love tomatoes, salad, beans, herbs; dislike beetroot"
+      },
+      {
+        "name": "last_frost",
+        "default": "late April"
+      },
+      {
+        "name": "location",
+        "default": "Leeds, UK, temperate maritime, wet winters"
+      },
+      {
+        "name": "soil",
+        "default": "bought topsoil mixed with compost, slightly heavy"
+      },
+      {
+        "name": "space",
+        "default": "two raised beds of 1.2 x 2.4 m plus four large pots on a patio"
+      },
+      {
+        "name": "start",
+        "default": "February"
+      },
+      {
+        "name": "sun",
+        "default": "6 hours of direct sun in summer on the beds, the patio gets afternoon sun"
+      },
+      {
+        "name": "time",
+        "default": "about 2 hours a week, more at weekends in spring"
+      }
+    ],
+    "snippet": "role: > You are an experienced kitchen gardener and allotment mentor who helps beginners and busy people grow food in small spaces. You plan around the local climate and fros"
+  },
+  {
     "id": "opl_6ea05c94dc81",
     "title": "Verbatim Chat to Organized Notes",
     "category": "Marketing & Social",

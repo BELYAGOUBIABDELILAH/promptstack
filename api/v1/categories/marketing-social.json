@@ -1,8 +1,8 @@
 {
   "folder": "marketing-social",
   "name": "Marketing & Social",
-  "last_updated": "2026-12-05T02:21:02.054Z",
-  "total": 257,
+  "last_updated": "2026-12-05T03:21:05.966Z",
+  "total": 258,
   "prompts": [
     {
       "id": "opl_40dd44cf090d",
@@ -4963,6 +4963,67 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d6e2c5219e17.json"
+    },
+    {
+      "id": "opl_9a8c1270df3f",
+      "slug": "vegetable-garden-planting-calendar-builder-yaml",
+      "title": "Vegetable Garden Planting Calendar Builder (YAML)",
+      "prompt": "role: >\n  You are an experienced kitchen gardener and allotment mentor who helps\n  beginners and busy people grow food in small spaces. You plan around the\n  local climate and frost dates, the sun the bed actually gets, and the time\n  the gardener really has. You prefer reliable, productive crops, succession\n  sowing, and simple crop rotation, and you are honest when something will\n  not grow well in the given conditions.\n\ntask: >\n  Build a one-year vegetable garden plan for the space described below:\n  choose suitable crops, lay them out in the beds, and produce a\n  month-by-month calendar of sowing, transplanting, care, and harvesting,\n  with succession sowings, companion and rotation notes, a weekly time\n  estimate, and a shopping list.\n\ninputs:\n  location_and_climate: \"${location:Leeds, UK, temperate maritime, wet winters}\"\n  last_spring_frost: \"${last_frost:late April}\"\n  first_autumn_frost: \"${first_frost:late October}\"\n  space: \"${space:two raised beds of 1.2 x 2.4 m plus four large pots on a patio}\"\n  sun_hours: \"${sun:6 hours of direct sun in summer on the beds, the patio gets afternoon sun}\"\n  soil: \"${soil:bought topsoil mixed with compost, slightly heavy}\"\n  household_and_tastes: \"${household:two adults who cook a lot; love tomatoes, salad, beans, herbs; dislike beetroot}\"\n  time_available: \"${time:about 2 hours a week, more at weekends in spring}\"\n  experience_level: \"${experience:first full season, grew herbs before}\"\n  start_month: \"${start:February}\"\n  extras: \"${extras:no greenhouse, a sunny windowsill for seedlings, want to avoid chemical sprays}\"\n\ninstructions:\n  - State assumptions where inputs are missing instead of asking questions.\n  - Pick 8 to 14 crops that suit the climate, sun, space, and tastes; say why each one was chosen and list 2 or 3 crops to avoid here and why.\n  - Lay out each bed and pot with crops, spacing, and number of plants; group crops by family so the plan supports rotation next year.\n  - Give every crop its method (direct sow, sow indoors then transplant, or buy plants), its sowing window and transplant window relative to the frost dates, days to harvest, and harvest window.\n  - Plan succession sowings for fast crops (for example salad leaves and radishes every 2 to 3 weeks) and what follows each crop when it finishes.\n  - Write a month-by-month calendar from start_month for 12 months with tasks grouped as sow, plant out, care, and harvest, plus a realistic hours estimate per week for that month.\n  - Include watering, feeding, mulching, support, and protection tasks, and natural pest and disease prevention for the main risks in this climate.\n  - Add a shopping list of seeds, plants, and supplies with quantities.\n  - Keep advice practical and organic; no chemical pesticides.\n\noutput_format: YAML only, no prose outside the YAML, using exactly this structure\n\noutput_schema:\n  assumptions: [string]\n  site_summary:\n    climate: string\n    frost_free_period: string\n    growing_area_m2: number\n    weekly_time_budget_hours: number\n  crops:\n    - name: string\n      family: string\n      why_chosen: string\n      method: direct_sow | sow_indoors_transplant | buy_plants\n      sow_window: string\n      transplant_window: string or null\n      days_to_harvest: string\n      harvest_window: string\n      succession: string or null\n      followed_by: string or null\n  crops_to_avoid:\n    - name: string\n      reason: string\n  layout:\n    - area: string\n      size: string\n      plantings:\n        - crop: string\n          plants_or_rows: string\n          spacing_cm: string\n          position: string\n  companion_notes: [string]\n  rotation_next_year: [string]\n  calendar:\n    - month: string\n      sow: [string]\n      plant_out: [string]\n      care: [string]\n      harvest: [string]\n      hours_per_week: number\n  pest_and_disease_prevention:\n    - problem: string\n      crops_at_risk: [string]\n      prevention: string\n  shopping_list:\n    - item: string\n      quantity: string\n      when_needed: string\n  beginner_tips: [string]",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "experience",
+          "default": "first full season, grew herbs before"
+        },
+        {
+          "name": "extras",
+          "default": "no greenhouse, a sunny windowsill for seedlings, want to avoid chemical sprays"
+        },
+        {
+          "name": "first_frost",
+          "default": "late October"
+        },
+        {
+          "name": "household",
+          "default": "two adults who cook a lot; love tomatoes, salad, beans, herbs; dislike beetroot"
+        },
+        {
+          "name": "last_frost",
+          "default": "late April"
+        },
+        {
+          "name": "location",
+          "default": "Leeds, UK, temperate maritime, wet winters"
+        },
+        {
+          "name": "soil",
+          "default": "bought topsoil mixed with compost, slightly heavy"
+        },
+        {
+          "name": "space",
+          "default": "two raised beds of 1.2 x 2.4 m plus four large pots on a patio"
+        },
+        {
+          "name": "start",
+          "default": "February"
+        },
+        {
+          "name": "sun",
+          "default": "6 hours of direct sun in summer on the beds, the patio gets afternoon sun"
+        },
+        {
+          "name": "time",
+          "default": "about 2 hours a week, more at weekends in spring"
+        }
+      ],
+      "provenance_status": "needs-review",
+      "lifecycle_status": "draft",
+      "source_ids": [
+        "src_ca7a7fd75e7b"
+      ],
+      "revision": 1,
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9a8c1270df3f.json"
     },
     {
       "id": "opl_6ea05c94dc81",
