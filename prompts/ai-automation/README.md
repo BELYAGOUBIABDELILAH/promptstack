@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**209 prompts in this category**
+**210 prompts in this category**
 
 ## Table of Contents
 
@@ -165,6 +165,7 @@
 - [Rental Lease Clause Review for Tenants (JSON)](rental-lease-clause-review-for-tenants-json.md)
 - [Reply-Focused Cold Email Builder](reply-focused-cold-email-builder.md)
 - [Research topics](research-topics.md)
+- [Retro Teal Food Truck at a Riverside Night Market (Rear Right View)](retro-teal-food-truck-at-a-riverside-night-market-rear-right.md)
 - [Retro Teal Food Truck Concept in a Sunny City Plaza (Lunchtime View)](retro-teal-food-truck-concept-in-a-sunny-city-plaza-lunchtim.md)
 - [Revenue Model & Unit Economics Analyzer](revenue-model-unit-economics-analyzer.md)
 - [Reverse-Engineering Vox's Hybrid Video Strategy](reverse-engineering-vox-s-hybrid-video-strategy.md)
