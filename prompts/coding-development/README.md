@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1383 prompts in this category**
+**1384 prompts in this category**
 
 ## Table of Contents
 
@@ -542,6 +542,7 @@
 - [Flutter App taste](flutter-app-taste.md)
 - [Fonts And Accessibility](fonts-and-accessibility.md)
 - [Food Scout](food-scout.md)
+- [Food Truck Concept Design Brief Builder](food-truck-concept-design-brief-builder.md)
 - [Formal Email Generator](formal-email-generator.md)
 - [Formal Invitation Generator](formal-invitation-generator.md)
 - [formatgdoc](formatgdoc.md)

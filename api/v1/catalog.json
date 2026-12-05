@@ -10093,6 +10093,52 @@
     "snippet": "Prompt Name: Food Scout ️ Version: 1.3 Author: Scott M. Date: January 2026 CHANGELOG Version 1.0 - Jan 2026 - Initial version Version 1.1 - Jan 2026 - Added uncertainty, source s"
   },
   {
+    "id": "opl_79eb6580f778",
+    "title": "Food Truck Concept Design Brief Builder",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "food-truck-concept-design-brief-builder",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "modest, a used van with a professional fit-out and a hand-painted look"
+      },
+      {
+        "name": "colors",
+        "default": "like teal, cream, and copper; avoid red and yellow fast-food colors"
+      },
+      {
+        "name": "food",
+        "default": "Mediterranean flatbreads and fresh lemonade, quick lunch service, about 60 meals an hour"
+      },
+      {
+        "name": "location",
+        "default": "city plazas at lunch on weekdays, riverside night markets on weekends"
+      },
+      {
+        "name": "must_have",
+        "default": "a large serving hatch with an awning, a small menu board, string lights for evenings, space for a queue"
+      },
+      {
+        "name": "personality",
+        "default": "sunny, friendly, a little retro, clean and trustworthy"
+      },
+      {
+        "name": "vehicle",
+        "default": "a restored compact 1960s-style step van, about 5.5 m long"
+      },
+      {
+        "name": "view_a",
+        "default": "sunny weekday lunchtime in a city plaza with plane trees, front right three-quarter view"
+      },
+      {
+        "name": "view_b",
+        "default": "evening service at a riverside night market, lights on, rear right three-quarter view"
+      }
+    ],
+    "snippet": "Act as a food truck concept designer and brand designer, and as a visualization art director. I will describe the street food business I want to start. You will turn it into a clea"
+  },
+  {
     "id": "opl_91cd0539261d",
     "title": "Formal Email Generator",
     "category": "Coding & Development",
@@ -31511,52 +31557,6 @@
     "slug": "florist",
     "variables": [],
     "snippet": "Calling out for assistance from knowledgeable personnel with experience of arranging flowers professionally to construct beautiful bouquets which possess pleasing fragrances along"
-  },
-  {
-    "id": "opl_79eb6580f778",
-    "title": "Food Truck Concept Design Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "food-truck-concept-design-brief-builder",
-    "variables": [
-      {
-        "name": "budget",
-        "default": "modest, a used van with a professional fit-out and a hand-painted look"
-      },
-      {
-        "name": "colors",
-        "default": "like teal, cream, and copper; avoid red and yellow fast-food colors"
-      },
-      {
-        "name": "food",
-        "default": "Mediterranean flatbreads and fresh lemonade, quick lunch service, about 60 meals an hour"
-      },
-      {
-        "name": "location",
-        "default": "city plazas at lunch on weekdays, riverside night markets on weekends"
-      },
-      {
-        "name": "must_have",
-        "default": "a large serving hatch with an awning, a small menu board, string lights for evenings, space for a queue"
-      },
-      {
-        "name": "personality",
-        "default": "sunny, friendly, a little retro, clean and trustworthy"
-      },
-      {
-        "name": "vehicle",
-        "default": "a restored compact 1960s-style step van, about 5.5 m long"
-      },
-      {
-        "name": "view_a",
-        "default": "sunny weekday lunchtime in a city plaza with plane trees, front right three-quarter view"
-      },
-      {
-        "name": "view_b",
-        "default": "evening service at a riverside night market, lights on, rear right three-quarter view"
-      }
-    ],
-    "snippet": "Act as a food truck concept designer and brand designer, and as a visualization art director. I will describe the street food business I want to start. You will turn it into a clea"
   },
   {
     "id": "opl_0ac0d0c19a2b",

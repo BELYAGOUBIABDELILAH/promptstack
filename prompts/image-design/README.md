@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**771 prompts in this category**
+**770 prompts in this category**
 
 ## Table of Contents
 
@@ -300,7 +300,6 @@
 - [Floating Market Boats Laden with Tropical Fruit on a Misty Canal at Sunrise](floating-market-boats-laden-with-tropical-fruit-on-a-misty-canal-at-sunrise.md)
 - [Floating Teahouse Concept Design Brief Builder](floating-teahouse-concept-design-brief-builder.md)
 - [Florist](florist.md)
-- [Food Truck Concept Design Brief Builder](food-truck-concept-design-brief-builder.md)
 - [Football Match](football-match.md)
 - [For and Against - Debate Mapper](for-and-against-debate-mapper.md)
 - [Formal Email Response Generator](formal-email-response-generator.md)
