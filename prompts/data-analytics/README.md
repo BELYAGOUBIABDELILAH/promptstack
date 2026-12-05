@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**312 prompts in this category**
+**311 prompts in this category**
 
 ## Table of Contents
 
@@ -211,7 +211,6 @@
 - [Nightclub Booth Flash (half-body, party candids)](nightclub-booth-flash-half-body-party-candids.md)
 - [Nix Dev Environment taste](nix-dev-environment-taste.md)
 - [Note-Taking Assistant](note-taking-assistant-43fb78.md)
-- [On-Call Runbook Scaffold Generator (YAML)](on-call-runbook-scaffold-generator-yaml.md)
 - [One-Man Construction Hyperlapse: Building a Data Center from Bare Ground (Locked-Off Video)](one-man-construction-hyperlapse-building-a-data-center-from-bare-ground-locked-off-video.md)
 - [Open Issues by Priority and Health Status](open-issues-by-priority-and-health-status.md)
 - [OpenAPI API Finder](openapi-api-finder.md)

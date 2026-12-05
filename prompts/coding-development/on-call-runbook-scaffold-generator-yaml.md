@@ -1,7 +1,7 @@
 # On-Call Runbook Scaffold Generator (YAML)
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -114,4 +114,4 @@
 >       priority: high | medium | low
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

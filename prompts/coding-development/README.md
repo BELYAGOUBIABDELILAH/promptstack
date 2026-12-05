@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1387 prompts in this category**
+**1388 prompts in this category**
 
 ## Table of Contents
 
@@ -884,6 +884,7 @@
 - [Note Guru](note-guru.md)
 - [Observability taste](observability-taste.md)
 - [Omniroute bulk input key converter (cf)](omniroute-bulk-input-key-converter-cf.md)
+- [On-Call Runbook Scaffold Generator (YAML)](on-call-runbook-scaffold-generator-yaml.md)
 - [One-Click Design Mockup Creator](one-click-design-mockup-creator.md)
 - [One-Shot Copy-Paste Version with Proper Formatting](one-shot-copy-paste-version-with-proper-formatting.md)
 - [Open Access Data Finder](open-access-data-finder.md)

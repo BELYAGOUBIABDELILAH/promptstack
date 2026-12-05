@@ -14192,6 +14192,60 @@
     "snippet": "Ask me for input data in next chat message. I want you to format lines in this pattern * derekstates70 ''1111111'' key ''2222222'' * jennyho666 ''3333333'' key ''4444444'' into t"
   },
   {
+    "id": "opl_f92d547605fb",
+    "title": "On-Call Runbook Scaffold Generator (YAML)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "on-call-runbook-scaffold-generator-yaml",
+    "variables": [
+      {
+        "name": "architecture",
+        "default": "stateless Node.js service on Kubernetes, 6 pods, PostgreSQL primary with one replica, Redis cache, calls an external payment provider"
+      },
+      {
+        "name": "comms",
+        "default": "#inc-checkout Slack channel, customer support lead, public status page"
+      },
+      {
+        "name": "contacts",
+        "default": "primary on-call (payments team), secondary on-call, payments team lead, database on-call from platform team, payment provider support line"
+      },
+      {
+        "name": "deploy",
+        "default": "Argo CD sync from main, roughly 10 deploys a week, feature flags in LaunchDarkly"
+      },
+      {
+        "name": "gaps",
+        "default": "no alert on certificate expiry yet, replica lag is not graphed"
+      },
+      {
+        "name": "incidents",
+        "default": "payment provider timeouts, database connection pool exhaustion, bad deploys, Redis eviction storms, certificate expiry"
+      },
+      {
+        "name": "purpose",
+        "default": "handles cart checkout and payment authorization for the web shop and mobile app"
+      },
+      {
+        "name": "service",
+        "default": "checkout-api"
+      },
+      {
+        "name": "slo",
+        "default": "about 40 requests per second at peak, 99.9 percent availability and p95 latency under 400 ms"
+      },
+      {
+        "name": "timezone",
+        "default": "Europe/Berlin, 24x7 on-call, weekly rotation"
+      },
+      {
+        "name": "tools",
+        "default": "Grafana dashboard 'Checkout Overview', Loki logs, PagerDuty, Argo CD for deploys, status page on Statuspage"
+      }
+    ],
+    "snippet": "role: > You are a senior site reliability engineer who has written and maintained on-call runbooks for web services, APIs, data pipelines, and background workers. You write r"
+  },
+  {
     "id": "opl_fa2fc0723ba8",
     "title": "One-Click Design Mockup Creator",
     "category": "Coding & Development",
@@ -22338,60 +22392,6 @@
     "slug": "note-taking-assistant-43fb78",
     "variables": [],
     "snippet": "I want you to act as a note-taking assistant for a lecture. Your task is to provide a detailed note list that includes examples from the lecture and focuses on notes that you belie"
-  },
-  {
-    "id": "opl_f92d547605fb",
-    "title": "On-Call Runbook Scaffold Generator (YAML)",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "on-call-runbook-scaffold-generator-yaml",
-    "variables": [
-      {
-        "name": "architecture",
-        "default": "stateless Node.js service on Kubernetes, 6 pods, PostgreSQL primary with one replica, Redis cache, calls an external payment provider"
-      },
-      {
-        "name": "comms",
-        "default": "#inc-checkout Slack channel, customer support lead, public status page"
-      },
-      {
-        "name": "contacts",
-        "default": "primary on-call (payments team), secondary on-call, payments team lead, database on-call from platform team, payment provider support line"
-      },
-      {
-        "name": "deploy",
-        "default": "Argo CD sync from main, roughly 10 deploys a week, feature flags in LaunchDarkly"
-      },
-      {
-        "name": "gaps",
-        "default": "no alert on certificate expiry yet, replica lag is not graphed"
-      },
-      {
-        "name": "incidents",
-        "default": "payment provider timeouts, database connection pool exhaustion, bad deploys, Redis eviction storms, certificate expiry"
-      },
-      {
-        "name": "purpose",
-        "default": "handles cart checkout and payment authorization for the web shop and mobile app"
-      },
-      {
-        "name": "service",
-        "default": "checkout-api"
-      },
-      {
-        "name": "slo",
-        "default": "about 40 requests per second at peak, 99.9 percent availability and p95 latency under 400 ms"
-      },
-      {
-        "name": "timezone",
-        "default": "Europe/Berlin, 24x7 on-call, weekly rotation"
-      },
-      {
-        "name": "tools",
-        "default": "Grafana dashboard 'Checkout Overview', Loki logs, PagerDuty, Argo CD for deploys, status page on Statuspage"
-      }
-    ],
-    "snippet": "role: > You are a senior site reliability engineer who has written and maintained on-call runbooks for web services, APIs, data pipelines, and background workers. You write r"
   },
   {
     "id": "opl_127e1b9ff0ee",
