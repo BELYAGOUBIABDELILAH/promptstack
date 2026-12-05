@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**770 prompts in this category**
+**769 prompts in this category**
 
 ## Table of Contents
 
@@ -435,7 +435,6 @@
 - [Luxury Ski Resort Selfie Scene Description](luxury-ski-resort-selfie-scene-description.md)
 - [Luxury Sunscreen Skincare Commercial (Vertical Video)](luxury-sunscreen-skincare-commercial-vertical-video.md)
 - [Macro Photo of a Moss Terrarium with a Tiny Cabin and Waterfall](macro-photo-of-a-moss-terrarium-with-a-tiny-cabin-and-waterfall.md)
-- [Macro Photograph of Dewdrops on a Spider Web at Sunrise](macro-photograph-of-dewdrops-on-a-spider-web-at-sunrise.md)
 - [Makeup Artist](makeup-artist.md)
 - [Manhattan Mirage](manhattan-mirage.md)
 - [Marquetry Wood Inlay Panel of Hot Air Balloons over Rolling Hills at Sunrise](marquetry-wood-inlay-panel-of-hot-air-balloons-over-rolling-hills-at-sunrise.md)

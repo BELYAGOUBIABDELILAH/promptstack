@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**207 prompts in this category**
+**208 prompts in this category**
 
 ## Table of Contents
 
@@ -122,6 +122,7 @@
 - [LinkedIn: Experience optimization prompt](linkedin-experience-optimization-prompt.md)
 - [Linux Desktop Automation](linux-desktop-automation.md)
 - [Lunch atop a Skyscraper - Robotic Power Armor Recreation](lunch-atop-a-skyscraper-robotic-power-armor-recreation.md)
+- [Macro Photograph of Dewdrops on a Spider Web at Sunrise](macro-photograph-of-dewdrops-on-a-spider-web-at-sunrise.md)
 - [Magician](magician.md)
 - [Master Prompt Engineer](master-prompt-engineer.md)
 - [Mastering Leadership:](mastering-leadership.md)
