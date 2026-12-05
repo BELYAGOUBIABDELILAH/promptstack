@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**210 prompts in this category**
+**211 prompts in this category**
 
 ## Table of Contents
 
@@ -12,6 +12,7 @@
 - [3D Cartoon Animation: Baby Bunny Adventure](3d-cartoon-animation-baby-bunny-adventure.md)
 - [90s Editorial Power Dressing Portrait](90s-editorial-power-dressing-portrait.md)
 - [Act as a Home Move Planner and Countdown Coach](act-as-a-home-move-planner-and-countdown-coach.md)
+- [Act as a Personal Capsule Wardrobe Stylist](act-as-a-personal-capsule-wardrobe-stylist.md)
 - [Act as a Slow Travel Rail Journey Planner](act-as-a-slow-travel-rail-journey-planner.md)
 - [Act as an FTTH Telecommunications Expert](act-as-an-ftth-telecommunications-expert.md)
 - [Advanced Text Converter for Large Datasets](advanced-text-converter-for-large-datasets.md)

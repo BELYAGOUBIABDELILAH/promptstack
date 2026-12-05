@@ -1,7 +1,7 @@
 # Act as a Personal Capsule Wardrobe Stylist
 
-**Category:** Marketing & Social  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -42,4 +42,4 @@
 > - If something essential is missing, make a sensible assumption and say so instead of asking many questions.
 
 ---
-[← Back to Marketing & Social](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)
