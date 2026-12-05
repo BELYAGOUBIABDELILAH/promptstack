@@ -51,7 +51,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 | [Image & Design](prompts/image-design) | 767 | Image generation, composition, and visual styling |
 | [Data & Analytics](prompts/data-analytics) | 311 | Data extraction, SQL queries, and metrics evaluation |
 | [Writing & Content](prompts/writing-content) | 279 | Editing, copywriting, storytelling, and translation |
-| [Marketing & Social](prompts/marketing-social) | 258 | Campaign copy, social posts, and audience research |
+| [Marketing & Social](prompts/marketing-social) | 259 | Campaign copy, social posts, and audience research |
 | [AI & Automation](prompts/ai-automation) | 213 | Agent prompts, workflow scripts, and system setup |
 | [General](prompts/general) | 160 | Everyday productivity, brainstorming, and utilities |
 | [Education & Learning](prompts/education-learning) | 99 | Explanations, study guides, and concept breakdowns |
@@ -63,7 +63,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 | [Sales & Business](prompts/sales-business) | 30 | Outreach emails, pitch decks, and discovery questions |
 | [Games & Fun](prompts/games-fun) | 29 | Interactive games, roleplay, and trivia |
 | [Product & Strategy](prompts/product-strategy) | 29 | Feature specs, roadmaps, and competitive analysis |
-| [Travel & Places](prompts/travel-places) | 15 | Itineraries, city guides, and travel planning |
+| [Travel & Places](prompts/travel-places) | 14 | Itineraries, city guides, and travel planning |
 | [Food & Recipes](prompts/food-recipes) | 7 | Recipe generation, meal ideas, and cooking advice |
 | [Philosophy & Humanities](prompts/philosophy-humanities) | 1 | Ethics, philosophy, and critical thinking |
 

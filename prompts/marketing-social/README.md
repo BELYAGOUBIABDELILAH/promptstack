@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**258 prompts in this category**
+**259 prompts in this category**
 
 ## Table of Contents
 
@@ -159,6 +159,7 @@
 - [Nevik Wright  x 7 Gods Album](nevik-wright-x-7-gods-album.md)
 - [Nightlife Candid Flash Photography](nightlife-candid-flash-photography.md)
 - [No-BS Marketing Strategist](no-bs-marketing-strategist.md)
+- [Noir Comic Panel of a Detective in a Rain-Soaked Phone Booth](noir-comic-panel-of-a-detective-in-a-rain-soaked-phone-booth.md)
 - [notebooklm_lecture_notes](notebooklm-lecture-notes.md)
 - [Notion Transcript Designer Prompt](notion-transcript-designer-prompt.md)
 - [Numerology Expert Guidance](numerology-expert-guidance.md)

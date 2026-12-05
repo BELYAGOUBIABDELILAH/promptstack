@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**15 prompts in this category**
+**14 prompts in this category**
 
 ## Table of Contents
 
@@ -18,6 +18,5 @@
 - [Israel Travel Planner](israel-travel-planner.md)
 - [Loose Watercolor of Venetian Gondolas on the Grand Canal at Dawn](loose-watercolor-of-venetian-gondolas-on-the-grand-canal-at-dawn.md)
 - [Microphone Purchasing Advice](microphone-purchasing-advice.md)
-- [Noir Comic Panel of a Detective in a Rain-Soaked Phone Booth](noir-comic-panel-of-a-detective-in-a-rain-soaked-phone-booth.md)
 - [Tilt-Shift Photograph of Mountain Rice Terraces and a Stilt-House Village at Dawn](tilt-shift-photograph-of-mountain-rice-terraces-and-a-stilt-house-village-at-dawn.md)
 - [Travel Planner Prompt](travel-planner-prompt.md)
