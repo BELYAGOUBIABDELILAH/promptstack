@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 36,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_7bafe2ad5183",
+      "slug": "technical-documentation-writer",
+      "title": "Technical Documentation Writer",
+      "category": "Documentation",
+      "folder": "documentation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7bafe2ad5183.json"
+    },
     {
       "id": "opl_2d9aff704bb1",
       "slug": "technical-writing-questions",
@@ -997,15 +1006,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c1d2440353a8.json"
-    },
-    {
-      "id": "opl_f862f5aa3437",
-      "slug": "trace-function-usage-across-codebase",
-      "title": "Trace Function Usage Across Codebase",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f862f5aa3437.json"
     }
   ]
 }

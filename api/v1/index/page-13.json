@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 13,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prompts": [
+    {
+      "id": "opl_fa49d2255896",
+      "slug": "dibujo-minimal",
+      "title": "DIBUJO MINIMAL",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fa49d2255896.json"
+    },
     {
       "id": "opl_d5ff2cb33dac",
       "slug": "dicompress-dual-language-semantic-hypercompressor",
@@ -1167,24 +1176,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4d100c479074.json"
-    },
-    {
-      "id": "opl_ba03f2db4d26",
-      "slug": "echo-innovation",
-      "title": "Echo innovation",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "insert_here",
-          "default": null
-        },
-        {
-          "name": "number",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ba03f2db4d26.json"
     }
   ]
 }

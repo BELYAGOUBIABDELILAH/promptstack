@@ -7484,6 +7484,56 @@
     "snippet": "--- name: comprehensive-web-application-development-with-security-and-performance-optimization description: Guide to building a full-stack web application with secure user authenti"
   },
   {
+    "id": "opl_c71b1717acb5",
+    "title": "Conference Talk Slide Outline Builder (JSON)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "conference-talk-slide-outline-builder-json",
+    "variables": [
+      {
+        "name": "audience",
+        "default": "mid-level backend and platform engineers; mixed experience with LaunchDarkly-style tools"
+      },
+      {
+        "name": "avoid",
+        "default": "vendor pitch, deep SDK code walkthrough, hiring pitch"
+      },
+      {
+        "name": "constraints",
+        "default": "no video embeds; max ~25 slides; I speak a bit fast when nervous"
+      },
+      {
+        "name": "cta",
+        "default": "try a kill-switch drill in your next on-call week"
+      },
+      {
+        "name": "format",
+        "default": "single speaker, on-stage with slides, optional live CLI demo"
+      },
+      {
+        "name": "length",
+        "default": "30"
+      },
+      {
+        "name": "material",
+        "default": "war story of a flag that stayed at 100% for 6 weeks; 2-minute CLI demo toggling a read-path flag; one diagram of flag lifecycle"
+      },
+      {
+        "name": "must",
+        "default": "why flags fail in prod, a simple ownership model, one war story, three rules to take home"
+      },
+      {
+        "name": "title",
+        "default": "Shipping Feature Flags Without Melting Prod"
+      },
+      {
+        "name": "topic",
+        "default": "practical lessons from rolling out flags at a mid-size SaaS; focus on kill switches, ownership, and what broke"
+      }
+    ],
+    "snippet": "{ \"role\": \"You are a conference talk coach who has helped engineers, researchers, and practitioners turn messy expertise into clear 20 to 45 minute talks. You care about audience"
+  },
+  {
     "id": "opl_dd26d5863071",
     "title": "Consolidate Duplicate Code",
     "category": "Coding & Development",

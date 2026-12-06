@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 29,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_144f64e242db",
+      "slug": "prompt-engineering-expert",
+      "title": "Prompt Engineering Expert",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_144f64e242db.json"
+    },
     {
       "id": "opl_e80c3657ef46",
       "slug": "prompt-engineering-tool-ideas",
@@ -1021,15 +1030,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_719afe1d6748.json"
-    },
-    {
-      "id": "opl_bc6dda44bc46",
-      "slug": "rapid-prototyper-agent-role",
-      "title": "Rapid Prototyper Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc6dda44bc46.json"
     }
   ]
 }

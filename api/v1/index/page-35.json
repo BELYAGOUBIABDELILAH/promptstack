@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 35,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_597dca6af505",
+      "slug": "summarize-recent-changes-to-mr-issue",
+      "title": "Summarize Recent Changes to MR/Issue",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_597dca6af505.json"
+    },
     {
       "id": "opl_ac87293e2500",
       "slug": "what-does-chatgpt-knows-about-you",
@@ -1008,15 +1017,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_616d505792e6.json"
-    },
-    {
-      "id": "opl_7bafe2ad5183",
-      "slug": "technical-documentation-writer",
-      "title": "Technical Documentation Writer",
-      "category": "Documentation",
-      "folder": "documentation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7bafe2ad5183.json"
     }
   ]
 }

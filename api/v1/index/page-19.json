@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 19,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_b9e77faf0193",
+      "slug": "icelandic-black-sand-beach-church-at-golden-hour-image-to-video-animation",
+      "title": "Icelandic Black Sand Beach Church at Golden Hour (Image-to-Video Animation)",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "duration",
+          "default": "6"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b9e77faf0193.json"
+    },
     {
       "id": "opl_940b9026ef23",
       "slug": "icelandic-black-sand-beach-church-scene-concept-brief-builder",
@@ -1184,15 +1198,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f0fee19d20d7.json"
-    },
-    {
-      "id": "opl_7654b3647bfc",
-      "slug": "intricate-stippling-illustration-of-istanbul-street-scene",
-      "title": "Intricate Stippling Illustration of Istanbul Street Scene",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7654b3647bfc.json"
     }
   ]
 }

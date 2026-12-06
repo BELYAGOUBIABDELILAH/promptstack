@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 11,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prompts": [
+    {
+      "id": "opl_b6716ceb4714",
+      "slug": "creative-writing-exploring-inner-desires",
+      "title": "Creative Writing: Exploring Inner Desires",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b6716ceb4714.json"
+    },
     {
       "id": "opl_5e21df68371c",
       "slug": "cr-er-une-carte-mentale-pour-s-ance-d-id-ation",
@@ -1281,15 +1290,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c89622745f01.json"
-    },
-    {
-      "id": "opl_f06632cbf070",
-      "slug": "data-validator-agent-role",
-      "title": "Data Validator Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f06632cbf070.json"
     }
   ]
 }

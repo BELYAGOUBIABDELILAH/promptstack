@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 34,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_01a9b697898b",
+      "slug": "stakeholder-update",
+      "title": "Stakeholder Update",
+      "category": "Documentation",
+      "folder": "documentation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_01a9b697898b.json"
+    },
     {
       "id": "opl_134bf9066d9a",
       "slug": "stakeholder-x-ray",
@@ -1151,15 +1160,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_08866ab02e63.json"
-    },
-    {
-      "id": "opl_597dca6af505",
-      "slug": "summarize-recent-changes-to-mr-issue",
-      "title": "Summarize Recent Changes to MR/Issue",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_597dca6af505.json"
     }
   ]
 }

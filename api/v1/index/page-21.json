@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 21,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_24c242558fe5",
+      "slug": "kjv-harmony-companion",
+      "title": "KJV Harmony Companion",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_24c242558fe5.json"
+    },
     {
       "id": "opl_391cb510a0ec",
       "slug": "knowledge-base-documentation-software-finder",
@@ -1257,15 +1266,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_133043f33e3b.json"
-    },
-    {
-      "id": "opl_5c01bd6e80f5",
-      "slug": "listing-intelligence-engine",
-      "title": "Listing Intelligence Engine",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5c01bd6e80f5.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 18,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_b4165b440a5d",
+      "slug": "healing-grandma",
+      "title": "Healing Grandma",
+      "category": "Health & Wellness",
+      "folder": "health-wellness",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b4165b440a5d.json"
+    },
     {
       "id": "opl_5c4a2b100170",
       "slug": "health-metrics-calculator",
@@ -1145,20 +1154,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_38ddac9cecf1.json"
-    },
-    {
-      "id": "opl_b9e77faf0193",
-      "slug": "icelandic-black-sand-beach-church-at-golden-hour-image-to-video-animation",
-      "title": "Icelandic Black Sand Beach Church at Golden Hour (Image-to-Video Animation)",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "duration",
-          "default": "6"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b9e77faf0193.json"
     }
   ]
 }

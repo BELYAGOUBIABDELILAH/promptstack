@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 10,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-9.json",
   "prompts": [
+    {
+      "id": "opl_dc6e43ddd0d2",
+      "slug": "context-window-diagnostic-utility",
+      "title": "Context Window Diagnostic Utility",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dc6e43ddd0d2.json"
+    },
     {
       "id": "opl_e7b9afd7fee2",
       "slug": "context-aware-email-assistant",
@@ -1246,15 +1255,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ad896a1c6058.json"
-    },
-    {
-      "id": "opl_b6716ceb4714",
-      "slug": "creative-writing-exploring-inner-desires",
-      "title": "Creative Writing: Exploring Inner Desires",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b6716ceb4714.json"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1394 prompts in this category**
+**1395 prompts in this category**
 
 ## Table of Contents
 
@@ -315,6 +315,7 @@
 - [Comprehensive User Manual Creation for Multiple Modules](comprehensive-user-manual-creation-for-multiple-modules.md)
 - [Comprehensive VC Fundraising Analysis](comprehensive-vc-fundraising-analysis.md)
 - [Comprehensive Web Application Development with Security and Performance Optimization](comprehensive-web-application-development-with-security-and.md)
+- [Conference Talk Slide Outline Builder (JSON)](conference-talk-slide-outline-builder-json.md)
 - [Consolidate Duplicate Code](consolidate-duplicate-code.md)
 - [Context Data - Reformatter (Only)](context-data-reformatter-only.md)
 - [Context Data Chunker](context-data-chunker.md)

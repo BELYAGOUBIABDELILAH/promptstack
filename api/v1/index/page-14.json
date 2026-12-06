@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 14,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prompts": [
+    {
+      "id": "opl_ba03f2db4d26",
+      "slug": "echo-innovation",
+      "title": "Echo innovation",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "insert_here",
+          "default": null
+        },
+        {
+          "name": "number",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ba03f2db4d26.json"
+    },
     {
       "id": "opl_4311cb62a74b",
       "slug": "echoes-of-the-rust-age",
@@ -1209,28 +1227,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_90948faae56c.json"
-    },
-    {
-      "id": "opl_941c71576dcd",
-      "slug": "excel-formula-sensei",
-      "title": "Excel Formula Sensei",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "describe_the_data_or_cell_references_that_will_be_used",
-          "default": null
-        },
-        {
-          "name": "desired_calculation_or_task",
-          "default": null
-        },
-        {
-          "name": "mention_any_specific_requirements_or_constraints",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_941c71576dcd.json"
     }
   ]
 }

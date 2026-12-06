@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 24,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_76530a4b588b",
+      "slug": "mobile-app",
+      "title": "Mobile App",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_76530a4b588b.json"
+    },
     {
       "id": "opl_bd2528abb32c",
       "slug": "mobile-app-builder",
@@ -1043,15 +1052,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d9140c2d27dc.json"
-    },
-    {
-      "id": "opl_3b9b2541e071",
-      "slug": "never-open-the-door-for-the-quiet-ones-halloween-ghost-trick-or-treater-horror-short-15s-video",
-      "title": "Never Open the Door for the Quiet Ones: Halloween Ghost Trick-or-Treater Horror Short (15s Video)",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3b9b2541e071.json"
     }
   ]
 }

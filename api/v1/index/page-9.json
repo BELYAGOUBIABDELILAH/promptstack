@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 9,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
@@ -1095,6 +1095,56 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a90a68bed1b4.json"
     },
     {
+      "id": "opl_c71b1717acb5",
+      "slug": "conference-talk-slide-outline-builder-json",
+      "title": "Conference Talk Slide Outline Builder (JSON)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "audience",
+          "default": "mid-level backend and platform engineers; mixed experience with LaunchDarkly-style tools"
+        },
+        {
+          "name": "avoid",
+          "default": "vendor pitch, deep SDK code walkthrough, hiring pitch"
+        },
+        {
+          "name": "constraints",
+          "default": "no video embeds; max ~25 slides; I speak a bit fast when nervous"
+        },
+        {
+          "name": "cta",
+          "default": "try a kill-switch drill in your next on-call week"
+        },
+        {
+          "name": "format",
+          "default": "single speaker, on-stage with slides, optional live CLI demo"
+        },
+        {
+          "name": "length",
+          "default": "30"
+        },
+        {
+          "name": "material",
+          "default": "war story of a flag that stayed at 100% for 6 weeks; 2-minute CLI demo toggling a read-path flag; one diagram of flag lifecycle"
+        },
+        {
+          "name": "must",
+          "default": "why flags fail in prod, a simple ownership model, one war story, three rules to take home"
+        },
+        {
+          "name": "title",
+          "default": "Shipping Feature Flags Without Melting Prod"
+        },
+        {
+          "name": "topic",
+          "default": "practical lessons from rolling out flags at a mid-size SaaS; focus on kill switches, ownership, and what broke"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c71b1717acb5.json"
+    },
+    {
       "id": "opl_a21ed6233a78",
       "slug": "confident-nighttime-ootd-portrait",
       "title": "Confident Nighttime OOTD Portrait",
@@ -1292,15 +1342,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_87f08c2a8559.json"
-    },
-    {
-      "id": "opl_dc6e43ddd0d2",
-      "slug": "context-window-diagnostic-utility",
-      "title": "Context Window Diagnostic Utility",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dc6e43ddd0d2.json"
     }
   ]
 }

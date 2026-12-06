@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T17:21:05.961Z",
+  "last_updated": "2026-12-06T18:21:07.201Z",
   "page": 30,
   "per_page": 100,
-  "total": 3882,
+  "total": 3883,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_bc6dda44bc46",
+      "slug": "rapid-prototyper-agent-role",
+      "title": "Rapid Prototyper Agent Role",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc6dda44bc46.json"
+    },
     {
       "id": "opl_1fbed991d2fd",
       "slug": "rapper",
@@ -1189,15 +1198,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_67a863e395a4.json"
-    },
-    {
-      "id": "opl_502746dcff31",
-      "slug": "retro-futuristic-1970s-sci-fi",
-      "title": "Retro-futuristic 1970s sci-fi",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_502746dcff31.json"
     }
   ]
 }
