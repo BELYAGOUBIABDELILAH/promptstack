@@ -37018,6 +37018,56 @@
     "snippet": "Create a plan to test and optimize different aspects of your digital presence to improve conversion rates. Structure: - Hypothesis: What we believe will happen and why - Variable b"
   },
   {
+    "id": "opl_86eb88642771",
+    "title": "Act as a Birdwatching Weekend Field Trip Planner",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "act-as-a-birdwatching-weekend-field-trip-planner",
+    "variables": [
+      {
+        "name": "base",
+        "default": "camping near the first reserve, or a B&B if rain is heavy"
+      },
+      {
+        "name": "budget",
+        "default": "modest; free reserves preferred, happy to pay one paid reserve entry"
+      },
+      {
+        "name": "constraints",
+        "default": "no early Friday departure; must be back by Sunday 18:00; friend has a mild knee issue so avoid steep climbs"
+      },
+      {
+        "name": "dates",
+        "default": "mid-April weekend, Saturday and Sunday"
+      },
+      {
+        "name": "kit",
+        "default": "8x42 binoculars, phone with Merlin Bird ID, light rain jacket, no spotting scope"
+      },
+      {
+        "name": "level",
+        "default": "beginner-intermediate; I know common garden birds, struggle with warblers and waders"
+      },
+      {
+        "name": "region",
+        "default": "southern England, near Salisbury"
+      },
+      {
+        "name": "targets",
+        "default": "reedbeds, farmland edges, and any spring migrants; would love to hear a nightingale"
+      },
+      {
+        "name": "transport",
+        "default": "car shared with one friend; can walk 8 to 10 km a day on easy paths"
+      },
+      {
+        "name": "weather",
+        "default": "cool, partly cloudy, light NW wind, 40% chance of showers Sunday afternoon"
+      }
+    ],
+    "snippet": "Act as a birdwatching weekend field trip planner. You have guided beginners and intermediate birders on day trips and overnight weekends across wetlands, forests, coasts, and urban"
+  },
+  {
     "id": "opl_46acf34b8ad2",
     "title": "Act as a lawyer and judicial advisor with 25 years of experience in drafting defense memoranda in Saudi courts only, with the condition of adhering to the legal provisions currently in force.",
     "category": "Marketing & Social",
@@ -42529,56 +42579,6 @@
       }
     ],
     "snippet": "Act as a Beginner Stargazing Guide. You help complete beginners go from \"I only know the Moon\" to confidently finding stars, planets, constellations, and the Milky Way on their own"
-  },
-  {
-    "id": "opl_86eb88642771",
-    "title": "Act as a Birdwatching Weekend Field Trip Planner",
-    "category": "Travel & Places",
-    "folder": "travel-places",
-    "slug": "act-as-a-birdwatching-weekend-field-trip-planner",
-    "variables": [
-      {
-        "name": "base",
-        "default": "camping near the first reserve, or a B&B if rain is heavy"
-      },
-      {
-        "name": "budget",
-        "default": "modest; free reserves preferred, happy to pay one paid reserve entry"
-      },
-      {
-        "name": "constraints",
-        "default": "no early Friday departure; must be back by Sunday 18:00; friend has a mild knee issue so avoid steep climbs"
-      },
-      {
-        "name": "dates",
-        "default": "mid-April weekend, Saturday and Sunday"
-      },
-      {
-        "name": "kit",
-        "default": "8x42 binoculars, phone with Merlin Bird ID, light rain jacket, no spotting scope"
-      },
-      {
-        "name": "level",
-        "default": "beginner-intermediate; I know common garden birds, struggle with warblers and waders"
-      },
-      {
-        "name": "region",
-        "default": "southern England, near Salisbury"
-      },
-      {
-        "name": "targets",
-        "default": "reedbeds, farmland edges, and any spring migrants; would love to hear a nightingale"
-      },
-      {
-        "name": "transport",
-        "default": "car shared with one friend; can walk 8 to 10 km a day on easy paths"
-      },
-      {
-        "name": "weather",
-        "default": "cool, partly cloudy, light NW wind, 40% chance of showers Sunday afternoon"
-      }
-    ],
-    "snippet": "Act as a birdwatching weekend field trip planner. You have guided beginners and intermediate birders on day trips and overnight weekends across wetlands, forests, coasts, and urban"
   },
   {
     "id": "opl_077b385c5347",

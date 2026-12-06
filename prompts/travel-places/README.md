@@ -2,12 +2,11 @@
 
 [← Back to main index](../../README.md)
 
-**13 prompts in this category**
+**12 prompts in this category**
 
 ## Table of Contents
 
 - [Act as a Beginner Stargazing Guide](act-as-a-beginner-stargazing-guide.md)
-- [Act as a Birdwatching Weekend Field Trip Planner](act-as-a-birdwatching-weekend-field-trip-planner.md)
 - [Act as a Home Winterization Coach](act-as-a-home-winterization-coach.md)
 - [AI Front Desk Website for a Nairobi Hotel](ai-front-desk-website-for-a-nairobi-hotel.md)
 - [calm travel disruption assistant](calm-travel-disruption-assistant.md)

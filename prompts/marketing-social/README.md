@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**259 prompts in this category**
+**260 prompts in this category**
 
 ## Table of Contents
 
@@ -11,6 +11,7 @@
 - [1950s Diner Photo Transformation](1950s-diner-photo-transformation.md)
 - [3D Avatar Prompt](3d-avatar-prompt.md)
 - [A/B Testing Plan](a-b-testing-plan.md)
+- [Act as a Birdwatching Weekend Field Trip Planner](act-as-a-birdwatching-weekend-field-trip-planner.md)
 - [Act as a lawyer and judicial advisor with 25 years of experience in drafting defense memoranda in Saudi courts only, with the condition of adhering to the legal provisions currently in force.](act-as-a-lawyer-and-judicial-advisor-with-25-years-of-experience-in-drafting-defense-memoranda-in-saudi-courts-only-with-the-condition-of-adhering-to-the-legal-provisions-currently-in-force.md)
 - [Act as a Product Manager](act-as-a-product-manager.md)
 - [Act as an Etsy Niche Product Researcher](act-as-an-etsy-niche-product-researcher.md)

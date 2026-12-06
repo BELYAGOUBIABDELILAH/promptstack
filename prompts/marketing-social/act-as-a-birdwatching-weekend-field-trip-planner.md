@@ -1,7 +1,7 @@
 # Act as a Birdwatching Weekend Field Trip Planner
 
-**Category:** Travel & Places  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -38,4 +38,4 @@
 > - If something essential is missing (tide times, reserve opening hours), make a sensible assumption and say so instead of asking many questions.
 
 ---
-[← Back to Travel & Places](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)
