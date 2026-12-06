@@ -102310,6 +102310,7 @@ def main(argv):
 
 if __name__ == ""__main__"":
     sys.exit(main(sys.argv[1:]))",f (prompts.chat),TEXT,podcast-show-notes-structurer,coding-development,prompts/coding-development/podcast-show-notes-structurer.md
+SQL Index Recommendation Reviewer,Coding & Development,,f (prompts.chat),TEXT,sql-index-recommendation-reviewer,coding-development,prompts/coding-development/sql-index-recommendation-reviewer.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
