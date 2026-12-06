@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**762 prompts in this category**
+**761 prompts in this category**
 
 ## Table of Contents
 
@@ -611,7 +611,6 @@
 - [Rick And Morty](rick-and-morty.md)
 - [Ridiculous Conspiracy Theory](ridiculous-conspiracy-theory.md)
 - [Risk Ready - Disaster Scenario Prepper](risk-ready-disaster-scenario-prepper.md)
-- [Risograph Print of a Crowded Night Train Carriage](risograph-print-of-a-crowded-night-train-carriage.md)
 - [Risograph Print of Hot Air Balloons over Cappadocia's Fairy Chimneys at Sunrise](risograph-print-of-hot-air-balloons-over-cappadocia-s-fairy-chimneys-at-sunrise.md)
 - [Romantic Evening Café Portrait](romantic-evening-cafe-portrait.md)
 - [Rough Anime Crayon Doodle: Turn Any Character into a Scribbly Japanese-Style Sketch](rough-anime-crayon-doodle-turn-any-character-into-a-scribbly-japanese-style-sketch.md)

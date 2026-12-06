@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**219 prompts in this category**
+**220 prompts in this category**
 
 ## Table of Contents
 
@@ -176,6 +176,7 @@
 - [Retro Teal Food Truck Concept in a Sunny City Plaza (Lunchtime View)](retro-teal-food-truck-concept-in-a-sunny-city-plaza-lunchtim.md)
 - [Revenue Model & Unit Economics Analyzer](revenue-model-unit-economics-analyzer.md)
 - [Reverse-Engineering Vox's Hybrid Video Strategy](reverse-engineering-vox-s-hybrid-video-strategy.md)
+- [Risograph Print of a Crowded Night Train Carriage](risograph-print-of-a-crowded-night-train-carriage.md)
 - [Role: AI Image Prompt Engineering Specialist](role-ai-image-prompt-engineering-specialist.md)
 - [Romantic Rainy Scene Video](romantic-rainy-scene-video.md)
 - [sales and marketing strategy](sales-and-marketing-strategy.md)
