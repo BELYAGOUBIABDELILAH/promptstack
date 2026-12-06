@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-06T08:21:03.899Z",
+  "last_updated": "2026-12-06T09:20:56.680Z",
   "page": 31,
   "per_page": 100,
-  "total": 3879,
+  "total": 3880,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_0daaa42b7ceb",
+      "slug": "reverse-brief",
+      "title": "Reverse Brief",
+      "category": "General",
+      "folder": "general",
+      "variables": [
+        {
+          "name": "document",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0daaa42b7ceb.json"
+    },
     {
       "id": "opl_661380492bdf",
       "slug": "reverse-pitch-writer",
@@ -1168,32 +1182,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_850354c1eb69.json"
-    },
-    {
-      "id": "opl_b9255fb7381f",
-      "slug": "secteur-bancaire-cr-ation-d-un-texte-marketing-simple",
-      "title": "Secteur Bancaire - Création d’un texte marketing simple",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "atout_principal",
-          "default": null
-        },
-        {
-          "name": "nom_du_produit_financier",
-          "default": null
-        },
-        {
-          "name": "public_cible",
-          "default": null
-        },
-        {
-          "name": "valeur_ajoute_de_loffre",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b9255fb7381f.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T08:21:03.899Z",
+  "last_updated": "2026-12-06T09:20:56.680Z",
   "page": 30,
   "per_page": 100,
-  "total": 3879,
+  "total": 3880,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_af885a5aa281",
+      "slug": "rate-this-toilet",
+      "title": "Rate This Toilet",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_af885a5aa281.json"
+    },
     {
       "id": "opl_eac70d17303e",
       "slug": "react-next-js-frontend-architect",
@@ -1140,20 +1149,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e8902f5dc707.json"
-    },
-    {
-      "id": "opl_0daaa42b7ceb",
-      "slug": "reverse-brief",
-      "title": "Reverse Brief",
-      "category": "General",
-      "folder": "general",
-      "variables": [
-        {
-          "name": "document",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0daaa42b7ceb.json"
     }
   ]
 }

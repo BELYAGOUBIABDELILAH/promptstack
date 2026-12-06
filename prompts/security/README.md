@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**90 prompts in this category**
+**91 prompts in this category**
 
 ## Table of Contents
 
@@ -68,6 +68,7 @@
 - [LLM Configuration Tuner](llm-configuration-tuner.md)
 - [LLM Security](llm-security.md)
 - [Lost in [Country] with ChatGPT Image 2](lost-in-country-with-chatgpt-image-2.md)
+- [New Hire First Week Onboarding Plan Builder (YAML)](new-hire-first-week-onboarding-plan-builder-yaml.md)
 - [Odalisque](odalisque.md)
 - [Olympic Games Events Weekly Listings Prompt](olympic-games-events-weekly-listings-prompt.md)
 - [OPNSense Assistant](opnsense-assistant.md)

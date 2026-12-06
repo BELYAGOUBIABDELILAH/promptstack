@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-06T08:21:03.899Z",
+  "last_updated": "2026-12-06T09:20:56.680Z",
   "page": 39,
   "per_page": 100,
-  "total": 3879,
+  "total": 3880,
   "total_pages": 39,
   "next": null,
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_a5727a736fa8",
+      "slug": "website-creation-command",
+      "title": "Website Creation Command",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "designPreference",
+          "default": "modern"
+        },
+        {
+          "name": "platform",
+          "default": "WordPress"
+        },
+        {
+          "name": "websiteURL",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a5727a736fa8.json"
+    },
     {
       "id": "opl_aa8fcda2011a",
       "slug": "website-design-recreation-workflow",

@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-06T08:21:03.899Z",
+  "last_updated": "2026-12-06T09:20:56.680Z",
   "page": 25,
   "per_page": 100,
-  "total": 3879,
+  "total": 3880,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
@@ -24,6 +24,48 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fe6d1f5b61e3.json"
+    },
+    {
+      "id": "opl_1d73056c1957",
+      "slug": "new-hire-first-week-onboarding-plan-builder-yaml",
+      "title": "New Hire First Week Onboarding Plan Builder (YAML)",
+      "category": "Security",
+      "folder": "security",
+      "variables": [
+        {
+          "name": "availability",
+          "default": "I am in meetings most afternoons, mornings are free"
+        },
+        {
+          "name": "constraints",
+          "default": "laptop delivery can take two days, one teammate on holiday"
+        },
+        {
+          "name": "contribution",
+          "default": "answer simple tickets with a buddy reviewing replies"
+        },
+        {
+          "name": "role",
+          "default": "junior customer support specialist"
+        },
+        {
+          "name": "setup",
+          "default": "hybrid, office on Monday and Wednesday, remote the rest of the week"
+        },
+        {
+          "name": "start",
+          "default": "Monday 09:00, full time, Monday to Friday"
+        },
+        {
+          "name": "team",
+          "default": "six people in support, one team lead, works closely with the product team"
+        },
+        {
+          "name": "tools",
+          "default": "helpdesk tool, team chat, shared docs, internal knowledge base"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1d73056c1957.json"
     },
     {
       "id": "opl_4d1e6cd9e7c1",
@@ -1070,15 +1112,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f20b14f742f.json"
-    },
-    {
-      "id": "opl_f070b2219de4",
-      "slug": "optimize-large-data-reading-in-code",
-      "title": "Optimize Large Data Reading in Code",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f070b2219de4.json"
     }
   ]
 }

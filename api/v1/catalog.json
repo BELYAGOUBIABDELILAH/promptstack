@@ -41963,6 +41963,48 @@
     "snippet": "Create a stylized travel poster / graphic collage for ${country}. The main subject should be a stylish international tourist visiting ${country}, clearly presented as a traveler an"
   },
   {
+    "id": "opl_1d73056c1957",
+    "title": "New Hire First Week Onboarding Plan Builder (YAML)",
+    "category": "Security",
+    "folder": "security",
+    "slug": "new-hire-first-week-onboarding-plan-builder-yaml",
+    "variables": [
+      {
+        "name": "availability",
+        "default": "I am in meetings most afternoons, mornings are free"
+      },
+      {
+        "name": "constraints",
+        "default": "laptop delivery can take two days, one teammate on holiday"
+      },
+      {
+        "name": "contribution",
+        "default": "answer simple tickets with a buddy reviewing replies"
+      },
+      {
+        "name": "role",
+        "default": "junior customer support specialist"
+      },
+      {
+        "name": "setup",
+        "default": "hybrid, office on Monday and Wednesday, remote the rest of the week"
+      },
+      {
+        "name": "start",
+        "default": "Monday 09:00, full time, Monday to Friday"
+      },
+      {
+        "name": "team",
+        "default": "six people in support, one team lead, works closely with the product team"
+      },
+      {
+        "name": "tools",
+        "default": "helpdesk tool, team chat, shared docs, internal knowledge base"
+      }
+    ],
+    "snippet": "role: Thoughtful people manager and onboarding designer for small and mid-sized teams task: > Turn my notes about a new team member, their role, and my team into a complete first"
+  },
+  {
     "id": "opl_442409fe7cbf",
     "title": "Odalisque",
     "category": "Security",

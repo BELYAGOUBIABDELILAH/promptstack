@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-06T08:21:03.899Z",
+  "last_updated": "2026-12-06T09:20:56.680Z",
   "page": 32,
   "per_page": 100,
-  "total": 3879,
+  "total": 3880,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_b9255fb7381f",
+      "slug": "secteur-bancaire-cr-ation-d-un-texte-marketing-simple",
+      "title": "Secteur Bancaire - Création d’un texte marketing simple",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "atout_principal",
+          "default": null
+        },
+        {
+          "name": "nom_du_produit_financier",
+          "default": null
+        },
+        {
+          "name": "public_cible",
+          "default": null
+        },
+        {
+          "name": "valeur_ajoute_de_loffre",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b9255fb7381f.json"
+    },
     {
       "id": "opl_d59fc45f1841",
       "slug": "secteur-bancaire-email-professionnel",
@@ -1187,24 +1213,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6327a46d86bf.json"
-    },
-    {
-      "id": "opl_2f13263bb5ca",
-      "slug": "small-business-loan-broker-agent",
-      "title": "Small Business Loan Broker Agent",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "businessType",
-          "default": null
-        },
-        {
-          "name": "product",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2f13263bb5ca.json"
     }
   ]
 }

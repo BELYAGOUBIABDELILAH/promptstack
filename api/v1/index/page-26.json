@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T08:21:03.899Z",
+  "last_updated": "2026-12-06T09:20:56.680Z",
   "page": 26,
   "per_page": 100,
-  "total": 3879,
+  "total": 3880,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_f070b2219de4",
+      "slug": "optimize-large-data-reading-in-code",
+      "title": "Optimize Large Data Reading in Code",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f070b2219de4.json"
+    },
     {
       "id": "opl_4ec95395315e",
       "slug": "opus-driven-deep-thinking-system",
@@ -1193,15 +1202,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fb4ef32d106f.json"
-    },
-    {
-      "id": "opl_bd1b64e2c759",
-      "slug": "philosopher",
-      "title": "Philosopher",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bd1b64e2c759.json"
     }
   ]
 }

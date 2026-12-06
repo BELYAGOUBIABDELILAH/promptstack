@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-06T08:21:03.899Z",
+  "last_updated": "2026-12-06T09:20:56.680Z",
   "page": 38,
   "per_page": 100,
-  "total": 3879,
+  "total": 3880,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_bc708e924697",
+      "slug": "university-admission-interview-simulation",
+      "title": "University Admission Interview Simulation",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [
+        {
+          "name": "universityName",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc708e924697.json"
+    },
     {
       "id": "opl_044c526f663e",
       "slug": "update-agent-permissions",
@@ -1193,28 +1207,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_355c522c7346.json"
-    },
-    {
-      "id": "opl_a5727a736fa8",
-      "slug": "website-creation-command",
-      "title": "Website Creation Command",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "designPreference",
-          "default": "modern"
-        },
-        {
-          "name": "platform",
-          "default": "WordPress"
-        },
-        {
-          "name": "websiteURL",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a5727a736fa8.json"
     }
   ]
 }
