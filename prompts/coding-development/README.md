@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1392 prompts in this category**
+**1393 prompts in this category**
 
 ## Table of Contents
 
@@ -948,6 +948,7 @@
 - [Playwright E2E taste](playwright-e2e-taste.md)
 - [PLC Fault Tracer From an Operator Symptom](plc-fault-tracer-from-an-operator-symptom.md)
 - [PLC Program Reader](plc-program-reader.md)
+- [Podcast Show Notes Structurer](podcast-show-notes-structurer.md)
 - [Poetry Meter and Rhyme Checker](poetry-meter-and-rhyme-checker.md)
 - [Polemic](polemic.md)
 - [Policy Agent Client Manager](policy-agent-client-manager.md)

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T11:21:09.896Z",
+  "last_updated": "2026-12-06T12:21:06.722Z",
   "page": 31,
   "per_page": 100,
-  "total": 3881,
+  "total": 3882,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_2ce7ba2fed27",
+      "slug": "revenue-model-unit-economics-analyzer",
+      "title": "Revenue Model & Unit Economics Analyzer",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2ce7ba2fed27.json"
+    },
     {
       "id": "opl_e8902f5dc707",
       "slug": "revenue-performance-report",
@@ -1173,15 +1182,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_76afbd0bef7c.json"
-    },
-    {
-      "id": "opl_6d43288eb98c",
-      "slug": "secrets-parser",
-      "title": "Secrets Parser",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d43288eb98c.json"
     }
   ]
 }

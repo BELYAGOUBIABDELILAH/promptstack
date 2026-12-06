@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T11:21:09.896Z",
+  "last_updated": "2026-12-06T12:21:06.722Z",
   "page": 32,
   "per_page": 100,
-  "total": 3881,
+  "total": 3882,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_6d43288eb98c",
+      "slug": "secrets-parser",
+      "title": "Secrets Parser",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d43288eb98c.json"
+    },
     {
       "id": "opl_850354c1eb69",
       "slug": "secteur-bancaire-analyse-rapide-d-un-tableau-de-donn-es",
@@ -1204,15 +1213,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_96e84d4b44dd.json"
-    },
-    {
-      "id": "opl_2600025c1b61",
-      "slug": "small",
-      "title": "Small",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2600025c1b61.json"
     }
   ]
 }

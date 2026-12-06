@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T11:21:09.896Z",
+  "last_updated": "2026-12-06T12:21:06.722Z",
   "page": 38,
   "per_page": 100,
-  "total": 3881,
+  "total": 3882,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_bccfb0b4e33a",
+      "slug": "universal-llm-operating-guidelines",
+      "title": "Universal LLM Operating Guidelines",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bccfb0b4e33a.json"
+    },
     {
       "id": "opl_1ee9fb569d89",
       "slug": "universal-system-design-prompt",
@@ -1198,15 +1207,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_30df4c8727e3.json"
-    },
-    {
-      "id": "opl_ca7b581f6bf0",
-      "slug": "webgl-vfx-fluid-interaction-specialist",
-      "title": "WebGL VFX & Fluid Interaction Specialist",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ca7b581f6bf0.json"
     }
   ]
 }

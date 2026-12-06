@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T11:21:09.896Z",
+  "last_updated": "2026-12-06T12:21:06.722Z",
   "page": 34,
   "per_page": 100,
-  "total": 3881,
+  "total": 3882,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_134bf9066d9a",
+      "slug": "stakeholder-x-ray",
+      "title": "Stakeholder X-Ray",
+      "category": "Health & Wellness",
+      "folder": "health-wellness",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_134bf9066d9a.json"
+    },
     {
       "id": "opl_b4650db742c4",
       "slug": "stale-bug-issues-table",
@@ -1151,15 +1160,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_597dca6af505.json"
-    },
-    {
-      "id": "opl_ac87293e2500",
-      "slug": "what-does-chatgpt-knows-about-you",
-      "title": "Summarize Stored Knowledge and Preferences",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ac87293e2500.json"
     }
   ]
 }

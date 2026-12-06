@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T11:21:09.896Z",
+  "last_updated": "2026-12-06T12:21:06.722Z",
   "page": 28,
   "per_page": 100,
-  "total": 3881,
+  "total": 3882,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_64057fe75893",
+      "slug": "post-implementation-audit-agent-role",
+      "title": "Post-Implementation Audit Agent Role",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_64057fe75893.json"
+    },
     {
       "id": "opl_f00874aedb30",
       "slug": "post-mortem-report-author",
@@ -1239,15 +1248,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_144f64e242db.json"
-    },
-    {
-      "id": "opl_e80c3657ef46",
-      "slug": "prompt-engineering-tool-ideas",
-      "title": "Prompt Engineering Tool Ideas",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e80c3657ef46.json"
     }
   ]
 }

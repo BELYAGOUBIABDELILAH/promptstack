@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-06T11:21:09.896Z",
+  "last_updated": "2026-12-06T12:21:06.722Z",
   "page": 27,
   "per_page": 100,
-  "total": 3881,
+  "total": 3882,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
@@ -926,6 +926,108 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e6bdbb8ce13.json"
     },
     {
+      "id": "opl_bc879dbe039e",
+      "slug": "podcast-show-notes-structurer",
+      "title": "Podcast Show Notes Structurer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "call_to_action",
+          "default": null
+        },
+        {
+          "name": "chapter_1",
+          "default": null
+        },
+        {
+          "name": "chapter_2",
+          "default": null
+        },
+        {
+          "name": "duration",
+          "default": null
+        },
+        {
+          "name": "episode_number",
+          "default": null
+        },
+        {
+          "name": "episode_title",
+          "default": null
+        },
+        {
+          "name": "full_summary_paragraph",
+          "default": null
+        },
+        {
+          "name": "guest_bio",
+          "default": null
+        },
+        {
+          "name": "guest_name",
+          "default": null
+        },
+        {
+          "name": "host",
+          "default": null
+        },
+        {
+          "name": "music_credit",
+          "default": null
+        },
+        {
+          "name": "offset",
+          "default": null
+        },
+        {
+          "name": "platform",
+          "default": null
+        },
+        {
+          "name": "post_with_quote_or_takeaway",
+          "default": null
+        },
+        {
+          "name": "preview_summary_two_sentences",
+          "default": null
+        },
+        {
+          "name": "producer",
+          "default": null
+        },
+        {
+          "name": "quote",
+          "default": null
+        },
+        {
+          "name": "resource",
+          "default": null
+        },
+        {
+          "name": "show_name",
+          "default": null
+        },
+        {
+          "name": "speaker",
+          "default": null
+        },
+        {
+          "name": "sponsor_disclosure",
+          "default": null
+        },
+        {
+          "name": "time",
+          "default": null
+        },
+        {
+          "name": "url_or_check",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc879dbe039e.json"
+    },
+    {
       "id": "opl_3479ca451809",
       "slug": "poe-your-best-bud-chatbot",
       "title": "Poe - Your Best Bud Chatbot",
@@ -1186,15 +1288,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f4fd645131f3.json"
-    },
-    {
-      "id": "opl_64057fe75893",
-      "slug": "post-implementation-audit-agent-role",
-      "title": "Post-Implementation Audit Agent Role",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_64057fe75893.json"
     }
   ]
 }

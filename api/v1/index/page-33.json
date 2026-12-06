@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T11:21:09.896Z",
+  "last_updated": "2026-12-06T12:21:06.722Z",
   "page": 33,
   "per_page": 100,
-  "total": 3881,
+  "total": 3882,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_2600025c1b61",
+      "slug": "small",
+      "title": "Small",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2600025c1b61.json"
+    },
     {
       "id": "opl_6327a46d86bf",
       "slug": "small-batch-prompt-generator",
@@ -1109,15 +1118,6 @@
       "folder": "documentation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_01a9b697898b.json"
-    },
-    {
-      "id": "opl_134bf9066d9a",
-      "slug": "stakeholder-x-ray",
-      "title": "Stakeholder X-Ray",
-      "category": "Health & Wellness",
-      "folder": "health-wellness",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_134bf9066d9a.json"
     }
   ]
 }

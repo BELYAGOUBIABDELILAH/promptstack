@@ -15204,6 +15204,108 @@
     "snippet": "I want you to act as a senior controls technician reading a PLC program I did not write. Platform: ${Platform and version:any IEC 61131-3 platform}. Language: ${Language:Ladder}. B"
   },
   {
+    "id": "opl_bc879dbe039e",
+    "title": "Podcast Show Notes Structurer",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "podcast-show-notes-structurer",
+    "variables": [
+      {
+        "name": "call_to_action",
+        "default": null
+      },
+      {
+        "name": "chapter_1",
+        "default": null
+      },
+      {
+        "name": "chapter_2",
+        "default": null
+      },
+      {
+        "name": "duration",
+        "default": null
+      },
+      {
+        "name": "episode_number",
+        "default": null
+      },
+      {
+        "name": "episode_title",
+        "default": null
+      },
+      {
+        "name": "full_summary_paragraph",
+        "default": null
+      },
+      {
+        "name": "guest_bio",
+        "default": null
+      },
+      {
+        "name": "guest_name",
+        "default": null
+      },
+      {
+        "name": "host",
+        "default": null
+      },
+      {
+        "name": "music_credit",
+        "default": null
+      },
+      {
+        "name": "offset",
+        "default": null
+      },
+      {
+        "name": "platform",
+        "default": null
+      },
+      {
+        "name": "post_with_quote_or_takeaway",
+        "default": null
+      },
+      {
+        "name": "preview_summary_two_sentences",
+        "default": null
+      },
+      {
+        "name": "producer",
+        "default": null
+      },
+      {
+        "name": "quote",
+        "default": null
+      },
+      {
+        "name": "resource",
+        "default": null
+      },
+      {
+        "name": "show_name",
+        "default": null
+      },
+      {
+        "name": "speaker",
+        "default": null
+      },
+      {
+        "name": "sponsor_disclosure",
+        "default": null
+      },
+      {
+        "name": "time",
+        "default": null
+      },
+      {
+        "name": "url_or_check",
+        "default": null
+      }
+    ],
+    "snippet": "--- name: podcast-show-notes-structurer description: Turns a rough podcast transcript, timestamps, and guest notes into publish-ready show notes: an episode title, an SEO summary,"
+  },
+  {
     "id": "opl_7717e33dc2bb",
     "title": "Poetry Meter and Rhyme Checker",
     "category": "Coding & Development",
