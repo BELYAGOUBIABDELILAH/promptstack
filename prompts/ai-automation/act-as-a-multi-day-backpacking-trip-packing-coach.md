@@ -1,7 +1,7 @@
 # Act as a Multi-Day Backpacking Trip Packing Coach
 
-**Category:** Travel & Places  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -43,4 +43,4 @@
 > - If a critical detail is missing, make a sensible assumption and say so instead of asking many questions.
 
 ---
-[← Back to Travel & Places](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)

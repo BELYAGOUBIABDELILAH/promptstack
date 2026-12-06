@@ -2,14 +2,13 @@
 
 [← Back to main index](../../README.md)
 
-**14 prompts in this category**
+**13 prompts in this category**
 
 ## Table of Contents
 
 - [Act as a Beginner Stargazing Guide](act-as-a-beginner-stargazing-guide.md)
 - [Act as a Birdwatching Weekend Field Trip Planner](act-as-a-birdwatching-weekend-field-trip-planner.md)
 - [Act as a Home Winterization Coach](act-as-a-home-winterization-coach.md)
-- [Act as a Multi-Day Backpacking Trip Packing Coach](act-as-a-multi-day-backpacking-trip-packing-coach.md)
 - [AI Front Desk Website for a Nairobi Hotel](ai-front-desk-website-for-a-nairobi-hotel.md)
 - [calm travel disruption assistant](calm-travel-disruption-assistant.md)
 - [Consistent Car Block for a Multi-Clip Nigerian Family Road Trip Video](consistent-car-block-for-a-multi-clip-nigerian-family-road-trip-video.md)
