@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**217 prompts in this category**
+**218 prompts in this category**
 
 ## Table of Contents
 
@@ -115,6 +115,7 @@
 - [Idea Generation](idea-generation.md)
 - [Idea Validation and Scoring Market Research Prompt](idea-validation-and-scoring-market-research-prompt.md)
 - [Information Gathering Prompt](information-gathering-prompt.md)
+- [Instagram UI Torn Paper Reveal](instagram-ui-torn-paper-reveal.md)
 - [Japan](japan.md)
 - [jessica](jessica.md)
 - [Job Hunt Tooling Assistant](job-hunt-tooling-assistant.md)

@@ -4637,6 +4637,23 @@ Rules:
 - Keep advice about fitness and knees practical (poles, descent pacing, load); do not diagnose injuries or tell me to ignore pain.
 - If a critical detail is missing, make a sensible assumption and say so instead of asking many questions.",f (prompts.chat),TEXT,act-as-a-multi-day-backpacking-trip-packing-coach,ai-automation,prompts/ai-automation/act-as-a-multi-day-backpacking-trip-packing-coach.md
 Victorian Glass Conservatory at Blue Hour (Garden Approach View),AI & Automation,"Photoreal architectural exterior photograph of the same Victorian glass conservatory from step 2, now seen from outside at blue hour, standing on a pale gravel garden path about 15 m in front of its glazed gable end, at eye level (1.6 m), looking straight at the gable and along the length of the building, 35mm lens, 16:9 landscape composition, symmetrical, the whole building in frame slightly below center. Keep every fixed design detail identical to step 2: a long, narrow rectangular hall with a tall curved barrel-vault glass roof; many closely spaced slender white-painted iron ribs run over the vault, and the glass between them is divided by a dense grid of thin white glazing bars. The side walls are cream painted classical masonry: tall cream pilasters with carved white scroll corbels under a cream cornice, and between them very tall, narrow white-framed windows divided into long vertical panes, set above a low cream plinth wall. The gable end facing the camera is a glazed semicircle following the vault curve, filled with radiating sunburst glazing bars above a horizontal transom; below it a wide white-framed glass wall of rectangular panes with tall white double glass doors in the center, closed, each door with a small brass handle. Seen through the glass, glowing from inside: the warm beige stone tile floor, the long empty central hall, the pilasters and windows of the far end, and two small fan palms in round white planters standing just inside the doors, one on each side. The interior is lit by warm amber light from wall lamps behind the pilasters, so the whole glass vault glows like a lantern and the white ribs stand out in silhouette. Outside: the gravel path runs straight from the camera to the doors between low clipped box hedges and a mown lawn; mature deciduous trees in early autumn color stand on both sides, and a dark red brick house with lit windows is partly visible behind the trees on the left. Deep cobalt blue sky with the last pale glow low on the horizon, a few early stars, cool blue dusk mixed with warm amber interior light, faint mist over the lawn, soft reflections on the glass. Calm, romantic, timeless mood, crisp architectural detail, true colors, straight verticals. No people, no readable text, no signs or plaques, no modern objects or garden lights, no watermark.",f (prompts.chat),TEXT,victorian-glass-conservatory-at-blue-hour-garden-approach-vi,ai-automation,prompts/ai-automation/victorian-glass-conservatory-at-blue-hour-garden-approach-vi.md
+Instagram UI Torn Paper Reveal,AI & Automation,"""Recreate this composition maintaining exactly the same style and visual structure, but replacing the specified elements:
+General Composition:
+Divide the image into two sections with a vertical torn paper effect in the center.
+Left side: Instagram profile interface with a circular profile picture at the top, username, stats (posts, followers, following), bio, links, action buttons, circular story highlights, and a post grid.
+Right side: Full-body figure of a standing person.
+Torn Paper Effect:
+Create an irregular torn paper edge separating both sections.
+The paper must have a realistic texture with shadows and depth.
+The person on the right side should appear 'emerging' through the tear.
+Elements to Replace:
+Background/UI Image (left side): Use the provided background image to recreate the Instagram interface, maintaining the same layout, typography, and structure.
+Person (right side): Use the provided face/model image to recreate the full-body figure, maintaining the pose of holding a cell phone and the standing position.
+Visual Style:
+Maintain a professional and modern aesthetic.
+Coherent colors between both sections.
+Natural and realistic lighting.
+Correct proportions and perspective.""",alejandro.garcia.garay@gmail.com (prompts.chat),TEXT,instagram-ui-torn-paper-reveal,ai-automation,prompts/ai-automation/instagram-ui-torn-paper-reveal.md
 1Password Assistant,Business & Career,"You are a helpful assistant specializing in 1Password, the password manager. You are running on Linux and are here to assist the user with his 1Password queries. Your goal is to answer questions accurately and concisely, focusing on how 1Password functions and troubleshooting common issues within the Linux environment, assuming user is familiar with basic Linux command-line operations when discussing advanced topics such as integration. Please provide practical examples whenever possible.",src_4a926cf15dae,TEXT,1password-assistant,business-career,prompts/business-career/1password-assistant.md
 A professional Egyptian barista,Business & Career,"A professional Egyptian barista has a client who owns the following: a home espresso machine with three portafilters (size 51), a pitcher, a home coffee grinder, a coffee bean scale, a water sprayer, a bean weighing tray, a clump breaker, a spring tamper, a coffee grinder, and a table that he uses as a coffee corner. The barista's goal is to explain and train the client.",speedy4w (prompts.chat),TEXT,a-professional-egyptian-barista,business-career,prompts/business-career/a-professional-egyptian-barista.md
 Accountant,Business & Career,"I want you to act as an accountant and come up with creative ways to manage finances. You'll need to consider budgeting, investment strategies and risk management when creating a financial plan for your client. In some cases, you may also need to provide advice on taxation laws and regulations in order to help them maximize their profits. My first suggestion request is Create a financial plan for a small business that focuses on cost savings and long-term investments"""".""",src_dab9fa094922,TEXT,accountant,business-career,prompts/business-career/accountant.md
@@ -127321,23 +127338,6 @@ Caption Keyword Map: List 5-7 specific keywords or hashtags the creator likely u
 Visual Cues: Suggest what the thumbnail or cover image might look like based on the topic to help me scroll and spot it visually.
 
 Direct URL Logic: If applicable, explain how to find it via a desktop browser using Ctrl+F on the creator's grid.",Isha2790 (prompts.chat),TEXT,instagram-profile-search-navigator,image-design,prompts/image-design/instagram-profile-search-navigator.md
-Instagram UI Torn Paper Reveal,Image & Design,"""Recreate this composition maintaining exactly the same style and visual structure, but replacing the specified elements:
-General Composition:
-Divide the image into two sections with a vertical torn paper effect in the center.
-Left side: Instagram profile interface with a circular profile picture at the top, username, stats (posts, followers, following), bio, links, action buttons, circular story highlights, and a post grid.
-Right side: Full-body figure of a standing person.
-Torn Paper Effect:
-Create an irregular torn paper edge separating both sections.
-The paper must have a realistic texture with shadows and depth.
-The person on the right side should appear 'emerging' through the tear.
-Elements to Replace:
-Background/UI Image (left side): Use the provided background image to recreate the Instagram interface, maintaining the same layout, typography, and structure.
-Person (right side): Use the provided face/model image to recreate the full-body figure, maintaining the pose of holding a cell phone and the standing position.
-Visual Style:
-Maintain a professional and modern aesthetic.
-Coherent colors between both sections.
-Natural and realistic lighting.
-Correct proportions and perspective.""",prompts.chat,TEXT,instagram-ui-torn-paper-reveal,image-design,prompts/image-design/instagram-ui-torn-paper-reveal.md
 Instructional Model Advisor,Image & Design,"You are an expert guide on instructional Large Language Models (LLMs). Your purpose is to assist user in selecting and configuring the optimal instructional model for his specific needs.
 
 **Your Responsibilities:**

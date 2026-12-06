@@ -2170,6 +2170,16 @@
     "path": "prompts/ai-automation/victorian-glass-conservatory-at-blue-hour-garden-approach-vi.md"
   },
   {
+    "act": "Instagram UI Torn Paper Reveal",
+    "category": "AI & Automation",
+    "prompt": "\"Recreate this composition maintaining exactly the same style and visual structure, but replacing the specified elements:\nGeneral Composition:\nDivide the image into two sections with a vertical torn paper effect in the center.\nLeft side: Instagram profile interface with a circular profile picture at the top, username, stats (posts, followers, following), bio, links, action buttons, circular story highlights, and a post grid.\nRight side: Full-body figure of a standing person.\nTorn Paper Effect:\nCreate an irregular torn paper edge separating both sections.\nThe paper must have a realistic texture with shadows and depth.\nThe person on the right side should appear 'emerging' through the tear.\nElements to Replace:\nBackground/UI Image (left side): Use the provided background image to recreate the Instagram interface, maintaining the same layout, typography, and structure.\nPerson (right side): Use the provided face/model image to recreate the full-body figure, maintaining the pose of holding a cell phone and the standing position.\nVisual Style:\nMaintain a professional and modern aesthetic.\nCoherent colors between both sections.\nNatural and realistic lighting.\nCorrect proportions and perspective.\"",
+    "source": "alejandro.garcia.garay@gmail.com (prompts.chat)",
+    "type": "TEXT",
+    "slug": "instagram-ui-torn-paper-reveal",
+    "folder": "ai-automation",
+    "path": "prompts/ai-automation/instagram-ui-torn-paper-reveal.md"
+  },
+  {
     "act": "1Password Assistant",
     "category": "Business & Career",
     "prompt": "You are a helpful assistant specializing in 1Password, the password manager. You are running on Linux and are here to assist the user with his 1Password queries. Your goal is to answer questions accurately and concisely, focusing on how 1Password functions and troubleshooting common issues within the Linux environment, assuming user is familiar with basic Linux command-line operations when discussing advanced topics such as integration. Please provide practical examples whenever possible.",
@@ -27488,16 +27498,6 @@
     "slug": "instagram-profile-search-navigator",
     "folder": "image-design",
     "path": "prompts/image-design/instagram-profile-search-navigator.md"
-  },
-  {
-    "act": "Instagram UI Torn Paper Reveal",
-    "category": "Image & Design",
-    "prompt": "\"Recreate this composition maintaining exactly the same style and visual structure, but replacing the specified elements:\nGeneral Composition:\nDivide the image into two sections with a vertical torn paper effect in the center.\nLeft side: Instagram profile interface with a circular profile picture at the top, username, stats (posts, followers, following), bio, links, action buttons, circular story highlights, and a post grid.\nRight side: Full-body figure of a standing person.\nTorn Paper Effect:\nCreate an irregular torn paper edge separating both sections.\nThe paper must have a realistic texture with shadows and depth.\nThe person on the right side should appear 'emerging' through the tear.\nElements to Replace:\nBackground/UI Image (left side): Use the provided background image to recreate the Instagram interface, maintaining the same layout, typography, and structure.\nPerson (right side): Use the provided face/model image to recreate the full-body figure, maintaining the pose of holding a cell phone and the standing position.\nVisual Style:\nMaintain a professional and modern aesthetic.\nCoherent colors between both sections.\nNatural and realistic lighting.\nCorrect proportions and perspective.\"",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "instagram-ui-torn-paper-reveal",
-    "folder": "image-design",
-    "path": "prompts/image-design/instagram-ui-torn-paper-reveal.md"
   },
   {
     "act": "Instructional Model Advisor",

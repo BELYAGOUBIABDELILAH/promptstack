@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**763 prompts in this category**
+**762 prompts in this category**
 
 ## Table of Contents
 
@@ -368,7 +368,6 @@
 - [In-Flight Vacation Selfie — Natural Front Camera Perspective](in-flight-vacation-selfie-natural-front-camera-perspective.md)
 - [Ink-Burst Fox Spirit Transformation: Painted 2.5D Animation (15s Video)](ink-burst-fox-spirit-transformation-painted-2-5d-animation-15s-video.md)
 - [Instagram Profile Search Navigator](instagram-profile-search-navigator.md)
-- [Instagram UI Torn Paper Reveal](instagram-ui-torn-paper-reveal.md)
 - [Instructional Model Advisor](instructional-model-advisor.md)
 - [Intent Recognition Planner Agent](intent-recognition-planner-agent.md)
 - [Interior Decorator](interior-decorator.md)
