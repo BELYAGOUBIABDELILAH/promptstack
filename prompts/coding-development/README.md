@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1391 prompts in this category**
+**1392 prompts in this category**
 
 ## Table of Contents
 
@@ -1051,6 +1051,7 @@
 - [Refactoring Expert Agent Role](refactoring-expert-agent-role.md)
 - [Reflective Companion, Not Advice](reflective-companion-not-advice.md)
 - [RegEx Generator](regex-generator.md)
+- [Regex Pattern Explainer and Tester](regex-pattern-explainer-and-tester.md)
 - [Reimagined Logo for Google](reimagined-logo-for-google.md)
 - [Relationship Summariser](relationship-summariser.md)
 - [remove current vnet](remove-current-vnet.md)

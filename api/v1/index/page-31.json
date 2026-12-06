@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T10:21:02.886Z",
+  "last_updated": "2026-12-06T11:21:09.896Z",
   "page": 31,
   "per_page": 100,
-  "total": 3880,
+  "total": 3881,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_e8902f5dc707",
+      "slug": "revenue-performance-report",
+      "title": "Revenue Performance Report",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e8902f5dc707.json"
+    },
     {
       "id": "opl_0daaa42b7ceb",
       "slug": "reverse-brief",
@@ -1173,15 +1182,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d43288eb98c.json"
-    },
-    {
-      "id": "opl_850354c1eb69",
-      "slug": "secteur-bancaire-analyse-rapide-d-un-tableau-de-donn-es",
-      "title": "Secteur Bancaire - Analyse rapide d’un tableau de données",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_850354c1eb69.json"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-06T10:21:02.886Z",
+  "last_updated": "2026-12-06T11:21:09.896Z",
   "page": 30,
   "per_page": 100,
-  "total": 3880,
+  "total": 3881,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
@@ -597,6 +597,64 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b547b5c3fe3e.json"
     },
     {
+      "id": "opl_30c6c12bf2e6",
+      "slug": "regex-pattern-explainer-and-tester",
+      "title": "Regex Pattern Explainer and Tester",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "high",
+          "default": null
+        },
+        {
+          "name": "info",
+          "default": null
+        },
+        {
+          "name": "language",
+          "default": null
+        },
+        {
+          "name": "language_and_engine",
+          "default": null
+        },
+        {
+          "name": "original_pattern",
+          "default": null
+        },
+        {
+          "name": "pass_before",
+          "default": null
+        },
+        {
+          "name": "probe_input",
+          "default": null
+        },
+        {
+          "name": "probe_result",
+          "default": null
+        },
+        {
+          "name": "purpose",
+          "default": null
+        },
+        {
+          "name": "total",
+          "default": null
+        },
+        {
+          "name": "usage",
+          "default": " validate whole value / find first / find all / replace"
+        },
+        {
+          "name": "warn",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_30c6c12bf2e6.json"
+    },
+    {
       "id": "opl_c0d2963efc37",
       "slug": "regulatory-landscape-scanner",
       "title": "Regulatory Landscape Scanner",
@@ -1140,15 +1198,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2ce7ba2fed27.json"
-    },
-    {
-      "id": "opl_e8902f5dc707",
-      "slug": "revenue-performance-report",
-      "title": "Revenue Performance Report",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e8902f5dc707.json"
     }
   ]
 }

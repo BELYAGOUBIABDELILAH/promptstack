@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T10:21:02.886Z",
+  "last_updated": "2026-12-06T11:21:09.896Z",
   "page": 35,
   "per_page": 100,
-  "total": 3880,
+  "total": 3881,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_6bd013212d07",
+      "slug": "summarize-this-whiteboard",
+      "title": "Summarize This Whiteboard",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6bd013212d07.json"
+    },
     {
       "id": "opl_a7496aa40382",
       "slug": "sun-drenched-outdoor-selfie-of-a-tattooed-female-subject-wit",
@@ -1008,15 +1017,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2d9aff704bb1.json"
-    },
-    {
-      "id": "opl_b40999a3e917",
-      "slug": "technical-writing-tools-advisor",
-      "title": "Technical Writing Tools Advisor",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b40999a3e917.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T10:21:02.886Z",
+  "last_updated": "2026-12-06T11:21:09.896Z",
   "page": 36,
   "per_page": 100,
-  "total": 3880,
+  "total": 3881,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_b40999a3e917",
+      "slug": "technical-writing-tools-advisor",
+      "title": "Technical Writing Tools Advisor",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b40999a3e917.json"
+    },
     {
       "id": "opl_114008352600",
       "slug": "technical-whitepaper-writer",
@@ -1002,15 +1011,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cf106018f032.json"
-    },
-    {
-      "id": "opl_6b5c41c2021a",
-      "slug": "trading-investing-simulation-platform",
-      "title": "Trading & Investing Simulation Platform",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6b5c41c2021a.json"
     }
   ]
 }
