@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T02:21:06.389Z",
+  "last_updated": "2026-12-06T03:21:05.439Z",
   "page": 29,
   "per_page": 100,
-  "total": 3878,
+  "total": 3879,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_1413f1c111bd",
+      "slug": "prompt-enhancer-concise",
+      "title": "Prompt Enhancer (concise)",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1413f1c111bd.json"
+    },
     {
       "id": "opl_eb04521cb11e",
       "slug": "prompt-example-adder",
@@ -1021,15 +1030,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_af885a5aa281.json"
-    },
-    {
-      "id": "opl_eac70d17303e",
-      "slug": "react-next-js-frontend-architect",
-      "title": "React / Next.js Frontend Architect",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eac70d17303e.json"
     }
   ]
 }

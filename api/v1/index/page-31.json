@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T02:21:06.389Z",
+  "last_updated": "2026-12-06T03:21:05.439Z",
   "page": 31,
   "per_page": 100,
-  "total": 3878,
+  "total": 3879,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_661380492bdf",
+      "slug": "reverse-pitch-writer",
+      "title": "Reverse Pitch Writer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_661380492bdf.json"
+    },
     {
       "id": "opl_aca0c7cd6961",
       "slug": "reverse-prompt",
@@ -1185,36 +1194,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b9255fb7381f.json"
-    },
-    {
-      "id": "opl_d59fc45f1841",
-      "slug": "secteur-bancaire-email-professionnel",
-      "title": "Secteur Bancaire - Email Professionnel",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "action attendue",
-          "default": null
-        },
-        {
-          "name": "object du mail",
-          "default": null
-        },
-        {
-          "name": "points clés",
-          "default": null
-        },
-        {
-          "name": "theme",
-          "default": null
-        },
-        {
-          "name": "type de client",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d59fc45f1841.json"
     }
   ]
 }

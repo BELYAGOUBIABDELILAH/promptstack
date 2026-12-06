@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T02:21:06.389Z",
+  "last_updated": "2026-12-06T03:21:05.439Z",
   "page": 30,
   "per_page": 100,
-  "total": 3878,
+  "total": 3879,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_eac70d17303e",
+      "slug": "react-next-js-frontend-architect",
+      "title": "React / Next.js Frontend Architect",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eac70d17303e.json"
+    },
     {
       "id": "opl_ded19277f3a5",
       "slug": "react-native-app-taste",
@@ -1145,15 +1154,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0daaa42b7ceb.json"
-    },
-    {
-      "id": "opl_661380492bdf",
-      "slug": "reverse-pitch-writer",
-      "title": "Reverse Pitch Writer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_661380492bdf.json"
     }
   ]
 }

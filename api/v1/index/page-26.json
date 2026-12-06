@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-06T02:21:06.389Z",
+  "last_updated": "2026-12-06T03:21:05.439Z",
   "page": 26,
   "per_page": 100,
-  "total": 3878,
+  "total": 3879,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
@@ -577,6 +577,68 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7d6035432f56.json"
     },
     {
+      "id": "opl_3f05ac71e54c",
+      "slug": "performance-self-review-evidence-builder-yaml",
+      "title": "Performance Self-Review Evidence Builder (YAML)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "accomplishments",
+          "default": "led onboarding redesign that cut time-to-first-value from 14 minutes to about 6 minutes; created a settings component library adopted by 3 squads; ran biweekly critiques; mentored Alex and Sam; partnered with research on 8 user interviews"
+        },
+        {
+          "name": "artifacts",
+          "default": "Figma onboarding file, A/B readout slide, critique notes folder, mentee 1:1 docs — links not pasted"
+        },
+        {
+          "name": "collab",
+          "default": "weekly with growth PM and two eng leads; conflict with marketing on launch visuals that we resolved with a shared brief; positive note from support lead about fewer how-to tickets"
+        },
+        {
+          "name": "company",
+          "default": "B2B SaaS, about 180 people, hybrid, performance cycle is annual with a mid-year check-in"
+        },
+        {
+          "name": "feedback",
+          "default": "manager says I raise the craft bar; eng wants earlier involvement on edge cases; peer said critiques feel safe; I was told to say no more often to ad-hoc requests"
+        },
+        {
+          "name": "goals",
+          "default": "ship the new onboarding flow, reduce design debt on settings, mentor two juniors, improve design-eng handoff"
+        },
+        {
+          "name": "grow",
+          "default": "executive storytelling, facilitation for multi-squad workshops, basic SQL for self-serve metrics"
+        },
+        {
+          "name": "metrics",
+          "default": "onboarding completion +18 percent in A/B test; design QA bugs down about 30 percent on settings; 2 mentees both promoted to next level; handoff checklist used on 12 launches"
+        },
+        {
+          "name": "misses",
+          "default": "design system docs still thin; I overcommitted in Q2 and slipped a research readout by 3 weeks; still avoid presenting to the exec forum"
+        },
+        {
+          "name": "next",
+          "default": "own the end-to-end activation journey, propose a design quality OKR, maybe explore a lead track"
+        },
+        {
+          "name": "period",
+          "default": "January 2026 to October 2026"
+        },
+        {
+          "name": "role",
+          "default": "Staff product designer, mid-level, reporting to Head of Design"
+        },
+        {
+          "name": "tone",
+          "default": "confident but not hype, first person, concrete over adjectives"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f05ac71e54c.json"
+    },
+    {
       "id": "opl_1ac6b60fe3ca",
       "slug": "performance-tuning-agent-role",
       "title": "Performance Tuning Agent Role",
@@ -1140,15 +1202,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bd1b64e2c759.json"
-    },
-    {
-      "id": "opl_1dc998f66e8e",
-      "slug": "philosopher-worldview-breakdown-framework",
-      "title": "Philosopher Worldview Breakdown Framework",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1dc998f66e8e.json"
     }
   ]
 }

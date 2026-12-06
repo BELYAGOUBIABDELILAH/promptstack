@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1388 prompts in this category**
+**1389 prompts in this category**
 
 ## Table of Contents
 
@@ -918,6 +918,7 @@
 - [PDF Shareholder Extractor](pdf-shareholder-extractor.md)
 - [PDF Viewer](pdf-viewer.md)
 - [Performance Debugging Assistant](performance-debugging-assistant.md)
+- [Performance Self-Review Evidence Builder (YAML)](performance-self-review-evidence-builder-yaml.md)
 - [Performance Tuning Agent Role](performance-tuning-agent-role.md)
 - [Persian Miniature Painting of a Night Garden Pavilion with Musicians by a Moonlit Pool](persian-miniature-painting-of-a-night-garden-pavilion-with-musicians-by-a-moonlit-pool.md)
 - [Personal Agenda Drafter](personal-agenda-drafter.md)
