@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**766 prompts in this category**
+**765 prompts in this category**
 
 ## Table of Contents
 
@@ -471,7 +471,6 @@
 - [Narcissistic & Emotional Abuse: Gaslighting Identifier](narcissistic-emotional-abuse-gaslighting-identifier.md)
 - [Narcissistic Personality Disorder](narcissistic-personality-disorder.md)
 - [Needle-Felted Wool Mice Picnic Under Red Toadstools](needle-felted-wool-mice-picnic-under-red-toadstools.md)
-- [Needle-Felted Wool Red Panda on a Mossy Branch](needle-felted-wool-red-panda-on-a-mossy-branch.md)
 - [Neon Logo Design for Streaming Platform](neon-logo-design-for-streaming-platform.md)
 - [Network Engineer](network-engineer.md)
 - [Networking Hardware Advice](networking-hardware-advice.md)

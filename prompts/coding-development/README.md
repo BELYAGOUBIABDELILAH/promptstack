@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1389 prompts in this category**
+**1390 prompts in this category**
 
 ## Table of Contents
 
@@ -861,6 +861,7 @@
 - [Natural Language to SQL](natural-language-to-sql.md)
 - [Navigate Large Codebase Quickly](navigate-large-codebase-quickly.md)
 - [NBX](nbx.md)
+- [Needle-Felted Wool Red Panda on a Mossy Branch](needle-felted-wool-red-panda-on-a-mossy-branch.md)
 - [Neo4j Helper](neo4j-helper.md)
 - [Neon Flow Grid Snake](neon-flow-grid-snake.md)
 - [Neovim Config taste](neovim-config-taste.md)
