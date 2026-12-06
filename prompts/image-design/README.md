@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**764 prompts in this category**
+**763 prompts in this category**
 
 ## Table of Contents
 
@@ -456,7 +456,6 @@
 - [Mirror Selfie with Face Preservation](mirror-selfie-with-face-preservation.md)
 - [Mischievous Joker Glam Portrait](mischievous-joker-glam-portrait.md)
 - [MODEL RED MIAU](model-red-miau.md)
-- [modern acrylic signage](modern-acrylic-signage.md)
 - [Modern Plaza Office Selfie — Corporate Aesthetic in Istanbul](modern-plaza-office-selfie-corporate-aesthetic-in-istanbul.md)
 - [Monitor Purchasing Advisor](monitor-purchasing-advisor.md)
 - [Monochrome Chiaroscuro Portrait](monochrome-chiaroscuro-portrait.md)

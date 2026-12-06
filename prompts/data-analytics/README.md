@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**311 prompts in this category**
+**312 prompts in this category**
 
 ## Table of Contents
 
@@ -196,6 +196,7 @@
 - [Melancholic Dawn on the Misty Pier](melancholic-dawn-on-the-misty-pier.md)
 - [Memory Profiler CLI](memory-profiler-cli.md)
 - [Minimal Studio “iPhone Candid” (pro-quality but awkward framing)](minimal-studio-iphone-candid-pro-quality-but-awkward-framing.md)
+- [modern acrylic signage](modern-acrylic-signage.md)
 - [MoltPass Client -- Cryptographic Passport for AI Agents](moltpass-client-cryptographic-passport-for-ai-agents.md)
 - [Mom and boy](mom-and-boy.md)
 - [MongoDB taste](mongodb-taste.md)
