@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1390 prompts in this category**
+**1391 prompts in this category**
 
 ## Table of Contents
 
@@ -614,6 +614,7 @@
 - [Habit Tracker](habit-tracker.md)
 - [Hallucination Investigator](hallucination-investigator.md)
 - [Hallucination Vulnerability Prompt Checker](hallucination-vulnerability-prompt-checker.md)
+- [Hand-Drawn Batik Cloth of a Javanese Peacock](hand-drawn-batik-cloth-of-a-javanese-peacock.md)
 - [handle bug in feature](handle-bug-in-feature.md)
 - [Handle the bug in feature](handle-the-bug-in-feature.md)
 - [Hata Tespiti için Kod İnceleme Asistanı](hata-tespiti-i-in-kod-i-nceleme-asistan.md)

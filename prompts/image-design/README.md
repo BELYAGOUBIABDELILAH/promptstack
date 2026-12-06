@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**765 prompts in this category**
+**764 prompts in this category**
 
 ## Table of Contents
 
@@ -331,7 +331,6 @@
 - [Halloween Cat Squad Dance Party (Vertical Video)](halloween-cat-squad-dance-party-vertical-video.md)
 - [Halloween Horror Short: The Witch at the Bus Stop (Cinematic Video)](halloween-horror-short-the-witch-at-the-bus-stop-cinematic-video.md)
 - [Halloween T-Shirt Design for a NYC Boxing Gym](halloween-t-shirt-design-for-a-nyc-boxing-gym.md)
-- [Hand-Drawn Batik Cloth of a Javanese Peacock](hand-drawn-batik-cloth-of-a-javanese-peacock.md)
 - [Hand-Painted Landmark Postcard: Mid-Century Negative-Space Illustration (Wide Template)](hand-painted-landmark-postcard-mid-century-negative-space-illustration-wide-template.md)
 - [Headline Copywriter](headline-copywriter.md)
 - [Heart Illustration](heart-illustration.md)
