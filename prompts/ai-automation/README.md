@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**220 prompts in this category**
+**221 prompts in this category**
 
 ## Table of Contents
 
@@ -58,6 +58,7 @@
 - [Cinematic Urban Night Portrait](cinematic-urban-night-portrait.md)
 - [CLASSIC TRADING GAIN AI](classic-trading-gain-ai.md)
 - [Claude Deep Prompt](claude-deep-prompt.md)
+- [Cloisonné Enamel Dish of Two Cranes Over a Mountain Lake](cloisonn-enamel-dish-of-two-cranes-over-a-mountain-lake.md)
 - [Close-up black and white portrait](close-up-black-and-white-portrait.md)
 - [Comprehensive Book Summarizer](comprehensive-book-summarizer.md)
 - [Comprehensive Guide to Gas-Fired Pool Heaters with Visuals](comprehensive-guide-to-gas-fired-pool-heaters-with-visuals.md)
