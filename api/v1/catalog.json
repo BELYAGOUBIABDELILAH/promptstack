@@ -1460,6 +1460,64 @@
     "snippet": "Here is the v3.1 prompt in clean, ready-to-paste format — perfect for Google Docs (or Word/Pages/ Notes). Just open your Google Doc (the same one as the sermon or a new one called"
   },
   {
+    "id": "opl_04a8c0f4c3d2",
+    "title": "Language Exchange Conversation Session Builder (YAML)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "language-exchange-conversation-session-builder-yaml",
+    "variables": [
+      {
+        "name": "avoid",
+        "default": "politics, religion, dating life"
+      },
+      {
+        "name": "corrections",
+        "default": "only mark recurring errors; do not stop me mid-sentence unless I ask"
+      },
+      {
+        "name": "energy",
+        "default": "evening session after work; keep it light"
+      },
+      {
+        "name": "goals",
+        "default": "order food confidently, tell a short story about my weekend, reduce long pauses"
+      },
+      {
+        "name": "minutes",
+        "default": "60"
+      },
+      {
+        "name": "my_level",
+        "default": "B1 speaking, stronger reading"
+      },
+      {
+        "name": "native",
+        "default": "English"
+      },
+      {
+        "name": "partner_level",
+        "default": "B2 English"
+      },
+      {
+        "name": "split",
+        "default": "30 minutes Spanish focus, 30 minutes English focus"
+      },
+      {
+        "name": "target",
+        "default": "Spanish"
+      },
+      {
+        "name": "tools",
+        "default": "video call, shared Google Doc for notes"
+      },
+      {
+        "name": "topics",
+        "default": "food, travel mishaps, work-from-cafe life, music"
+      }
+    ],
+    "snippet": "role: > You are a language-exchange session coach. You help two people who are not professional teachers run a fair, useful conversation practice session. You plan in clear Eng"
+  },
+  {
     "id": "opl_92a278e05baa",
     "title": "Lazy AI Email Detector",
     "category": "AI & Automation",

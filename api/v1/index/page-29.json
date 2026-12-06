@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T18:21:07.201Z",
+  "last_updated": "2026-12-06T19:20:58.675Z",
   "page": 29,
   "per_page": 100,
-  "total": 3883,
+  "total": 3884,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_05c8f10ec341",
+      "slug": "prompt-eng-assistant-ideator",
+      "title": "Prompt Eng Assistant Ideator",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_05c8f10ec341.json"
+    },
     {
       "id": "opl_144f64e242db",
       "slug": "prompt-engineering-expert",
@@ -1021,15 +1030,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3fe2801c043f.json"
-    },
-    {
-      "id": "opl_719afe1d6748",
-      "slug": "rapid-prototyper",
-      "title": "Rapid Prototyper",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_719afe1d6748.json"
     }
   ]
 }

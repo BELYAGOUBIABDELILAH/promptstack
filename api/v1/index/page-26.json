@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-06T18:21:07.201Z",
+  "last_updated": "2026-12-06T19:20:58.675Z",
   "page": 26,
   "per_page": 100,
-  "total": 3883,
+  "total": 3884,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_402cc5518249",
+      "slug": "optimize-e-commerce-listing-for-high-ctr-with-holiday-design",
+      "title": "Optimize E-commerce Listing for High CTR with Holiday Design",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "metric",
+          "default": "CTR"
+        },
+        {
+          "name": "platform",
+          "default": "e-commerce platform"
+        },
+        {
+          "name": "productType",
+          "default": "white women's medical suit"
+        },
+        {
+          "name": "theme",
+          "default": "New Year"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_402cc5518249.json"
+    },
     {
       "id": "opl_3f20b14f742f",
       "slug": "optimize-embedded-system-code",
@@ -1184,15 +1210,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1a7ced0fad63.json"
-    },
-    {
-      "id": "opl_cfab9e93b899",
-      "slug": "pharmacy-chronic-patient-crm",
-      "title": "Pharmacy chronic patient crm",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cfab9e93b899.json"
     }
   ]
 }

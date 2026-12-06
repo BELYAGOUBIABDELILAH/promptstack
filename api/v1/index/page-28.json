@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T18:21:07.201Z",
+  "last_updated": "2026-12-06T19:20:58.675Z",
   "page": 28,
   "per_page": 100,
-  "total": 3883,
+  "total": 3884,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_0561da11e7f3",
+      "slug": "portrait",
+      "title": "PORTRAIT",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0561da11e7f3.json"
+    },
     {
       "id": "opl_f4fd645131f3",
       "slug": "post-implementation-audit",
@@ -1239,15 +1248,6 @@
       "folder": "games-fun",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cc022b5e56aa.json"
-    },
-    {
-      "id": "opl_05c8f10ec341",
-      "slug": "prompt-eng-assistant-ideator",
-      "title": "Prompt Eng Assistant Ideator",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_05c8f10ec341.json"
     }
   ]
 }

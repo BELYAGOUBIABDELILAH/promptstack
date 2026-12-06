@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**218 prompts in this category**
+**219 prompts in this category**
 
 ## Table of Contents
 
@@ -122,6 +122,7 @@
 - [Job search agent](job-search-agent.md)
 - [Kaomoji Chat](kaomoji-chat.md)
 - [KJV Harmony Companion](kjv-harmony-companion.md)
+- [Language Exchange Conversation Session Builder (YAML)](language-exchange-conversation-session-builder-yaml.md)
 - [Lazy AI Email Detector](lazy-ai-email-detector.md)
 - [LinkedIn: About/Summary draft prompt](linkedin-about-summary-draft-prompt.md)
 - [LinkedIn: Experience optimization prompt](linkedin-experience-optimization-prompt.md)

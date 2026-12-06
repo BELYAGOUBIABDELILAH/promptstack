@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T18:21:07.201Z",
+  "last_updated": "2026-12-06T19:20:58.675Z",
   "page": 31,
   "per_page": 100,
-  "total": 3883,
+  "total": 3884,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_67a863e395a4",
+      "slug": "retro-teal-food-truck-concept-in-a-sunny-city-plaza-lunchtim",
+      "title": "Retro Teal Food Truck Concept in a Sunny City Plaza (Lunchtime View)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_67a863e395a4.json"
+    },
     {
       "id": "opl_502746dcff31",
       "slug": "retro-futuristic-1970s-sci-fi",
@@ -1152,36 +1161,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0a645564fdb6.json"
-    },
-    {
-      "id": "opl_9acd216fb0a3",
-      "slug": "second-hand-purchase-inspector",
-      "title": "Second-Hand Purchase Inspector",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "experience",
-          "default": "beginner"
-        },
-        {
-          "name": "item",
-          "default": "2019 road bike, Shimano 105, size 56"
-        },
-        {
-          "name": "listing",
-          "default": "Barely used, always stored indoors, new tyres. Moving abroad. Price firm, cash only, meet at the train station."
-        },
-        {
-          "name": "location",
-          "default": "Berlin, Germany"
-        },
-        {
-          "name": "price",
-          "default": "450 EUR"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9acd216fb0a3.json"
     }
   ]
 }

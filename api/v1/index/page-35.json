@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T18:21:07.201Z",
+  "last_updated": "2026-12-06T19:20:58.675Z",
   "page": 35,
   "per_page": 100,
-  "total": 3883,
+  "total": 3884,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_08866ab02e63",
+      "slug": "summarize-peer-feedback",
+      "title": "Summarize Peer Feedback",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_08866ab02e63.json"
+    },
     {
       "id": "opl_597dca6af505",
       "slug": "summarize-recent-changes-to-mr-issue",
@@ -1008,15 +1017,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_06887c0e1fe9.json"
-    },
-    {
-      "id": "opl_616d505792e6",
-      "slug": "technical-documentation-taste",
-      "title": "Technical Documentation taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_616d505792e6.json"
     }
   ]
 }

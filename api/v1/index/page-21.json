@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-06T18:21:07.201Z",
+  "last_updated": "2026-12-06T19:20:58.675Z",
   "page": 21,
   "per_page": 100,
-  "total": 3883,
+  "total": 3884,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
@@ -276,6 +276,64 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_82716959b527.json"
+    },
+    {
+      "id": "opl_04a8c0f4c3d2",
+      "slug": "language-exchange-conversation-session-builder-yaml",
+      "title": "Language Exchange Conversation Session Builder (YAML)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "avoid",
+          "default": "politics, religion, dating life"
+        },
+        {
+          "name": "corrections",
+          "default": "only mark recurring errors; do not stop me mid-sentence unless I ask"
+        },
+        {
+          "name": "energy",
+          "default": "evening session after work; keep it light"
+        },
+        {
+          "name": "goals",
+          "default": "order food confidently, tell a short story about my weekend, reduce long pauses"
+        },
+        {
+          "name": "minutes",
+          "default": "60"
+        },
+        {
+          "name": "my_level",
+          "default": "B1 speaking, stronger reading"
+        },
+        {
+          "name": "native",
+          "default": "English"
+        },
+        {
+          "name": "partner_level",
+          "default": "B2 English"
+        },
+        {
+          "name": "split",
+          "default": "30 minutes Spanish focus, 30 minutes English focus"
+        },
+        {
+          "name": "target",
+          "default": "Spanish"
+        },
+        {
+          "name": "tools",
+          "default": "video call, shared Google Doc for notes"
+        },
+        {
+          "name": "topics",
+          "default": "food, travel mishaps, work-from-cafe life, music"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_04a8c0f4c3d2.json"
     },
     {
       "id": "opl_f8fb936bfd37",
@@ -1257,15 +1315,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d83f1922752e.json"
-    },
-    {
-      "id": "opl_133043f33e3b",
-      "slug": "list-generator-general-purpose",
-      "title": "List Generator - General Purpose",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_133043f33e3b.json"
     }
   ]
 }

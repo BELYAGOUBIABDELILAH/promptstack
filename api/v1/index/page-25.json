@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T18:21:07.201Z",
+  "last_updated": "2026-12-06T19:20:58.675Z",
   "page": 25,
   "per_page": 100,
-  "total": 3883,
+  "total": 3884,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_d9140c2d27dc",
+      "slug": "neurodivergence-explorer",
+      "title": "Neurodivergence Explorer",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d9140c2d27dc.json"
+    },
     {
       "id": "opl_3b9b2541e071",
       "slug": "never-open-the-door-for-the-quiet-ones-halloween-ghost-trick-or-treater-horror-short-15s-video",
@@ -1086,32 +1095,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_47923106c24d.json"
-    },
-    {
-      "id": "opl_402cc5518249",
-      "slug": "optimize-e-commerce-listing-for-high-ctr-with-holiday-design",
-      "title": "Optimize E-commerce Listing for High CTR with Holiday Design",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "metric",
-          "default": "CTR"
-        },
-        {
-          "name": "platform",
-          "default": "e-commerce platform"
-        },
-        {
-          "name": "productType",
-          "default": "white women's medical suit"
-        },
-        {
-          "name": "theme",
-          "default": "New Year"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_402cc5518249.json"
     }
   ]
 }

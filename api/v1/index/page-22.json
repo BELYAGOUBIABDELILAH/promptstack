@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-06T18:21:07.201Z",
+  "last_updated": "2026-12-06T19:20:58.675Z",
   "page": 22,
   "per_page": 100,
-  "total": 3883,
+  "total": 3884,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_133043f33e3b",
+      "slug": "list-generator-general-purpose",
+      "title": "List Generator - General Purpose",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_133043f33e3b.json"
+    },
     {
       "id": "opl_5c01bd6e80f5",
       "slug": "listing-intelligence-engine",
@@ -1144,15 +1153,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_27d3ef781679.json"
-    },
-    {
-      "id": "opl_c9e5576c98b8",
-      "slug": "marketing-speak-filter",
-      "title": "Marketing Speak Filter",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c9e5576c98b8.json"
     }
   ]
 }
