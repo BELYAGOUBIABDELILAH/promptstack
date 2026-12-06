@@ -3398,5 +3398,15 @@
     "slug": "what-if-a-stick-man-could-stop-time-animated-short",
     "folder": "marketing-social",
     "path": "prompts/marketing-social/what-if-a-stick-man-could-stop-time-animated-short.md"
+  },
+  {
+    "act": "Reverse Brief",
+    "category": "Marketing & Social",
+    "prompt": "Create a reverse brief of this document. Explain the purpose in plain language, list the most important points, identify any risks, deadlines or obligations, and summarize what actions I need to take.\n${document}",
+    "source": "jecspt (prompts.chat)",
+    "type": "TEXT",
+    "slug": "reverse-brief",
+    "folder": "marketing-social",
+    "path": "prompts/marketing-social/reverse-brief.md"
   }
 ]
