@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**767 prompts in this category**
+**766 prompts in this category**
 
 ## Table of Contents
 
@@ -204,7 +204,6 @@
 - [CRM Software Finder](crm-software-finder.md)
 - [Custom AI Image Creation](custom-ai-image-creation.md)
 - [Customizable Avatar Style Generator](customizable-avatar-style-generator.md)
-- [Cut-Paper Shadow Box of a Coral Reef Aquarium](cut-paper-shadow-box-of-a-coral-reef-aquarium.md)
 - [Cutaway Illustration of a Cozy Three-Level Treehouse Library at Dusk](cutaway-illustration-of-a-cozy-three-level-treehouse-library-at-dusk.md)
 - [Cutaway Illustration of a Vintage Mobile Library Bus Under Autumn Trees at Dusk](cutaway-illustration-of-a-vintage-mobile-library-bus-under-autumn-trees-at-dusk.md)
 - [Daguerreotype of a Clockmaker's Workbench with Open Pocket Watches and Brass Gears](daguerreotype-of-a-clockmaker-s-workbench-with-open-pocket-watches-and-brass-gears.md)
