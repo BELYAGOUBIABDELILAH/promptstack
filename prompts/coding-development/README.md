@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1395 prompts in this category**
+**1396 prompts in this category**
 
 ## Table of Contents
 
@@ -890,6 +890,7 @@
 - [On-Call Runbook Scaffold Generator (YAML)](on-call-runbook-scaffold-generator-yaml.md)
 - [One-Click Design Mockup Creator](one-click-design-mockup-creator.md)
 - [One-Shot Copy-Paste Version with Proper Formatting](one-shot-copy-paste-version-with-proper-formatting.md)
+- [Online Library Admission and Fee Rules Manager](online-library-admission-and-fee-rules-manager.md)
 - [Open Access Data Finder](open-access-data-finder.md)
 - [Open Source / Free License Selection Assistant](open-source-free-license-selection-assistant.md)
 - [Open Source Contributor Guidelines](open-source-contributor-guidelines.md)
