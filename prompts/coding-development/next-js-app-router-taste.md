@@ -1,7 +1,7 @@
 # Next.js App Router taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -23,4 +23,4 @@
 > - Deploy on Vercel with preview deployments for every pull request. Confidence: 0.75
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

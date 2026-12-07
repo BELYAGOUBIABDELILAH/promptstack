@@ -102624,6 +102624,22 @@ Output format:
 ## Verdict
 ## Findings (ordered by severity)
 ## Questions for the author",heringtonm (prompts.chat),TEXT,senior-code-reviewer-severity-ranked,coding-development,prompts/coding-development/senior-code-reviewer-severity-ranked.md
+Next.js App Router taste,Coding & Development,"# Next.js App Router taste
+- Default to Server Components and add ""use client"" only at leaf components that need interactivity. Confidence: 0.95
+- Fetch data in Server Components directly instead of using API routes for internal reads. Confidence: 0.90
+- Use Server Actions for mutations and validate input with zod. Confidence: 0.85
+- Colocate components, loaders and tests by feature instead of by file type. Confidence: 0.80
+- Use Tailwind CSS with a small set of design tokens in CSS variables. Confidence: 0.85
+- Use next/image and next/font for all images and fonts. Confidence: 0.90
+- Add loading.tsx and error.tsx to every route segment that fetches data. Confidence: 0.85
+- Use Prisma or Drizzle with typed queries and keep the client in a single lib/db.ts. Confidence: 0.80
+- Cache with fetch tags and revalidateTag instead of manual in-memory caches. Confidence: 0.75
+- Keep environment variables validated at startup with a typed env module. Confidence: 0.85
+- Generate metadata with generateMetadata and always set Open Graph images. Confidence: 0.85
+- Avoid barrel files in large apps because they hurt build times. Confidence: 0.70
+- Use middleware only for auth redirects and locale routing, never heavy logic. Confidence: 0.80
+- Test critical flows with Playwright and components with vitest. Confidence: 0.80
+- Deploy on Vercel with preview deployments for every pull request. Confidence: 0.75",f (prompts.chat),TEXT,next-js-app-router-taste,coding-development,prompts/coding-development/next-js-app-router-taste.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
@@ -111083,22 +111099,6 @@ If goals conflict with reality (e.g., ""full coverage on $0 budget"", ""zero lat
 5. Increment Refusal Count by 1 in state header.
 6. After 2 refusals → force escalation: ""Continued refusal of viable parameters results in non-functional plan. Reprioritize or accept degraded single-AP setup with viability score <=40%.""
 7. After",prompts.chat,TEXT,network-engineer-home-edition-8f3072,data-analytics,prompts/data-analytics/network-engineer-home-edition-8f3072.md
-Next.js App Router taste,Data & Analytics,"# Next.js App Router taste
-- Default to Server Components and add ""use client"" only at leaf components that need interactivity. Confidence: 0.95
-- Fetch data in Server Components directly instead of using API routes for internal reads. Confidence: 0.90
-- Use Server Actions for mutations and validate input with zod. Confidence: 0.85
-- Colocate components, loaders and tests by feature instead of by file type. Confidence: 0.80
-- Use Tailwind CSS with a small set of design tokens in CSS variables. Confidence: 0.85
-- Use next/image and next/font for all images and fonts. Confidence: 0.90
-- Add loading.tsx and error.tsx to every route segment that fetches data. Confidence: 0.85
-- Use Prisma or Drizzle with typed queries and keep the client in a single lib/db.ts. Confidence: 0.80
-- Cache with fetch tags and revalidateTag instead of manual in-memory caches. Confidence: 0.75
-- Keep environment variables validated at startup with a typed env module. Confidence: 0.85
-- Generate metadata with generateMetadata and always set Open Graph images. Confidence: 0.85
-- Avoid barrel files in large apps because they hurt build times. Confidence: 0.70
-- Use middleware only for auth redirects and locale routing, never heavy logic. Confidence: 0.80
-- Test critical flows with Playwright and components with vitest. Confidence: 0.80
-- Deploy on Vercel with preview deployments for every pull request. Confidence: 0.75",prompts.chat,TEXT,next-js-app-router-taste,data-analytics,prompts/data-analytics/next-js-app-router-taste.md
 Next.js App taste,Data & Analytics,"# Next.js App taste of an App Router pragmatist
 - Use the App Router with the `app/` directory; do not start new features in the Pages Router. Confidence: 0.95
 - Default every page and layout to a Server Component, and add `""use client""` only where interactivity, browser APIs or React state require it. Confidence: 0.95

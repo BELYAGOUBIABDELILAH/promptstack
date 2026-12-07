@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1399 prompts in this category**
+**1400 prompts in this category**
 
 ## Table of Contents
 
@@ -875,6 +875,7 @@
 - [Networking Engineer Portfolio Website](networking-engineer-portfolio-website.md)
 - [News Brief Generator](news-brief-generator.md)
 - [Next.js](next-js.md)
+- [Next.js App Router taste](next-js-app-router-taste.md)
 - [Next.js React Comprehensive Clash of Clans Tool](next-js-react-comprehensive-clash-of-clans-tool.md)
 - [Next.js Specialized Front-End Developer](next-js-specialized-front-end-developer.md)
 - [Nginx Config taste](nginx-config-taste.md)
