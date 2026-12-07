@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T17:21:05.443Z",
+  "last_updated": "2026-12-07T20:21:12.316Z",
   "page": 36,
   "per_page": 100,
-  "total": 3886,
+  "total": 3887,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_48e43221ebfe",
+      "slug": "technical-codebase-discovery-onboarding-prompt",
+      "title": "Technical Codebase Discovery & Onboarding Prompt",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_48e43221ebfe.json"
+    },
     {
       "id": "opl_06887c0e1fe9",
       "slug": "technical-documentation-generator",
@@ -997,15 +1006,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c1853f62840f.json"
-    },
-    {
-      "id": "opl_d31d5c9bfa40",
-      "slug": "top-programming-expert",
-      "title": "Top Programming Expert",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d31d5c9bfa40.json"
     }
   ]
 }

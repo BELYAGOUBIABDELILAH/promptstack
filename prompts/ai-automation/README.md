@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**221 prompts in this category**
+**222 prompts in this category**
 
 ## Table of Contents
 
@@ -152,6 +152,7 @@
 - [Paper Quilling Portrait of a Hummingbird and Hibiscus](paper-quilling-portrait-of-a-hummingbird-and-hibiscus.md)
 - [Parallel Agents With Goal](parallel-agents-with-goal.md)
 - [pdfcount](pdfcount.md)
+- [Pet Adoption Home Visit Checklist (JSON)](pet-adoption-home-visit-checklist-json.md)
 - [Pet Behaviorist](pet-behaviorist.md)
 - [Pirate](pirate.md)
 - [Pixar-Style Family Wallpaper Prompt](pixar-style-family-wallpaper-prompt.md)

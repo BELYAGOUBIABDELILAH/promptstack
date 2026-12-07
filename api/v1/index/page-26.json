@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-07T17:21:05.443Z",
+  "last_updated": "2026-12-07T20:21:12.316Z",
   "page": 26,
   "per_page": 100,
-  "total": 3886,
+  "total": 3887,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
@@ -1194,6 +1194,15 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fcf67f8cbec2.json"
     },
     {
+      "id": "opl_568dcd446190",
+      "slug": "pet-adoption-home-visit-checklist-json",
+      "title": "Pet Adoption Home Visit Checklist (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_568dcd446190.json"
+    },
+    {
       "id": "opl_32f3147d1ce3",
       "slug": "pet-behaviorist",
       "title": "Pet Behaviorist",
@@ -1201,28 +1210,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_32f3147d1ce3.json"
-    },
-    {
-      "id": "opl_7bd392616da4",
-      "slug": "pet-store-advertising-campaign-strategy",
-      "title": "Pet Store Advertising Campaign Strategy",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "campaignMessage",
-          "default": null
-        },
-        {
-          "name": "mediaChannels",
-          "default": null
-        },
-        {
-          "name": "targetAudience",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7bd392616da4.json"
     }
   ]
 }

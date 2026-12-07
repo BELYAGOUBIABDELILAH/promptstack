@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T17:21:05.443Z",
+  "last_updated": "2026-12-07T20:21:12.316Z",
   "page": 30,
   "per_page": 100,
-  "total": 3886,
+  "total": 3887,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_8fb9e466fe46",
+      "slug": "random-email-chain",
+      "title": "Random Email Chain",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8fb9e466fe46.json"
+    },
     {
       "id": "opl_3fe2801c043f",
       "slug": "random-girl",
@@ -1189,15 +1198,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c2b5a043fdb3.json"
-    },
-    {
-      "id": "opl_49cab5b725b0",
-      "slug": "resume-to-side-hustle",
-      "title": "Resume To Side Hustle",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_49cab5b725b0.json"
     }
   ]
 }

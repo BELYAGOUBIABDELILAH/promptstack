@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T17:21:05.443Z",
+  "last_updated": "2026-12-07T20:21:12.316Z",
   "page": 29,
   "per_page": 100,
-  "total": 3886,
+  "total": 3887,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_6d9b707a017d",
+      "slug": "prompt-data-identifier",
+      "title": "Prompt Data Identifier",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d9b707a017d.json"
+    },
     {
       "id": "opl_cc022b5e56aa",
       "slug": "prompt-editor-mimic-structured-output",
@@ -1021,15 +1030,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_091376dcdead.json"
-    },
-    {
-      "id": "opl_8fb9e466fe46",
-      "slug": "random-email-chain",
-      "title": "Random Email Chain",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8fb9e466fe46.json"
     }
   ]
 }

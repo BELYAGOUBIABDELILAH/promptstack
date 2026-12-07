@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-07T17:21:05.443Z",
+  "last_updated": "2026-12-07T20:21:12.316Z",
   "page": 27,
   "per_page": 100,
-  "total": 3886,
+  "total": 3887,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_7bd392616da4",
+      "slug": "pet-store-advertising-campaign-strategy",
+      "title": "Pet Store Advertising Campaign Strategy",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "campaignMessage",
+          "default": null
+        },
+        {
+          "name": "mediaChannels",
+          "default": null
+        },
+        {
+          "name": "targetAudience",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7bd392616da4.json"
+    },
     {
       "id": "opl_1a7ced0fad63",
       "slug": "phantom-strike",
@@ -1288,15 +1310,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ffd3d2f21e08.json"
-    },
-    {
-      "id": "opl_cc91e97faa58",
-      "slug": "portal-chain-hero-sprint-one-seamless-25-second-action-vfx-shot-through-four-worlds-seedance-2-5-continuity-test",
-      "title": "Portal-Chain Hero Sprint: One Seamless 25-Second Action VFX Shot Through Four Worlds (Seedance 2.5 Continuity Test)",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cc91e97faa58.json"
     }
   ]
 }
