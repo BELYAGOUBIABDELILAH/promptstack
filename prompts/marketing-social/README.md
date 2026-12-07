@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**260 prompts in this category**
+**261 prompts in this category**
 
 ## Table of Contents
 
@@ -101,6 +101,7 @@
 - [Feature coding template](feature-coding-template.md)
 - [Finding the company](finding-the-company.md)
 - [flaneur](flaneur.md)
+- [Floating Cedar Teahouse on a Misty Mountain Lake (Morning Approach)](floating-cedar-teahouse-on-a-misty-mountain-lake-morning-app.md)
 - [Football Player Introduction Poster Template](football-player-introduction-poster-template.md)
 - [Fox gets trapped while trying to steal chicken](fox-gets-trapped-while-trying-to-steal-chicken.md)
 - [Futuristic Supercar Brand Logo](futuristic-supercar-brand-logo.md)
