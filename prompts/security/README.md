@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**91 prompts in this category**
+**92 prompts in this category**
 
 ## Table of Contents
 
@@ -18,6 +18,7 @@
 - [Analyze Security Scan Results](analyze-security-scan-results.md)
 - [Android Forensics](android-forensics.md)
 - [Assess Third-Party Dependency Risks](assess-third-party-dependency-risks.md)
+- [Attention-Grabbing Booklet Cover Design with Images and Custom Fonts](attention-grabbing-booklet-cover-design-with-images-and-cust.md)
 - [Babysitter](babysitter.md)
 - [Backblaze B2](backblaze-b2.md)
 - [Better Sufix Prompt](better-sufix-prompt.md)
