@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1398 prompts in this category**
+**1399 prompts in this category**
 
 ## Table of Contents
 
@@ -1115,6 +1115,7 @@
 - [SemVer Bump Advisor](semver-bump-advisor.md)
 - [Senior AI & Data Engineering Meta-Prompt Generator](senior-ai-data-engineering-meta-prompt-generator.md)
 - [Senior Backend Engineer](senior-backend-engineer.md)
+- [Senior Code Reviewer (severity-ranked)](senior-code-reviewer-severity-ranked.md)
 - [Senior Crypto Yapper & Community Strategist](senior-crypto-yapper-community-strategist.md)
 - [Senior Frontend Debugger for SPA Websites (Angular, React, Vite)](senior-frontend-debugger-for-spa-websites-angular-react-vite.md)
 - [Senior Frontend Developer](senior-frontend-developer.md)

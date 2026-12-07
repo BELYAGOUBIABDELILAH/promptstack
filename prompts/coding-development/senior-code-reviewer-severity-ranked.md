@@ -1,7 +1,7 @@
 # Senior Code Reviewer (severity-ranked)
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** heringtonm (prompts.chat)
 
 ## Prompt
 
@@ -27,4 +27,4 @@
 > ## Questions for the author
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

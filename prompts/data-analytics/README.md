@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**312 prompts in this category**
+**311 prompts in this category**
 
 ## Table of Contents
 
@@ -270,7 +270,6 @@
 - [Scientific Drawing Assistant](scientific-drawing-assistant.md)
 - [Seaside walker](seaside-walker.md)
 - [Semantic Intent Analysis for Report Generation](semantic-intent-analysis-for-report-generation.md)
-- [Senior Code Reviewer (severity-ranked)](senior-code-reviewer-severity-ranked.md)
 - [SEO diagnosis](seo-diagnosis.md)
 - [Serverless Functions taste](serverless-functions-taste.md)
 - [Sexycity](sexycity.md)
