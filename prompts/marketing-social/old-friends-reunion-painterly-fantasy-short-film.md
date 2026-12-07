@@ -1,7 +1,7 @@
 # Old Friends Reunion: Painterly Fantasy Short Film
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** alamirahamirah2@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -26,4 +26,4 @@
 > AVOID: distorted faces, extra fingers, text or watermarks, flickering, sudden style changes, inconsistent character appearance.
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)

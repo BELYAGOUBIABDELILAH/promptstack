@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**262 prompts in this category**
+**263 prompts in this category**
 
 ## Table of Contents
 
@@ -167,6 +167,7 @@
 - [Notion Transcript Designer Prompt](notion-transcript-designer-prompt.md)
 - [Numerology Expert Guidance](numerology-expert-guidance.md)
 - [Ocean’s Eleven Movie Poster Illustration](ocean-s-eleven-movie-poster-illustration.md)
+- [Old Friends Reunion: Painterly Fantasy Short Film](old-friends-reunion-painterly-fantasy-short-film.md)
 - [Online Job Search Assistant](online-job-search-assistant.md)
 - [operating system exam preparation](operating-system-exam-preparation.md)
 - [Optimize Blog Post for SEO](optimize-blog-post-for-seo.md)

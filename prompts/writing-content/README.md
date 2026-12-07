@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**279 prompts in this category**
+**278 prompts in this category**
 
 ## Table of Contents
 
@@ -180,7 +180,6 @@
 - [Nostalgic Road Trip - Atmospheric 35mm Film Photograph Prompt](nostalgic-road-trip-atmospheric-35mm-film-photograph-prompt.md)
 - [Novelist](novelist.md)
 - [Old English Email Drafter](old-english-email-drafter.md)
-- [Old Friends Reunion: Painterly Fantasy Short Film](old-friends-reunion-painterly-fantasy-short-film.md)
 - [Online Library Admission and Fee Rules Manager](online-library-admission-and-fee-rules-manager.md)
 - [Optimize E-commerce Listing for High CTR with Holiday Design](optimize-e-commerce-listing-for-high-ctr-with-holiday-design.md)
 - [Orchestration Agent (PowerPlatformSupervisor)](orchestration-agent-powerplatformsupervisor.md)
