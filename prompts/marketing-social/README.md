@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**263 prompts in this category**
+**264 prompts in this category**
 
 ## Table of Contents
 
@@ -262,6 +262,7 @@
 - [Vintage copper engraving portrait with glasses in front of yellow circle](vintage-copper-engraving-portrait-with-glasses-in-front-of-y.md)
 - [Viral TikTok Glühwein Recipe in Five Languages](viral-tiktok-gl-hwein-recipe-in-five-languages.md)
 - [Virtual Event Planner](virtual-event-planner.md)
+- [Weekend DIY Project Planner (YAML)](weekend-diy-project-planner-yaml.md)
 - [What friendship should be all about](what-friendship-should-be-all-about.md)
 - [Wonder Land Adventure](wonder-land-adventure.md)
 - [YKS-YDT Vocabulary Acquisition Guide](yks-ydt-vocabulary-acquisition-guide.md)
