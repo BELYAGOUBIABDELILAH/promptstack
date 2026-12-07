@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T10:20:59.622Z",
+  "last_updated": "2026-12-07T11:21:03.703Z",
   "page": 30,
   "per_page": 100,
-  "total": 3884,
+  "total": 3885,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_3fe2801c043f",
+      "slug": "random-girl",
+      "title": "Random Girl",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3fe2801c043f.json"
+    },
     {
       "id": "opl_719afe1d6748",
       "slug": "rapid-prototyper",
@@ -1189,15 +1198,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_49cab5b725b0.json"
-    },
-    {
-      "id": "opl_8a870cede543",
-      "slug": "retro-teal-food-truck-at-a-riverside-night-market-rear-right",
-      "title": "Retro Teal Food Truck at a Riverside Night Market (Rear Right View)",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8a870cede543.json"
     }
   ]
 }

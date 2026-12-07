@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1397 prompts in this category**
+**1398 prompts in this category**
 
 ## Table of Contents
 
@@ -553,6 +553,7 @@
 - [Forum Post Drafter](forum-post-drafter.md)
 - [Framework Upgrade Impact Analysis](framework-upgrade-impact-analysis.md)
 - [Freelance Hourly Rate Calculator](freelance-hourly-rate-calculator.md)
+- [Freelance Invoice and Late Payment Chaser (JSON)](freelance-invoice-and-late-payment-chaser-json.md)
 - [Frontend Developer](frontend-developer.md)
 - [Frontend Developer Agent Role](frontend-developer-agent-role.md)
 - [Frontend Developer Skill](frontend-developer-skill.md)

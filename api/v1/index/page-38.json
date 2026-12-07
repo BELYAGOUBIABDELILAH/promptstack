@@ -1,12 +1,58 @@
 {
-  "last_updated": "2026-12-07T10:20:59.622Z",
+  "last_updated": "2026-12-07T11:21:03.703Z",
   "page": 38,
   "per_page": 100,
-  "total": 3884,
+  "total": 3885,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_87adec94e8dc",
+      "slug": "universal-instructions-for-react-next-js-projects",
+      "title": "Universal Instructions for React / Next.js Projects",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "backgroundcolor",
+          "default": "\"#151a21\",\n    boxShadow: \"0 24px 70px rgb(0 0 0 / 78%)\",\n    isolation: \"isolate\",\n    zIndex: 1000,"
+        },
+        {
+          "name": "color",
+          "default": null
+        },
+        {
+          "name": "div_onclick",
+          "default": null
+        },
+        {
+          "name": "firstName",
+          "default": null
+        },
+        {
+          "name": "largepropertiescard",
+          "default": null
+        },
+        {
+          "name": "lastName",
+          "default": null
+        },
+        {
+          "name": "title",
+          "default": null
+        },
+        {
+          "name": "titlerow",
+          "default": null
+        },
+        {
+          "name": "variant",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_87adec94e8dc.json"
+    },
     {
       "id": "opl_6a6f6794942e",
       "slug": "universal-job-fit-evaluation-prompt",
@@ -1263,15 +1309,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_efc1ff8e3006.json"
-    },
-    {
-      "id": "opl_346df6001ad6",
-      "slug": "web-security-taste",
-      "title": "Web Security taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_346df6001ad6.json"
     }
   ]
 }

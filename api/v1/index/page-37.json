@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T10:20:59.622Z",
+  "last_updated": "2026-12-07T11:21:03.703Z",
   "page": 37,
   "per_page": 100,
-  "total": 3884,
+  "total": 3885,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_3d2a55d1ab3f",
+      "slug": "topic-article",
+      "title": "Topic Article",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3d2a55d1ab3f.json"
+    },
     {
       "id": "opl_c1d2440353a8",
       "slug": "trace-authentication-and-authorization-flow",
@@ -1141,52 +1150,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c8b5d4709d75.json"
-    },
-    {
-      "id": "opl_87adec94e8dc",
-      "slug": "universal-instructions-for-react-next-js-projects",
-      "title": "Universal Instructions for React / Next.js Projects",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "backgroundcolor",
-          "default": "\"#151a21\",\n    boxShadow: \"0 24px 70px rgb(0 0 0 / 78%)\",\n    isolation: \"isolate\",\n    zIndex: 1000,"
-        },
-        {
-          "name": "color",
-          "default": null
-        },
-        {
-          "name": "div_onclick",
-          "default": null
-        },
-        {
-          "name": "firstName",
-          "default": null
-        },
-        {
-          "name": "largepropertiescard",
-          "default": null
-        },
-        {
-          "name": "lastName",
-          "default": null
-        },
-        {
-          "name": "title",
-          "default": null
-        },
-        {
-          "name": "titlerow",
-          "default": null
-        },
-        {
-          "name": "variant",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_87adec94e8dc.json"
     }
   ]
 }

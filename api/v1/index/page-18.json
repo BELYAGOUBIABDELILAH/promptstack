@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T10:20:59.622Z",
+  "last_updated": "2026-12-07T11:21:03.703Z",
   "page": 18,
   "per_page": 100,
-  "total": 3884,
+  "total": 3885,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_9e61e33b56c6",
+      "slug": "headline-copywriter",
+      "title": "Headline Copywriter",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9e61e33b56c6.json"
+    },
     {
       "id": "opl_b4165b440a5d",
       "slug": "healing-grandma",
@@ -1136,24 +1145,6 @@
       "folder": "business-career",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_77163e4456d5.json"
-    },
-    {
-      "id": "opl_38ddac9cecf1",
-      "slug": "i18n-change-workflow",
-      "title": "i18n Change Workflow",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "path",
-          "default": null
-        },
-        {
-          "name": "str",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_38ddac9cecf1.json"
     }
   ]
 }

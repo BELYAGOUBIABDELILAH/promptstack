@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T10:20:59.622Z",
+  "last_updated": "2026-12-07T11:21:03.703Z",
   "page": 32,
   "per_page": 100,
-  "total": 3884,
+  "total": 3885,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_0a645564fdb6",
+      "slug": "second-opinion",
+      "title": "Second Opinion",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0a645564fdb6.json"
+    },
     {
       "id": "opl_9acd216fb0a3",
       "slug": "second-hand-purchase-inspector",
@@ -1192,15 +1201,6 @@
       "folder": "product-strategy",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e221c149ab35.json"
-    },
-    {
-      "id": "opl_cec95cd6c2fe",
-      "slug": "sky-orchard-merchants-board-game-box-cover",
-      "title": "Sky Orchard Merchants Board Game Box Cover",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cec95cd6c2fe.json"
     }
   ]
 }

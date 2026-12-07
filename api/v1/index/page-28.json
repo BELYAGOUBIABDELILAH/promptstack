@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T10:20:59.622Z",
+  "last_updated": "2026-12-07T11:21:03.703Z",
   "page": 28,
   "per_page": 100,
-  "total": 3884,
+  "total": 3885,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_e579f841f260",
+      "slug": "portfolio",
+      "title": "Portfolio",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e579f841f260.json"
+    },
     {
       "id": "opl_0561da11e7f3",
       "slug": "portrait",
@@ -1239,15 +1248,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d9b707a017d.json"
-    },
-    {
-      "id": "opl_cc022b5e56aa",
-      "slug": "prompt-editor-mimic-structured-output",
-      "title": "Prompt Editor - Mimic Structured Output",
-      "category": "Games & Fun",
-      "folder": "games-fun",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cc022b5e56aa.json"
     }
   ]
 }

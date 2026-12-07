@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T10:20:59.622Z",
+  "last_updated": "2026-12-07T11:21:03.703Z",
   "page": 17,
   "per_page": 100,
-  "total": 3884,
+  "total": 3885,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_5ec00ff04d38",
+      "slug": "github-repo-finder",
+      "title": "Github Repo Finder",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ec00ff04d38.json"
+    },
     {
       "id": "opl_028072863525",
       "slug": "github-repo-to-company-info",
@@ -1017,15 +1026,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_37bea3c1cbf3.json"
-    },
-    {
-      "id": "opl_9e61e33b56c6",
-      "slug": "headline-copywriter",
-      "title": "Headline Copywriter",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9e61e33b56c6.json"
     }
   ]
 }
