@@ -1,7 +1,7 @@
 # Act as a Neighborhood Mutual Aid Organizer
 
-**Category:** Health & Wellness  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -34,4 +34,4 @@
 > Keep the language plain and inclusive. Use short checklists and tables where they help. If my plan relies on one person doing most of the work, say so directly and suggest how to spread the load.
 
 ---
-[← Back to Health & Wellness](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

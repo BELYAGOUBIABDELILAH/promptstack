@@ -47,7 +47,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 
 | Category | Prompts | Focus |
 |---|:---:|---|
-| [Coding & Development](prompts/coding-development) | 1,396 | Code generation, debugging, refactoring, and testing |
+| [Coding & Development](prompts/coding-development) | 1,397 | Code generation, debugging, refactoring, and testing |
 | [Image & Design](prompts/image-design) | 761 | Image generation, composition, and visual styling |
 | [Data & Analytics](prompts/data-analytics) | 312 | Data extraction, SQL queries, and metrics evaluation |
 | [Writing & Content](prompts/writing-content) | 277 | Editing, copywriting, storytelling, and translation |
@@ -59,7 +59,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 | [Business & Career](prompts/business-career) | 67 | Resumes, cover letters, and workplace communication |
 | [Documentation](prompts/documentation) | 60 | Technical specs, README files, and API docs |
 | [Research & Analysis](prompts/research-analysis) | 48 | Literature review, synthesis, and comparative analysis |
-| [Health & Wellness](prompts/health-wellness) | 42 | Fitness planning, nutrition ideas, and habit tracking |
+| [Health & Wellness](prompts/health-wellness) | 41 | Fitness planning, nutrition ideas, and habit tracking |
 | [Sales & Business](prompts/sales-business) | 30 | Outreach emails, pitch decks, and discovery questions |
 | [Games & Fun](prompts/games-fun) | 29 | Interactive games, roleplay, and trivia |
 | [Product & Strategy](prompts/product-strategy) | 29 | Feature specs, roadmaps, and competitive analysis |
