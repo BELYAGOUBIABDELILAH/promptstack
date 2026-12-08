@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**266 prompts in this category**
+**267 prompts in this category**
 
 ## Table of Contents
 
@@ -52,6 +52,7 @@
 - [Cedar Observatory Cabin Under the Milky Way (Mountain Ridge View)](cedar-observatory-cabin-under-the-milky-way-mountain-ridge-v.md)
 - [Cedar Treehouse Retreat on a Snowy Winter Evening (Front Right View)](cedar-treehouse-retreat-on-a-snowy-winter-evening-front-righ.md)
 - [Changelog Diff Summarizer for Release Notes](changelog-diff-summarizer-for-release-notes.md)
+- [Chinese Ink Wash Painting of Misty Karst Peaks and an Empty Sampan](chinese-ink-wash-painting-of-misty-karst-peaks-and-an-empty-.md)
 - [Cinematic Sunset Boat Scene](cinematic-sunset-boat-scene.md)
 - [Cinematic Video Essay Director](cinematic-video-essay-director.md)
 - [Coach for Identifying Growth-Limiting Patterns](coach-for-identifying-growth-limiting-patterns.md)
