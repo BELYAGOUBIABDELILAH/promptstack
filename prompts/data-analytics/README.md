@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**310 prompts in this category**
+**311 prompts in this category**
 
 ## Table of Contents
 
@@ -58,6 +58,7 @@
 - [Betting Prediction](betting-prediction.md)
 - [Bibliographic Review Writing Assistant](bibliographic-review-writing-assistant.md)
 - [Black and white studio side-profile portrait prompt](black-and-white-studio-side-profile-portrait-prompt.md)
+- [Business Plan on medium scale production of soaps, disinfectants,hair cream](business-plan-on-medium-scale-production-of-soaps-disinfecta.md)
 - [Candid Outdoor Group Photo in Natural Pool](candid-outdoor-group-photo-in-natural-pool.md)
 - [caravan prompts](caravan-prompts.md)
 - [Cedar Observatory Cabin Warm Interior Looking Out to the Stars](cedar-observatory-cabin-warm-interior-looking-out-to-the-stars.md)
