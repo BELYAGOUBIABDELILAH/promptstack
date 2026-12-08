@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-08T10:21:14.567Z",
+  "last_updated": "2026-12-08T12:21:03.355Z",
   "page": 27,
   "per_page": 100,
-  "total": 3888,
+  "total": 3889,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_568dcd446190",
+      "slug": "pet-adoption-home-visit-checklist-json",
+      "title": "Pet Adoption Home Visit Checklist (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_568dcd446190.json"
+    },
     {
       "id": "opl_32f3147d1ce3",
       "slug": "pet-behaviorist",
@@ -1288,28 +1297,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d37ae304c518.json"
-    },
-    {
-      "id": "opl_cb5f50496ea3",
-      "slug": "pomodoro-timer",
-      "title": "Pomodoro Timer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "Long Breaks",
-          "default": "15min"
-        },
-        {
-          "name": "Short Breaks",
-          "default": "5min"
-        },
-        {
-          "name": "Work Intervals",
-          "default": "25min"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cb5f50496ea3.json"
     }
   ]
 }

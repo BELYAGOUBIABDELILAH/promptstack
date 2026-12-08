@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-08T10:21:14.567Z",
+  "last_updated": "2026-12-08T12:21:03.355Z",
   "page": 17,
   "per_page": 100,
-  "total": 3888,
+  "total": 3889,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_0efbc24a863f",
+      "slug": "github-project-summarizer",
+      "title": "GitHub Project Summarizer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0efbc24a863f.json"
+    },
     {
       "id": "opl_5ec00ff04d38",
       "slug": "github-repo-finder",
@@ -1017,15 +1026,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4fa0b0bdd13b.json"
-    },
-    {
-      "id": "opl_37bea3c1cbf3",
-      "slug": "hccvn-ai-vn-pro-max-optimal-ai-system-design",
-      "title": "HCCVN-AI-VN Pro Max: Optimal AI System Design",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_37bea3c1cbf3.json"
     }
   ]
 }

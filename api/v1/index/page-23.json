@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-08T10:21:14.567Z",
+  "last_updated": "2026-12-08T12:21:03.355Z",
   "page": 23,
   "per_page": 100,
-  "total": 3888,
+  "total": 3889,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_64bf7facc0e2",
+      "slug": "marketing-campaign-prompt",
+      "title": "Marketing campaign prompt",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_64bf7facc0e2.json"
+    },
     {
       "id": "opl_27d3ef781679",
       "slug": "marketing-mastermind-for-product-promotion",
@@ -1163,15 +1172,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_379013e57673.json"
-    },
-    {
-      "id": "opl_a360ff10d9b5",
-      "slug": "mirror-selfie-scene-description",
-      "title": "Mirror Selfie Scene Description",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a360ff10d9b5.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-08T10:21:14.567Z",
+  "last_updated": "2026-12-08T12:21:03.355Z",
   "page": 22,
   "per_page": 100,
-  "total": 3888,
+  "total": 3889,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_980a7e1de7f6",
+      "slug": "linux-tech-support",
+      "title": "Linux Tech Support",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_980a7e1de7f6.json"
+    },
     {
       "id": "opl_d83f1922752e",
       "slug": "linux-terminal",
@@ -1127,15 +1136,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_777dfefbfcc9.json"
-    },
-    {
-      "id": "opl_64bf7facc0e2",
-      "slug": "marketing-campaign-prompt",
-      "title": "Marketing campaign prompt",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_64bf7facc0e2.json"
     }
   ]
 }

@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-08T10:21:14.567Z",
+  "last_updated": "2026-12-08T12:21:03.355Z",
   "page": 32,
   "per_page": 100,
-  "total": 3888,
+  "total": 3889,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_ceb8a35dabd3",
+      "slug": "search-for-clients",
+      "title": "search for clients",
+      "category": "Sales & Business",
+      "folder": "sales-business",
+      "variables": [
+        {
+          "name": "posible clients",
+          "default": null
+        },
+        {
+          "name": "role",
+          "default": "sales engineer"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ceb8a35dabd3.json"
+    },
     {
       "id": "opl_a605ee0951cf",
       "slug": "search-gitlab-documentation",
@@ -1192,15 +1210,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8cb87aa7b6a1.json"
-    },
-    {
-      "id": "opl_324eb65b184f",
-      "slug": "skill-master",
-      "title": "skill-master",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_324eb65b184f.json"
     }
   ]
 }

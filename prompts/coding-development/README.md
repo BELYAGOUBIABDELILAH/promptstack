@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1405 prompts in this category**
+**1406 prompts in this category**
 
 ## Table of Contents
 
@@ -542,6 +542,7 @@
 - [Fix Blank Screen Issues After Deploy on Vercel (Angular, React, Vite)](fix-blank-screen-issues-after-deploy-on-vercel-angular-react.md)
 - [Fix LaTeX dollars](fix-latex-dollars.md)
 - [Flashcard Study System](flashcard-study-system.md)
+- [Flight Disruption Recovery Plan (JSON)](flight-disruption-recovery-plan-json.md)
 - [Flight Tracker Desktop Application](flight-tracker-desktop-application.md)
 - [Flipbook Photo Animation Video Concept](flipbook-photo-animation-video-concept.md)
 - [Flutter App taste](flutter-app-taste.md)

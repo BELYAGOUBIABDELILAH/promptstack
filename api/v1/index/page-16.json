@@ -1,12 +1,62 @@
 {
-  "last_updated": "2026-12-08T10:21:14.567Z",
+  "last_updated": "2026-12-08T12:21:03.355Z",
   "page": 16,
   "per_page": 100,
-  "total": 3888,
+  "total": 3889,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_a2501e5cd2e5",
+      "slug": "floating-market-at-sunrise-scene-concept-brief-builder",
+      "title": "Floating Market at Sunrise Scene Concept Brief Builder",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "boats",
+          "default": "five long, narrow wooden boats, each with one vendor, three in the foreground and two smaller ones further back, plus one tiny boat far away in the mist"
+        },
+        {
+          "name": "canal",
+          "default": "a calm brown-green canal running straight away from the camera into the distance"
+        },
+        {
+          "name": "cargo",
+          "default": "bananas, pineapples, green mangoes, limes, pomelos, coconuts, and pink dragon fruit piled high"
+        },
+        {
+          "name": "idea",
+          "default": "a quiet floating market at sunrise, with women vendors in conical straw hats paddling wooden boats full of fruit along a misty tropical canal"
+        },
+        {
+          "name": "left_bank",
+          "default": "a weathered wooden stilt house with a rusty corrugated tin roof and a balcony full of potted plants"
+        },
+        {
+          "name": "mood",
+          "default": "peaceful, warm, lively but unhurried, timeless"
+        },
+        {
+          "name": "style",
+          "default": "photoreal travel and documentary photography, natural colors"
+        },
+        {
+          "name": "time",
+          "default": "just after sunrise, soft golden backlight from the top right, warm haze"
+        },
+        {
+          "name": "trees",
+          "default": "tall coconut palms and dense tropical greenery on both banks, fading into the mist"
+        },
+        {
+          "name": "vendors",
+          "default": "women in conical straw hats and long-sleeve patterned shirts, holding wooden paddles"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a2501e5cd2e5.json"
+    },
     {
       "id": "opl_a6db18888704",
       "slug": "floating-market-boats-laden-with-tropical-fruit-on-a-misty-canal-at-sunrise",
@@ -1076,15 +1126,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1c8b2a1ca5db.json"
-    },
-    {
-      "id": "opl_0efbc24a863f",
-      "slug": "github-project-summarizer",
-      "title": "GitHub Project Summarizer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0efbc24a863f.json"
     }
   ]
 }

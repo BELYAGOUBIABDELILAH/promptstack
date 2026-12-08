@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-08T10:21:14.567Z",
+  "last_updated": "2026-12-08T12:21:03.355Z",
   "page": 24,
   "per_page": 100,
-  "total": 3888,
+  "total": 3889,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_a360ff10d9b5",
+      "slug": "mirror-selfie-scene-description",
+      "title": "Mirror Selfie Scene Description",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a360ff10d9b5.json"
+    },
     {
       "id": "opl_06ae622d03ec",
       "slug": "mirror-selfie-with-face-preservation",
@@ -1031,15 +1040,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d5d9e5f7fbc7.json"
-    },
-    {
-      "id": "opl_f4408d7c691a",
-      "slug": "network-router-emulator",
-      "title": "Network Router emulator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f4408d7c691a.json"
     }
   ]
 }

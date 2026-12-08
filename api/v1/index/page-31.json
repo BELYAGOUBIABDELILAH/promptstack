@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-08T10:21:14.567Z",
+  "last_updated": "2026-12-08T12:21:03.355Z",
   "page": 31,
   "per_page": 100,
-  "total": 3888,
+  "total": 3889,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_0d6191af39e2",
+      "slug": "resume-tailoring",
+      "title": "Resume tailoring",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "insert_job_title",
+          "default": null
+        },
+        {
+          "name": "paste_jd",
+          "default": null
+        },
+        {
+          "name": "paste_resume",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0d6191af39e2.json"
+    },
     {
       "id": "opl_c2b5a043fdb3",
       "slug": "resume-to-json",
@@ -1143,24 +1165,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8fa03c895867.json"
-    },
-    {
-      "id": "opl_ceb8a35dabd3",
-      "slug": "search-for-clients",
-      "title": "search for clients",
-      "category": "Sales & Business",
-      "folder": "sales-business",
-      "variables": [
-        {
-          "name": "posible clients",
-          "default": null
-        },
-        {
-          "name": "role",
-          "default": "sales engineer"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ceb8a35dabd3.json"
     }
   ]
 }
