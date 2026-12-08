@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T23:21:01.835Z",
+  "last_updated": "2026-12-08T00:21:03.045Z",
   "page": 37,
   "per_page": 100,
-  "total": 3887,
+  "total": 3888,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_c1853f62840f",
+      "slug": "top-failing-jobs",
+      "title": "Top Failing Jobs",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c1853f62840f.json"
+    },
     {
       "id": "opl_d31d5c9bfa40",
       "slug": "top-programming-expert",
@@ -1141,15 +1150,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f755250c62c.json"
-    },
-    {
-      "id": "opl_4ed6bea26792",
-      "slug": "unity-game-project-taste",
-      "title": "Unity Game Project taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ed6bea26792.json"
     }
   ]
 }

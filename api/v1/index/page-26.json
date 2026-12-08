@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T23:21:01.835Z",
+  "last_updated": "2026-12-08T00:21:03.045Z",
   "page": 26,
   "per_page": 100,
-  "total": 3887,
+  "total": 3888,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_0f110d2e237d",
+      "slug": "optimize-blog-post-for-seo",
+      "title": "Optimize Blog Post for SEO",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0f110d2e237d.json"
+    },
     {
       "id": "opl_47923106c24d",
       "slug": "optimize-database-queries",
@@ -1201,15 +1210,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_568dcd446190.json"
-    },
-    {
-      "id": "opl_32f3147d1ce3",
-      "slug": "pet-behaviorist",
-      "title": "Pet Behaviorist",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_32f3147d1ce3.json"
     }
   ]
 }

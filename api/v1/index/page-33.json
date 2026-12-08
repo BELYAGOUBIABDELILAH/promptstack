@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T23:21:01.835Z",
+  "last_updated": "2026-12-08T00:21:03.045Z",
   "page": 33,
   "per_page": 100,
-  "total": 3887,
+  "total": 3888,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_1ac296003054",
+      "slug": "skills-list-generator",
+      "title": "Skills List Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1ac296003054.json"
+    },
     {
       "id": "opl_e221c149ab35",
       "slug": "skin-care-for-acne-and-freckles",
@@ -1142,15 +1151,6 @@
       "folder": "documentation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dbb206a39070.json"
-    },
-    {
-      "id": "opl_31460b67ba03",
-      "slug": "stack-research-prompt-optimiser",
-      "title": "Stack Research Prompt Optimiser",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_31460b67ba03.json"
     }
   ]
 }

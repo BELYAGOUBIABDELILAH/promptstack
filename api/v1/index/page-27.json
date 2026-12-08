@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T23:21:01.835Z",
+  "last_updated": "2026-12-08T00:21:03.045Z",
   "page": 27,
   "per_page": 100,
-  "total": 3887,
+  "total": 3888,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_32f3147d1ce3",
+      "slug": "pet-behaviorist",
+      "title": "Pet Behaviorist",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_32f3147d1ce3.json"
+    },
     {
       "id": "opl_7bd392616da4",
       "slug": "pet-store-advertising-campaign-strategy",
@@ -1301,15 +1310,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cb5f50496ea3.json"
-    },
-    {
-      "id": "opl_ffd3d2f21e08",
-      "slug": "pop-art-comic-illustration-of-a-chrome-1950s-roadside-diner-at-night",
-      "title": "Pop Art Comic Illustration of a Chrome 1950s Roadside Diner at Night",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ffd3d2f21e08.json"
     }
   ]
 }

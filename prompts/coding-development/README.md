@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1400 prompts in this category**
+**1401 prompts in this category**
 
 ## Table of Contents
 
@@ -852,6 +852,7 @@
 - [Multiplayer 3D Plane Game](multiplayer-3d-plane-game.md)
 - [Music Player](music-player.md)
 - [Musician Portfolio Website Design](musician-portfolio-website-design.md)
+- [MusicLock](musiclock.md)
 - [Mystical 2026 Astrology Poster](2026-size-neler-getirecek.md)
 - [N8N Agent Implementation](n8n-agent-implementation.md)
 - [N8N Automation Ideator](n8n-automation-ideator.md)

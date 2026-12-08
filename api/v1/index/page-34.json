@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T23:21:01.835Z",
+  "last_updated": "2026-12-08T00:21:03.045Z",
   "page": 34,
   "per_page": 100,
-  "total": 3887,
+  "total": 3888,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_31460b67ba03",
+      "slug": "stack-research-prompt-optimiser",
+      "title": "Stack Research Prompt Optimiser",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_31460b67ba03.json"
+    },
     {
       "id": "opl_68788623f98f",
       "slug": "stackoverflow-post",
@@ -1151,15 +1160,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fbe24c5ebdd4.json"
-    },
-    {
-      "id": "opl_a3952f48ce29",
-      "slug": "suggest-pricing-tiers",
-      "title": "Suggest Pricing Tiers",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a3952f48ce29.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-07T23:21:01.835Z",
+  "last_updated": "2026-12-08T00:21:03.045Z",
   "page": 32,
   "per_page": 100,
-  "total": 3887,
+  "total": 3888,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_a605ee0951cf",
+      "slug": "search-gitlab-documentation",
+      "title": "Search GitLab Documentation",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a605ee0951cf.json"
+    },
     {
       "id": "opl_761c06cf0c6f",
       "slug": "seaside-walker",
@@ -1192,15 +1201,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_324eb65b184f.json"
-    },
-    {
-      "id": "opl_1ac296003054",
-      "slug": "skills-list-generator",
-      "title": "Skills List Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1ac296003054.json"
     }
   ]
 }
