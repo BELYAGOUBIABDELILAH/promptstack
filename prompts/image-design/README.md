@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**760 prompts in this category**
+**759 prompts in this category**
 
 ## Table of Contents
 
@@ -336,7 +336,6 @@
 - [Heart Illustration](heart-illustration.md)
 - [Hi-Viz branded running T-shirt design](hi-viz-branded-running-t-shirt-design.md)
 - [High-Contrast Stencil Vector Poster Illustration](high-contrast-stencil-vector-poster-illustration.md)
-- [Hillside Vineyard Tasting Pavilion Concept Brief Builder](hillside-vineyard-tasting-pavilion-concept-brief-builder.md)
 - [Himalayan Cliffside Monastery Scene Concept Brief Builder](himalayan-cliffside-monastery-scene-concept-brief-builder.md)
 - [Hoi An Lantern River at Dusk (Image-to-Video Animation)](hoi-an-lantern-river-at-dusk-image-to-video-animation.md)
 - [Hoi An Lantern River at Dusk Scene Concept Brief Builder](hoi-an-lantern-river-at-dusk-scene-concept-brief-builder.md)

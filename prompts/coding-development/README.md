@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1406 prompts in this category**
+**1407 prompts in this category**
 
 ## Table of Contents
 
@@ -636,6 +636,7 @@
 - [High-Stakes Decision Support System](high-stakes-decision-support-system.md)
 - [High-Velocity Dogfight](high-velocity-dogfight.md)
 - [Hiking Route Time and Water Planner](hiking-route-time-and-water-planner.md)
+- [Hillside Vineyard Tasting Pavilion Concept Brief Builder](hillside-vineyard-tasting-pavilion-concept-brief-builder.md)
 - [Hiperrealista](hiperrealista.md)
 - [Home Assistant - Scene & Automation Builder](home-assistant-scene-automation-builder.md)
 - [Home Assistant Code Redactor](home-assistant-code-redactor.md)
