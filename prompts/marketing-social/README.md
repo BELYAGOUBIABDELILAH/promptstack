@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**268 prompts in this category**
+**269 prompts in this category**
 
 ## Table of Contents
 
@@ -146,6 +146,7 @@
 - [Legal AI Amplifier](legal-ai-amplifier.md)
 - [Legebdary Exploded View Prompt For nanobanana](legebdary-exploded-view-prompt-for-nanobanana.md)
 - [Lifelike Face Mask](lifelike-face-mask.md)
+- [Limestone Vineyard Tasting Pavilion on a Hillside (Harvest Morning Exterior)](limestone-vineyard-tasting-pavilion-on-a-hillside-harvest-mo.md)
 - [Literature Reading and Analysis Assistant](literature-reading-and-analysis-assistant.md)
 - [Logic-Flow Educational Puzzle](logic-flow-educational-puzzle.md)
 - [Luxury Beauty Product Infographics Creator](luxury-beauty-product-infographics-creator.md)
