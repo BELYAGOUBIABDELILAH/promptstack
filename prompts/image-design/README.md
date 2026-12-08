@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**761 prompts in this category**
+**760 prompts in this category**
 
 ## Table of Contents
 
@@ -401,7 +401,6 @@
 - [Korean Hanji Paper-Art Miniature Diorama: Fill-in Template for Any Subject, City or Scene](korean-hanji-paper-art-miniature-diorama-fill-in-template-for-any-subject-city-or-scene.md)
 - [Korean Slice-of-Life Comedy: A Woman and Her Tiger-Hat Cat (16:9 Video)](korean-slice-of-life-comedy-a-woman-and-her-tiger-hat-cat-16-9-video.md)
 - [Label Text Extractor (OCR)](label-text-extractor-ocr.md)
-- [Lakeside Pottery Studio Concept Brief Builder](lakeside-pottery-studio-concept-brief-builder.md)
 - [Language Detection](language-detection.md)
 - [Lantern-Lit Old Town River with a Roofed Footbridge and a Rowboat at Dusk](lantern-lit-old-town-river-with-a-roofed-footbridge-and-a-rowboat-at-dusk.md)
 - [Lapland Glass Igloo Northern Lights Scene Concept Brief Builder](lapland-glass-igloo-northern-lights-scene-concept-brief-builder.md)
