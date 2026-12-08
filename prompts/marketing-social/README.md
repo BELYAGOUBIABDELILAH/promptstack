@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**269 prompts in this category**
+**270 prompts in this category**
 
 ## Table of Contents
 
@@ -263,6 +263,7 @@
 - [Verbatim Chat to Organized Notes](verbatim-chat-to-organized-notes.md)
 - [Video](video.md)
 - [Video scenario](video-scenario.md)
+- [Vineyard Tasting Pavilion Terrace at Sunset (Downhill Vine Row View)](vineyard-tasting-pavilion-terrace-at-sunset-downhill-vine-ro.md)
 - [Vintage Chromolithograph Plate of Forest Mushrooms and Mosses](vintage-chromolithograph-plate-of-forest-mushrooms-and-mosse.md)
 - [Vintage copper engraving portrait with glasses in front of yellow circle](vintage-copper-engraving-portrait-with-glasses-in-front-of-y.md)
 - [Viral TikTok Glühwein Recipe in Five Languages](viral-tiktok-gl-hwein-recipe-in-five-languages.md)
