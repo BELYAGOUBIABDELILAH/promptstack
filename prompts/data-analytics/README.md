@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**309 prompts in this category**
+**308 prompts in this category**
 
 ## Table of Contents
 
@@ -247,7 +247,6 @@
 - [propfirm strategy](propfirm-strategy.md)
 - [Quoter](quoter.md)
 - [RAG Pipeline taste](rag-pipeline-taste.md)
-- [React State Management taste](react-state-management-taste.md)
 - [Real time and news data](real-time-and-news-data.md)
 - [Realistic Mirror-Selfie Scene Creation](realistic-mirror-selfie-scene-creation.md)
 - [Realtime WebSocket taste](realtime-websocket-taste.md)

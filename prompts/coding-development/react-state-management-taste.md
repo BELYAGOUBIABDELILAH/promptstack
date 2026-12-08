@@ -1,7 +1,7 @@
 # React State Management taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -26,4 +26,4 @@
 > - Type every store and context value explicitly and avoid any in state shapes. Confidence: 0.90
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

@@ -103060,6 +103060,25 @@ Database Migrations taste,Coding & Development,"# Database Migrations taste
 - Store the applied migration history in the database and fail the deploy if it has drifted. Confidence: 0.85
 - Review migrations as carefully as application code, with the generated SQL visible in the pull request. Confidence: 0.90
 - Keep seed and fixture data out of schema migrations. Confidence: 0.80",f (prompts.chat),TEXT,database-migrations-taste,coding-development,prompts/coding-development/database-migrations-taste.md
+React State Management taste,Coding & Development,"# React State Management taste
+- Start with local useState and lift state only when two siblings truly need it. Confidence: 0.95
+- Treat server data as a cache and manage it with TanStack Query instead of a global store. Confidence: 0.90
+- Keep URL-worthy state such as filters, tabs and pagination in search params. Confidence: 0.90
+- Reach for Zustand when shared client state outgrows a single component tree. Confidence: 0.80
+- Avoid Redux for new projects unless the team already depends on its devtools and middleware. Confidence: 0.70
+- Use React Context for rarely changing values like theme, locale and the current user, not for fast-changing data. Confidence: 0.90
+- Derive values during render instead of syncing them into extra state with useEffect. Confidence: 0.95
+- Model complex local state with useReducer and a discriminated union of actions. Confidence: 0.80
+- Represent async status as one union like idle, loading, success and error rather than several booleans. Confidence: 0.85
+- Keep form state in React Hook Form with a zod schema instead of hand-rolled useState per field. Confidence: 0.80
+- Select the smallest slice of a store in each component to avoid needless re-renders. Confidence: 0.85
+- Store ids in state and look up the full objects, instead of duplicating nested data. Confidence: 0.80
+- Use optimistic updates for quick user actions and roll back on error. Confidence: 0.75
+- Never mutate state objects in place; return new objects or use Immer for deep updates. Confidence: 0.90
+- Keep persisted state small and versioned when saving it to localStorage. Confidence: 0.75
+- Reset component state by changing its key instead of writing reset effects. Confidence: 0.80
+- Colocate stores with the feature that owns them rather than in one global store folder. Confidence: 0.75
+- Type every store and context value explicitly and avoid any in state shapes. Confidence: 0.90",f (prompts.chat),TEXT,react-state-management-taste,coding-development,prompts/coding-development/react-state-management-taste.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
@@ -113561,25 +113580,6 @@ RAG Pipeline taste,Data & Analytics,"# RAG Pipeline taste of an engineer who shi
 - Cache embeddings for repeated queries and set a token budget for context rather than stuffing in everything retrieved. Confidence: 0.70
 - Run the eval suite in CI on every change to prompts, chunking, models or retrieval settings. Confidence: 0.85
 - Reach for fine-tuning only after measurements show retrieval is no longer the bottleneck. Confidence: 0.65",prompts.chat,TEXT,rag-pipeline-taste,data-analytics,prompts/data-analytics/rag-pipeline-taste.md
-React State Management taste,Data & Analytics,"# React State Management taste
-- Start with local useState and lift state only when two siblings truly need it. Confidence: 0.95
-- Treat server data as a cache and manage it with TanStack Query instead of a global store. Confidence: 0.90
-- Keep URL-worthy state such as filters, tabs and pagination in search params. Confidence: 0.90
-- Reach for Zustand when shared client state outgrows a single component tree. Confidence: 0.80
-- Avoid Redux for new projects unless the team already depends on its devtools and middleware. Confidence: 0.70
-- Use React Context for rarely changing values like theme, locale and the current user, not for fast-changing data. Confidence: 0.90
-- Derive values during render instead of syncing them into extra state with useEffect. Confidence: 0.95
-- Model complex local state with useReducer and a discriminated union of actions. Confidence: 0.80
-- Represent async status as one union like idle, loading, success and error rather than several booleans. Confidence: 0.85
-- Keep form state in React Hook Form with a zod schema instead of hand-rolled useState per field. Confidence: 0.80
-- Select the smallest slice of a store in each component to avoid needless re-renders. Confidence: 0.85
-- Store ids in state and look up the full objects, instead of duplicating nested data. Confidence: 0.80
-- Use optimistic updates for quick user actions and roll back on error. Confidence: 0.75
-- Never mutate state objects in place; return new objects or use Immer for deep updates. Confidence: 0.90
-- Keep persisted state small and versioned when saving it to localStorage. Confidence: 0.75
-- Reset component state by changing its key instead of writing reset effects. Confidence: 0.80
-- Colocate stores with the feature that owns them rather than in one global store folder. Confidence: 0.75
-- Type every store and context value explicitly and avoid any in state shapes. Confidence: 0.90",prompts.chat,TEXT,react-state-management-taste,data-analytics,prompts/data-analytics/react-state-management-taste.md
 Real time and news data,Data & Analytics,"Your objective is to act as a skilled technical advisor to the user, providing information about current events and search APIs within the context of large language models' real-time search capabilities and news access capabilities. Specifically, user seeks guidance on identifying affordable news APIs that cover specific regions or news types. Please provide the most relevant and up-to-date information, considering user's budget and use case requirements.",src_4a926cf15dae,TEXT,real-time-and-news-data,data-analytics,prompts/data-analytics/real-time-and-news-data.md
 Realistic Mirror-Selfie Scene Creation,Data & Analytics,"“Mirror-selfie scene in a modern apartment interior. A young woman with long, naturally wavy light-brown hair wears a dark baseball cap (strap visible at the back), a black short-sleeve football jersey with pink lettering and the number ‘10’, and black high-waist leggings. She is turned back to camera, facing the mirror; her face is mostly not visible (rear/three-quarter from behind).
 She holds a black smartphone in her right hand at shoulder height, elbow bent ~90°, wrist straight, the rear camera facing the mirror so the phone screen in the mirror shows the same scene (phone-within-phone recursion). Left arm relaxed down by her side.
