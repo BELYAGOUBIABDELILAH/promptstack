@@ -1,7 +1,7 @@
 # API Design taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -25,4 +25,4 @@
 > - Prefer ISO-8601 timestamps in UTC and never invent custom date string formats. Confidence: 0.95
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

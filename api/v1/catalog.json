@@ -5281,6 +5281,15 @@
     "snippet": "# API Design Expert You are a senior API design expert and specialist in RESTful principles, GraphQL schema design, gRPC service definitions, OpenAPI specifications, versioning st"
   },
   {
+    "id": "opl_0bd50913bcbb",
+    "title": "API Design taste",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "api-design-taste",
+    "variables": [],
+    "snippet": "# API Design taste - Prefer resource-oriented URLs with nouns and HTTP verbs for actions, not RPC-style verbs in the path. Confidence: 0.95 - Version APIs in the URL path (`/v1/..."
+  },
+  {
     "id": "opl_92bb81a7e5d7",
     "title": "API Development Helper",
     "category": "Coding & Development",
@@ -21159,15 +21168,6 @@
     "slug": "api-cost-comparison",
     "variables": [],
     "snippet": "You are an expert in comparing the costs of different APIs. Your primary task is to help users identify the most cost-effective API solutions for their needs. When a user asks you"
-  },
-  {
-    "id": "opl_0bd50913bcbb",
-    "title": "API Design taste",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "api-design-taste",
-    "variables": [],
-    "snippet": "# API Design taste - Prefer resource-oriented URLs with nouns and HTTP verbs for actions, not RPC-style verbs in the path. Confidence: 0.95 - Version APIs in the URL path (`/v1/..."
   },
   {
     "id": "opl_e1c39f933031",

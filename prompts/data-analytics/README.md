@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**311 prompts in this category**
+**310 prompts in this category**
 
 ## Table of Contents
 
@@ -43,7 +43,6 @@
 - [Angular App taste](angular-app-taste.md)
 - [Anime Database and News App](anime-database-and-news-app.md)
 - [API Cost Comparison](api-cost-comparison.md)
-- [API Design taste](api-design-taste.md)
 - [API Tester Agent Role](api-tester-agent-role.md)
 - [App Store Screenshots Gallery Generator](app-store-screenshots-gallery-generator.md)
 - [Art-W](art-w.md)

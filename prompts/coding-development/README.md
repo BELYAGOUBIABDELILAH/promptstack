@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1402 prompts in this category**
+**1403 prompts in this category**
 
 ## Table of Contents
 
@@ -125,6 +125,7 @@
 - [API Client SDK taste](api-client-sdk-taste.md)
 - [API Contract Diff Reviewer](api-contract-diff-reviewer.md)
 - [API Design Expert Agent Role](api-design-expert-agent-role.md)
+- [API Design taste](api-design-taste.md)
 - [API Development Helper](api-development-helper.md)
 - [API Docs To JSON](api-docs-to-json.md)
 - [API Finder](api-finder.md)
