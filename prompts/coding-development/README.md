@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1407 prompts in this category**
+**1408 prompts in this category**
 
 ## Table of Contents
 
@@ -645,6 +645,7 @@
 - [Home Assistant Remixer](home-assistant-remixer.md)
 - [Home Network Ref Doc Creator](home-network-ref-doc-creator.md)
 - [Horoscope l](horoscope-l.md)
+- [Household Chore Rotation Planner](household-chore-rotation-planner.md)
 - [Household Digital Organiser](household-digital-organiser.md)
 - [Household Documentation Helper](household-documentation-helper.md)
 - [Household Maintenance & Safety Assistant](household-maintenance-safety-assistant.md)

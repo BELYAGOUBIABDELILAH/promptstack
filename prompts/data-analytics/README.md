@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**308 prompts in this category**
+**307 prompts in this category**
 
 ## Table of Contents
 
@@ -150,7 +150,6 @@
 - [Grok Research Agent](grok-research-agent.md)
 - [gRPC Service taste](grpc-service-taste.md)
 - [Hostile-Consumer Maturity Audit for a Website + MCP Server](hostile-consumer-maturity-audit-for-a-website-mcp-server.md)
-- [Household Chore Rotation Planner](household-chore-rotation-planner.md)
 - [How To Back This Up?](how-to-back-this-up.md)
 - [Hyper-Realistic Marvel Comic Fusion Image Generation](hyper-realistic-marvel-comic-fusion-image-generation.md)
 - [Hypothesis Tester](hypothesis-tester.md)
