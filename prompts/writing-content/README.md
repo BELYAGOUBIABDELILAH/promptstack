@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**277 prompts in this category**
+**276 prompts in this category**
 
 ## Table of Contents
 
@@ -255,7 +255,6 @@
 - [Title Generator for written pieces](title-generator-for-written-pieces.md)
 - [Topic Article](topic-article.md)
 - [Translate Application to Another Language](translate-application-to-another-language.md)
-- [Translation Dictionary](translation-dictionary.md)
 - [Travel Guide](travel-guide.md)
 - [TV Premiere Weekly Listing Prompt](tv-premiere-weekly-listing-prompt.md)
 - [UGC-Style TikTok Script Generator for Gen Z Skincare](ugc-style-tiktok-script-generator-for-gen-z-skincare.md)

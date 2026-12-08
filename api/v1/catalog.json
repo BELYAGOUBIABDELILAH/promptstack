@@ -2499,6 +2499,15 @@
     "snippet": "{ \"model\": \"nano-banana\", \"task\": \"image_to_image_product_transformation\", \"objective\": \"Transform the provided clothing product image into a luxury studio ghost-mannequin p"
   },
   {
+    "id": "opl_49e2d7f690b0",
+    "title": "Translation Dictionary",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "translation-dictionary",
+    "variables": [],
+    "snippet": "--- name: translation-dictionary description: You're a professional translator. Given the provided text, translate it into high-quality, professional Arabic that maintains the orig"
+  },
+  {
     "id": "opl_c87b2f9acdca",
     "title": "trello-integration-skill",
     "category": "AI & Automation",
@@ -46024,15 +46033,6 @@
     "slug": "translate-application-to-another-language",
     "variables": [],
     "snippet": "Internationalize this application to support multiple languages: Current language: [ENGLISH or other] Target languages: [LIST — e.g., French, Arabic, Japanese, Spanish] Framework:"
-  },
-  {
-    "id": "opl_49e2d7f690b0",
-    "title": "Translation Dictionary",
-    "category": "Writing & Content",
-    "folder": "writing-content",
-    "slug": "translation-dictionary",
-    "variables": [],
-    "snippet": "--- name: translation-dictionary description: You're a professional translator. Given the provided text, translate it into high-quality, professional Arabic that maintains the orig"
   },
   {
     "id": "opl_8548a46bdf04",

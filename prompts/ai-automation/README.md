@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**222 prompts in this category**
+**223 prompts in this category**
 
 ## Table of Contents
 
@@ -206,6 +206,7 @@
 - [Time management and calculating for my employees to be signed in by email](time-management-and-calculating-for-my-employees-to-be-signe.md)
 - [Tom and Jerry](tom-and-jerry.md)
 - [Transform the provided clothing product image.](transform-the-provided-clothing-product-image.md)
+- [Translation Dictionary](translation-dictionary.md)
 - [trello-integration-skill](trello-integration-skill.md)
 - [Tri-Panel Collage Portrait](tri-panel-collage-portrait.md)
 - [Ultimate Seedance 2.0 Prompt Engineering](ultimate-seedance-2-0-prompt-engineering.md)

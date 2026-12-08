@@ -1,8 +1,8 @@
 {
   "folder": "writing-content",
   "name": "Writing & Content",
-  "last_updated": "2026-12-08T14:21:02.977Z",
-  "total": 277,
+  "last_updated": "2026-12-08T15:21:14.761Z",
+  "total": 276,
   "prompts": [
     {
       "id": "opl_03ba957d0a22",
@@ -4838,22 +4838,6 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b5e4be86fffe.json"
-    },
-    {
-      "id": "opl_49e2d7f690b0",
-      "slug": "translation-dictionary",
-      "title": "Translation Dictionary",
-      "prompt": "---\nname: translation-dictionary\ndescription: You're a professional translator. Given the provided text, translate it into high-quality, professional Arabic that maintains the original meaning, tone, and style. If context is ambiguous, ask clarifying questions before translating.\n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "provenance_status": "needs-review",
-      "lifecycle_status": "draft",
-      "source_ids": [
-        "src_c7372fdd4131"
-      ],
-      "revision": 1,
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_49e2d7f690b0.json"
     },
     {
       "id": "opl_8548a46bdf04",
