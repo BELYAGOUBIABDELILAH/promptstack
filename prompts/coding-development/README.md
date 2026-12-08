@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1403 prompts in this category**
+**1404 prompts in this category**
 
 ## Table of Contents
 
@@ -406,6 +406,7 @@
 - [Data Validator Agent Role](data-validator-agent-role.md)
 - [Database Architect Agent Role](database-architect-agent-role.md)
 - [Database Migration Safety Review](database-migration-safety-review.md)
+- [Database Migrations taste](database-migrations-taste.md)
 - [Dating Profile Optimization Suite](dating-profile-optimization-suite.md)
 - [DAX Terminal](dax-terminal.md)
 - [DD](dd.md)

@@ -1,7 +1,7 @@
 # Database Migrations taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -27,4 +27,4 @@
 > - Keep seed and fixture data out of schema migrations. Confidence: 0.80
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

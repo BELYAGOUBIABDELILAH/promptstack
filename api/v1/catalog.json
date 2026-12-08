@@ -8738,6 +8738,15 @@
     "snippet": "--- name: migration-safety-review description: Reviews database schema migrations (raw SQL or ORM-generated from Rails, Django, Alembic, Prisma, Knex, Laravel, Flyway) for producti"
   },
   {
+    "id": "opl_7eeb321df4c4",
+    "title": "Database Migrations taste",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "database-migrations-taste",
+    "variables": [],
+    "snippet": "# Database Migrations taste - Keep every schema change in a versioned migration file committed next to the code that needs it. Confidence: 0.95 - Write migrations in plain SQL rath"
+  },
+  {
     "id": "opl_75b5d57e13c6",
     "title": "Dating Profile Optimization Suite",
     "category": "Coding & Development",
@@ -21831,15 +21840,6 @@
     "slug": "data-visualization-taste",
     "variables": [],
     "snippet": "# Data Visualization taste of a clarity-first data visualization developer - Start from the question the chart must answer, and write that question as the chart title or subtitle."
-  },
-  {
-    "id": "opl_7eeb321df4c4",
-    "title": "Database Migrations taste",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "database-migrations-taste",
-    "variables": [],
-    "snippet": "# Database Migrations taste - Keep every schema change in a versioned migration file committed next to the code that needs it. Confidence: 0.95 - Write migrations in plain SQL rath"
   },
   {
     "id": "opl_5ad43cbd49f7",
