@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**267 prompts in this category**
+**268 prompts in this category**
 
 ## Table of Contents
 
@@ -262,6 +262,7 @@
 - [Verbatim Chat to Organized Notes](verbatim-chat-to-organized-notes.md)
 - [Video](video.md)
 - [Video scenario](video-scenario.md)
+- [Vintage Chromolithograph Plate of Forest Mushrooms and Mosses](vintage-chromolithograph-plate-of-forest-mushrooms-and-mosse.md)
 - [Vintage copper engraving portrait with glasses in front of yellow circle](vintage-copper-engraving-portrait-with-glasses-in-front-of-y.md)
 - [Viral TikTok Glühwein Recipe in Five Languages](viral-tiktok-gl-hwein-recipe-in-five-languages.md)
 - [Virtual Event Planner](virtual-event-planner.md)
