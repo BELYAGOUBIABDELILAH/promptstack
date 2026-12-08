@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**223 prompts in this category**
+**224 prompts in this category**
 
 ## Table of Contents
 
@@ -195,6 +195,7 @@
 - [Stock Chart Reading and Trade Levels Skill](stock-chart-reading-and-trade-levels-skill.md)
 - [Streaming Platform for Traders Prompt Builder](streaming-platform-for-traders-prompt-builder.md)
 - [Structural Fusion: The Thriller-Parable](structural-fusion-the-thriller-parable.md)
+- [Synthwave Sunset Over an Empty Desert Highway with a Vintage Convertible](synthwave-sunset-over-an-empty-desert-highway-with-a-vintage.md)
 - [Teach me module 2](teach-me-module-2.md)
 - [Template Response Genie](template-response-genie.md)
 - [test](test.md)
