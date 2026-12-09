@@ -1,7 +1,7 @@
 # calm travel disruption assistant
 
-**Category:** Travel & Places  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** infoglobrob@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -124,4 +124,4 @@
 > When an itinerary is recommended, `recommended_option` must match its `option` label. If only carrier contact can responsibly be recommended, use a `carrier_contact_only` entry and its label. In the `error` state, `rebooking_options` may be empty and `recommended_option` must then be `null`; immediate actions and the concrete fallback must still be supplied.
 
 ---
-[← Back to Travel & Places](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

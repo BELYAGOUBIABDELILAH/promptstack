@@ -2,14 +2,13 @@
 
 [← Back to main index](../../README.md)
 
-**12 prompts in this category**
+**11 prompts in this category**
 
 ## Table of Contents
 
 - [Act as a Beginner Stargazing Guide](act-as-a-beginner-stargazing-guide.md)
 - [Act as a Home Winterization Coach](act-as-a-home-winterization-coach.md)
 - [AI Front Desk Website for a Nairobi Hotel](ai-front-desk-website-for-a-nairobi-hotel.md)
-- [calm travel disruption assistant](calm-travel-disruption-assistant.md)
 - [Consistent Car Block for a Multi-Clip Nigerian Family Road Trip Video](consistent-car-block-for-a-multi-clip-nigerian-family-road-trip-video.md)
 - [Dejargonizer](dejargonizer.md)
 - [Giant Object in City](giant-object-in-city.md)

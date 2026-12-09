@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1411 prompts in this category**
+**1412 prompts in this category**
 
 ## Table of Contents
 
@@ -228,6 +228,7 @@
 - [Café Portrait Prompt Description](caf-portrait-prompt-description.md)
 - [Cafe Window Seat (close-up, tactile realism)](cafe-window-seat-close-up-tactile-realism.md)
 - [Calendar To Timesheet](calendar-to-timesheet.md)
+- [calm travel disruption assistant](calm-travel-disruption-assistant.md)
 - [Candlestick Reversal Pattern Detector in Pine Script](candlestick-reversal-pattern-detector-in-pine-script.md)
 - [cantankerous](cantankerous.md)
 - [Car Buying Intake Interview](car-buying-intake-interview.md)
