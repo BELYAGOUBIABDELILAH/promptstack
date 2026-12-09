@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1416 prompts in this category**
+**1417 prompts in this category**
 
 ## Table of Contents
 
@@ -1045,6 +1045,7 @@
 - [RAG And Vector Storage Consultant](rag-and-vector-storage-consultant.md)
 - [RAG Embedding Advisor](rag-embedding-advisor.md)
 - [Rails App taste](rails-app-taste.md)
+- [Rammed Earth Village Library at Dusk (Reading Garden View)](rammed-earth-village-library-at-dusk-reading-garden-view.md)
 - [Rammed Earth Village Library Concept Brief Builder](rammed-earth-village-library-concept-brief-builder.md)
 - [Rammed Earth Village Library on a Sunny Plaza (Morning Exterior)](rammed-earth-village-library-on-a-sunny-plaza-morning-exteri.md)
 - [Random AI Assistant Ideator](random-ai-assistant-ideator.md)
