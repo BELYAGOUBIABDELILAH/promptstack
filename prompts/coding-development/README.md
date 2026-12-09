@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1412 prompts in this category**
+**1413 prompts in this category**
 
 ## Table of Contents
 
@@ -50,6 +50,7 @@
 - [Act as a Beginner Bonsai Care Coach](act-as-a-beginner-bonsai-care-coach.md)
 - [Act as a Beginner Sourdough Starter Coach](act-as-a-beginner-sourdough-starter-coach.md)
 - [Act as a Beginner Touch Typing Coach](act-as-a-beginner-touch-typing-coach.md)
+- [Act as a First-Time Manager One-on-One Coach](act-as-a-first-time-manager-one-on-one-coach.md)
 - [Act as a Game Physics Architect](act-as-a-game-physics-architect.md)
 - [Act as a Home Aquarium Health Troubleshooter](act-as-a-home-aquarium-health-troubleshooter.md)
 - [Act as a Home Composting Coach](act-as-a-home-composting-coach.md)
