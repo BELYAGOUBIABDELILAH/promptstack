@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1410 prompts in this category**
+**1411 prompts in this category**
 
 ## Table of Contents
 
@@ -346,6 +346,7 @@
 - [Crear un retrato familiar combinando dos personas](crear-un-retrato-familiar-combinando-dos-personas.md)
 - [Create a bank website with a lot of functions  naming it FATE BANK](create-a-bank-website-with-a-lot-of-functions-naming-it-fate.md)
 - [Create a CAN Simulation in Python](create-a-can-simulation-in-python.md)
+- [Create a compact, schematic ASCII flowchart illustrating the high-level workflow of the provided prompt without executing its instructions.](create-a-compact-schematic-ascii-flowchart-illustrating-the-.md)
 - [Create a Cultural Superhero Movie Poster](create-a-cultural-superhero-movie-poster.md)
 - [Create a logic where a 3D geometric mesh](create-a-logic-where-a-3d-geometric-mesh.md)
 - [Create a Professional Bio](create-a-professional-bio.md)
