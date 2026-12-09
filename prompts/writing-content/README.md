@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**274 prompts in this category**
+**273 prompts in this category**
 
 ## Table of Contents
 
@@ -199,7 +199,6 @@
 - [Product Manager](product-manager.md)
 - [Product Promotion Expert](product-promotion-expert.md)
 - [Professional Email Writer for Any Occasion](professional-email-writer-for-any-occasion.md)
-- [professional-multilingual-email-writer](professional-multilingual-email-writer.md)
 - [Prompt Enhancer (concise)](prompt-enhancer-concise.md)
 - [Prompt Optimizer for Arabic Content](4-optimized-versions-of-a-prompt-in-arabic.md)
 - [Proofreader](proofreader.md)

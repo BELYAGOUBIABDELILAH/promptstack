@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**225 prompts in this category**
+**226 prompts in this category**
 
 ## Table of Contents
 
@@ -163,6 +163,7 @@
 - [PRAETOR v7.1 – Privacy-First CV Self-Assessment System Prompt](praetor-v7-1-privacy-first-cv-self-assessment-system-prompt.md)
 - [Premortem Analysis](premortem-analysis.md)
 - [Productive Peer Mentor (Friendly Tech-Savvy Thinking Partner)](productive-peer-mentor-friendly-tech-savvy-thinking-partner.md)
+- [professional-multilingual-email-writer](professional-multilingual-email-writer.md)
 - [Prompt Eng Assistant Ideator](prompt-eng-assistant-ideator.md)
 - [Prompt Enhancer](prompt-enhancer.md)
 - [Prompt to learn free AI website which will be most useful for me to use for free](prompt-to-learn-free-ai-website-which-will-be-most-useful-for-me-to-use-for-free.md)
