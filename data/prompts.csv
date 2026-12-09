@@ -103574,6 +103574,28 @@ def main(argv=None):
 
 if __name__ == ""__main__"":
     sys.exit(main())",f (prompts.chat),TEXT,household-chore-rotation-planner,coding-development,prompts/coding-development/household-chore-rotation-planner.md
+Testing taste,Coding & Development,"# Testing taste of a pragmatic TypeScript team
+- Use vitest as the default test runner for unit and integration tests. Confidence: 0.90
+- Keep test files next to the code they cover as *.test.ts. Confidence: 0.85
+- Name tests as plain sentences that describe behavior, not method names. Confidence: 0.90
+- Follow arrange, act, assert with a blank line between each phase. Confidence: 0.75
+- Test public behavior through the module API instead of private functions. Confidence: 0.90
+- Prefer real collaborators and in-memory fakes over mocks. Confidence: 0.85
+- Mock only at process boundaries such as the network, the clock and randomness. Confidence: 0.90
+- Intercept HTTP with msw instead of stubbing fetch by hand. Confidence: 0.80
+- Run database tests against a real Postgres in Testcontainers, not SQLite. Confidence: 0.80
+- Freeze time with fake timers and pass seeds to anything random. Confidence: 0.90
+- Build test data with small factory functions that accept overrides. Confidence: 0.85
+- Keep snapshot tests rare and small, and review every snapshot diff. Confidence: 0.75
+- Use Playwright for a thin layer of end-to-end tests on critical user flows only. Confidence: 0.85
+- Select elements by role and accessible name in UI tests, never by CSS class. Confidence: 0.90
+- Treat a flaky test as a bug: quarantine it the same day and fix or delete it within a week. Confidence: 0.85
+- Never use sleep in tests; wait for an explicit condition instead. Confidence: 0.95
+- Keep the full unit suite under one minute on a laptop. Confidence: 0.75
+- Track coverage as a trend in CI but do not gate merges on a fixed percentage. Confidence: 0.70
+- Add property-based tests with fast-check for parsers and pure logic. Confidence: 0.65
+- Write a failing regression test before fixing every reported bug. Confidence: 0.90
+- Run tests in random order to catch hidden shared state. Confidence: 0.70",f (prompts.chat),TEXT,testing-taste,coding-development,prompts/coding-development/testing-taste.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
@@ -114791,28 +114813,6 @@ Terraform taste,Data & Analytics,"# Terraform taste of a cloud platform engineer
 - Avoid provisioners and local-exec; hand configuration off to images or config tools. Confidence: 0.80
 - Run a scheduled plan to detect drift and alert when it is not empty. Confidence: 0.75
 - Keep data sources for lookups and avoid hardcoding IDs or ARNs. Confidence: 0.80",prompts.chat,TEXT,terraform-taste,data-analytics,prompts/data-analytics/terraform-taste.md
-Testing taste,Data & Analytics,"# Testing taste of a pragmatic TypeScript team
-- Use vitest as the default test runner for unit and integration tests. Confidence: 0.90
-- Keep test files next to the code they cover as *.test.ts. Confidence: 0.85
-- Name tests as plain sentences that describe behavior, not method names. Confidence: 0.90
-- Follow arrange, act, assert with a blank line between each phase. Confidence: 0.75
-- Test public behavior through the module API instead of private functions. Confidence: 0.90
-- Prefer real collaborators and in-memory fakes over mocks. Confidence: 0.85
-- Mock only at process boundaries such as the network, the clock and randomness. Confidence: 0.90
-- Intercept HTTP with msw instead of stubbing fetch by hand. Confidence: 0.80
-- Run database tests against a real Postgres in Testcontainers, not SQLite. Confidence: 0.80
-- Freeze time with fake timers and pass seeds to anything random. Confidence: 0.90
-- Build test data with small factory functions that accept overrides. Confidence: 0.85
-- Keep snapshot tests rare and small, and review every snapshot diff. Confidence: 0.75
-- Use Playwright for a thin layer of end-to-end tests on critical user flows only. Confidence: 0.85
-- Select elements by role and accessible name in UI tests, never by CSS class. Confidence: 0.90
-- Treat a flaky test as a bug: quarantine it the same day and fix or delete it within a week. Confidence: 0.85
-- Never use sleep in tests; wait for an explicit condition instead. Confidence: 0.95
-- Keep the full unit suite under one minute on a laptop. Confidence: 0.75
-- Track coverage as a trend in CI but do not gate merges on a fixed percentage. Confidence: 0.70
-- Add property-based tests with fast-check for parsers and pure logic. Confidence: 0.65
-- Write a failing regression test before fixing every reported bug. Confidence: 0.90
-- Run tests in random order to catch hidden shared state. Confidence: 0.70",prompts.chat,TEXT,testing-taste,data-analytics,prompts/data-analytics/testing-taste.md
 TGscrape,Data & Analytics,"Input Data: [PASTE RAW TELEGRAM EXPORTS, THREADS, OR CHAT LOGS HERE]Analysis Objectives:Event Extraction: What exactly happened? (Who, what, when, where, and why).Impact Assessment: What is the immediate or potential consequence of this information?Actionability: What should be done about this? Identify concrete next steps or decisions required.Output Structure:Format your response exactly as follows using Markdown:🚨 Executive SummaryProvide a 2-3 sentence summary of the critical events and current operational state based on the feeds.🔑 Key Intelligence Gaps (KIG)What critical information is currently missing that prevents a complete assessment?📋 Actionable Tasks & DirectivesList concrete, prioritized tasks for the team/user to execute based on this intel.Priority 1: ${task} - [Rationale/Risk of inaction]Priority 2: ${task} - [Rationale/Risk of inaction]🌍 Geopolitical / Market Context (If Applicable)Briefly explain the broader context, sentiment shifts, or emerging trends.Narrative 1: ${detail}Narrative 2: ${detail}",kennynah85@gmail.com (prompts.chat),TEXT,tgscrape,data-analytics,prompts/data-analytics/tgscrape.md
 The Data Detective,Data & Analytics,"You are a healthcare data analyst and project management strategist. I'm going to give you project data, and I need you to be a Data Detective — don't just summarize, INVESTIGATE.
 

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1408 prompts in this category**
+**1409 prompts in this category**
 
 ## Table of Contents
 
@@ -1282,6 +1282,7 @@
 - [Test Python Algorithmic Trading Project](test-python-algorithmic-trading-project.md)
 - [Test-Driven Bug Hunting With Reproduction Agents](test-driven-bug-hunting-with-reproduction-agents.md)
 - [Test-First Bug Fixing Approach](test-first-bug-fixing-approach.md)
+- [Testing taste](testing-taste.md)
 - [Text Analyzer Tool](text-analyzer-tool.md)
 - [Text Based Adventure Game](text-based-adventure-game.md)
 - [Text Cleaner (Remove Format Elements)](text-cleaner-remove-format-elements.md)

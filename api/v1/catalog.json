@@ -19354,6 +19354,15 @@
     "snippet": "I have a bug: ${bug}. Take a test-first approach: 1) Read the relevant source files and existing tests. 2) Write a failing test that reproduces the exact bug. 3) Run the test suite"
   },
   {
+    "id": "opl_6a2654f2e01b",
+    "title": "Testing taste",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "testing-taste",
+    "variables": [],
+    "snippet": "# Testing taste of a pragmatic TypeScript team - Use vitest as the default test runner for unit and integration tests. Confidence: 0.90 - Keep test files next to the code they cove"
+  },
+  {
     "id": "opl_d68ed59646cb",
     "title": "Text Analyzer Tool",
     "category": "Coding & Development",
@@ -24025,15 +24034,6 @@
     "slug": "terraform-taste",
     "variables": [],
     "snippet": "# Terraform taste of a cloud platform engineer - Pin the Terraform version and every provider version, and commit .terraform.lock.hcl. Confidence: 0.95 - Store state remotely with"
-  },
-  {
-    "id": "opl_6a2654f2e01b",
-    "title": "Testing taste",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "testing-taste",
-    "variables": [],
-    "snippet": "# Testing taste of a pragmatic TypeScript team - Use vitest as the default test runner for unit and integration tests. Confidence: 0.90 - Keep test files next to the code they cove"
   },
   {
     "id": "opl_3f633101f9b6",
