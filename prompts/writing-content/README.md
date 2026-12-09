@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**276 prompts in this category**
+**275 prompts in this category**
 
 ## Table of Contents
 
@@ -88,7 +88,6 @@
 - [Drunk Person](drunk-person.md)
 - [Dynamic character profile generator](dynamic-character-profile-generator.md)
 - [Dynamic Cover Letter Generator](dynamic-cover-letter-generator.md)
-- [Editing improving texts](editing-improving-texts.md)
 - [Editorial Winter Poster–Style Multi-Panel Collage Generation](editorial-winter-poster-style-multi-panel-collage-generation.md)
 - [Educational Content Creator](educational-content-creator.md)
 - [Eerie Shadows: A Creepy Horror RPG Adventure](eerie-shadows-a-creepy-horror-rpg-adventure.md)

@@ -1,7 +1,7 @@
 # Editing improving texts
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** tareqromeia@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -25,4 +25,4 @@
 > - Step 2: ...
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)

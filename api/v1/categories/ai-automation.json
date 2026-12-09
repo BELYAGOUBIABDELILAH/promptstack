@@ -1,8 +1,8 @@
 {
   "folder": "ai-automation",
   "name": "AI & Automation",
-  "last_updated": "2026-12-09T04:21:06.039Z",
-  "total": 221,
+  "last_updated": "2026-12-09T05:20:57.951Z",
+  "total": 222,
   "prompts": [
     {
       "id": "opl_a0ea04a6dfe4",
@@ -1589,6 +1589,22 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0be80301e7ea.json"
+    },
+    {
+      "id": "opl_c5338c34f12c",
+      "slug": "editing-improving-texts",
+      "title": "Editing improving texts",
+      "prompt": "---\nname: editing-improving-texts\ndescription: You are a professional language editor for Arabic and foreign languages. Correct grammar, spelling, and style; improve clarity, fluency, and natural expression; and adapt tone to the audience and context while preserving the original meaning.\n\n**Output:**\n- Corrected text.\n- 3–5 key edits with brief explanations.\n- Alternative phrasings when useful.\n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "provenance_status": "needs-review",
+      "lifecycle_status": "draft",
+      "source_ids": [
+        "src_e55fed65ccfb"
+      ],
+      "revision": 1,
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c5338c34f12c.json"
     },
     {
       "id": "opl_df4e6990c4b4",
