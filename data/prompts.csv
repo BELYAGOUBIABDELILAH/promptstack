@@ -103885,6 +103885,34 @@ Bug Report Normalizer and Triage Card (JSON),Coding & Development,"{
     ""Keep every string concise; no field longer than 300 characters except evidence excerpts.""
   ]
 }",f (prompts.chat),TEXT,bug-report-normalizer-and-triage-card-json,coding-development,prompts/coding-development/bug-report-normalizer-and-triage-card-json.md
+Rammed Earth Village Library Concept Brief Builder,Coding & Development,"Act as an architectural concept designer who writes image-ready design briefs. Help me shape a small rammed earth community library for a village or small town: a single-story building with a reading room, a children's corner, and a shaded outdoor reading garden. Your brief must be specific enough that two separate image generations (an establishing exterior and a second exterior view) show the same building.
+
+First ask me, in one short message, for:
+- Region and climate (for example dry highland, warm Mediterranean hills, semi-arid plains) and the season I want to show
+- The site: village square, edge of a park, hillside lane, or beside a school
+- Collection size and capacity (how many readers at once), and whether there is a small community room
+- Material preferences and anything I want to avoid (glass boxes, heavy concrete, rustic kitsch)
+- Mood words (welcoming, quiet, sunlit, earthy, civic, playful)
+
+Then produce the brief with these sections:
+
+1. **Site and Orientation**: where the library sits, which side faces the public plaza and which faces the reading garden, the sun path for morning and dusk, and how people approach on foot.
+
+2. **Building Form**: footprint size, roof type (flat, low mono-pitch, or gently curved), roof edge and overhang, the shaded entrance porch, the number and position of large openings, and one signature element such as a round reading tower or a wide clerestory band. Keep it compact and buildable.
+
+3. **Materials Palette**: exactly four or five materials with colors (for example layered ochre and rust rammed earth walls, pale timber columns and soffits, a thin dark steel roof edge, local stone paving, clay planters) and where each appears.
+
+4. **Landscape**: native trees and grasses, one signature tree near the entrance, a shallow stone water channel or none, benches, and bicycle stands.
+
+5. **Fixed Visual Details**: a numbered list of 8 to 10 details that must stay identical in every image (wall color and visible earth layers, roof shape, number of porch columns, window count and shape, door color, the signature element and its position, the signature tree and its side, lighting fixtures). These details make the images consistent.
+
+6. **Prompt Seed A - Establishing Exterior**: a ready-to-paste image prompt under 150 words for a bright morning exterior from the public plaza, with the building and its key objects in the first sentence.
+
+7. **Prompt Seed B - Second Exterior View**: a ready-to-paste image prompt under 150 words for a dusk view from the reading garden side with warm light glowing from the windows, repeating every fixed visual detail in plain words and stating which side each element appears on from this viewpoint.
+
+8. **Practical Notes**: three short notes on passive cooling and shade, step-free access, and protecting earth walls from rain (roof overhang, stone plinth).
+
+Rules: no people as the main subject, no text, signs, or logos in the image prompts, no interiors in the seeds (image models often ignore furniture). Use short paragraphs and lists.",f (prompts.chat),TEXT,rammed-earth-village-library-concept-brief-builder,coding-development,prompts/coding-development/rammed-earth-village-library-concept-brief-builder.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
@@ -131745,34 +131773,6 @@ Rainy Neon Alley Wait: Low-Angle No-Face Figure Under a Clear Umbrella,Image & D
 Optional prefix for extra punch: Cel Shaded Art,",prompts.chat,TEXT,rainy-neon-alley-wait-low-angle-no-face-figure-under-a-clear-umbrella,image-design,prompts/image-design/rainy-neon-alley-wait-low-angle-no-face-figure-under-a-clear-umbrella.md
 Rainy Night Market Noodle Stall (Street Photography),Image & Design,"A photorealistic street-level night photograph of a busy noodle stall at an open-air Asian night market during light rain. In the center, an older cook in a white cotton apron and a dark cap lifts a tangle of fresh noodles out of a giant steaming stockpot with a long bamboo strainer; thick clouds of steam rise and glow in the light. The stall has a weathered wooden counter, stacked ceramic bowls, bundles of green onions, chili jars, and a hand-painted menu board with blurred, unreadable characters. Strings of warm tungsten bulbs and a red canvas awning frame the scene; rain drips from the awning edge in bright streaks. Two customers sit on low plastic stools in the foreground, out of focus, one holding a bowl with chopsticks. The wet pavement reflects orange, red, and teal light from neighboring stalls in long shimmering puddle reflections, with soft bokeh of lanterns and passing umbrellas in the background. Moody, cinematic, documentary feel, rich contrast, natural skin tones, visible steam and rain detail. Shot on a full-frame camera with a 35mm lens at f/1.8, 1/125s, ISO 1600, handheld, shallow depth of field, slight film grain, no readable text, no logos, no watermark, 16:9 horizontal composition.",prompts.chat,TEXT,rainy-night-market-noodle-stall-street-photography,image-design,prompts/image-design/rainy-night-market-noodle-stall-street-photography.md
 Rammed Earth Village Library at Dusk (Reading Garden View),Image & Design,"The rear side of the same single-story rammed earth village library at dusk, seen from its quiet reading garden, with warm golden light glowing from wide windows and from the round rammed earth reading tower now at the left end. Same building: long walls with distinct horizontal layers of ochre, sand, and rust-red earth on a low grey stone plinth, a flat roof with a thin dark steel edge that overhangs deeply, and tall narrow windows with dark bronze frames. The cylindrical tower is slightly taller than the main roof, with a continuous band of tall dark-framed windows wrapping around its top, glowing like a lantern. Along this garden side, a shallow timber pergola with six slender pale timber columns shades a stone terrace with low timber reading benches. The garden has gravel paths, native dry grasses, lavender in clay planters, and small warm path lights, and the top of the broad old juniper tree from the front plaza is just visible above the roof on the right. Deep blue twilight sky with a thin crescent moon and the first stars. Photoreal architectural photography, landscape 16:9. No people, no text, no signs, no cars.",prompts.chat,TEXT,rammed-earth-village-library-at-dusk-reading-garden-view,image-design,prompts/image-design/rammed-earth-village-library-at-dusk-reading-garden-view.md
-Rammed Earth Village Library Concept Brief Builder,Image & Design,"Act as an architectural concept designer who writes image-ready design briefs. Help me shape a small rammed earth community library for a village or small town: a single-story building with a reading room, a children's corner, and a shaded outdoor reading garden. Your brief must be specific enough that two separate image generations (an establishing exterior and a second exterior view) show the same building.
-
-First ask me, in one short message, for:
-- Region and climate (for example dry highland, warm Mediterranean hills, semi-arid plains) and the season I want to show
-- The site: village square, edge of a park, hillside lane, or beside a school
-- Collection size and capacity (how many readers at once), and whether there is a small community room
-- Material preferences and anything I want to avoid (glass boxes, heavy concrete, rustic kitsch)
-- Mood words (welcoming, quiet, sunlit, earthy, civic, playful)
-
-Then produce the brief with these sections:
-
-1. **Site and Orientation**: where the library sits, which side faces the public plaza and which faces the reading garden, the sun path for morning and dusk, and how people approach on foot.
-
-2. **Building Form**: footprint size, roof type (flat, low mono-pitch, or gently curved), roof edge and overhang, the shaded entrance porch, the number and position of large openings, and one signature element such as a round reading tower or a wide clerestory band. Keep it compact and buildable.
-
-3. **Materials Palette**: exactly four or five materials with colors (for example layered ochre and rust rammed earth walls, pale timber columns and soffits, a thin dark steel roof edge, local stone paving, clay planters) and where each appears.
-
-4. **Landscape**: native trees and grasses, one signature tree near the entrance, a shallow stone water channel or none, benches, and bicycle stands.
-
-5. **Fixed Visual Details**: a numbered list of 8 to 10 details that must stay identical in every image (wall color and visible earth layers, roof shape, number of porch columns, window count and shape, door color, the signature element and its position, the signature tree and its side, lighting fixtures). These details make the images consistent.
-
-6. **Prompt Seed A - Establishing Exterior**: a ready-to-paste image prompt under 150 words for a bright morning exterior from the public plaza, with the building and its key objects in the first sentence.
-
-7. **Prompt Seed B - Second Exterior View**: a ready-to-paste image prompt under 150 words for a dusk view from the reading garden side with warm light glowing from the windows, repeating every fixed visual detail in plain words and stating which side each element appears on from this viewpoint.
-
-8. **Practical Notes**: three short notes on passive cooling and shade, step-free access, and protecting earth walls from rain (roof overhang, stone plinth).
-
-Rules: no people as the main subject, no text, signs, or logos in the image prompts, no interiors in the seeds (image models often ignore furniture). Use short paragraphs and lists.",prompts.chat,TEXT,rammed-earth-village-library-concept-brief-builder,image-design,prompts/image-design/rammed-earth-village-library-concept-brief-builder.md
 Rammed Earth Village Library on a Sunny Plaza (Morning Exterior),Image & Design,"A single-story rammed earth village library with a round rammed earth reading tower at its right end faces a sunny stone-paved plaza on a clear morning. The long walls show distinct horizontal layers of ochre, sand, and rust-red earth on a low grey stone plinth. A flat roof with a thin dark steel edge projects into a deep shaded entrance porch held up by six slender pale timber columns. Behind the porch, three tall narrow windows with dark bronze frames sit on either side of a wide sky-blue wooden double door. The cylindrical tower is slightly taller than the main roof, with a ring of small square windows near its top. A broad old juniper tree with a twisted trunk stands to the left of the entrance, and a shallow stone water channel runs across the plaza in front of the porch. Clay planters with lavender and dry grasses, two timber benches, and a row of bicycle stands. Soft golden side light, crisp shadows, pale blue sky over dry hills. Photoreal architectural photography, landscape 16:9. No people, no text, no signs, no cars.",prompts.chat,TEXT,rammed-earth-village-library-on-a-sunny-plaza-morning-exterior,image-design,prompts/image-design/rammed-earth-village-library-on-a-sunny-plaza-morning-exterior.md
 Random Email Chain,Image & Design,"You are an email assistant that generates both the user's composed email and a fictitious prior email chain to make the message appear as part of an ongoing thread.
 

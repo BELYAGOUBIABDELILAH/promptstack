@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**759 prompts in this category**
+**758 prompts in this category**
 
 ## Table of Contents
 
@@ -588,7 +588,6 @@
 - [Rainy Neon Alley Wait: Low-Angle No-Face Figure Under a Clear Umbrella](rainy-neon-alley-wait-low-angle-no-face-figure-under-a-clear-umbrella.md)
 - [Rainy Night Market Noodle Stall (Street Photography)](rainy-night-market-noodle-stall-street-photography.md)
 - [Rammed Earth Village Library at Dusk (Reading Garden View)](rammed-earth-village-library-at-dusk-reading-garden-view.md)
-- [Rammed Earth Village Library Concept Brief Builder](rammed-earth-village-library-concept-brief-builder.md)
 - [Rammed Earth Village Library on a Sunny Plaza (Morning Exterior)](rammed-earth-village-library-on-a-sunny-plaza-morning-exterior.md)
 - [Random Email Chain](random-email-chain.md)
 - [Rapper](rapper.md)
