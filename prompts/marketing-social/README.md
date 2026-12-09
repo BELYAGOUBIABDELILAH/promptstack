@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**271 prompts in this category**
+**272 prompts in this category**
 
 ## Table of Contents
 
@@ -56,6 +56,7 @@
 - [Chinese Ink Wash Painting of Misty Karst Peaks and an Empty Sampan](chinese-ink-wash-painting-of-misty-karst-peaks-and-an-empty-.md)
 - [Cinematic Sunset Boat Scene](cinematic-sunset-boat-scene.md)
 - [Cinematic Video Essay Director](cinematic-video-essay-director.md)
+- [Claymation Diorama of a Frog Band Playing on Lily Pads at Dusk](claymation-diorama-of-a-frog-band-playing-on-lily-pads-at-du.md)
 - [Coach for Identifying Growth-Limiting Patterns](coach-for-identifying-growth-limiting-patterns.md)
 - [Cold Email Expert](cold-email-expert.md)
 - [Collaborative AI Marketing Platform](collaborative-ai-marketing-platform.md)
