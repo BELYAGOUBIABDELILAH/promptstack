@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1415 prompts in this category**
+**1416 prompts in this category**
 
 ## Table of Contents
 
@@ -1046,6 +1046,7 @@
 - [RAG Embedding Advisor](rag-embedding-advisor.md)
 - [Rails App taste](rails-app-taste.md)
 - [Rammed Earth Village Library Concept Brief Builder](rammed-earth-village-library-concept-brief-builder.md)
+- [Rammed Earth Village Library on a Sunny Plaza (Morning Exterior)](rammed-earth-village-library-on-a-sunny-plaza-morning-exteri.md)
 - [Random AI Assistant Ideator](random-ai-assistant-ideator.md)
 - [Rapid Prototyper](rapid-prototyper.md)
 - [Rapid Prototyper Agent Role](rapid-prototyper-agent-role.md)
