@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 37,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_b70160fd5fc4",
+      "slug": "tom-and-jerry-classic-cartoon-chase",
+      "title": "Tom and Jerry Classic Cartoon Chase",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b70160fd5fc4.json"
+    },
     {
       "id": "opl_c1bbef2c8c5e",
       "slug": "tool-evaluator-agent-role",
@@ -1141,15 +1150,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6b6489ad07dd.json"
-    },
-    {
-      "id": "opl_1e6d6d6a9784",
-      "slug": "unit-tester-assistant",
-      "title": "Unit Tester Assistant",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1e6d6d6a9784.json"
     }
   ]
 }

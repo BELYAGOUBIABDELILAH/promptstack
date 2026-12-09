@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 34,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_dc4d0ecb6b68",
+      "slug": "ssml-support",
+      "title": "SSML Support",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dc4d0ecb6b68.json"
+    },
     {
       "id": "opl_dbb206a39070",
       "slug": "stack-option-ideator",
@@ -1151,15 +1160,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_edacfa031fe4.json"
-    },
-    {
-      "id": "opl_e11364b84c2d",
-      "slug": "sudoku-game",
-      "title": "Sudoku Game",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e11364b84c2d.json"
     }
   ]
 }

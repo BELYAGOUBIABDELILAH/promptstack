@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1413 prompts in this category**
+**1414 prompts in this category**
 
 ## Table of Contents
 
@@ -209,6 +209,7 @@
 - [Budget Tracker](budget-tracker.md)
 - [Bug Discovery Code Assistant](bug-discovery-code-assistant.md)
 - [Bug Report Generator](bug-report-generator.md)
+- [Bug Report Normalizer and Triage Card (JSON)](bug-report-normalizer-and-triage-card-json.md)
 - [Bug Risk Analyst Agent Role](bug-risk-analyst-agent-role.md)
 - [Build a DDQN Snake Game with TensorFlow.js in a Single HTML File](build-a-ddqn-snake-game-with-tensorflow-js-in-a-single-html.md)
 - [Build a Self-Hosted App Dashboard with Next.js](build-a-self-hosted-app-dashboard-with-next-js.md)

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 20,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_22a56e431e92",
+      "slug": "intimate-cozy-sofa-portrait",
+      "title": "Intimate Cozy Sofa Portrait",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_22a56e431e92.json"
+    },
     {
       "id": "opl_3348a062659e",
       "slug": "intimate-macro-eye-portrait",
@@ -1046,28 +1055,6 @@
       "folder": "documentation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b2b7f894a606.json"
-    },
-    {
-      "id": "opl_1cab1e7ff822",
-      "slug": "kickstart-prompt-for-web-ux-ui-design",
-      "title": "Kickstart Prompt for Web UX & UI Design",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "company_name",
-          "default": null
-        },
-        {
-          "name": "if_there_is_one_or_delete_this_line",
-          "default": null
-        },
-        {
-          "name": "industry",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1cab1e7ff822.json"
     }
   ]
 }

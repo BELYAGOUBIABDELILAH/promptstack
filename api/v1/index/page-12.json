@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 12,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prompts": [
+    {
+      "id": "opl_c89622745f01",
+      "slug": "data-trends-identifier",
+      "title": "Data Trends Identifier",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c89622745f01.json"
+    },
     {
       "id": "opl_f06632cbf070",
       "slug": "data-validator-agent-role",
@@ -1182,20 +1191,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f6e3e2bfb902.json"
-    },
-    {
-      "id": "opl_6e531c39c4e6",
-      "slug": "dialectic",
-      "title": "dialectic",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "insert_subject",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e531c39c4e6.json"
     }
   ]
 }

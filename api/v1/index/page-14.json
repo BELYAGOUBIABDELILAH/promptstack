@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 14,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prompts": [
+    {
+      "id": "opl_4d100c479074",
+      "slug": "ebru-paper-marbling-of-tulips-and-hyacinths-on-a-swirled-indigo-ground",
+      "title": "Ebru Paper Marbling of Tulips and Hyacinths on a Swirled Indigo Ground",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4d100c479074.json"
+    },
     {
       "id": "opl_ba03f2db4d26",
       "slug": "echo-innovation",
@@ -1213,20 +1222,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2730dbde5543.json"
-    },
-    {
-      "id": "opl_90948faae56c",
-      "slug": "excel-data-to-figma-presentation-designer",
-      "title": "Excel Data to Figma Presentation Designer",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "targetAudience",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_90948faae56c.json"
     }
   ]
 }

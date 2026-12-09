@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 18,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_4fa0b0bdd13b",
+      "slug": "hata-tespiti-i-in-kod-i-nceleme-asistan",
+      "title": "Hata Tespiti için Kod İnceleme Asistanı",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "context",
+          "default": null
+        },
+        {
+          "name": "language",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4fa0b0bdd13b.json"
+    },
     {
       "id": "opl_37bea3c1cbf3",
       "slug": "hccvn-ai-vn-pro-max-optimal-ai-system-design",
@@ -1136,15 +1154,6 @@
       "folder": "business-career",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_427056c60257.json"
-    },
-    {
-      "id": "opl_8c8b8759dc66",
-      "slug": "i-think-i-need-a-lawyer-neutral-legal-intake-organizer-8c8b87",
-      "title": "I Think I Need a Lawyer — Neutral Legal Intake Organizer",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8c8b8759dc66.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 33,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_8cb87aa7b6a1",
+      "slug": "skill-maintenance-audit",
+      "title": "Skill Maintenance Audit",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8cb87aa7b6a1.json"
+    },
     {
       "id": "opl_324eb65b184f",
       "slug": "skill-master",
@@ -1142,15 +1151,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5e5c6d9f1e92.json"
-    },
-    {
-      "id": "opl_dc4d0ecb6b68",
-      "slug": "ssml-support",
-      "title": "SSML Support",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dc4d0ecb6b68.json"
     }
   ]
 }

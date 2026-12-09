@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 13,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prompts": [
+    {
+      "id": "opl_6e531c39c4e6",
+      "slug": "dialectic",
+      "title": "dialectic",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "insert_subject",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e531c39c4e6.json"
+    },
     {
       "id": "opl_fa49d2255896",
       "slug": "dibujo-minimal",
@@ -1167,15 +1181,6 @@
       "folder": "health-wellness",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ddad2f29fc63.json"
-    },
-    {
-      "id": "opl_4d100c479074",
-      "slug": "ebru-paper-marbling-of-tulips-and-hyacinths-on-a-swirled-indigo-ground",
-      "title": "Ebru Paper Marbling of Tulips and Hyacinths on a Swirled Indigo Ground",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4d100c479074.json"
     }
   ]
 }

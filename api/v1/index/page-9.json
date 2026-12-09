@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 9,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prompts": [
+    {
+      "id": "opl_6e9a9f55256a",
+      "slug": "code-review-agent",
+      "title": "Code Review Agent",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "focusAreas",
+          "default": "performance,security,best practices"
+        },
+        {
+          "name": "framework",
+          "default": null
+        },
+        {
+          "name": "language",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e9a9f55256a.json"
+    },
     {
       "id": "opl_79227cf35d85",
       "slug": "code-review-agent-role",
@@ -1333,15 +1355,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_156c39995a09.json"
-    },
-    {
-      "id": "opl_87f08c2a8559",
-      "slug": "context-spellcheck-engine",
-      "title": "Context Spellcheck Engine",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_87f08c2a8559.json"
     }
   ]
 }

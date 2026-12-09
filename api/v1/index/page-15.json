@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 15,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prompts": [
+    {
+      "id": "opl_90948faae56c",
+      "slug": "excel-data-to-figma-presentation-designer",
+      "title": "Excel Data to Figma Presentation Designer",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "targetAudience",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_90948faae56c.json"
+    },
     {
       "id": "opl_941c71576dcd",
       "slug": "excel-formula-sensei",
@@ -1209,20 +1223,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_27393adb150a.json"
-    },
-    {
-      "id": "opl_0059fa02a4c8",
-      "slug": "floating-market-at-sunrise-image-to-video-animation",
-      "title": "Floating Market at Sunrise (Image-to-Video Animation)",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "duration",
-          "default": "6"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0059fa02a4c8.json"
     }
   ]
 }

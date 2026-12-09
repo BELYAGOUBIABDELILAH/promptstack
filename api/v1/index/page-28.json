@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 28,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_d37ae304c518",
+      "slug": "political",
+      "title": "Political",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d37ae304c518.json"
+    },
     {
       "id": "opl_cb5f50496ea3",
       "slug": "pomodoro-timer",
@@ -1252,15 +1261,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7c8c8ead69c4.json"
-    },
-    {
-      "id": "opl_30c986f33736",
-      "slug": "prompt-architect-pro",
-      "title": "Prompt Architect Pro",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_30c986f33736.json"
     }
   ]
 }

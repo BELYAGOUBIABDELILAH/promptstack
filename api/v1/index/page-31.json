@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 31,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_124311e8ad3f",
+      "slug": "resume-quality-reviewer-green-flag-edition",
+      "title": "Resume Quality Reviewer – Green Flag Edition",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_124311e8ad3f.json"
+    },
     {
       "id": "opl_0d6191af39e2",
       "slug": "resume-tailoring",
@@ -1156,15 +1165,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_49b4062cc751.json"
-    },
-    {
-      "id": "opl_8fa03c895867",
-      "slug": "script-generation-agent",
-      "title": "Script Generation Agent",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8fa03c895867.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 22,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_20d87d7bd9e4",
+      "slug": "linux-server-hardening-taste",
+      "title": "Linux Server Hardening taste",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_20d87d7bd9e4.json"
+    },
     {
       "id": "opl_980a7e1de7f6",
       "slug": "linux-tech-support",
@@ -1127,15 +1136,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7bba1cc4b3a7.json"
-    },
-    {
-      "id": "opl_777dfefbfcc9",
-      "slug": "market-pulse",
-      "title": "Market Pulse",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_777dfefbfcc9.json"
     }
   ]
 }

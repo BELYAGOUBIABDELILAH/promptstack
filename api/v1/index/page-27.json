@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 27,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_fcf67f8cbec2",
+      "slug": "pest-control-social-media-content-calendar",
+      "title": "Pest Control Social Media Content Calendar",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fcf67f8cbec2.json"
+    },
     {
       "id": "opl_568dcd446190",
       "slug": "pet-adoption-home-visit-checklist-json",
@@ -1288,15 +1297,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_39ee306c9837.json"
-    },
-    {
-      "id": "opl_d37ae304c518",
-      "slug": "political",
-      "title": "Political",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d37ae304c518.json"
     }
   ]
 }

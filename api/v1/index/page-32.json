@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 32,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_8fa03c895867",
+      "slug": "script-generation-agent",
+      "title": "Script Generation Agent",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8fa03c895867.json"
+    },
     {
       "id": "opl_ceb8a35dabd3",
       "slug": "search-for-clients",
@@ -1201,15 +1210,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f7a0f3aaf5d5.json"
-    },
-    {
-      "id": "opl_8cb87aa7b6a1",
-      "slug": "skill-maintenance-audit",
-      "title": "Skill Maintenance Audit",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8cb87aa7b6a1.json"
     }
   ]
 }

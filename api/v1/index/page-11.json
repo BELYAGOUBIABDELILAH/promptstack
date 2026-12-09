@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 11,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prompts": [
+    {
+      "id": "opl_ad896a1c6058",
+      "slug": "creative-writing-adventure",
+      "title": "Creative Writing Adventure",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ad896a1c6058.json"
+    },
     {
       "id": "opl_b6716ceb4714",
       "slug": "creative-writing-exploring-inner-desires",
@@ -1281,15 +1290,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_44c31bd3ffdc.json"
-    },
-    {
-      "id": "opl_c89622745f01",
-      "slug": "data-trends-identifier",
-      "title": "Data Trends Identifier",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c89622745f01.json"
     }
   ]
 }

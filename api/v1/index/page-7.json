@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 7,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-6.json",
   "prompts": [
+    {
+      "id": "opl_2baa6a9eb0e3",
+      "slug": "business-coaching-mentor",
+      "title": "Business Coaching Mentor",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2baa6a9eb0e3.json"
+    },
     {
       "id": "opl_f6978559d1e6",
       "slug": "business-context-informer",
@@ -1138,28 +1147,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c4cc70559616.json"
-    },
-    {
-      "id": "opl_032ffe51f26b",
-      "slug": "chinese-hookah-training-program",
-      "title": "Chinese Hookah Training Program",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "duration",
-          "default": "3 months"
-        },
-        {
-          "name": "focus",
-          "default": null
-        },
-        {
-          "name": "level",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_032ffe51f26b.json"
     }
   ]
 }

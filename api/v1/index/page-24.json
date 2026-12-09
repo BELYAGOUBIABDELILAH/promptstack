@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 24,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_379013e57673",
+      "slug": "mirror-product-photo",
+      "title": "Mirror Product Photo",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "aspectratio",
+          "default": null
+        },
+        {
+          "name": "product",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_379013e57673.json"
+    },
     {
       "id": "opl_a360ff10d9b5",
       "slug": "mirror-selfie-scene-description",
@@ -1031,15 +1049,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8f3072a0efc7.json"
-    },
-    {
-      "id": "opl_d5d9e5f7fbc7",
-      "slug": "network-packet-analyzer-cli",
-      "title": "Network Packet Analyzer CLI",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d5d9e5f7fbc7.json"
     }
   ]
 }

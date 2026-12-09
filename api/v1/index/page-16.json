@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 16,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_0059fa02a4c8",
+      "slug": "floating-market-at-sunrise-image-to-video-animation",
+      "title": "Floating Market at Sunrise (Image-to-Video Animation)",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "duration",
+          "default": "6"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0059fa02a4c8.json"
+    },
     {
       "id": "opl_a2501e5cd2e5",
       "slug": "floating-market-at-sunrise-scene-concept-brief-builder",
@@ -1117,15 +1131,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f4140fd2514c.json"
-    },
-    {
-      "id": "opl_1c8b2a1ca5db",
-      "slug": "github-markdown-validator",
-      "title": "Github Markdown Validator",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1c8b2a1ca5db.json"
     }
   ]
 }

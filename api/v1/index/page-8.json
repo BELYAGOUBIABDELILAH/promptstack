@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 8,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-9.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-7.json",
   "prompts": [
+    {
+      "id": "opl_032ffe51f26b",
+      "slug": "chinese-hookah-training-program",
+      "title": "Chinese Hookah Training Program",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "duration",
+          "default": "3 months"
+        },
+        {
+          "name": "focus",
+          "default": null
+        },
+        {
+          "name": "level",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_032ffe51f26b.json"
+    },
     {
       "id": "opl_4ebd3776c91b",
       "slug": "chinese-ink-wash-painting-of-misty-karst-peaks-and-an-empty",
@@ -1198,28 +1220,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b85ea91ae011.json"
-    },
-    {
-      "id": "opl_6e9a9f55256a",
-      "slug": "code-review-agent",
-      "title": "Code Review Agent",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "focusAreas",
-          "default": "performance,security,best practices"
-        },
-        {
-          "name": "framework",
-          "default": null
-        },
-        {
-          "name": "language",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e9a9f55256a.json"
     }
   ]
 }

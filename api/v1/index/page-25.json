@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 25,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_d5d9e5f7fbc7",
+      "slug": "network-packet-analyzer-cli",
+      "title": "Network Packet Analyzer CLI",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d5d9e5f7fbc7.json"
+    },
     {
       "id": "opl_f4408d7c691a",
       "slug": "network-router-emulator",
@@ -1090,15 +1099,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_983b36f3e292.json"
-    },
-    {
-      "id": "opl_63c52247aaab",
-      "slug": "optimization-auditor-agent-role",
-      "title": "Optimization Auditor Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_63c52247aaab.json"
     }
   ]
 }

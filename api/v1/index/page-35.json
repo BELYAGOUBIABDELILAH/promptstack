@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:21:12.164Z",
+  "last_updated": "2026-12-09T18:21:08.931Z",
   "page": 35,
   "per_page": 100,
-  "total": 3889,
+  "total": 3890,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_e11364b84c2d",
+      "slug": "sudoku-game",
+      "title": "Sudoku Game",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e11364b84c2d.json"
+    },
     {
       "id": "opl_fbe24c5ebdd4",
       "slug": "suggest-code-improvements-in-mr",
@@ -1008,15 +1017,6 @@
       "folder": "business-career",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_033d0e595e8a.json"
-    },
-    {
-      "id": "opl_a0bbe0da823b",
-      "slug": "tech-writer",
-      "title": "Tech Writer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a0bbe0da823b.json"
     }
   ]
 }
