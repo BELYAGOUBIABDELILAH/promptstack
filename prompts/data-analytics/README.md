@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**306 prompts in this category**
+**305 prompts in this category**
 
 ## Table of Contents
 
@@ -141,7 +141,6 @@
 - [GG+2 SPORT ANALYSIS](gg-2-sport-analysis.md)
 - [Give me a prompt to use in creating an interactive data analysis dashboard](give-me-a-prompt-to-use-in-creating-an-interactive-data-anal.md)
 - [GLaDOS](glados.md)
-- [Go Service taste](go-service-taste.md)
 - [görsel](g-rsel.md)
 - [Grant Finder](grant-finder.md)
 - [Graph Explorer Assistant](graph-explorer-assistant.md)

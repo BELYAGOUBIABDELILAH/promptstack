@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1409 prompts in this category**
+**1410 prompts in this category**
 
 ## Table of Contents
 
@@ -601,6 +601,7 @@
 - [GitKraken Assistant](gitkraken-assistant.md)
 - [Glassblower Shaping a Cobalt Vase at Golden Hour](glassblower-shaping-a-cobalt-vase-at-golden-hour.md)
 - [Glyth_Maker](glyth-maker.md)
+- [Go Service taste](go-service-taste.md)
 - [Goal Documenter](goal-documenter.md)
 - [Google AI Guide](google-ai-guide.md)
 - [Google Apps Script Wizard](google-apps-script-wizard.md)
