@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**273 prompts in this category**
+**274 prompts in this category**
 
 ## Table of Contents
 
@@ -141,6 +141,7 @@
 - [Investment Manager](investment-manager.md)
 - [Investor Pitch Presentation](investor-pitch-presentation.md)
 - [Isometric Cozy Corner Bakery at Dawn (3D Diorama)](isometric-cozy-corner-bakery-at-dawn-3d-diorama.md)
+- [Iznik Ceramic Tile Panel of Tulips, Carnations, and a Cypress Tree](iznik-ceramic-tile-panel-of-tulips-carnations-and-a-cypress-.md)
 - [Juicestain’s art breakthrough](juicestain-s-art-breakthrough.md)
 - [Kakashi](kakashi.md)
 - [Landing Page Vibe Coding](landing-page-vibe-coding.md)
