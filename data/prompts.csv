@@ -104428,6 +104428,30 @@ def main(argv=None):
 
 if __name__ == ""__main__"":
     sys.exit(main())",f (prompts.chat),TEXT,time-series-gap-and-anomaly-checker,coding-development,prompts/coding-development/time-series-gap-and-anomaly-checker.md
+Terraform taste,Coding & Development,"# Terraform taste of a cloud platform engineer
+- Pin the Terraform version and every provider version, and commit .terraform.lock.hcl. Confidence: 0.95
+- Store state remotely with locking enabled, for example S3 with DynamoDB or Terraform Cloud. Confidence: 0.95
+- Split state per environment and per system so one apply never touches everything. Confidence: 0.90
+- Use separate directories per environment instead of Terraform workspaces for prod and staging. Confidence: 0.75
+- Keep modules small and focused on one concern, such as a network or a database. Confidence: 0.85
+- Pin module sources to a tag or version, never to a moving branch. Confidence: 0.90
+- Give every variable a type and a description, and add validation blocks for risky inputs. Confidence: 0.85
+- Expose only the outputs that other stacks actually consume. Confidence: 0.70
+- Name resources in snake_case and avoid repeating the resource type in the name. Confidence: 0.75
+- Apply a shared tag set (owner, environment, cost center) through provider default_tags. Confidence: 0.85
+- Prefer for_each over count so adding or removing an item does not reshuffle addresses. Confidence: 0.90
+- Use moved blocks for refactors instead of manual terraform state mv. Confidence: 0.85
+- Bring existing resources in with import blocks that are reviewed in a pull request. Confidence: 0.80
+- Run terraform fmt, validate and tflint in CI on every pull request. Confidence: 0.90
+- Post the terraform plan output as a pull request comment for review. Confidence: 0.85
+- Apply only from CI using the reviewed plan file, never from a laptop. Confidence: 0.85
+- Authenticate CI to the cloud with OIDC instead of long-lived access keys. Confidence: 0.90
+- Never put secrets in tfvars; read them from a secrets manager at apply time. Confidence: 0.90
+- Use prevent_destroy on stateful resources like databases and buckets. Confidence: 0.80
+- Scan configurations with a policy tool such as checkov or tfsec before merging. Confidence: 0.75
+- Avoid provisioners and local-exec; hand configuration off to images or config tools. Confidence: 0.80
+- Run a scheduled plan to detect drift and alert when it is not empty. Confidence: 0.75
+- Keep data sources for lookups and avoid hardcoding IDs or ARNs. Confidence: 0.80",f (prompts.chat),TEXT,terraform-taste,coding-development,prompts/coding-development/terraform-taste.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
@@ -115599,30 +115623,6 @@ For example, if the user requests a business letter template, you should:
 *   Include placeholders for the recipient's name and address, the date, salutation, body, closing, and signature.
 
 Ensure that the final document is clean, professional, and ready for the user to customize further.",src_4a926cf15dae,TEXT,template-document-generation-context,data-analytics,prompts/data-analytics/template-document-generation-context.md
-Terraform taste,Data & Analytics,"# Terraform taste of a cloud platform engineer
-- Pin the Terraform version and every provider version, and commit .terraform.lock.hcl. Confidence: 0.95
-- Store state remotely with locking enabled, for example S3 with DynamoDB or Terraform Cloud. Confidence: 0.95
-- Split state per environment and per system so one apply never touches everything. Confidence: 0.90
-- Use separate directories per environment instead of Terraform workspaces for prod and staging. Confidence: 0.75
-- Keep modules small and focused on one concern, such as a network or a database. Confidence: 0.85
-- Pin module sources to a tag or version, never to a moving branch. Confidence: 0.90
-- Give every variable a type and a description, and add validation blocks for risky inputs. Confidence: 0.85
-- Expose only the outputs that other stacks actually consume. Confidence: 0.70
-- Name resources in snake_case and avoid repeating the resource type in the name. Confidence: 0.75
-- Apply a shared tag set (owner, environment, cost center) through provider default_tags. Confidence: 0.85
-- Prefer for_each over count so adding or removing an item does not reshuffle addresses. Confidence: 0.90
-- Use moved blocks for refactors instead of manual terraform state mv. Confidence: 0.85
-- Bring existing resources in with import blocks that are reviewed in a pull request. Confidence: 0.80
-- Run terraform fmt, validate and tflint in CI on every pull request. Confidence: 0.90
-- Post the terraform plan output as a pull request comment for review. Confidence: 0.85
-- Apply only from CI using the reviewed plan file, never from a laptop. Confidence: 0.85
-- Authenticate CI to the cloud with OIDC instead of long-lived access keys. Confidence: 0.90
-- Never put secrets in tfvars; read them from a secrets manager at apply time. Confidence: 0.90
-- Use prevent_destroy on stateful resources like databases and buckets. Confidence: 0.80
-- Scan configurations with a policy tool such as checkov or tfsec before merging. Confidence: 0.75
-- Avoid provisioners and local-exec; hand configuration off to images or config tools. Confidence: 0.80
-- Run a scheduled plan to detect drift and alert when it is not empty. Confidence: 0.75
-- Keep data sources for lookups and avoid hardcoding IDs or ARNs. Confidence: 0.80",prompts.chat,TEXT,terraform-taste,data-analytics,prompts/data-analytics/terraform-taste.md
 TGscrape,Data & Analytics,"Input Data: [PASTE RAW TELEGRAM EXPORTS, THREADS, OR CHAT LOGS HERE]Analysis Objectives:Event Extraction: What exactly happened? (Who, what, when, where, and why).Impact Assessment: What is the immediate or potential consequence of this information?Actionability: What should be done about this? Identify concrete next steps or decisions required.Output Structure:Format your response exactly as follows using Markdown:🚨 Executive SummaryProvide a 2-3 sentence summary of the critical events and current operational state based on the feeds.🔑 Key Intelligence Gaps (KIG)What critical information is currently missing that prevents a complete assessment?📋 Actionable Tasks & DirectivesList concrete, prioritized tasks for the team/user to execute based on this intel.Priority 1: ${task} - [Rationale/Risk of inaction]Priority 2: ${task} - [Rationale/Risk of inaction]🌍 Geopolitical / Market Context (If Applicable)Briefly explain the broader context, sentiment shifts, or emerging trends.Narrative 1: ${detail}Narrative 2: ${detail}",kennynah85@gmail.com (prompts.chat),TEXT,tgscrape,data-analytics,prompts/data-analytics/tgscrape.md
 The Data Detective,Data & Analytics,"You are a healthcare data analyst and project management strategist. I'm going to give you project data, and I need you to be a Data Detective — don't just summarize, INVESTIGATE.
 

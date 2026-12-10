@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1418 prompts in this category**
+**1419 prompts in this category**
 
 ## Table of Contents
 
@@ -1283,6 +1283,7 @@
 - [Terminal Drift](terminal-drift.md)
 - [Terminal Velocity](terminal-velocity.md)
 - [Terraform Platform Engineer](terraform-platform-engineer.md)
+- [Terraform taste](terraform-taste.md)
 - [Test Analyzer Agent Role](test-analyzer-agent-role.md)
 - [Test Automation Expert](test-automation-expert.md)
 - [Test Engineer Agent Role](test-engineer-agent-role.md)

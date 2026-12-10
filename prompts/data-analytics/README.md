@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**304 prompts in this category**
+**303 prompts in this category**
 
 ## Table of Contents
 
@@ -290,7 +290,6 @@
 - [Team Proposal for Conference Event](team-proposal-for-conference-event.md)
 - [Tech Desk “Builder” (half-body, cozy monitor glow)](tech-desk-builder-half-body-cozy-monitor-glow.md)
 - [Template Document Generation (Context)](template-document-generation-context.md)
-- [Terraform taste](terraform-taste.md)
 - [TGscrape](tgscrape.md)
 - [The Data Detective](the-data-detective.md)
 - [The Technical Co-Founder: Building Real Products Together](the-technical-co-founder-building-real-products-together-fc282f.md)
