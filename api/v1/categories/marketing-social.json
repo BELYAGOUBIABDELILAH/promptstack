@@ -1,8 +1,8 @@
 {
   "folder": "marketing-social",
   "name": "Marketing & Social",
-  "last_updated": "2026-12-10T22:21:06.470Z",
-  "total": 273,
+  "last_updated": "2026-12-10T23:20:58.085Z",
+  "total": 274,
   "prompts": [
     {
       "id": "opl_40dd44cf090d",
@@ -4198,6 +4198,22 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b19d00293443.json"
+    },
+    {
+      "id": "opl_93001ec1be7d",
+      "slug": "revise-a-research-proposal-based-on-supervisor-feedback",
+      "title": "Revise a Research Proposal Based on Supervisor Feedback",
+      "prompt": "Generate a prompt to make changes to my research proposal following the corrections made by the supervisor",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "provenance_status": "needs-review",
+      "lifecycle_status": "draft",
+      "source_ids": [
+        "src_79483ac36b4e"
+      ],
+      "revision": 1,
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93001ec1be7d.json"
     },
     {
       "id": "opl_92eb899c7b8d",

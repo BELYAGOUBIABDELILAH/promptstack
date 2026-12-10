@@ -50,7 +50,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 | [Coding & Development](prompts/coding-development) | 1,420 | Code generation, debugging, refactoring, and testing |
 | [Image & Design](prompts/image-design) | 757 | Image generation, composition, and visual styling |
 | [Data & Analytics](prompts/data-analytics) | 303 | Data extraction, SQL queries, and metrics evaluation |
-| [Marketing & Social](prompts/marketing-social) | 274 | Campaign copy, social posts, and audience research |
+| [Marketing & Social](prompts/marketing-social) | 275 | Campaign copy, social posts, and audience research |
 | [Writing & Content](prompts/writing-content) | 272 | Editing, copywriting, storytelling, and translation |
 | [AI & Automation](prompts/ai-automation) | 230 | Agent prompts, workflow scripts, and system setup |
 | [General](prompts/general) | 160 | Everyday productivity, brainstorming, and utilities |
@@ -58,7 +58,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 | [Security](prompts/security) | 93 | Code auditing, threat modeling, and security policy |
 | [Business & Career](prompts/business-career) | 67 | Resumes, cover letters, and workplace communication |
 | [Documentation](prompts/documentation) | 60 | Technical specs, README files, and API docs |
-| [Research & Analysis](prompts/research-analysis) | 48 | Literature review, synthesis, and comparative analysis |
+| [Research & Analysis](prompts/research-analysis) | 47 | Literature review, synthesis, and comparative analysis |
 | [Health & Wellness](prompts/health-wellness) | 41 | Fitness planning, nutrition ideas, and habit tracking |
 | [Sales & Business](prompts/sales-business) | 30 | Outreach emails, pitch decks, and discovery questions |
 | [Games & Fun](prompts/games-fun) | 29 | Interactive games, roleplay, and trivia |

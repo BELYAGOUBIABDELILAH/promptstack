@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**48 prompts in this category**
+**47 prompts in this category**
 
 ## Table of Contents
 
@@ -40,7 +40,6 @@
 - [Research Documents for a Blog Post](research-documents-for-a-blog-post.md)
 - [Research Problems Faced by a User Persona](research-problems-faced-by-a-user-persona.md)
 - [Researchers in the Library](researchers-in-the-library.md)
-- [Revise a Research Proposal Based on Supervisor Feedback](revise-a-research-proposal-based-on-supervisor-feedback.md)
 - [Sarcasm](sarcasm.md)
 - [Scientific Paper Drafting Assistant](scientific-paper-drafting-assistant.md)
 - [Semantic Prosody–Based Epistemic Bias Correction Prompt](semantic-prosody-based-epistemic-bias-correction-prompt.md)

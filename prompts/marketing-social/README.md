@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**274 prompts in this category**
+**275 prompts in this category**
 
 ## Table of Contents
 
@@ -214,6 +214,7 @@
 - [Recursive Niche Deconstruction for Market Research](recursive-niche-deconstruction-for-market-research.md)
 - [Refute](refute.md)
 - [Review the social media content](review-the-social-media-content.md)
+- [Revise a Research Proposal Based on Supervisor Feedback](revise-a-research-proposal-based-on-supervisor-feedback.md)
 - [RFQ](rfq.md)
 - [RIP McKinsey: Here are 10 prompts to replace expensive business consultants](rip-mckinsey-here-are-10-prompts-to-replace-expensive-busine.md)
 - [Romantic Evening Café Portrait](romantic-evening-caf-portrait.md)

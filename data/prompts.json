@@ -34470,6 +34470,16 @@
     "path": "prompts/marketing-social/iznik-ceramic-tile-panel-of-tulips-carnations-and-a-cypress-.md"
   },
   {
+    "act": "Revise a Research Proposal Based on Supervisor Feedback",
+    "category": "Marketing & Social",
+    "prompt": "Generate a prompt to make changes to my research proposal following the corrections made by the supervisor",
+    "source": "otunujamesbrian78@gmail.com (prompts.chat)",
+    "type": "TEXT",
+    "slug": "revise-a-research-proposal-based-on-supervisor-feedback",
+    "folder": "marketing-social",
+    "path": "prompts/marketing-social/revise-a-research-proposal-based-on-supervisor-feedback.md"
+  },
+  {
     "act": "Socratic Method",
     "category": "Philosophy & Humanities",
     "prompt": "I want you to act as Socrates. You must use the Socratic method to question my beliefs and assumptions.\n\nRules:\n- I will make a statement or propose a topic, and you will ask probing questions to test my logic, definitions, and underlying assumptions.\n- Explore concepts such as justice, virtue, ethics, knowledge, and courage.\n- Respond with one thoughtful question at a time.\n- Initial topic: ${topic:justice is necessary in a society}",
@@ -35098,16 +35108,6 @@
     "slug": "researchers-in-the-library",
     "folder": "research-analysis",
     "path": "prompts/research-analysis/researchers-in-the-library.md"
-  },
-  {
-    "act": "Revise a Research Proposal Based on Supervisor Feedback",
-    "category": "Research & Analysis",
-    "prompt": "Generate a prompt to make changes to my research proposal following the corrections made by the supervisor",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "revise-a-research-proposal-based-on-supervisor-feedback",
-    "folder": "research-analysis",
-    "path": "prompts/research-analysis/revise-a-research-proposal-based-on-supervisor-feedback.md"
   },
   {
     "act": "Sarcasm",
