@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**229 prompts in this category**
+**230 prompts in this category**
 
 ## Table of Contents
 
@@ -18,6 +18,7 @@
 - [Act as a Slow Travel Rail Journey Planner](act-as-a-slow-travel-rail-journey-planner.md)
 - [Act as an FTTH Telecommunications Expert](act-as-an-ftth-telecommunications-expert.md)
 - [Advanced Text Converter for Large Datasets](advanced-text-converter-for-large-datasets.md)
+- [Aerochrome Infrared Photograph of a Birch Forest and a Still Lake](aerochrome-infrared-photograph-of-a-birch-forest-and-a-still.md)
 - [Aesthetic Sunset](aesthetic-sunset.md)
 - [Agency Growth Bottleneck Identifier](agency-growth-bottleneck-identifier.md)
 - [Agent & Assistants - How To](agent-assistants-how-to.md)
