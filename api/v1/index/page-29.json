@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 29,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_a97bd1e5bf9d",
+      "slug": "prometheus-query-genie",
+      "title": "Prometheus Query Genie",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a97bd1e5bf9d.json"
+    },
     {
       "id": "opl_860b923ba30b",
       "slug": "prompt-output-reformatter",
@@ -1127,15 +1136,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f7b3c726fd3b.json"
-    },
-    {
-      "id": "opl_3729b2a2f6a6",
-      "slug": "rainy-night-market-noodle-stall-street-photography",
-      "title": "Rainy Night Market Noodle Stall (Street Photography)",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3729b2a2f6a6.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 32,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_8539746317d4",
+      "slug": "screenwriter",
+      "title": "Screenwriter",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8539746317d4.json"
+    },
     {
       "id": "opl_1c07974b7c95",
       "slug": "screw-identifier",
@@ -1188,15 +1197,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a49f447c5385.json"
-    },
-    {
-      "id": "opl_5dc171daafc1",
-      "slug": "simplify-complex-technical-content",
-      "title": "Simplify complex technical content",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5dc171daafc1.json"
     }
   ]
 }

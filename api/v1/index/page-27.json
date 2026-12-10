@@ -1,12 +1,82 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 27,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_ec7b895ad10a",
+      "slug": "personalized-technical-intelligence-briefing-for-edge-ai-in",
+      "title": "Personalized Technical Intelligence Briefing for Edge AI in Defense",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "actionableInsight1",
+          "default": null
+        },
+        {
+          "name": "actionableInsight2",
+          "default": null
+        },
+        {
+          "name": "bibleVerse",
+          "default": null
+        },
+        {
+          "name": "breakthrough1",
+          "default": null
+        },
+        {
+          "name": "breakthrough2",
+          "default": null
+        },
+        {
+          "name": "headline1",
+          "default": null
+        },
+        {
+          "name": "headline2",
+          "default": null
+        },
+        {
+          "name": "implementationDetails1",
+          "default": null
+        },
+        {
+          "name": "implementationDetails2",
+          "default": null
+        },
+        {
+          "name": "relevanceScore1",
+          "default": null
+        },
+        {
+          "name": "relevanceScore2",
+          "default": null
+        },
+        {
+          "name": "sourceLink1",
+          "default": null
+        },
+        {
+          "name": "sourceLink2",
+          "default": null
+        },
+        {
+          "name": "technicalSummary1",
+          "default": null
+        },
+        {
+          "name": "technicalSummary2",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ec7b895ad10a.json"
+    },
     {
       "id": "opl_0642e543aec5",
       "slug": "persuasive-article-or-proposal-writing-guide",
@@ -1196,15 +1266,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8646451dae7f.json"
-    },
-    {
-      "id": "opl_2518bf1a13f6",
-      "slug": "pokemon-master",
-      "title": "Pokemon master",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2518bf1a13f6.json"
     }
   ]
 }

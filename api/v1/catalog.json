@@ -11134,6 +11134,64 @@
     "snippet": "# GitHub Actions taste of a CI-first platform engineer - Keep every workflow under `.github/workflows/` in the same repo as the code it builds, and name files after the job they do"
   },
   {
+    "id": "opl_19b42c45b957",
+    "title": "GitHub Actions Workflow Security Reviewer",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "github-actions-workflow-security-reviewer",
+    "variables": [
+      {
+        "name": "{",
+        "default": null
+      },
+      {
+        "name": "{ github.event.*",
+        "default": null
+      },
+      {
+        "name": "{ github.event.comment.body",
+        "default": null
+      },
+      {
+        "name": "{ github.event.pull_request.head.sha",
+        "default": null
+      },
+      {
+        "name": "{ github.event.pull_request.number",
+        "default": null
+      },
+      {
+        "name": "{ github.event.pull_request.title",
+        "default": null
+      },
+      {
+        "name": "{ github.head_ref",
+        "default": null
+      },
+      {
+        "name": "{ secrets.*",
+        "default": null
+      },
+      {
+        "name": "{ secrets.LABEL_TOKEN",
+        "default": null
+      },
+      {
+        "name": "{ secrets.NPM_TOKEN",
+        "default": null
+      },
+      {
+        "name": "{ secrets.X",
+        "default": null
+      },
+      {
+        "name": "{{{ {expr",
+        "default": null
+      }
+    ],
+    "snippet": "--- name: github-actions-workflow-security-reviewer description: Reviews GitHub Actions workflow YAML for supply-chain and injection risks: pull_request_target with PR checkout, un"
+  },
+  {
     "id": "opl_6a38b1e21ac4",
     "title": "GitHub Code Structure Tutor",
     "category": "Coding & Development",

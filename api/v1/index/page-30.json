@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 30,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_3729b2a2f6a6",
+      "slug": "rainy-night-market-noodle-stall-street-photography",
+      "title": "Rainy Night Market Noodle Stall (Street Photography)",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3729b2a2f6a6.json"
+    },
     {
       "id": "opl_fcf931986ad2",
       "slug": "rainy-umbrella-street-full-body",
@@ -1151,40 +1160,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_821723c99689.json"
-    },
-    {
-      "id": "opl_e1eea1c0d480",
-      "slug": "restaurant-menu-allergen-matrix-builder-json",
-      "title": "Restaurant Menu Allergen Matrix Builder (JSON)",
-      "category": "Security",
-      "folder": "security",
-      "variables": [
-        {
-          "name": "goal",
-          "default": "printable allergen chart for customers and a staff briefing sheet"
-        },
-        {
-          "name": "kitchen",
-          "default": "one shared fryer, one grill, shared chopping boards, separate gluten-free toaster"
-        },
-        {
-          "name": "menu",
-          "default": "paste each dish with its full ingredient list, sauces, garnishes, and frying oil"
-        },
-        {
-          "name": "region",
-          "default": "European Union, 14 regulated allergens"
-        },
-        {
-          "name": "suppliers",
-          "default": "list branded products such as stock cubes, bread, sauces, spice mixes, with label notes if known"
-        },
-        {
-          "name": "venue",
-          "default": "small neighborhood cafe with an open kitchen"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e1eea1c0d480.json"
     }
   ]
 }

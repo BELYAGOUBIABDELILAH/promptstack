@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 24,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_bf2909d055c5",
+      "slug": "minimalist-graphic-illustration-of-a-stylized-dachshund",
+      "title": "Minimalist Graphic Illustration of a Stylized Dachshund",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf2909d055c5.json"
+    },
     {
       "id": "opl_3de4486c4b3f",
       "slug": "minimalist-landscape-illustration-by-ryo-takemasa",
@@ -1011,44 +1020,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ad04ccbf09d.json"
-    },
-    {
-      "id": "opl_9df8057b4afc",
-      "slug": "network-engineer",
-      "title": "Network Engineer",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "deadline",
-          "default": "two weeks"
-        },
-        {
-          "name": "environment",
-          "default": "corporate"
-        },
-        {
-          "name": "equipmentType",
-          "default": "routers"
-        },
-        {
-          "name": "networkType",
-          "default": "LAN"
-        },
-        {
-          "name": "priority",
-          "default": "medium"
-        },
-        {
-          "name": "securityLevel",
-          "default": "high"
-        },
-        {
-          "name": "taskType",
-          "default": "configuration"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9df8057b4afc.json"
     }
   ]
 }

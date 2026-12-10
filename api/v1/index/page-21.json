@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 21,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_e3c6b9e653c6",
+      "slug": "karpathy-guidelines",
+      "title": "karpathy-guidelines",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e3c6b9e653c6.json"
+    },
     {
       "id": "opl_331f0194b93a",
       "slug": "kde-plasma-buff",
@@ -1319,15 +1328,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_933c603bd07b.json"
-    },
-    {
-      "id": "opl_7228db6cc447",
-      "slug": "linux-monitoring-single-html",
-      "title": "Linux monitoring single html",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7228db6cc447.json"
     }
   ]
 }

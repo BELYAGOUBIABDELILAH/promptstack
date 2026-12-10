@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 17,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_6874943fdc3f",
+      "slug": "github-enterprise-cloud-ghec-administrator-and-power-user",
+      "title": "GitHub Enterprise Cloud (GHEC) administrator and power user",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6874943fdc3f.json"
+    },
     {
       "id": "opl_ef29b80e6bd3",
       "slug": "github-expert",
@@ -999,15 +1008,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_509b50eac62e.json"
-    },
-    {
-      "id": "opl_055dfd05d21d",
-      "slug": "hardware-oem-lookup",
-      "title": "Hardware OEM Lookup",
-      "category": "Product & Strategy",
-      "folder": "product-strategy",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_055dfd05d21d.json"
     }
   ]
 }

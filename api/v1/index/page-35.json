@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 35,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_600b8bc5003a",
+      "slug": "subtitled-content-for-language-learners",
+      "title": "Subtitled Content For Language Learners",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_600b8bc5003a.json"
+    },
     {
       "id": "opl_da860a3943ec",
       "slug": "subvert",
@@ -1008,15 +1017,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c299da4cd577.json"
-    },
-    {
-      "id": "opl_422aa78cb47b",
-      "slug": "tech-tool-finder",
-      "title": "Tech Tool Finder",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_422aa78cb47b.json"
     }
   ]
 }

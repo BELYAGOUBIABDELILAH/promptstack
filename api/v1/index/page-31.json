@@ -1,12 +1,46 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 31,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_e1eea1c0d480",
+      "slug": "restaurant-menu-allergen-matrix-builder-json",
+      "title": "Restaurant Menu Allergen Matrix Builder (JSON)",
+      "category": "Security",
+      "folder": "security",
+      "variables": [
+        {
+          "name": "goal",
+          "default": "printable allergen chart for customers and a staff briefing sheet"
+        },
+        {
+          "name": "kitchen",
+          "default": "one shared fryer, one grill, shared chopping boards, separate gluten-free toaster"
+        },
+        {
+          "name": "menu",
+          "default": "paste each dish with its full ingredient list, sauces, garnishes, and frying oil"
+        },
+        {
+          "name": "region",
+          "default": "European Union, 14 regulated allergens"
+        },
+        {
+          "name": "suppliers",
+          "default": "list branded products such as stock cubes, bread, sauces, spice mixes, with label notes if known"
+        },
+        {
+          "name": "venue",
+          "default": "small neighborhood cafe with an open kitchen"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e1eea1c0d480.json"
+    },
     {
       "id": "opl_5f6e8d7fe359",
       "slug": "restaurant-owner",
@@ -1156,15 +1190,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3370a734943f.json"
-    },
-    {
-      "id": "opl_8539746317d4",
-      "slug": "screenwriter",
-      "title": "Screenwriter",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8539746317d4.json"
     }
   ]
 }

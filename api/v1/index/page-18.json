@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 18,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_055dfd05d21d",
+      "slug": "hardware-oem-lookup",
+      "title": "Hardware OEM Lookup",
+      "category": "Product & Strategy",
+      "folder": "product-strategy",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_055dfd05d21d.json"
+    },
     {
       "id": "opl_ba09572f620f",
       "slug": "hardware-specification-analyst",
@@ -1154,15 +1163,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_42576a9d858c.json"
-    },
-    {
-      "id": "opl_a05239e8aacb",
-      "slug": "hypothesis-tester",
-      "title": "Hypothesis Tester",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a05239e8aacb.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 34,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_6ae6b401f5e7",
+      "slug": "sql-to-natural-language",
+      "title": "SQL To Natural Language",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6ae6b401f5e7.json"
+    },
     {
       "id": "opl_31d0095cc053",
       "slug": "sqlite-taste",
@@ -1213,15 +1222,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1a74c370a4ba.json"
-    },
-    {
-      "id": "opl_600b8bc5003a",
-      "slug": "subtitled-content-for-language-learners",
-      "title": "Subtitled Content For Language Learners",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_600b8bc5003a.json"
     }
   ]
 }

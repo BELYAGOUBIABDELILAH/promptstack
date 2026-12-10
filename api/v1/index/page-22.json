@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 22,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_7228db6cc447",
+      "slug": "linux-monitoring-single-html",
+      "title": "Linux monitoring single html",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7228db6cc447.json"
+    },
     {
       "id": "opl_cb640b88b164",
       "slug": "linux-package-management-guide",
@@ -1127,15 +1136,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d116fc39f02b.json"
-    },
-    {
-      "id": "opl_f1699dff291f",
-      "slug": "markdown-task-implementer",
-      "title": "Markdown Task Implementer",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f1699dff291f.json"
     }
   ]
 }

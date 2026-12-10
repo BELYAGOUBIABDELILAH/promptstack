@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 38,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_8769d160ffc0",
+      "slug": "understand-third-party-library-error",
+      "title": "Understand Third-Party Library Error",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8769d160ffc0.json"
+    },
     {
       "id": "opl_4f76626e440e",
       "slug": "understanding-and-utilizing-llms",
@@ -1284,40 +1293,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_51c204187c55.json"
-    },
-    {
-      "id": "opl_14435876d11e",
-      "slug": "web-application",
-      "title": "Web Application",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [
-        {
-          "name": "applicationType",
-          "default": "travel booking"
-        },
-        {
-          "name": "deadline",
-          "default": null
-        },
-        {
-          "name": "environment",
-          "default": "production"
-        },
-        {
-          "name": "features",
-          "default": "booking system, payment gateway"
-        },
-        {
-          "name": "hostingSpace",
-          "default": null
-        },
-        {
-          "name": "technologyStack",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_14435876d11e.json"
     }
   ]
 }

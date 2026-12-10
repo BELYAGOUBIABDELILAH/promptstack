@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1419 prompts in this category**
+**1420 prompts in this category**
 
 ## Table of Contents
 
@@ -591,6 +591,7 @@
 - [Git Workflow Expert Agent Role](git-workflow-expert-agent-role.md)
 - [Git Workflow taste](git-workflow-taste.md)
 - [GitHub Actions taste](github-actions-taste.md)
+- [GitHub Actions Workflow Security Reviewer](github-actions-workflow-security-reviewer.md)
 - [GitHub Code Structure Tutor](github-code-structure-tutor.md)
 - [GitHub Enterprise Cloud (GHEC) administrator and power user](github-enterprise-cloud-ghec-administrator-and-power-user.md)
 - [GitHub Expert](github-expert.md)

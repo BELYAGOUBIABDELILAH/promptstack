@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-10T16:21:14.965Z",
+  "last_updated": "2026-12-10T17:21:30.794Z",
   "page": 16,
   "per_page": 100,
-  "total": 3893,
+  "total": 3894,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
@@ -1111,6 +1111,64 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f4411d01041.json"
     },
     {
+      "id": "opl_19b42c45b957",
+      "slug": "github-actions-workflow-security-reviewer",
+      "title": "GitHub Actions Workflow Security Reviewer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "{",
+          "default": null
+        },
+        {
+          "name": "{ github.event.*",
+          "default": null
+        },
+        {
+          "name": "{ github.event.comment.body",
+          "default": null
+        },
+        {
+          "name": "{ github.event.pull_request.head.sha",
+          "default": null
+        },
+        {
+          "name": "{ github.event.pull_request.number",
+          "default": null
+        },
+        {
+          "name": "{ github.event.pull_request.title",
+          "default": null
+        },
+        {
+          "name": "{ github.head_ref",
+          "default": null
+        },
+        {
+          "name": "{ secrets.*",
+          "default": null
+        },
+        {
+          "name": "{ secrets.LABEL_TOKEN",
+          "default": null
+        },
+        {
+          "name": "{ secrets.NPM_TOKEN",
+          "default": null
+        },
+        {
+          "name": "{ secrets.X",
+          "default": null
+        },
+        {
+          "name": "{{{ {expr",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_19b42c45b957.json"
+    },
+    {
       "id": "opl_6a38b1e21ac4",
       "slug": "github-code-structure-tutor",
       "title": "GitHub Code Structure Tutor",
@@ -1127,15 +1185,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6a38b1e21ac4.json"
-    },
-    {
-      "id": "opl_6874943fdc3f",
-      "slug": "github-enterprise-cloud-ghec-administrator-and-power-user",
-      "title": "GitHub Enterprise Cloud (GHEC) administrator and power user",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6874943fdc3f.json"
     }
   ]
 }
