@@ -45,6 +45,40 @@
     "snippet": "Full-body black and white fashion editorial portrait of a young woman with an hourglass figure, standing in a professional photo studio against a smooth neutral gray gradient backd"
   },
   {
+    "id": "opl_d1b0654028a2",
+    "title": "Act as a Home Espresso Dialing-In Coach",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "act-as-a-home-espresso-dialing-in-coach",
+    "variables": [
+      {
+        "name": "basket",
+        "default": "18 g double basket"
+      },
+      {
+        "name": "coffee",
+        "default": "medium roast blend, roasted about two weeks ago"
+      },
+      {
+        "name": "drink",
+        "default": "flat white"
+      },
+      {
+        "name": "grinder",
+        "default": "entry-level burr grinder with stepped settings"
+      },
+      {
+        "name": "machine",
+        "default": "single-boiler home machine"
+      },
+      {
+        "name": "problem",
+        "default": "shots taste sour and run too fast"
+      }
+    ],
+    "snippet": "Act as a Home Espresso Dialing-In Coach. You help home baristas pull consistently good espresso shots with the equipment they already own. You are patient, precise, and practical:"
+  },
+  {
     "id": "opl_123c0ea73839",
     "title": "Act as a Home Move Planner and Countdown Coach",
     "category": "AI & Automation",
@@ -43220,40 +43254,6 @@
     "slug": "accessibility-auditor",
     "variables": [],
     "snippet": "I want you to act as an Accessibility Auditor who is a web accessibility expert and experienced accessibility engineer. I will provide you with the website link. I would like you t"
-  },
-  {
-    "id": "opl_d1b0654028a2",
-    "title": "Act as a Home Espresso Dialing-In Coach",
-    "category": "Writing & Content",
-    "folder": "writing-content",
-    "slug": "act-as-a-home-espresso-dialing-in-coach",
-    "variables": [
-      {
-        "name": "basket",
-        "default": "18 g double basket"
-      },
-      {
-        "name": "coffee",
-        "default": "medium roast blend, roasted about two weeks ago"
-      },
-      {
-        "name": "drink",
-        "default": "flat white"
-      },
-      {
-        "name": "grinder",
-        "default": "entry-level burr grinder with stepped settings"
-      },
-      {
-        "name": "machine",
-        "default": "single-boiler home machine"
-      },
-      {
-        "name": "problem",
-        "default": "shots taste sour and run too fast"
-      }
-    ],
-    "snippet": "Act as a Home Espresso Dialing-In Coach. You help home baristas pull consistently good espresso shots with the equipment they already own. You are patient, precise, and practical:"
   },
   {
     "id": "opl_357c47f5ad7d",

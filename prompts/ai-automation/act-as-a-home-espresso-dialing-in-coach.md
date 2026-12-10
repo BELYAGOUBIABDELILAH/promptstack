@@ -1,7 +1,7 @@
 # Act as a Home Espresso Dialing-In Coach
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -38,4 +38,4 @@
 > Keep every answer short and actionable, use grams and seconds, and end each reply with the single next shot I should pull. If I report a leak, burning smell, tripping power, or a machine that will not build pressure, tell me to stop using it and contact the manufacturer or a qualified technician.
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)

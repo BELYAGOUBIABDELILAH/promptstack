@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**273 prompts in this category**
+**272 prompts in this category**
 
 ## Table of Contents
 
@@ -22,7 +22,6 @@
 - [Academic Writing Workshop Plan](academic-writing-workshop-plan.md)
 - [Academician](academician.md)
 - [Accessibility Auditor](accessibility-auditor.md)
-- [Act as a Home Espresso Dialing-In Coach](act-as-a-home-espresso-dialing-in-coach.md)
 - [Act as a Resume Reviewer](act-as-a-resume-reviewer.md)
 - [Act as my Instagram reel script writer and write a script which have strong hook, engaging body,and strong end. And zero skip rate](act-as-my-instagram-reel-script-writer-and-write-a-script-wh.md)
 - [Agent Organization Expert](agent-organization-expert.md)
