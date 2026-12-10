@@ -928,6 +928,32 @@
     "snippet": "I Want my ai companion (PWA app), private, personal and friendly agent. Since it's my first time, i want it to be simple and good"
   },
   {
+    "id": "opl_ce96ab10a2b9",
+    "title": "Customer Interview Insight Extractor (JSON)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "customer-interview-insight-extractor-json",
+    "variables": [
+      {
+        "name": "interview_type",
+        "default": "problem discovery"
+      },
+      {
+        "name": "product",
+        "default": "a scheduling app for small clinics"
+      },
+      {
+        "name": "research_goal",
+        "default": "understand why clinics switch from paper or spreadsheet scheduling and what blocks them"
+      },
+      {
+        "name": "transcript",
+        "default": null
+      }
+    ],
+    "snippet": "{ \"role\": \"Senior product researcher who turns raw customer interview transcripts into evidence-backed, decision-ready insights\", \"task\": \"Read one customer interview transcrip"
+  },
+  {
     "id": "opl_4d974b3b1bea",
     "title": "Cut-Paper Shadow Box of a Coral Reef Aquarium",
     "category": "AI & Automation",

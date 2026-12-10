@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-10T08:21:10.652Z",
+  "last_updated": "2026-12-10T12:21:04.081Z",
   "page": 27,
   "per_page": 100,
-  "total": 3892,
+  "total": 3893,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_0642e543aec5",
+      "slug": "persuasive-article-or-proposal-writing-guide",
+      "title": "Persuasive Article or Proposal Writing Guide",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "context",
+          "default": null
+        },
+        {
+          "name": "number",
+          "default": null
+        },
+        {
+          "name": "topic",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0642e543aec5.json"
+    },
     {
       "id": "opl_f62c8a4452df",
       "slug": "pest-control-on-call",
@@ -1183,15 +1205,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2518bf1a13f6.json"
-    },
-    {
-      "id": "opl_5a53786debfc",
-      "slug": "polemic",
-      "title": "Polemic",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5a53786debfc.json"
     }
   ]
 }

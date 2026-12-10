@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T08:21:10.652Z",
+  "last_updated": "2026-12-10T12:21:04.081Z",
   "page": 34,
   "per_page": 100,
-  "total": 3892,
+  "total": 3893,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_31d0095cc053",
+      "slug": "sqlite-taste",
+      "title": "SQLite taste",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_31d0095cc053.json"
+    },
     {
       "id": "opl_b4d7da0d505b",
       "slug": "squid-game-red-light-green-light-challenge",
@@ -1213,15 +1222,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_600b8bc5003a.json"
-    },
-    {
-      "id": "opl_da860a3943ec",
-      "slug": "subvert",
-      "title": "subvert",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_da860a3943ec.json"
     }
   ]
 }

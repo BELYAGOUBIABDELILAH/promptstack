@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T08:21:10.652Z",
+  "last_updated": "2026-12-10T12:21:04.081Z",
   "page": 35,
   "per_page": 100,
-  "total": 3892,
+  "total": 3893,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_da860a3943ec",
+      "slug": "subvert",
+      "title": "subvert",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_da860a3943ec.json"
+    },
     {
       "id": "opl_8eb901a9167d",
       "slug": "subway-platform-street-candid-moody",
@@ -1008,15 +1017,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_422aa78cb47b.json"
-    },
-    {
-      "id": "opl_c0220d313175",
-      "slug": "tech-tooling-solve-this-pain-point",
-      "title": "Tech Tooling - Solve This Pain Point",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0220d313175.json"
     }
   ]
 }

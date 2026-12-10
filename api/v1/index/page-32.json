@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T08:21:10.652Z",
+  "last_updated": "2026-12-10T12:21:04.081Z",
   "page": 32,
   "per_page": 100,
-  "total": 3892,
+  "total": 3893,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_1c07974b7c95",
+      "slug": "screw-identifier",
+      "title": "Screw Identifier",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1c07974b7c95.json"
+    },
     {
       "id": "opl_8df32aaaf8ac",
       "slug": "scrimshaw-engraving-of-a-clipper-ship-and-a-sea-serpent-in-a-storm",
@@ -1188,28 +1197,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5dc171daafc1.json"
-    },
-    {
-      "id": "opl_26b801ea0a3e",
-      "slug": "sistem-ve-a-g-venli-i-temal-k-sa-film-promptu",
-      "title": "Sistem ve Ağ Güvenliği Temalı Kısa Film Promptu",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "filmStyle",
-          "default": "Cinematic"
-        },
-        {
-          "name": "mainTheme",
-          "default": "System Security"
-        },
-        {
-          "name": "targetAudience",
-          "default": "General Public"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_26b801ea0a3e.json"
     }
   ]
 }

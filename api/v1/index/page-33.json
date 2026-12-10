@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-10T08:21:10.652Z",
+  "last_updated": "2026-12-10T12:21:04.081Z",
   "page": 33,
   "per_page": 100,
-  "total": 3892,
+  "total": 3893,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_26b801ea0a3e",
+      "slug": "sistem-ve-a-g-venli-i-temal-k-sa-film-promptu",
+      "title": "Sistem ve Ağ Güvenliği Temalı Kısa Film Promptu",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "filmStyle",
+          "default": "Cinematic"
+        },
+        {
+          "name": "mainTheme",
+          "default": "System Security"
+        },
+        {
+          "name": "targetAudience",
+          "default": "General Public"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_26b801ea0a3e.json"
+    },
     {
       "id": "opl_367624778b5f",
       "slug": "skill-acquisition",
@@ -1080,15 +1102,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6ae6b401f5e7.json"
-    },
-    {
-      "id": "opl_31d0095cc053",
-      "slug": "sqlite-taste",
-      "title": "SQLite taste",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_31d0095cc053.json"
     }
   ]
 }

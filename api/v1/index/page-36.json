@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T08:21:10.652Z",
+  "last_updated": "2026-12-10T12:21:04.081Z",
   "page": 36,
   "per_page": 100,
-  "total": 3892,
+  "total": 3893,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_c0220d313175",
+      "slug": "tech-tooling-solve-this-pain-point",
+      "title": "Tech Tooling - Solve This Pain Point",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0220d313175.json"
+    },
     {
       "id": "opl_9d6f316cbdb5",
       "slug": "tech-troubleshooter",
@@ -997,15 +1006,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3ae5ca96ef04.json"
-    },
-    {
-      "id": "opl_d9972b3bc945",
-      "slug": "token-architecture",
-      "title": "Token Architecture",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d9972b3bc945.json"
     }
   ]
 }

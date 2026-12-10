@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T08:21:10.652Z",
+  "last_updated": "2026-12-10T12:21:04.081Z",
   "page": 23,
   "per_page": 100,
-  "total": 3892,
+  "total": 3893,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_236b996418cb",
+      "slug": "market-entry-strategy-engine",
+      "title": "Market Entry Strategy Engine",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_236b996418cb.json"
+    },
     {
       "id": "opl_7bba1cc4b3a7",
       "slug": "market-plan",
@@ -1154,15 +1163,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf2909d055c5.json"
-    },
-    {
-      "id": "opl_3de4486c4b3f",
-      "slug": "minimalist-landscape-illustration-by-ryo-takemasa",
-      "title": "Minimalist Landscape Illustration by Ryo Takemasa",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3de4486c4b3f.json"
     }
   ]
 }

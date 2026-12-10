@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T08:21:10.652Z",
+  "last_updated": "2026-12-10T12:21:04.081Z",
   "page": 22,
   "per_page": 100,
-  "total": 3892,
+  "total": 3893,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_cb640b88b164",
+      "slug": "linux-package-management-guide",
+      "title": "Linux Package Management Guide",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cb640b88b164.json"
+    },
     {
       "id": "opl_49f82d318802",
       "slug": "linux-script-developer",
@@ -1127,15 +1136,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f1699dff291f.json"
-    },
-    {
-      "id": "opl_236b996418cb",
-      "slug": "market-entry-strategy-engine",
-      "title": "Market Entry Strategy Engine",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_236b996418cb.json"
     }
   ]
 }

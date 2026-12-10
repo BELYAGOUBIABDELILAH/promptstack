@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T08:21:10.652Z",
+  "last_updated": "2026-12-10T12:21:04.081Z",
   "page": 20,
   "per_page": 100,
-  "total": 3892,
+  "total": 3893,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_954b157a8983",
+      "slug": "interview-assistance",
+      "title": "interview assistance",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_954b157a8983.json"
+    },
     {
       "id": "opl_7ee39ee66832",
       "slug": "interview-preparation-coach",
@@ -1051,15 +1060,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e3c6b9e653c6.json"
-    },
-    {
-      "id": "opl_331f0194b93a",
-      "slug": "kde-plasma-buff",
-      "title": "KDE Plasma Buff",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_331f0194b93a.json"
     }
   ]
 }

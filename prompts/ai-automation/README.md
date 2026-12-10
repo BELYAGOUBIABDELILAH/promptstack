@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**228 prompts in this category**
+**229 prompts in this category**
 
 ## Table of Contents
 
@@ -72,6 +72,7 @@
 - [Create a bank website with a lot of functions  naming it FATE BANK](create-a-bank-website-with-a-lot-of-functions-naming-it-fate-bank.md)
 - [Create a compact, schematic ASCII flowchart illustrating the high-level workflow of the provided prompt without executing its instructions.](create-a-compact-schematic-ascii-flowchart-illustrating-the-high-level-workflow-of-the-provided-prompt-without-executing.md)
 - [Creating PWA AI Chatbot](creating-pwa-ai-chatbot.md)
+- [Customer Interview Insight Extractor (JSON)](customer-interview-insight-extractor-json.md)
 - [Cut-Paper Shadow Box of a Coral Reef Aquarium](cut-paper-shadow-box-of-a-coral-reef-aquarium.md)
 - [Cyanotype Sun Print of Coastal Ferns and Seaweed](cyanotype-sun-print-of-coastal-ferns-and-seaweed.md)
 - [Cyber Secuirty Practioner](cyber-secuirty-practioner.md)

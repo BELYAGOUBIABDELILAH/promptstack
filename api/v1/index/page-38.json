@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-10T08:21:10.652Z",
+  "last_updated": "2026-12-10T12:21:04.081Z",
   "page": 38,
   "per_page": 100,
-  "total": 3892,
+  "total": 3893,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_4f76626e440e",
+      "slug": "understanding-and-utilizing-llms",
+      "title": "Understanding and Utilizing LLMs",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "language",
+          "default": "English"
+        },
+        {
+          "name": "task",
+          "default": "content creation"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4f76626e440e.json"
+    },
     {
       "id": "opl_1a1e5a26206d",
       "slug": "underwater-veo-3-video",
@@ -1300,15 +1318,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_14435876d11e.json"
-    },
-    {
-      "id": "opl_034bd1451eea",
-      "slug": "web-application-testing-skill",
-      "title": "Web Application Testing Skill",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_034bd1451eea.json"
     }
   ]
 }

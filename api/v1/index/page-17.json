@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T08:21:10.652Z",
+  "last_updated": "2026-12-10T12:21:04.081Z",
   "page": 17,
   "per_page": 100,
-  "total": 3892,
+  "total": 3893,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_ef29b80e6bd3",
+      "slug": "github-expert",
+      "title": "GitHub Expert",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ef29b80e6bd3.json"
+    },
     {
       "id": "opl_f4140fd2514c",
       "slug": "github-gist-generator-reformatter",
@@ -999,15 +1008,6 @@
       "folder": "product-strategy",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_055dfd05d21d.json"
-    },
-    {
-      "id": "opl_ba09572f620f",
-      "slug": "hardware-specification-analyst",
-      "title": "Hardware Specification Analyst",
-      "category": "Documentation",
-      "folder": "documentation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ba09572f620f.json"
     }
   ]
 }
