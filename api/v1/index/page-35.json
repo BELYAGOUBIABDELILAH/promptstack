@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T01:21:07.608Z",
+  "last_updated": "2026-12-10T04:21:00.978Z",
   "page": 35,
   "per_page": 100,
-  "total": 3890,
+  "total": 3891,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_edacfa031fe4",
+      "slug": "success-stories",
+      "title": "Success Stories",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_edacfa031fe4.json"
+    },
     {
       "id": "opl_e11364b84c2d",
       "slug": "sudoku-game",
@@ -1008,15 +1017,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9d6f316cbdb5.json"
-    },
-    {
-      "id": "opl_033d0e595e8a",
-      "slug": "tech-with-apis",
-      "title": "Tech With APIs",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_033d0e595e8a.json"
     }
   ]
 }

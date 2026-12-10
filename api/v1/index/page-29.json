@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-10T01:21:07.608Z",
+  "last_updated": "2026-12-10T04:21:00.978Z",
   "page": 29,
   "per_page": 100,
-  "total": 3890,
+  "total": 3891,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
@@ -528,6 +528,44 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3c2c02c8eda6.json"
     },
     {
+      "id": "opl_6a7a39967248",
+      "slug": "puppy-training-and-socialization-plan-builder-yaml",
+      "title": "Puppy Training and Socialization Plan Builder (YAML)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "age_weeks",
+          "default": "10"
+        },
+        {
+          "name": "breed",
+          "default": "Labrador mix"
+        },
+        {
+          "name": "concerns",
+          "default": "nipping, toilet accidents, crying at night"
+        },
+        {
+          "name": "home_type",
+          "default": "apartment with a small balcony and no yard"
+        },
+        {
+          "name": "household",
+          "default": "two adults working partly from home, no other pets"
+        },
+        {
+          "name": "puppy_name",
+          "default": "Biscuit"
+        },
+        {
+          "name": "time_minutes",
+          "default": "45"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6a7a39967248.json"
+    },
+    {
       "id": "opl_9537bbeb556f",
       "slug": "pyrography-wood-burned-panel-of-a-red-funicular-climbing-a-hillside-town",
       "title": "Pyrography Wood-Burned Panel of a Red Funicular Climbing a Hillside Town",
@@ -1021,15 +1059,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f33551454347.json"
-    },
-    {
-      "id": "opl_0c1587aeec5b",
-      "slug": "rammed-earth-village-library-concept-brief-builder",
-      "title": "Rammed Earth Village Library Concept Brief Builder",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0c1587aeec5b.json"
     }
   ]
 }

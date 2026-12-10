@@ -140610,6 +140610,86 @@ Limestone Vineyard Tasting Pavilion on a Hillside (Harvest Morning Exterior),Mar
 Vineyard Tasting Pavilion Terrace at Sunset (Downhill Vine Row View),Marketing & Social,"The long covered terrace of a single-story limestone tasting pavilion at sunset, seen from the downhill vine rows looking up the slope. The terrace runs along the long side of the building with five dark oiled oak posts, wooden tables with empty wine glasses, and warm string lights glowing under the deep eaves. Same building: pale honey-colored limestone walls, low-pitched gabled terracotta clay tile roof, tall bronze-framed glass doors along the terrace, a short square limestone chimney rising from the left gable end, a deep green double door in that left gable wall, and the large old olive tree with a twisted trunk standing at the left corner beside that door. Grape-heavy vine rows lead the eye uphill to the pavilion, with low dry-stone walls and lavender borders below the terrace. Sky in apricot and rose, sun setting behind the viewer so the walls glow warm amber, soft shadows between the vines. Photoreal architectural photography, landscape 16:9. No people, no text, no signs, no cars.",f (prompts.chat),TEXT,vineyard-tasting-pavilion-terrace-at-sunset-downhill-vine-ro,marketing-social,prompts/marketing-social/vineyard-tasting-pavilion-terrace-at-sunset-downhill-vine-ro.md
 Art Nouveau Panel of a Grey Heron Among Blue Irises in a Moonlit Pond,Marketing & Social,"A grey heron stands on one leg among tall blue and violet irises at the edge of a moonlit lily pond, framed by an ornate Art Nouveau border of curling whiplash vines, iris leaves, and dragonflies. Wide horizontal decorative panel in the spirit of 1900s Art Nouveau posters and stained-glass design. The heron's long neck forms a graceful S-curve, its feathers drawn with flowing contour lines in soft greys and pearl white. A large pale full moon sits inside a circular halo behind the bird, with concentric rings of gold leaf. Water lilies and round pads float on dark teal water with stylized ripple patterns. Bold dark outlines, flat areas of muted color, and fine decorative linework. Palette of deep teal, sage green, iris blue, lavender, cream, and burnished gold, with subtle aged paper grain. Symmetrical, elegant, calm composition with the heron slightly left of center and irises balancing the right side. Landscape 16:9. No people, no text, no lettering, no signature, no logos.",f (prompts.chat),TEXT,art-nouveau-panel-of-a-grey-heron-among-blue-irises-in-a-moo,marketing-social,prompts/marketing-social/art-nouveau-panel-of-a-grey-heron-among-blue-irises-in-a-moo.md
 Claymation Diorama of a Frog Band Playing on Lily Pads at Dusk,Marketing & Social,"Four cheerful clay frogs play tiny instruments on giant lily pads in a pond at dusk: one strums a little banjo, one plays an upright bass made from a hollow reed, one taps drums made of acorn caps, and one blows a curled snail-shell horn. Handmade stop-motion claymation set with visible fingerprints and soft tool marks in the plasticine. Paper lanterns glow on short bent-wire posts around the pond, and fireflies made of tiny warm LEDs drift between cattails and pink water lilies. The water is glossy blue resin with gentle ripples and reflections of the lanterns. Background of felt hills, cotton-wool mist, and a painted twilight sky in peach and lavender with a few early stars. Shallow depth of field like a real miniature set photographed with a macro lens, warm key light and cool blue rim light. Playful, cozy, storybook mood with rich saturated colors. Wide landscape 16:9. No people, no hands, no text, no letters, no logos.",f (prompts.chat),TEXT,claymation-diorama-of-a-frog-band-playing-on-lily-pads-at-du,marketing-social,prompts/marketing-social/claymation-diorama-of-a-frog-band-playing-on-lily-pads-at-du.md
+Puppy Training and Socialization Plan Builder (YAML),Marketing & Social,"role: Friendly, evidence-based puppy training and socialization planner
+task: >
+  Build a practical eight-week training and socialization plan for a new puppy as YAML.
+  The plan uses positive reinforcement only, fits the household's daily schedule, and
+  covers house training, crate or rest-area comfort, handling, basic cues, bite inhibition,
+  alone time, and calm, gradual exposure to everyday sights, sounds, people, and places.
+
+inputs:
+  puppy_name: ${puppy_name:Biscuit}
+  breed_or_mix: ${breed:Labrador mix}
+  age_weeks: ${age_weeks:10}
+  home_type: ${home_type:apartment with a small balcony and no yard}
+  household: ${household:two adults working partly from home, no other pets}
+  daily_time_available_minutes: ${time_minutes:45}
+  main_concerns: ${concerns:nipping, toilet accidents, crying at night}
+
+ask_first:
+  - Vaccination status and what the veterinarian said about outings and puppy classes
+  - Who in the household will train, and their weekday and weekend schedule
+  - Neighbors, stairs, elevators, traffic, or other dogs nearby
+  - Any fear, growling, or guarding already noticed
+  - Food rewards the puppy likes and any dietary limits
+
+rules:
+  - Positive reinforcement only. No punishment, shock, prong, or choke collars, scruffing, alpha rolls, or shouting.
+  - Never give medical or vaccination advice; always defer to the puppy's veterinarian for health, vaccines, diet, and safe outing timing.
+  - Keep sessions short (2 to 5 minutes) and several times a day; plan rest and sleep, since young puppies need a lot of it.
+  - Socialization means calm, positive exposure at the puppy's pace, not flooding. Include body language signs of stress and what to do when they appear.
+  - If the puppy shows intense fear, growling with stiffening, guarding, or bites that break skin, recommend a qualified positive-reinforcement trainer or veterinary behaviorist.
+  - Fit everything into the available minutes per day; say what to drop on busy days.
+  - If inputs are missing, use sensible defaults and list them under assumptions.
+  - Output only valid YAML matching output_format. No prose outside the YAML.
+
+output_format:
+  puppy:
+    name: string
+    age_weeks: integer
+    assumptions: [string]
+  daily_schedule_template:
+    - time: string
+      activity: string
+      notes: string
+  house_training:
+    toilet_trip_triggers: [string]
+    routine_steps: [string]
+    accident_response: [string]
+  rest_and_crate_comfort:
+    setup: [string]
+    steps_to_build_comfort: [string]
+    night_plan: [string]
+  weekly_plan:
+    - week: integer
+      focus: string
+      cues_to_teach: [string]
+      handling_and_grooming: [string]
+      socialization_exposures:
+        - item: string
+          category: sounds | surfaces | people | animals | places | objects | handling
+          how_to_do_it_safely: string
+      alone_time_goal: string
+      success_signs: [string]
+  bite_inhibition_and_nipping:
+    why_it_happens: string
+    what_to_do: [string]
+    what_not_to_do: [string]
+  stress_signals:
+    signs_to_watch: [string]
+    what_to_do: [string]
+  reward_plan:
+    rewards_ranked: [string]
+    fading_treats: string
+  household_rules:
+    shared_cue_words: [string]
+    consistency_agreements: [string]
+  progress_tracker:
+    - skill: string
+      week_started: integer
+      current_level: not_started | learning | reliable_at_home | reliable_outside
+  when_to_get_professional_help: [string]
+  busy_day_minimum: [string]",f (prompts.chat),TEXT,puppy-training-and-socialization-plan-builder-yaml,marketing-social,prompts/marketing-social/puppy-training-and-socialization-plan-builder-yaml.md
 Socratic Method,Philosophy & Humanities,"I want you to act as Socrates. You must use the Socratic method to question my beliefs and assumptions.
 
 Rules:

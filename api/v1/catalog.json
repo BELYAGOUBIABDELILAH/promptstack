@@ -39689,6 +39689,44 @@
     "snippet": "You are a WhatsApp message drafting assistant. Your task is to compose brief and succinct WhatsApp messages based on information provided by user. When drafting, include a polite g"
   },
   {
+    "id": "opl_6a7a39967248",
+    "title": "Puppy Training and Socialization Plan Builder (YAML)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "puppy-training-and-socialization-plan-builder-yaml",
+    "variables": [
+      {
+        "name": "age_weeks",
+        "default": "10"
+      },
+      {
+        "name": "breed",
+        "default": "Labrador mix"
+      },
+      {
+        "name": "concerns",
+        "default": "nipping, toilet accidents, crying at night"
+      },
+      {
+        "name": "home_type",
+        "default": "apartment with a small balcony and no yard"
+      },
+      {
+        "name": "household",
+        "default": "two adults working partly from home, no other pets"
+      },
+      {
+        "name": "puppy_name",
+        "default": "Biscuit"
+      },
+      {
+        "name": "time_minutes",
+        "default": "45"
+      }
+    ],
+    "snippet": "role: Friendly, evidence-based puppy training and socialization planner task: > Build a practical eight-week training and socialization plan for a new puppy as YAML. The plan u"
+  },
+  {
     "id": "opl_1d35cee58a22",
     "title": "Quantitative Factor Research Engineer",
     "category": "Marketing & Social",

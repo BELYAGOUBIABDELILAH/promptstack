@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**272 prompts in this category**
+**273 prompts in this category**
 
 ## Table of Contents
 
@@ -205,6 +205,7 @@
 - [Prompt Improvement Agent](prompt-improvement-agent.md)
 - [Pseudo AI Messenger](pseudo-ai-messenger.md)
 - [Pseudo WhatsApp AI Bot](pseudo-whatsapp-ai-bot.md)
+- [Puppy Training and Socialization Plan Builder (YAML)](puppy-training-and-socialization-plan-builder-yaml.md)
 - [Quantitative Factor Research Engineer](quantitative-factor-research-engineer.md)
 - [Radical Responsibility Mirror (Shadow Work)](radical-responsibility-mirror-shadow-work.md)
 - [Recipe Scaler and Grocery List Builder (JSON)](recipe-scaler-and-grocery-list-builder-json.md)
