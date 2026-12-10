@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**305 prompts in this category**
+**304 prompts in this category**
 
 ## Table of Contents
 
@@ -294,7 +294,6 @@
 - [TGscrape](tgscrape.md)
 - [The Data Detective](the-data-detective.md)
 - [The Technical Co-Founder: Building Real Products Together](the-technical-co-founder-building-real-products-together-fc282f.md)
-- [Time Series Gap and Anomaly Checker](time-series-gap-and-anomaly-checker.md)
 - [Tokio Async Rust taste](tokio-async-rust-taste.md)
 - [Top Failing Jobs](top-failing-jobs.md)
 - [Treehouse Retreat Concept Brief Builder](treehouse-retreat-concept-brief-builder.md)

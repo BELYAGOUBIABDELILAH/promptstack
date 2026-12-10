@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1417 prompts in this category**
+**1418 prompts in this category**
 
 ## Table of Contents
 
@@ -1307,6 +1307,7 @@
 - [The Ultimate Podcast Format & Audio Branding Architect](the-ultimate-podcast-format-audio-branding-architect.md)
 - [The Ultimate TypeScript Code Review](the-ultimate-typescript-code-review.md)
 - [ticket-to-pr](ticket-to-pr.md)
+- [Time Series Gap and Anomaly Checker](time-series-gap-and-anomaly-checker.md)
 - [timeline](timeline.md)
 - [TODO Comment Debt Tracker](todo-comment-debt-tracker.md)
 - [Todo List](todo-list.md)
