@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 15,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
@@ -620,6 +620,68 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_32cdb05b4538.json"
     },
     {
+      "id": "opl_b2c3710a5f6f",
+      "slug": "faulty-purchase-refund-and-dispute-escalation-plan-json",
+      "title": "Faulty Purchase Refund and Dispute Escalation Plan (JSON)",
+      "category": "Security",
+      "folder": "security",
+      "variables": [
+        {
+          "name": "currency",
+          "default": "EUR"
+        },
+        {
+          "name": "effort",
+          "default": "willing to send a few messages and make one call, not to go to court"
+        },
+        {
+          "name": "evidence",
+          "default": "order confirmation email, a short video of the blinking light, card statement"
+        },
+        {
+          "name": "item",
+          "default": "a cordless vacuum cleaner"
+        },
+        {
+          "name": "payment",
+          "default": "credit card"
+        },
+        {
+          "name": "policy",
+          "default": "30-day return window on the website, 2-year warranty mentioned on the box"
+        },
+        {
+          "name": "price",
+          "default": "249"
+        },
+        {
+          "name": "problem",
+          "default": "battery stops charging after 3 weeks of normal use, the charging light blinks red"
+        },
+        {
+          "name": "purchase_date",
+          "default": "5 weeks ago"
+        },
+        {
+          "name": "region",
+          "default": "Germany"
+        },
+        {
+          "name": "remedy",
+          "default": "full refund, or a replacement if a refund is refused"
+        },
+        {
+          "name": "seller",
+          "default": "a large online electronics store"
+        },
+        {
+          "name": "steps",
+          "default": "one chat with support, they told me to reset it, which did not help; no ticket number given"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b2c3710a5f6f.json"
+    },
+    {
       "id": "opl_3b6dac73c36d",
       "slug": "fbd-analog-scaling-with-wire-break-detection",
       "title": "FBD Analog Scaling With Wire-Break Detection",
@@ -1209,20 +1271,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_42de43f2391b.json"
-    },
-    {
-      "id": "opl_27393adb150a",
-      "slug": "floating-city-island-photoreal-4k-poster",
-      "title": "Floating City Island - Photoreal 4K Poster",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "city",
-          "default": "denizli"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_27393adb150a.json"
     }
   ]
 }

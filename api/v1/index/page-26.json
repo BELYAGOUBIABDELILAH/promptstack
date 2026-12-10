@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 26,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_983b36f3e292",
+      "slug": "optical-optometrist",
+      "title": "Optical, Optometrist",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_983b36f3e292.json"
+    },
     {
       "id": "opl_63c52247aaab",
       "slug": "optimization-auditor-agent-role",
@@ -1201,15 +1210,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0642e543aec5.json"
-    },
-    {
-      "id": "opl_f62c8a4452df",
-      "slug": "pest-control-on-call",
-      "title": "Pest Control On Call",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f62c8a4452df.json"
     }
   ]
 }

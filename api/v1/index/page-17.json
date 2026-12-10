@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 17,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_f4140fd2514c",
+      "slug": "github-gist-generator-reformatter",
+      "title": "Github Gist Generator (Reformatter)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f4140fd2514c.json"
+    },
     {
       "id": "opl_1c8b2a1ca5db",
       "slug": "github-markdown-validator",
@@ -999,24 +1008,6 @@
       "folder": "documentation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ba09572f620f.json"
-    },
-    {
-      "id": "opl_af176ba1811e",
-      "slug": "harry-potter-marauder-s-map",
-      "title": "Harry Potter / Marauder’s Map",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "aspect_ratio",
-          "default": null
-        },
-        {
-          "name": "city_name",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_af176ba1811e.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 19,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_427056c60257",
+      "slug": "i-think-i-need-a-lawyer-neutral-legal-intake-organizer",
+      "title": "I Think I Need a Lawyer — Neutral Legal Intake Organizer",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_427056c60257.json"
+    },
     {
       "id": "opl_8c8b8759dc66",
       "slug": "i-think-i-need-a-lawyer-neutral-legal-intake-organizer-8c8b87",
@@ -1193,20 +1202,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_954b157a8983.json"
-    },
-    {
-      "id": "opl_7ee39ee66832",
-      "slug": "interview-preparation-coach",
-      "title": "Interview Preparation Coach",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "position",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7ee39ee66832.json"
     }
   ]
 }

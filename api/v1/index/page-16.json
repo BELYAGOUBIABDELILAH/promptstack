@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 16,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_27393adb150a",
+      "slug": "floating-city-island-photoreal-4k-poster",
+      "title": "Floating City Island - Photoreal 4K Poster",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "city",
+          "default": "denizli"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_27393adb150a.json"
+    },
     {
       "id": "opl_0059fa02a4c8",
       "slug": "floating-market-at-sunrise-image-to-video-animation",
@@ -1122,15 +1136,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ef29b80e6bd3.json"
-    },
-    {
-      "id": "opl_f4140fd2514c",
-      "slug": "github-gist-generator-reformatter",
-      "title": "Github Gist Generator (Reformatter)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f4140fd2514c.json"
     }
   ]
 }

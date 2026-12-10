@@ -1,12 +1,126 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 28,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_39ee306c9837",
+      "slug": "policy-agent-client-manager",
+      "title": "Policy Agent Client Manager",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "birthPlace",
+          "default": null
+        },
+        {
+          "name": "brothersAge",
+          "default": null
+        },
+        {
+          "name": "childrenAge",
+          "default": null
+        },
+        {
+          "name": "clientName",
+          "default": null
+        },
+        {
+          "name": "dateOfBirth",
+          "default": null
+        },
+        {
+          "name": "educationQualification",
+          "default": null
+        },
+        {
+          "name": "fatherAge",
+          "default": null
+        },
+        {
+          "name": "fatherName",
+          "default": null
+        },
+        {
+          "name": "height",
+          "default": null
+        },
+        {
+          "name": "installmentDate",
+          "default": null
+        },
+        {
+          "name": "job",
+          "default": null
+        },
+        {
+          "name": "motherAge",
+          "default": null
+        },
+        {
+          "name": "motherName",
+          "default": null
+        },
+        {
+          "name": "nomineeName",
+          "default": null
+        },
+        {
+          "name": "nomineeRelation",
+          "default": null
+        },
+        {
+          "name": "numberOfBrothers",
+          "default": null
+        },
+        {
+          "name": "numberOfChildren",
+          "default": null
+        },
+        {
+          "name": "numberOfSisters",
+          "default": null
+        },
+        {
+          "name": "phoneNumber",
+          "default": null
+        },
+        {
+          "name": "policyCode",
+          "default": null
+        },
+        {
+          "name": "policyNumber",
+          "default": null
+        },
+        {
+          "name": "reminderFrequency",
+          "default": " monthly, quarterly, half yearly, annually"
+        },
+        {
+          "name": "sistersAge",
+          "default": null
+        },
+        {
+          "name": "term",
+          "default": null
+        },
+        {
+          "name": "totalCollection",
+          "default": null
+        },
+        {
+          "name": "weight",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_39ee306c9837.json"
+    },
     {
       "id": "opl_d37ae304c518",
       "slug": "political",
@@ -1175,92 +1289,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_860b923ba30b.json"
-    },
-    {
-      "id": "opl_7c8c8ead69c4",
-      "slug": "prompt-101-full",
-      "title": "Prompt 101 (full)",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "context",
-          "default": null
-        },
-        {
-          "name": "example",
-          "default": null
-        },
-        {
-          "name": "goal",
-          "default": null
-        },
-        {
-          "name": "guide_document",
-          "default": null
-        },
-        {
-          "name": "history",
-          "default": null
-        },
-        {
-          "name": "response_tag",
-          "default": null
-        },
-        {
-          "name": "role",
-          "default": null
-        },
-        {
-          "name": "sucess_criteria",
-          "default": null
-        },
-        {
-          "name": "task_description_1",
-          "default": null
-        },
-        {
-          "name": "task_description_2",
-          "default": null
-        },
-        {
-          "name": "task_description_3",
-          "default": null
-        },
-        {
-          "name": "task_description_4",
-          "default": null
-        },
-        {
-          "name": "task_description_5",
-          "default": null
-        },
-        {
-          "name": "task_rule_1",
-          "default": null
-        },
-        {
-          "name": "task_rule_2",
-          "default": null
-        },
-        {
-          "name": "task_rule_3",
-          "default": null
-        },
-        {
-          "name": "task_rule_4",
-          "default": null
-        },
-        {
-          "name": "task_rule_5",
-          "default": null
-        },
-        {
-          "name": "tone",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7c8c8ead69c4.json"
     }
   ]
 }

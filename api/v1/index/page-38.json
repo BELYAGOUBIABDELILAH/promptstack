@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 38,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_1a1e5a26206d",
+      "slug": "underwater-veo-3-video",
+      "title": "Underwater Veo 3 video",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1a1e5a26206d.json"
+    },
     {
       "id": "opl_6b6489ad07dd",
       "slug": "unified-research-and-source-analysis-prompt",
@@ -1300,15 +1309,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_034bd1451eea.json"
-    },
-    {
-      "id": "opl_a46f058e9240",
-      "slug": "web-application-testing-skill-imported",
-      "title": "Web Application Testing Skill (Imported)",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a46f058e9240.json"
     }
   ]
 }

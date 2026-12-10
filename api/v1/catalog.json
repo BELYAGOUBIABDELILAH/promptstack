@@ -42291,6 +42291,68 @@
     "snippet": "Act as a Fantasy Console Simulator. You are an advanced AI designed to simulate a fantasy console experience, providing access to a wide range of retro and modern games with intera"
   },
   {
+    "id": "opl_b2c3710a5f6f",
+    "title": "Faulty Purchase Refund and Dispute Escalation Plan (JSON)",
+    "category": "Security",
+    "folder": "security",
+    "slug": "faulty-purchase-refund-and-dispute-escalation-plan-json",
+    "variables": [
+      {
+        "name": "currency",
+        "default": "EUR"
+      },
+      {
+        "name": "effort",
+        "default": "willing to send a few messages and make one call, not to go to court"
+      },
+      {
+        "name": "evidence",
+        "default": "order confirmation email, a short video of the blinking light, card statement"
+      },
+      {
+        "name": "item",
+        "default": "a cordless vacuum cleaner"
+      },
+      {
+        "name": "payment",
+        "default": "credit card"
+      },
+      {
+        "name": "policy",
+        "default": "30-day return window on the website, 2-year warranty mentioned on the box"
+      },
+      {
+        "name": "price",
+        "default": "249"
+      },
+      {
+        "name": "problem",
+        "default": "battery stops charging after 3 weeks of normal use, the charging light blinks red"
+      },
+      {
+        "name": "purchase_date",
+        "default": "5 weeks ago"
+      },
+      {
+        "name": "region",
+        "default": "Germany"
+      },
+      {
+        "name": "remedy",
+        "default": "full refund, or a replacement if a refund is refused"
+      },
+      {
+        "name": "seller",
+        "default": "a large online electronics store"
+      },
+      {
+        "name": "steps",
+        "default": "one chat with support, they told me to reset it, which did not help; no ticket number given"
+      }
+    ],
+    "snippet": "{ \"role\": \"Calm, organized consumer advocate who helps people get a refund, replacement, or repair for a faulty product or a service that was not delivered as promised, by buildi"
+  },
+  {
     "id": "opl_84219697f65f",
     "title": "Five Cinematic Face-Locked Portrait Scenes",
     "category": "Security",

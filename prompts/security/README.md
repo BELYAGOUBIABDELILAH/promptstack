@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**92 prompts in this category**
+**93 prompts in this category**
 
 ## Table of Contents
 
@@ -49,6 +49,7 @@
 - [Etsy POD Masterclass: From Zero to Hero](etsy-pod-masterclass-from-zero-to-hero.md)
 - [Expert Legal Analyst in Tax and Commercial Law](expert-legal-analyst-in-tax-and-commercial-law.md)
 - [Fantasy Console Simulator](fantasy-console-simulator.md)
+- [Faulty Purchase Refund and Dispute Escalation Plan (JSON)](faulty-purchase-refund-and-dispute-escalation-plan-json.md)
 - [Five Cinematic Face-Locked Portrait Scenes](five-cinematic-face-locked-portrait-scenes.md)
 - [Generate Security Documentation](generate-security-documentation.md)
 - [Geopolitical Effect Modeller](geopolitical-effect-modeller.md)

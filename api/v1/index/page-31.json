@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 31,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_06b325103a62",
+      "slug": "result",
+      "title": "Result",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_06b325103a62.json"
+    },
     {
       "id": "opl_317ba9304618",
       "slug": "resume-customization-prompt-strategic-integrity",
@@ -1156,15 +1165,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1c07974b7c95.json"
-    },
-    {
-      "id": "opl_8df32aaaf8ac",
-      "slug": "scrimshaw-engraving-of-a-clipper-ship-and-a-sea-serpent-in-a-storm",
-      "title": "Scrimshaw Engraving of a Clipper Ship and a Sea Serpent in a Storm",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8df32aaaf8ac.json"
     }
   ]
 }

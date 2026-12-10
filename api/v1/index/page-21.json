@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 21,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_b2b7f894a606",
+      "slug": "key-concepts-and-essential-definitions-for-exam",
+      "title": "Key Concepts and Essential Definitions for Exam",
+      "category": "Documentation",
+      "folder": "documentation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b2b7f894a606.json"
+    },
     {
       "id": "opl_1cab1e7ff822",
       "slug": "kickstart-prompt-for-web-ux-ui-design",
@@ -1319,15 +1328,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cb640b88b164.json"
-    },
-    {
-      "id": "opl_49f82d318802",
-      "slug": "linux-script-developer",
-      "title": "Linux Script Developer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_49f82d318802.json"
     }
   ]
 }

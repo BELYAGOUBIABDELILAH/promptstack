@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 18,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_af176ba1811e",
+      "slug": "harry-potter-marauder-s-map",
+      "title": "Harry Potter / Marauder’s Map",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "aspect_ratio",
+          "default": null
+        },
+        {
+          "name": "city_name",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_af176ba1811e.json"
+    },
     {
       "id": "opl_4fa0b0bdd13b",
       "slug": "hata-tespiti-i-in-kod-i-nceleme-asistan",
@@ -1145,15 +1163,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c46b5eafd56b.json"
-    },
-    {
-      "id": "opl_427056c60257",
-      "slug": "i-think-i-need-a-lawyer-neutral-legal-intake-organizer",
-      "title": "I Think I Need a Lawyer — Neutral Legal Intake Organizer",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_427056c60257.json"
     }
   ]
 }

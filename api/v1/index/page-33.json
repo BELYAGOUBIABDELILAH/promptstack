@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 33,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_367624778b5f",
+      "slug": "skill-acquisition",
+      "title": "Skill acquisition",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_367624778b5f.json"
+    },
     {
       "id": "opl_f7a0f3aaf5d5",
       "slug": "skill-creator",
@@ -1080,28 +1089,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_31d0095cc053.json"
-    },
-    {
-      "id": "opl_b4d7da0d505b",
-      "slug": "squid-game-red-light-green-light-challenge",
-      "title": "Squid Game - Red Light, Green Light Challenge",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "difficulty",
-          "default": "medium"
-        },
-        {
-          "name": "environment",
-          "default": "urban"
-        },
-        {
-          "name": "playerCount",
-          "default": "10"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b4d7da0d505b.json"
     }
   ]
 }

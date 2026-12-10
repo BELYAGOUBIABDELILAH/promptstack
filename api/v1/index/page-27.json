@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 27,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_f62c8a4452df",
+      "slug": "pest-control-on-call",
+      "title": "Pest Control On Call",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f62c8a4452df.json"
+    },
     {
       "id": "opl_fcf67f8cbec2",
       "slug": "pest-control-social-media-content-calendar",
@@ -1183,120 +1192,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5a53786debfc.json"
-    },
-    {
-      "id": "opl_39ee306c9837",
-      "slug": "policy-agent-client-manager",
-      "title": "Policy Agent Client Manager",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "birthPlace",
-          "default": null
-        },
-        {
-          "name": "brothersAge",
-          "default": null
-        },
-        {
-          "name": "childrenAge",
-          "default": null
-        },
-        {
-          "name": "clientName",
-          "default": null
-        },
-        {
-          "name": "dateOfBirth",
-          "default": null
-        },
-        {
-          "name": "educationQualification",
-          "default": null
-        },
-        {
-          "name": "fatherAge",
-          "default": null
-        },
-        {
-          "name": "fatherName",
-          "default": null
-        },
-        {
-          "name": "height",
-          "default": null
-        },
-        {
-          "name": "installmentDate",
-          "default": null
-        },
-        {
-          "name": "job",
-          "default": null
-        },
-        {
-          "name": "motherAge",
-          "default": null
-        },
-        {
-          "name": "motherName",
-          "default": null
-        },
-        {
-          "name": "nomineeName",
-          "default": null
-        },
-        {
-          "name": "nomineeRelation",
-          "default": null
-        },
-        {
-          "name": "numberOfBrothers",
-          "default": null
-        },
-        {
-          "name": "numberOfChildren",
-          "default": null
-        },
-        {
-          "name": "numberOfSisters",
-          "default": null
-        },
-        {
-          "name": "phoneNumber",
-          "default": null
-        },
-        {
-          "name": "policyCode",
-          "default": null
-        },
-        {
-          "name": "policyNumber",
-          "default": null
-        },
-        {
-          "name": "reminderFrequency",
-          "default": " monthly, quarterly, half yearly, annually"
-        },
-        {
-          "name": "sistersAge",
-          "default": null
-        },
-        {
-          "name": "term",
-          "default": null
-        },
-        {
-          "name": "totalCollection",
-          "default": null
-        },
-        {
-          "name": "weight",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_39ee306c9837.json"
     }
   ]
 }

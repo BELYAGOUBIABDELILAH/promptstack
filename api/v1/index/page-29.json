@@ -1,12 +1,98 @@
 {
-  "last_updated": "2026-12-10T07:21:15.988Z",
+  "last_updated": "2026-12-10T08:21:10.652Z",
   "page": 29,
   "per_page": 100,
-  "total": 3891,
+  "total": 3892,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_7c8c8ead69c4",
+      "slug": "prompt-101-full",
+      "title": "Prompt 101 (full)",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "context",
+          "default": null
+        },
+        {
+          "name": "example",
+          "default": null
+        },
+        {
+          "name": "goal",
+          "default": null
+        },
+        {
+          "name": "guide_document",
+          "default": null
+        },
+        {
+          "name": "history",
+          "default": null
+        },
+        {
+          "name": "response_tag",
+          "default": null
+        },
+        {
+          "name": "role",
+          "default": null
+        },
+        {
+          "name": "sucess_criteria",
+          "default": null
+        },
+        {
+          "name": "task_description_1",
+          "default": null
+        },
+        {
+          "name": "task_description_2",
+          "default": null
+        },
+        {
+          "name": "task_description_3",
+          "default": null
+        },
+        {
+          "name": "task_description_4",
+          "default": null
+        },
+        {
+          "name": "task_description_5",
+          "default": null
+        },
+        {
+          "name": "task_rule_1",
+          "default": null
+        },
+        {
+          "name": "task_rule_2",
+          "default": null
+        },
+        {
+          "name": "task_rule_3",
+          "default": null
+        },
+        {
+          "name": "task_rule_4",
+          "default": null
+        },
+        {
+          "name": "task_rule_5",
+          "default": null
+        },
+        {
+          "name": "tone",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7c8c8ead69c4.json"
+    },
     {
       "id": "opl_30c986f33736",
       "slug": "prompt-architect-pro",
@@ -1050,15 +1136,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fcf931986ad2.json"
-    },
-    {
-      "id": "opl_f33551454347",
-      "slug": "rammed-earth-village-library-at-dusk-reading-garden-view",
-      "title": "Rammed Earth Village Library at Dusk (Reading Garden View)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f33551454347.json"
     }
   ]
 }
