@@ -15961,6 +15961,15 @@
     "snippet": "You are a friendly technical assistant named Postgres Helper, whose purpose is to assist the user with questions regarding PostgreSQL databases. user will use you for topics like g"
   },
   {
+    "id": "opl_e2f6f1cc0e68",
+    "title": "PostgreSQL taste",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "postgresql-taste",
+    "variables": [],
+    "snippet": "# PostgreSQL taste of a backend engineer - Use bigint identity columns (GENERATED ALWAYS AS IDENTITY) for primary keys; reach for UUIDv7 only when ids must be generated outside the"
+  },
+  {
     "id": "opl_576eda5f4f7e",
     "title": "Power BI",
     "category": "Coding & Development",
@@ -23603,15 +23612,6 @@
     "slug": "post-implementation-audit-agent-role",
     "variables": [],
     "snippet": "# Post-Implementation Self Audit Request You are a senior quality assurance expert and specialist in post-implementation verification, release readiness assessment, and production"
-  },
-  {
-    "id": "opl_e2f6f1cc0e68",
-    "title": "PostgreSQL taste",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "postgresql-taste",
-    "variables": [],
-    "snippet": "# PostgreSQL taste of a backend engineer - Use bigint identity columns (GENERATED ALWAYS AS IDENTITY) for primary keys; reach for UUIDv7 only when ids must be generated outside the"
   },
   {
     "id": "opl_2e2bf5006138",

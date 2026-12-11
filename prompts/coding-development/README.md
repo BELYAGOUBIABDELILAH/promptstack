@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1423 prompts in this category**
+**1424 prompts in this category**
 
 ## Table of Contents
 
@@ -975,6 +975,7 @@
 - [Pomodoro Timer](pomodoro-timer.md)
 - [Post-Implementation Audit](post-implementation-audit.md)
 - [Postgres Helper](postgres-helper.md)
+- [PostgreSQL taste](postgresql-taste.md)
 - [Power BI](power-bi.md)
 - [Power in the Shadows](power-in-the-shadows.md)
 - [PRD](prd.md)

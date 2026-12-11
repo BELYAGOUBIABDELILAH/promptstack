@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**303 prompts in this category**
+**302 prompts in this category**
 
 ## Table of Contents
 
@@ -230,7 +230,6 @@
 - [Plant Bouquet Warm Lamp (your example vibe, adult-safe)](plant-bouquet-warm-lamp-your-example-vibe-adult-safe.md)
 - [Point-Amplitude-Point | Conscious Battery Protocol](point-amplitude-point-conscious-battery-protocol.md)
 - [Post-Implementation Audit Agent Role](post-implementation-audit-agent-role.md)
-- [PostgreSQL taste](postgresql-taste.md)
 - [POV Smartphone with Space-Themed Twitter UI in Central Park](pov-smartphone-with-space-themed-twitter-ui-in-central-park.md)
 - [PRD Critic for Early-Stage Startups](prd-critic-for-early-stage-startups.md)
 - [Pre-Interview Intelligence Dossier](pre-interview-intelligence-dossier.md)
