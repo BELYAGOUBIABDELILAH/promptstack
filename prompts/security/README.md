@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**94 prompts in this category**
+**95 prompts in this category**
 
 ## Table of Contents
 
@@ -95,6 +95,7 @@
 - [Subscription and Recurring Charges Audit (JSON)](subscription-and-recurring-charges-audit-json.md)
 - [Tech Career Pathfinder](tech-career-pathfinder.md)
 - [Tech Tool Finder](tech-tool-finder.md)
+- [The Collector's Banquet: A Forgotten 1985 Dark Fantasy Film (30s, 9-Shot Video)](the-collector-s-banquet-a-forgotten-1985-dark-fantasy-film-3.md)
 - [Walking back home](walking-back-home.md)
 - [want to analyze security issues and vulnerabilities and fixes](want-to-analyze-security-issues-and-vulnerabilities-and-fixes.md)
 - [Writing a Book on Causes of Death from Data Sources](writing-a-book-on-causes-of-death-from-data-sources.md)
