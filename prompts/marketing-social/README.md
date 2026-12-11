@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**276 prompts in this category**
+**277 prompts in this category**
 
 ## Table of Contents
 
@@ -189,6 +189,7 @@
 - [Pet Store Advertising Campaign Strategy](pet-store-advertising-campaign-strategy.md)
 - [Photo emhanced](photo-emhanced.md)
 - [Photo shoot for branding](photo-shoot-for-branding.md)
+- [Photoreal Atlantic Puffin Colony on a Sea Cliff at Golden Hour](photoreal-atlantic-puffin-colony-on-a-sea-cliff-at-golden-ho.md)
 - [Photorealistic Image Prompt for Fashion and Environment](photorealistic-image-prompt-for-fashion-and-environment.md)
 - [Photorealistic Mirror Selfie Analysis](photorealistic-mirror-selfie-analysis.md)
 - [Photovoltaic and Energy Storage System Engineer](photovoltaic-and-energy-storage-system-engineer.md)
