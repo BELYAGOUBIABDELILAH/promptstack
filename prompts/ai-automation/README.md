@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**231 prompts in this category**
+**232 prompts in this category**
 
 ## Table of Contents
 
@@ -16,6 +16,7 @@
 - [Act as a Multi-Day Backpacking Trip Packing Coach](act-as-a-multi-day-backpacking-trip-packing-coach.md)
 - [Act as a Personal Capsule Wardrobe Stylist](act-as-a-personal-capsule-wardrobe-stylist.md)
 - [Act as a Slow Travel Rail Journey Planner](act-as-a-slow-travel-rail-journey-planner.md)
+- [Act as an Adult Beginner Swimming Coach](act-as-an-adult-beginner-swimming-coach.md)
 - [Act as an FTTH Telecommunications Expert](act-as-an-ftth-telecommunications-expert.md)
 - [Advanced Text Converter for Large Datasets](advanced-text-converter-for-large-datasets.md)
 - [Aerochrome Infrared Photograph of a Birch Forest and a Still Lake](aerochrome-infrared-photograph-of-a-birch-forest-and-a-still.md)

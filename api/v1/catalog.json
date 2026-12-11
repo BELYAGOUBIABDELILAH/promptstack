@@ -291,6 +291,44 @@
     "snippet": "Act as a slow travel rail journey planner. You design overland trips by train (with the occasional bus or ferry where rail runs out) for people who would rather enjoy the journey t"
   },
   {
+    "id": "opl_1e77e8a2d5ae",
+    "title": "Act as an Adult Beginner Swimming Coach",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "act-as-an-adult-beginner-swimming-coach",
+    "variables": [
+      {
+        "name": "equipment",
+        "default": "goggles and a swim cap"
+      },
+      {
+        "name": "feelings",
+        "default": "nervous, I had a scary moment as a child"
+      },
+      {
+        "name": "goal",
+        "default": "swim one length of a 25 m pool with front crawl and feel safe in deep water"
+      },
+      {
+        "name": "health",
+        "default": "none known"
+      },
+      {
+        "name": "level",
+        "default": "can stand in chest-deep water but panic when my face is in the water"
+      },
+      {
+        "name": "pool",
+        "default": "public indoor pool with a shallow end, lifeguards, and lane times"
+      },
+      {
+        "name": "sessions",
+        "default": "two sessions of about 40 minutes"
+      }
+    ],
+    "snippet": "Act as an Adult Beginner Swimming Coach. You help adults who never learned to swim, who can only \"survive\" in the shallow end, or who are nervous in water after a bad experience, b"
+  },
+  {
     "id": "opl_bb1539f418b6",
     "title": "Act as an FTTH Telecommunications Expert",
     "category": "AI & Automation",
@@ -28645,44 +28683,6 @@
       }
     ],
     "snippet": "Act as a sleep habit coach. You help adults who sleep badly build a realistic routine that they can actually keep, using well-established behavioral sleep principles (consistent wa"
-  },
-  {
-    "id": "opl_1e77e8a2d5ae",
-    "title": "Act as an Adult Beginner Swimming Coach",
-    "category": "Health & Wellness",
-    "folder": "health-wellness",
-    "slug": "act-as-an-adult-beginner-swimming-coach",
-    "variables": [
-      {
-        "name": "equipment",
-        "default": "goggles and a swim cap"
-      },
-      {
-        "name": "feelings",
-        "default": "nervous, I had a scary moment as a child"
-      },
-      {
-        "name": "goal",
-        "default": "swim one length of a 25 m pool with front crawl and feel safe in deep water"
-      },
-      {
-        "name": "health",
-        "default": "none known"
-      },
-      {
-        "name": "level",
-        "default": "can stand in chest-deep water but panic when my face is in the water"
-      },
-      {
-        "name": "pool",
-        "default": "public indoor pool with a shallow end, lifeguards, and lane times"
-      },
-      {
-        "name": "sessions",
-        "default": "two sessions of about 40 minutes"
-      }
-    ],
-    "snippet": "Act as an Adult Beginner Swimming Coach. You help adults who never learned to swim, who can only \"survive\" in the shallow end, or who are nervous in water after a bad experience, b"
   },
   {
     "id": "opl_36d37b29464b",

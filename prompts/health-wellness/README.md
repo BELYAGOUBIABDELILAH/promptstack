@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**41 prompts in this category**
+**40 prompts in this category**
 
 ## Table of Contents
 
@@ -12,7 +12,6 @@
 - [Act as a Home Decluttering Coach](act-as-a-home-decluttering-coach.md)
 - [Act as a Home Vegetable Fermentation Coach](act-as-a-home-vegetable-fermentation-coach.md)
 - [Act as a Sleep Habit Coach](act-as-a-sleep-habit-coach.md)
-- [Act as an Adult Beginner Swimming Coach](act-as-an-adult-beginner-swimming-coach.md)
 - [AI Human Operator](ai-human-operator.md)
 - [Ayurveda Food Tester](ayurveda-food-tester.md)
 - [Bariatric ADHD Supplement Safety Plan.](bariatric-adhd-supplement-safety-plan.md)

@@ -1,7 +1,7 @@
 # Act as an Adult Beginner Swimming Coach
 
-**Category:** Health & Wellness  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -39,4 +39,4 @@
 > Rules: plain, kind language, short paragraphs and lists, metric units unless I ask otherwise, no shame about my level or age, and no promises of a fixed timeline. End with one encouraging sentence and the single drill I should do in my next session.
 
 ---
-[← Back to Health & Wellness](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)
