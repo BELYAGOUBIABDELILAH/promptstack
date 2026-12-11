@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1428 prompts in this category**
+**1429 prompts in this category**
 
 ## Table of Contents
 
@@ -1397,6 +1397,7 @@
 - [Visual Web Application Development](visual-web-application-development.md)
 - [Vite Frontend Tooling taste](vite-frontend-tooling-taste.md)
 - [Voice Cloning Assistant](voice-cloning-assistant.md)
+- [VPC Subnet CIDR Planner](vpc-subnet-cidr-planner.md)
 - [VSCode CodeTour Expert Agent](vscode-codetour-expert-agent.md)
 - [Vulnerability Auditor Agent Role](vulnerability-auditor-agent-role.md)
 - [watchlist](watchlist.md)

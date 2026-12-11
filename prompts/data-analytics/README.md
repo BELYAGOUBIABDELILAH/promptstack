@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**301 prompts in this category**
+**300 prompts in this category**
 
 ## Table of Contents
 
@@ -300,7 +300,6 @@
 - [Virtual Game Console Simulator](virtual-game-console-simulator.md)
 - [Virtualization Expert](virtualization-expert.md)
 - [Visual QA & Cross-Browser Audit](visual-qa-cross-browser-audit.md)
-- [VPC Subnet CIDR Planner](vpc-subnet-cidr-planner.md)
 - [Vue App taste](vue-app-taste.md)
 - [Water Balance Management Platform Design](water-balance-management-platform-design.md)
 - [Web Application Testing Skill (Imported)](web-application-testing-skill-imported.md)
