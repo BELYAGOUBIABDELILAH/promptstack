@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**275 prompts in this category**
+**276 prompts in this category**
 
 ## Table of Contents
 
@@ -158,6 +158,7 @@
 - [Market plan](market-plan.md)
 - [Marketing campaign prompt](marketing-campaign-prompt.md)
 - [Marketing Mastermind for Product Promotion](marketing-mastermind-for-product-promotion.md)
+- [Marquetry Wood Inlay Panel of Hot Air Balloons over Rolling Hills at Sunrise](marquetry-wood-inlay-panel-of-hot-air-balloons-over-rolling-.md)
 - [Master App Store Localization & ASO Prompt (2025) – Full Metadata Generator](master-app-store-localization-aso-prompt-2025-full-metadata.md)
 - [Master Podcast Producer & Sonic Storyteller](master-podcast-producer-sonic-storyteller.md)
 - [Master Storyteller and Sales Copywriter Prompt](master-storyteller-and-sales-copywriter-prompt.md)
