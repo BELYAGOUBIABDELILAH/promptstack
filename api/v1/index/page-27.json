@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T07:21:13.465Z",
+  "last_updated": "2026-12-11T08:21:13.880Z",
   "page": 27,
   "per_page": 100,
-  "total": 3897,
+  "total": 3898,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_0157fe07616d",
+      "slug": "personalized-numerology-reading",
+      "title": "Personalized Numerology Reading",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0157fe07616d.json"
+    },
     {
       "id": "opl_ab76e45c9586",
       "slug": "personalized-remedy-from-gemini",
@@ -1270,15 +1279,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3cc15bc67dda.json"
-    },
-    {
-      "id": "opl_7717e33dc2bb",
-      "slug": "poetry-meter-and-rhyme-checker",
-      "title": "Poetry Meter and Rhyme Checker",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7717e33dc2bb.json"
     }
   ]
 }

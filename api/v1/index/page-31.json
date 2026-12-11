@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T07:21:13.465Z",
+  "last_updated": "2026-12-11T08:21:13.880Z",
   "page": 31,
   "per_page": 100,
-  "total": 3897,
+  "total": 3898,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_707f0d086bf8",
+      "slug": "research-weapon",
+      "title": "Research Weapon",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_707f0d086bf8.json"
+    },
     {
       "id": "opl_03a5e7825633",
       "slug": "researchers-in-the-library",
@@ -1181,15 +1190,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_505a17665fcf.json"
-    },
-    {
-      "id": "opl_37d5e6ed6550",
-      "slug": "screenshot-to-custom-text-format",
-      "title": "Screenshot To Custom Text Format",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_37d5e6ed6550.json"
     }
   ]
 }

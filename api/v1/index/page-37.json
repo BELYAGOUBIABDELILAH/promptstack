@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T07:21:13.465Z",
+  "last_updated": "2026-12-11T08:21:13.880Z",
   "page": 37,
   "per_page": 100,
-  "total": 3897,
+  "total": 3898,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_858c66a85690",
+      "slug": "tiny-astronaut-tending-a-mars-rooftop-garden",
+      "title": "Tiny Astronaut Tending a Mars Rooftop Garden",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_858c66a85690.json"
+    },
     {
       "id": "opl_83ac4934ea79",
       "slug": "title-generator-for-written-pieces",
@@ -1132,15 +1141,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_29b2f21e5018.json"
-    },
-    {
-      "id": "opl_14027f148a0f",
-      "slug": "understand-code-before-making-changes",
-      "title": "Understand Code Before Making Changes",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_14027f148a0f.json"
     }
   ]
 }

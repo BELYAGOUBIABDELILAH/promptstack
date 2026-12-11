@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-11T07:21:13.465Z",
+  "last_updated": "2026-12-11T08:21:13.880Z",
   "page": 29,
   "per_page": 100,
-  "total": 3897,
+  "total": 3898,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_2674ad3bc1a3",
+      "slug": "project-report-and-prototype-analysis",
+      "title": "Project Report and Prototype Analysis",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "\"D",
+          "default": "\\de\\Document from jd.pdf\""
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2674ad3bc1a3.json"
+    },
     {
       "id": "opl_1086b93126d1",
       "slug": "project-skill-resource-interviewer",
@@ -1136,15 +1150,6 @@
       "folder": "product-strategy",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1ecf3335433f.json"
-    },
-    {
-      "id": "opl_4e1c6d034497",
-      "slug": "rags-to-riches-young-man-character-sheet",
-      "title": "Rags to Riches Young Man Character Sheet",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e1c6d034497.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T07:21:13.465Z",
+  "last_updated": "2026-12-11T08:21:13.880Z",
   "page": 36,
   "per_page": 100,
-  "total": 3897,
+  "total": 3898,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_cfe09f0ac2df",
+      "slug": "tech-product-finder",
+      "title": "Tech Product Finder",
+      "category": "Product & Strategy",
+      "folder": "product-strategy",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cfe09f0ac2df.json"
+    },
     {
       "id": "opl_59b121aa2894",
       "slug": "tech-project-planner",
@@ -997,15 +1006,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d739f25311aa.json"
-    },
-    {
-      "id": "opl_858c66a85690",
-      "slug": "tiny-astronaut-tending-a-mars-rooftop-garden",
-      "title": "Tiny Astronaut Tending a Mars Rooftop Garden",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_858c66a85690.json"
     }
   ]
 }

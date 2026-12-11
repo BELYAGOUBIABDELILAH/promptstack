@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T07:21:13.465Z",
+  "last_updated": "2026-12-11T08:21:13.880Z",
   "page": 28,
   "per_page": 100,
-  "total": 3897,
+  "total": 3898,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_7717e33dc2bb",
+      "slug": "poetry-meter-and-rhyme-checker",
+      "title": "Poetry Meter and Rhyme Checker",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7717e33dc2bb.json"
+    },
     {
       "id": "opl_cc272c453db0",
       "slug": "point-amplitude-point-conscious-battery-protocol",
@@ -1266,20 +1275,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9cfd712391d5.json"
-    },
-    {
-      "id": "opl_2674ad3bc1a3",
-      "slug": "project-report-and-prototype-analysis",
-      "title": "Project Report and Prototype Analysis",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "\"D",
-          "default": "\\de\\Document from jd.pdf\""
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2674ad3bc1a3.json"
     }
   ]
 }

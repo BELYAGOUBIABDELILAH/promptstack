@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1422 prompts in this category**
+**1423 prompts in this category**
 
 ## Table of Contents
 
@@ -720,6 +720,7 @@
 - [Iteration & Polish](iteration-polish.md)
 - [JavaScript Console](javascript-console.md)
 - [Javascript Help](javascript-help.md)
+- [Jet Lag Sleep Shift Planner](jet-lag-sleep-shift-planner.md)
 - [Job "EOI" Email Generator](job-eoi-email-generator.md)
 - [Job and Internship Tracker for Google Sheets](job-and-internship-tracker-for-google-sheets.md)
 - [Job Fit](job-fit.md)

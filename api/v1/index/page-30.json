@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T07:21:13.465Z",
+  "last_updated": "2026-12-11T08:21:13.880Z",
   "page": 30,
   "per_page": 100,
-  "total": 3897,
+  "total": 3898,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_4e1c6d034497",
+      "slug": "rags-to-riches-young-man-character-sheet",
+      "title": "Rags to Riches Young Man Character Sheet",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e1c6d034497.json"
+    },
     {
       "id": "opl_c2db087d835f",
       "slug": "rails-app-taste",
@@ -1151,15 +1160,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0a0ca2ea2687.json"
-    },
-    {
-      "id": "opl_707f0d086bf8",
-      "slug": "research-weapon",
-      "title": "Research Weapon",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_707f0d086bf8.json"
     }
   ]
 }

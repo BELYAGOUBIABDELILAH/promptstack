@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T07:21:13.465Z",
+  "last_updated": "2026-12-11T08:21:13.880Z",
   "page": 32,
   "per_page": 100,
-  "total": 3897,
+  "total": 3898,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_37d5e6ed6550",
+      "slug": "screenshot-to-custom-text-format",
+      "title": "Screenshot To Custom Text Format",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_37d5e6ed6550.json"
+    },
     {
       "id": "opl_17126fc9d057",
       "slug": "screenshot-to-json",
@@ -1229,15 +1238,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e7ae43964530.json"
-    },
-    {
-      "id": "opl_2b311b1343e8",
-      "slug": "simple-data-editor",
-      "title": "Simple Data Editor",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2b311b1343e8.json"
     }
   ]
 }

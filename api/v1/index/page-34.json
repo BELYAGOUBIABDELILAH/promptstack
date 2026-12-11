@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T07:21:13.465Z",
+  "last_updated": "2026-12-11T08:21:13.880Z",
   "page": 34,
   "per_page": 100,
-  "total": 3897,
+  "total": 3898,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_86a861639954",
+      "slug": "sql-query-builder-optimiser",
+      "title": "SQL Query Builder & Optimiser",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_86a861639954.json"
+    },
     {
       "id": "opl_79d774f6c547",
       "slug": "sql-query-explainer-for-non-engineers",
@@ -1188,24 +1197,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a948faafcb74.json"
-    },
-    {
-      "id": "opl_e8d69ba9e5f8",
-      "slug": "subject-wise-school-performance-dashboard-generator",
-      "title": "Subject-Wise School Performance Dashboard Generator",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "academic_term",
-          "default": "2026 Term 1"
-        },
-        {
-          "name": "subject_data",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e8d69ba9e5f8.json"
     }
   ]
 }
