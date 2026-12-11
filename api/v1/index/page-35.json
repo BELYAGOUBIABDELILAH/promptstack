@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 35,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_0381fbbd9733",
+      "slug": "subculture",
+      "title": "subculture",
+      "category": "General",
+      "folder": "general",
+      "variables": [
+        {
+          "name": "subculture",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0381fbbd9733.json"
+    },
     {
       "id": "opl_a948faafcb74",
       "slug": "subject-meditating-in-a-crystal-sphere",
@@ -1043,15 +1057,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_31fbc389edbb.json"
-    },
-    {
-      "id": "opl_f7d0da66aece",
-      "slug": "tech-desk-builder-half-body-cozy-monitor-glow",
-      "title": "Tech Desk “Builder” (half-body, cozy monitor glow)",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f7d0da66aece.json"
     }
   ]
 }

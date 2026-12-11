@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 20,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_f3de0e6a1e14",
+      "slug": "internal-linking-seo-assistant",
+      "title": "Internal Linking SEO Assistant",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f3de0e6a1e14.json"
+    },
     {
       "id": "opl_486d18bf145d",
       "slug": "internal-project-proposal-for-hospital-collaboration",
@@ -1060,15 +1069,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc2f057dba8c.json"
-    },
-    {
-      "id": "opl_a1303328a2ac",
-      "slug": "jwt-token-inspector",
-      "title": "JWT Token Inspector",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a1303328a2ac.json"
     }
   ]
 }

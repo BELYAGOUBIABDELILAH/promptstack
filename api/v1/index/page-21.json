@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 21,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_a1303328a2ac",
+      "slug": "jwt-token-inspector",
+      "title": "JWT Token Inspector",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a1303328a2ac.json"
+    },
     {
       "id": "opl_f358b86082cf",
       "slug": "kafka-streaming-taste",
@@ -1319,15 +1328,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97ba8ea3841a.json"
-    },
-    {
-      "id": "opl_9c8cdd1b0851",
-      "slug": "linux-graphic-debugger",
-      "title": "Linux Graphic Debugger",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9c8cdd1b0851.json"
     }
   ]
 }

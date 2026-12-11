@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 23,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_ede33433eeff",
+      "slug": "map-component-dependencies",
+      "title": "Map Component Dependencies",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ede33433eeff.json"
+    },
     {
       "id": "opl_eea7e06f46c7",
       "slug": "marcos-shortcuts",
@@ -1141,28 +1150,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_877352dcca09.json"
-    },
-    {
-      "id": "opl_3f6de879debf",
-      "slug": "minimal-web-compatible-food-order-app-development",
-      "title": "Minimal Web-Compatible Food Order App Development",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "appName",
-          "default": "FoodOrderApp"
-        },
-        {
-          "name": "featureSet",
-          "default": null
-        },
-        {
-          "name": "platform",
-          "default": "web"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f6de879debf.json"
     }
   ]
 }

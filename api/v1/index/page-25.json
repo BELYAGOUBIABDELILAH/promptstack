@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 25,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_6b3941ff33dc",
+      "slug": "neo4j-helper",
+      "title": "Neo4j Helper",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6b3941ff33dc.json"
+    },
     {
       "id": "opl_a0536087661c",
       "slug": "neon-flow-grid-snake",
@@ -1119,15 +1128,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_83f48bc8189d.json"
-    },
-    {
-      "id": "opl_f1bf92d0669c",
-      "slug": "openapi-api-finder",
-      "title": "OpenAPI API Finder",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f1bf92d0669c.json"
     }
   ]
 }

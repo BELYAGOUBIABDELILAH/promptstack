@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 33,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_a57acf5c8bce",
+      "slug": "similar-software-finder",
+      "title": "Similar Software Finder",
+      "category": "Sales & Business",
+      "folder": "sales-business",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a57acf5c8bce.json"
+    },
     {
       "id": "opl_e7ae43964530",
       "slug": "simmerdeep",
@@ -1088,15 +1097,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c6ca31099d90.json"
-    },
-    {
-      "id": "opl_2f425ede7f3e",
-      "slug": "spring-boot-service-taste",
-      "title": "Spring Boot Service taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2f425ede7f3e.json"
     }
   ]
 }

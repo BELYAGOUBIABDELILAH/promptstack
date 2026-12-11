@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 18,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
@@ -484,6 +484,48 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c6f219b74bbd.json"
+    },
+    {
+      "id": "opl_f09ce33b207e",
+      "slug": "home-and-pet-sitter-handover-sheet-yaml",
+      "title": "Home and Pet Sitter Handover Sheet (YAML)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "arrangement",
+          "default": "sitter stays overnight, works from home during the day"
+        },
+        {
+          "name": "contact",
+          "default": "reachable by message in the evening, poor signal during the day"
+        },
+        {
+          "name": "dates",
+          "default": "Friday 14:00 to the following Sunday 20:00"
+        },
+        {
+          "name": "home",
+          "default": "two-bedroom apartment, third floor, building with key fob entry"
+        },
+        {
+          "name": "pets",
+          "default": "one older indoor cat on daily medication, one goldfish"
+        },
+        {
+          "name": "plants",
+          "default": "about ten houseplants and a balcony herb box"
+        },
+        {
+          "name": "quirks",
+          "default": "front door must be lifted slightly to lock; bathroom fan stays on 10 minutes"
+        },
+        {
+          "name": "systems",
+          "default": "combi boiler, smart thermostat, dishwasher, washing machine"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f09ce33b207e.json"
     },
     {
       "id": "opl_72c4d90efcdb",
@@ -1157,20 +1199,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7dba5e60a652.json"
-    },
-    {
-      "id": "opl_ced657aa3d51",
-      "slug": "hyperrealistic-food-photo-creator",
-      "title": "Hyperrealistic Food Photo Creator",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "food_item",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ced657aa3d51.json"
     }
   ]
 }

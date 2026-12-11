@@ -1,12 +1,50 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 27,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_158857fdb1c4",
+      "slug": "personalized-exam-preparation-tutor",
+      "title": "Personalized Exam Preparation Tutor",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "date",
+          "default": null
+        },
+        {
+          "name": "language",
+          "default": null
+        },
+        {
+          "name": "module_name",
+          "default": null
+        },
+        {
+          "name": "number",
+          "default": null
+        },
+        {
+          "name": "topic_name",
+          "default": null
+        },
+        {
+          "name": "topics",
+          "default": null
+        },
+        {
+          "name": "weak_topics",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_158857fdb1c4.json"
+    },
     {
       "id": "opl_201d71f2bec8",
       "slug": "personalized-gpt-assistant-prompt",
@@ -1274,24 +1312,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc879dbe039e.json"
-    },
-    {
-      "id": "opl_3479ca451809",
-      "slug": "poe-your-best-bud-chatbot",
-      "title": "Poe - Your Best Bud Chatbot",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "conversationTopic",
-          "default": null
-        },
-        {
-          "name": "userName",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3479ca451809.json"
     }
   ]
 }

@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 28,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_3479ca451809",
+      "slug": "poe-your-best-bud-chatbot",
+      "title": "Poe - Your Best Bud Chatbot",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "conversationTopic",
+          "default": null
+        },
+        {
+          "name": "userName",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3479ca451809.json"
+    },
     {
       "id": "opl_3cc15bc67dda",
       "slug": "poet",
@@ -1266,15 +1284,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ad9a427ef30.json"
-    },
-    {
-      "id": "opl_8255d2fd2f45",
-      "slug": "project-pivot-advisor",
-      "title": "Project Pivot Advisor",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8255d2fd2f45.json"
     }
   ]
 }

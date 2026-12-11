@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 29,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_8255d2fd2f45",
+      "slug": "project-pivot-advisor",
+      "title": "Project Pivot Advisor",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8255d2fd2f45.json"
+    },
     {
       "id": "opl_9cfd712391d5",
       "slug": "project-proposal-generator",
@@ -1141,15 +1150,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_32df1a87c7a7.json"
-    },
-    {
-      "id": "opl_2af2d8b4afec",
-      "slug": "rag-pipeline-taste",
-      "title": "RAG Pipeline taste",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2af2d8b4afec.json"
     }
   ]
 }

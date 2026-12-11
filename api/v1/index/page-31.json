@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 31,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_42f583c31ae2",
+      "slug": "research-prompt-mistral",
+      "title": "Research Prompt (Mistral)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "official_eu_enlargement_page",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_42f583c31ae2.json"
+    },
     {
       "id": "opl_0a0ca2ea2687",
       "slug": "research-topics",
@@ -1181,15 +1195,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4c5b78ee233a.json"
-    },
-    {
-      "id": "opl_f445e90a6a31",
-      "slug": "screenshot-to-calendar-appointment",
-      "title": "Screenshot To Calendar Appointment",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f445e90a6a31.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 37,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_f1e90823beca",
+      "slug": "time-travel-guide",
+      "title": "Time Travel Guide",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f1e90823beca.json"
+    },
     {
       "id": "opl_d739f25311aa",
       "slug": "timeline",
@@ -1145,15 +1154,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_03e5b9d98091.json"
-    },
-    {
-      "id": "opl_c81741911356",
-      "slug": "understand-async-operations-and-concurrency",
-      "title": "Understand Async Operations and Concurrency",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c81741911356.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 22,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_9c8cdd1b0851",
+      "slug": "linux-graphic-debugger",
+      "title": "Linux Graphic Debugger",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9c8cdd1b0851.json"
+    },
     {
       "id": "opl_84764590feab",
       "slug": "linux-hardware-finder",
@@ -1127,15 +1136,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_90bf160fbec3.json"
-    },
-    {
-      "id": "opl_ede33433eeff",
-      "slug": "map-component-dependencies",
-      "title": "Map Component Dependencies",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ede33433eeff.json"
     }
   ]
 }

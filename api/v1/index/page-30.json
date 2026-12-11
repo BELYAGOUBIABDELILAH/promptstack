@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 30,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_2af2d8b4afec",
+      "slug": "rag-pipeline-taste",
+      "title": "RAG Pipeline taste",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2af2d8b4afec.json"
+    },
     {
       "id": "opl_1ecf3335433f",
       "slug": "rags-to-riches-motivational-short-video",
@@ -1146,20 +1155,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_95f4122ade39.json"
-    },
-    {
-      "id": "opl_42f583c31ae2",
-      "slug": "research-prompt-mistral",
-      "title": "Research Prompt (Mistral)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "official_eu_enlargement_page",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_42f583c31ae2.json"
     }
   ]
 }

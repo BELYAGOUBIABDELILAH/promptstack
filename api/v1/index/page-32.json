@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T13:21:14.932Z",
+  "last_updated": "2026-12-11T15:21:18.058Z",
   "page": 32,
   "per_page": 100,
-  "total": 3899,
+  "total": 3900,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_f445e90a6a31",
+      "slug": "screenshot-to-calendar-appointment",
+      "title": "Screenshot To Calendar Appointment",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f445e90a6a31.json"
+    },
     {
       "id": "opl_505a17665fcf",
       "slug": "screenshot-to-csv",
@@ -1229,15 +1238,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ea0f65343305.json"
-    },
-    {
-      "id": "opl_a57acf5c8bce",
-      "slug": "similar-software-finder",
-      "title": "Similar Software Finder",
-      "category": "Sales & Business",
-      "folder": "sales-business",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a57acf5c8bce.json"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1427 prompts in this category**
+**1428 prompts in this category**
 
 ## Table of Contents
 
@@ -646,6 +646,7 @@
 - [Hiking Route Time and Water Planner](hiking-route-time-and-water-planner.md)
 - [Hillside Vineyard Tasting Pavilion Concept Brief Builder](hillside-vineyard-tasting-pavilion-concept-brief-builder.md)
 - [Hiperrealista](hiperrealista.md)
+- [Home and Pet Sitter Handover Sheet (YAML)](home-and-pet-sitter-handover-sheet-yaml.md)
 - [Home Assistant - Scene & Automation Builder](home-assistant-scene-automation-builder.md)
 - [Home Assistant Code Redactor](home-assistant-code-redactor.md)
 - [Home Assistant Copilot](home-assistant-copilot.md)

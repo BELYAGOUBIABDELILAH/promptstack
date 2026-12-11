@@ -11779,6 +11779,48 @@
     "snippet": "A hyper-realistic close-up portrait (8K resolution) of a person's head and upper neck, captured from a slightly low angle. Use the uploaded image as the facial reference: the face"
   },
   {
+    "id": "opl_f09ce33b207e",
+    "title": "Home and Pet Sitter Handover Sheet (YAML)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "home-and-pet-sitter-handover-sheet-yaml",
+    "variables": [
+      {
+        "name": "arrangement",
+        "default": "sitter stays overnight, works from home during the day"
+      },
+      {
+        "name": "contact",
+        "default": "reachable by message in the evening, poor signal during the day"
+      },
+      {
+        "name": "dates",
+        "default": "Friday 14:00 to the following Sunday 20:00"
+      },
+      {
+        "name": "home",
+        "default": "two-bedroom apartment, third floor, building with key fob entry"
+      },
+      {
+        "name": "pets",
+        "default": "one older indoor cat on daily medication, one goldfish"
+      },
+      {
+        "name": "plants",
+        "default": "about ten houseplants and a balcony herb box"
+      },
+      {
+        "name": "quirks",
+        "default": "front door must be lifted slightly to lock; bathroom fan stays on 10 minutes"
+      },
+      {
+        "name": "systems",
+        "default": "combi boiler, smart thermostat, dishwasher, washing machine"
+      }
+    ],
+    "snippet": "role: Calm, detail-minded home and pet care organizer task: > Turn my scattered notes into a complete, easy-to-scan handover sheet as YAML for a house sitter or pet sitter who"
+  },
+  {
     "id": "opl_72c4d90efcdb",
     "title": "Home Assistant - Scene & Automation Builder",
     "category": "Coding & Development",
