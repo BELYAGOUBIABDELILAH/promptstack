@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T06:21:20.174Z",
+  "last_updated": "2026-12-11T07:21:13.465Z",
   "page": 29,
   "per_page": 100,
-  "total": 3896,
+  "total": 3897,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_1086b93126d1",
+      "slug": "project-skill-resource-interviewer",
+      "title": "Project Skill & Resource Interviewer",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1086b93126d1.json"
+    },
     {
       "id": "opl_ad78875c0012",
       "slug": "project-system-and-art-style-consistency-instructions",
@@ -1136,15 +1145,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e1c6d034497.json"
-    },
-    {
-      "id": "opl_c2db087d835f",
-      "slug": "rails-app-taste",
-      "title": "Rails App taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c2db087d835f.json"
     }
   ]
 }

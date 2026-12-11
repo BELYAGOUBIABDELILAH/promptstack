@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T06:21:20.174Z",
+  "last_updated": "2026-12-11T07:21:13.465Z",
   "page": 38,
   "per_page": 100,
-  "total": 3896,
+  "total": 3897,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_143870cdafab",
+      "slug": "understand-configuration-and-environment-setup",
+      "title": "Understand Configuration and Environment Setup",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_143870cdafab.json"
+    },
     {
       "id": "opl_20c1f02c7466",
       "slug": "understand-data-flow-through-system",
@@ -1284,15 +1293,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ac5166fdb4c2.json"
-    },
-    {
-      "id": "opl_40625615849c",
-      "slug": "web-app-for-task-management-and-scheduling",
-      "title": "Web App for Task Management and Scheduling",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_40625615849c.json"
     }
   ]
 }

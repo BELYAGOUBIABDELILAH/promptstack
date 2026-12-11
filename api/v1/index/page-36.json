@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T06:21:20.174Z",
+  "last_updated": "2026-12-11T07:21:13.465Z",
   "page": 36,
   "per_page": 100,
-  "total": 3896,
+  "total": 3897,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_59b121aa2894",
+      "slug": "tech-project-planner",
+      "title": "Tech Project Planner",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_59b121aa2894.json"
+    },
     {
       "id": "opl_52be0241d54b",
       "slug": "tech-reviewer",
@@ -997,15 +1006,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_858c66a85690.json"
-    },
-    {
-      "id": "opl_83ac4934ea79",
-      "slug": "title-generator-for-written-pieces",
-      "title": "Title Generator for written pieces",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_83ac4934ea79.json"
     }
   ]
 }

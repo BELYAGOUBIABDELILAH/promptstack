@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T06:21:20.174Z",
+  "last_updated": "2026-12-11T07:21:13.465Z",
   "page": 23,
   "per_page": 100,
-  "total": 3896,
+  "total": 3897,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_d92fdd4b2261",
+      "slug": "markdown-notes",
+      "title": "Markdown Notes",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d92fdd4b2261.json"
+    },
     {
       "id": "opl_d116fc39f02b",
       "slug": "markdown-table-generator",
@@ -1154,15 +1163,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fa66840a8624.json"
-    },
-    {
-      "id": "opl_5f0187483ba7",
-      "slug": "minimalist-editorial-beauty-analysis-with-turkish-model",
-      "title": "Minimalist Editorial Beauty Analysis with Turkish Model",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5f0187483ba7.json"
     }
   ]
 }

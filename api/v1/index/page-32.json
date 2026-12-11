@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T06:21:20.174Z",
+  "last_updated": "2026-12-11T07:21:13.465Z",
   "page": 32,
   "per_page": 100,
-  "total": 3896,
+  "total": 3897,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_17126fc9d057",
+      "slug": "screenshot-to-json",
+      "title": "Screenshot To JSON",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_17126fc9d057.json"
+    },
     {
       "id": "opl_3370a734943f",
       "slug": "screenshot-to-markdown-table",
@@ -1229,15 +1238,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2b311b1343e8.json"
-    },
-    {
-      "id": "opl_728d6cf269a3",
-      "slug": "simple-text-anonymisation",
-      "title": "Simple Text Anonymisation",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_728d6cf269a3.json"
     }
   ]
 }

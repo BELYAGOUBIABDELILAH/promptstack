@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T06:21:20.174Z",
+  "last_updated": "2026-12-11T07:21:13.465Z",
   "page": 37,
   "per_page": 100,
-  "total": 3896,
+  "total": 3897,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_83ac4934ea79",
+      "slug": "title-generator-for-written-pieces",
+      "title": "Title Generator for written pieces",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_83ac4934ea79.json"
+    },
     {
       "id": "opl_44843dff7ea1",
       "slug": "tma-help",
@@ -1132,15 +1141,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_14027f148a0f.json"
-    },
-    {
-      "id": "opl_143870cdafab",
-      "slug": "understand-configuration-and-environment-setup",
-      "title": "Understand Configuration and Environment Setup",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_143870cdafab.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T06:21:20.174Z",
+  "last_updated": "2026-12-11T07:21:13.465Z",
   "page": 33,
   "per_page": 100,
-  "total": 3896,
+  "total": 3897,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_728d6cf269a3",
+      "slug": "simple-text-anonymisation",
+      "title": "Simple Text Anonymisation",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_728d6cf269a3.json"
+    },
     {
       "id": "opl_69b984fc92b8",
       "slug": "simple-text-editor",
@@ -1088,20 +1097,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_86a861639954.json"
-    },
-    {
-      "id": "opl_79d774f6c547",
-      "slug": "sql-query-explainer-for-non-engineers",
-      "title": "SQL Query Explainer for Non-Engineers",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "sql",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_79d774f6c547.json"
     }
   ]
 }
