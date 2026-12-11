@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T02:21:12.103Z",
+  "last_updated": "2026-12-11T03:21:05.024Z",
   "page": 26,
   "per_page": 100,
-  "total": 3895,
+  "total": 3896,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_bc4c200fb1c2",
+      "slug": "operating-systems",
+      "title": "Operating systems",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc4c200fb1c2.json"
+    },
     {
       "id": "opl_7799fdc0a020",
       "slug": "opnsense-assistant",
@@ -1114,28 +1123,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ab76e45c9586.json"
-    },
-    {
-      "id": "opl_2681ce74b87d",
-      "slug": "personalized-skin-whitening-plan",
-      "title": "Personalized Skin Whitening Plan",
-      "category": "Health & Wellness",
-      "folder": "health-wellness",
-      "variables": [
-        {
-          "name": "concerns",
-          "default": null
-        },
-        {
-          "name": "productPreference",
-          "default": "None"
-        },
-        {
-          "name": "skinType",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2681ce74b87d.json"
     }
   ]
 }

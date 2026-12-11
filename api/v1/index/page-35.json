@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T02:21:12.103Z",
+  "last_updated": "2026-12-11T03:21:05.024Z",
   "page": 35,
   "per_page": 100,
-  "total": 3895,
+  "total": 3896,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_018f80a88159",
+      "slug": "subreddit-finder",
+      "title": "Subreddit Finder",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_018f80a88159.json"
+    },
     {
       "id": "opl_1a74c370a4ba",
       "slug": "subscription-and-recurring-charges-audit-json",
@@ -1029,15 +1038,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_59b121aa2894.json"
-    },
-    {
-      "id": "opl_52be0241d54b",
-      "slug": "tech-reviewer",
-      "title": "Tech Reviewer",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_52be0241d54b.json"
     }
   ]
 }

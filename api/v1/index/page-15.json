@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-11T02:21:12.103Z",
+  "last_updated": "2026-12-11T03:21:05.024Z",
   "page": 15,
   "per_page": 100,
-  "total": 3895,
+  "total": 3896,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
@@ -433,6 +433,68 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ff36ef14d35e.json"
+    },
+    {
+      "id": "opl_7678dd8fe6f6",
+      "slug": "family-camping-weekend-plan-builder-yaml",
+      "title": "Family Camping Weekend Plan Builder (YAML)",
+      "category": "Security",
+      "folder": "security",
+      "variables": [
+        {
+          "name": "activities",
+          "default": "short lakeside hike, swimming if warm, nature scavenger hunt, s'mores"
+        },
+        {
+          "name": "budget",
+          "default": "moderate, prefer borrowing or renting gear over buying"
+        },
+        {
+          "name": "car",
+          "default": "a mid-size hatchback with a roof box"
+        },
+        {
+          "name": "cooking",
+          "default": "simple meals, some cooking on the stove, one campfire dinner"
+        },
+        {
+          "name": "dates",
+          "default": "Friday afternoon to Sunday noon in late May"
+        },
+        {
+          "name": "destination",
+          "default": "a staffed campground by a lake, about 2 hours by car, drive-in tent sites"
+        },
+        {
+          "name": "diet",
+          "default": "the 9-year-old is vegetarian, no allergies"
+        },
+        {
+          "name": "facilities",
+          "default": "toilets and showers nearby, drinking water tap, fire rings allowed if no ban"
+        },
+        {
+          "name": "family",
+          "default": "two adults, kids aged 4 and 9, first time camping as a family"
+        },
+        {
+          "name": "gear",
+          "default": "one 4-person tent, two adult sleeping bags, a small camping stove, a cooler, headlamps"
+        },
+        {
+          "name": "missing",
+          "default": "kids' sleeping bags and sleeping pads, a tarp, camp chairs"
+        },
+        {
+          "name": "special",
+          "default": "the 4-year-old still naps after lunch and wakes up at night sometimes"
+        },
+        {
+          "name": "weather",
+          "default": "days around 20 C, nights around 8 C, chance of showers"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7678dd8fe6f6.json"
     },
     {
       "id": "opl_bd1353fc5c52",
@@ -1262,15 +1324,6 @@
       "folder": "games-fun",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0c2d60f49b2a.json"
-    },
-    {
-      "id": "opl_cc296ffbcaea",
-      "slug": "floating-cedar-teahouse-deck-at-lantern-dusk-looking-out-to",
-      "title": "Floating Cedar Teahouse Deck at Lantern Dusk (Looking Out to the Lake)",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cc296ffbcaea.json"
     }
   ]
 }

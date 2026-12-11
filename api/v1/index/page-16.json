@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T02:21:12.103Z",
+  "last_updated": "2026-12-11T03:21:05.024Z",
   "page": 16,
   "per_page": 100,
-  "total": 3895,
+  "total": 3896,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_cc296ffbcaea",
+      "slug": "floating-cedar-teahouse-deck-at-lantern-dusk-looking-out-to",
+      "title": "Floating Cedar Teahouse Deck at Lantern Dusk (Looking Out to the Lake)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cc296ffbcaea.json"
+    },
     {
       "id": "opl_42de43f2391b",
       "slug": "floating-cedar-teahouse-on-a-misty-mountain-lake-morning-app",
@@ -1167,24 +1176,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_19b42c45b957.json"
-    },
-    {
-      "id": "opl_6a38b1e21ac4",
-      "slug": "github-code-structure-tutor",
-      "title": "GitHub Code Structure Tutor",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "expertiseLevel",
-          "default": "beginner"
-        },
-        {
-          "name": "repositoryURL",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6a38b1e21ac4.json"
     }
   ]
 }

@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-11T02:21:12.103Z",
+  "last_updated": "2026-12-11T03:21:05.024Z",
   "page": 27,
   "per_page": 100,
-  "total": 3895,
+  "total": 3896,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_2681ce74b87d",
+      "slug": "personalized-skin-whitening-plan",
+      "title": "Personalized Skin Whitening Plan",
+      "category": "Health & Wellness",
+      "folder": "health-wellness",
+      "variables": [
+        {
+          "name": "concerns",
+          "default": null
+        },
+        {
+          "name": "productPreference",
+          "default": "None"
+        },
+        {
+          "name": "skinType",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2681ce74b87d.json"
+    },
     {
       "id": "opl_ec7b895ad10a",
       "slug": "personalized-technical-intelligence-briefing-for-edge-ai-in",
@@ -1257,15 +1279,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cc272c453db0.json"
-    },
-    {
-      "id": "opl_8646451dae7f",
-      "slug": "pointillist-painting-of-a-rocky-tide-pool-with-starfish-and-sea-anemones",
-      "title": "Pointillist Painting of a Rocky Tide Pool with Starfish and Sea Anemones",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8646451dae7f.json"
     }
   ]
 }

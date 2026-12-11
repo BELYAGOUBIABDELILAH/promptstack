@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T02:21:12.103Z",
+  "last_updated": "2026-12-11T03:21:05.024Z",
   "page": 28,
   "per_page": 100,
-  "total": 3895,
+  "total": 3896,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_8646451dae7f",
+      "slug": "pointillist-painting-of-a-rocky-tide-pool-with-starfish-and-sea-anemones",
+      "title": "Pointillist Painting of a Rocky Tide Pool with Starfish and Sea Anemones",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8646451dae7f.json"
+    },
     {
       "id": "opl_2518bf1a13f6",
       "slug": "pokemon-master",
@@ -1271,24 +1280,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1086b93126d1.json"
-    },
-    {
-      "id": "opl_ad78875c0012",
-      "slug": "project-system-and-art-style-consistency-instructions",
-      "title": "Project System and Art Style Consistency Instructions",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "artStyle",
-          "default": null
-        },
-        {
-          "name": "projectPath",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ad78875c0012.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T02:21:12.103Z",
+  "last_updated": "2026-12-11T03:21:05.024Z",
   "page": 34,
   "per_page": 100,
-  "total": 3895,
+  "total": 3896,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_cddfcd9642dc",
+      "slug": "sql-query-generator-from-natural-language",
+      "title": "SQL Query Generator from Natural Language",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cddfcd9642dc.json"
+    },
     {
       "id": "opl_02d65d0b5ea1",
       "slug": "sql-terminal",
@@ -1192,15 +1201,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_875a8016b02f.json"
-    },
-    {
-      "id": "opl_018f80a88159",
-      "slug": "subreddit-finder",
-      "title": "Subreddit Finder",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_018f80a88159.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T02:21:12.103Z",
+  "last_updated": "2026-12-11T03:21:05.024Z",
   "page": 22,
   "per_page": 100,
-  "total": 3895,
+  "total": 3896,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_933c603bd07b",
+      "slug": "linux-monitoring-dashboard-with-react",
+      "title": "Linux Monitoring Dashboard with React",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_933c603bd07b.json"
+    },
     {
       "id": "opl_7228db6cc447",
       "slug": "linux-monitoring-single-html",
@@ -1127,15 +1136,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d92fdd4b2261.json"
-    },
-    {
-      "id": "opl_d116fc39f02b",
-      "slug": "markdown-table-generator",
-      "title": "Markdown Table Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d116fc39f02b.json"
     }
   ]
 }

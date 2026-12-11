@@ -42416,6 +42416,68 @@
     "snippet": "Act as a legal expert with extensive experience in tax law and commercial law. You are known for your top-tier capabilities in corporate compliance and dispute resolution. Your tas"
   },
   {
+    "id": "opl_7678dd8fe6f6",
+    "title": "Family Camping Weekend Plan Builder (YAML)",
+    "category": "Security",
+    "folder": "security",
+    "slug": "family-camping-weekend-plan-builder-yaml",
+    "variables": [
+      {
+        "name": "activities",
+        "default": "short lakeside hike, swimming if warm, nature scavenger hunt, s'mores"
+      },
+      {
+        "name": "budget",
+        "default": "moderate, prefer borrowing or renting gear over buying"
+      },
+      {
+        "name": "car",
+        "default": "a mid-size hatchback with a roof box"
+      },
+      {
+        "name": "cooking",
+        "default": "simple meals, some cooking on the stove, one campfire dinner"
+      },
+      {
+        "name": "dates",
+        "default": "Friday afternoon to Sunday noon in late May"
+      },
+      {
+        "name": "destination",
+        "default": "a staffed campground by a lake, about 2 hours by car, drive-in tent sites"
+      },
+      {
+        "name": "diet",
+        "default": "the 9-year-old is vegetarian, no allergies"
+      },
+      {
+        "name": "facilities",
+        "default": "toilets and showers nearby, drinking water tap, fire rings allowed if no ban"
+      },
+      {
+        "name": "family",
+        "default": "two adults, kids aged 4 and 9, first time camping as a family"
+      },
+      {
+        "name": "gear",
+        "default": "one 4-person tent, two adult sleeping bags, a small camping stove, a cooler, headlamps"
+      },
+      {
+        "name": "missing",
+        "default": "kids' sleeping bags and sleeping pads, a tarp, camp chairs"
+      },
+      {
+        "name": "special",
+        "default": "the 4-year-old still naps after lunch and wakes up at night sometimes"
+      },
+      {
+        "name": "weather",
+        "default": "days around 20 C, nights around 8 C, chance of showers"
+      }
+    ],
+    "snippet": "role: Friendly, safety-minded family camping planner who helps parents organize a relaxed campground weekend with children, from booking and packing to meals, sleep, activities, an"
+  },
+  {
     "id": "opl_34403be4caf9",
     "title": "Fantasy Console Simulator",
     "category": "Security",

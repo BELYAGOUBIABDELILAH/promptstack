@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T02:21:12.103Z",
+  "last_updated": "2026-12-11T03:21:05.024Z",
   "page": 37,
   "per_page": 100,
-  "total": 3895,
+  "total": 3896,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_44843dff7ea1",
+      "slug": "tma-help",
+      "title": "TMA help",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_44843dff7ea1.json"
+    },
     {
       "id": "opl_74d2baa1122b",
       "slug": "todo-comment-debt-tracker",
@@ -1132,15 +1141,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_143870cdafab.json"
-    },
-    {
-      "id": "opl_20c1f02c7466",
-      "slug": "understand-data-flow-through-system",
-      "title": "Understand Data Flow Through System",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_20c1f02c7466.json"
     }
   ]
 }

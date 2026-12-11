@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T02:21:12.103Z",
+  "last_updated": "2026-12-11T03:21:05.024Z",
   "page": 25,
   "per_page": 100,
-  "total": 3895,
+  "total": 3896,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_5ad04ccbf09d",
+      "slug": "neovim-config-taste",
+      "title": "Neovim Config taste",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ad04ccbf09d.json"
+    },
     {
       "id": "opl_9df8057b4afc",
       "slug": "network-engineer",
@@ -1119,15 +1128,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3db27596d931.json"
-    },
-    {
-      "id": "opl_bc4c200fb1c2",
-      "slug": "operating-systems",
-      "title": "Operating systems",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc4c200fb1c2.json"
     }
   ]
 }

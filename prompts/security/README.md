@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**93 prompts in this category**
+**94 prompts in this category**
 
 ## Table of Contents
 
@@ -48,6 +48,7 @@
 - [Ensure Compliance Requirements](ensure-compliance-requirements.md)
 - [Etsy POD Masterclass: From Zero to Hero](etsy-pod-masterclass-from-zero-to-hero.md)
 - [Expert Legal Analyst in Tax and Commercial Law](expert-legal-analyst-in-tax-and-commercial-law.md)
+- [Family Camping Weekend Plan Builder (YAML)](family-camping-weekend-plan-builder-yaml.md)
 - [Fantasy Console Simulator](fantasy-console-simulator.md)
 - [Faulty Purchase Refund and Dispute Escalation Plan (JSON)](faulty-purchase-refund-and-dispute-escalation-plan-json.md)
 - [Five Cinematic Face-Locked Portrait Scenes](five-cinematic-face-locked-portrait-scenes.md)

@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-11T02:21:12.103Z",
+  "last_updated": "2026-12-11T03:21:05.024Z",
   "page": 17,
   "per_page": 100,
-  "total": 3895,
+  "total": 3896,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_6a38b1e21ac4",
+      "slug": "github-code-structure-tutor",
+      "title": "GitHub Code Structure Tutor",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "expertiseLevel",
+          "default": "beginner"
+        },
+        {
+          "name": "repositoryURL",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6a38b1e21ac4.json"
+    },
     {
       "id": "opl_6874943fdc3f",
       "slug": "github-enterprise-cloud-ghec-administrator-and-power-user",
@@ -999,15 +1017,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0a0e2004b94.json"
-    },
-    {
-      "id": "opl_509b50eac62e",
-      "slug": "happy-new-month",
-      "title": "Happy new month",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_509b50eac62e.json"
     }
   ]
 }
