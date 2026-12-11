@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1426 prompts in this category**
+**1427 prompts in this category**
 
 ## Table of Contents
 
@@ -187,6 +187,7 @@
 - [Banking System App Development with CRUD Operations](banking-system-app-development-with-crud-operations.md)
 - [Banner Slogan and Subtext Generator](banner-slogan-and-subtext-generator.md)
 - [Base64 Promt](base64-promt.md)
+- [Basecamp cheatsheet](basecamp-cheatsheet.md)
 - [Based On A True Story](based-on-a-true-story.md)
 - [Bash Aliases](bash-aliases.md)
 - [Basketball Court Background Replacement](basketball-court-background-replacement.md)

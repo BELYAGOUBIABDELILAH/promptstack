@@ -1,7 +1,7 @@
 # Basecamp cheatsheet
 
-**Category:** Image & Design  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** dillonbowen123@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -52,4 +52,4 @@
 > Make the sheet so good that someone would actually print it, laminate it, and keep it next to their keyboard forever.
 
 ---
-[← Back to Image & Design](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
