@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-11T00:21:21.042Z",
+  "last_updated": "2026-12-11T01:21:12.654Z",
   "page": 32,
   "per_page": 100,
-  "total": 3894,
+  "total": 3895,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
@@ -126,6 +126,56 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9acd216fb0a3.json"
+    },
+    {
+      "id": "opl_c7020eba25e5",
+      "slug": "secondhand-item-resale-listing-builder-json",
+      "title": "Secondhand Item Resale Listing Builder (JSON)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "age_usage",
+          "default": "bought three years ago, used daily in a home office"
+        },
+        {
+          "name": "brand_model",
+          "default": "unknown brand, about 140 x 70 cm top"
+        },
+        {
+          "name": "comparables",
+          "default": "optional pasted prices of similar items currently for sale or sold"
+        },
+        {
+          "name": "delivery",
+          "default": "pickup only, third floor with an elevator"
+        },
+        {
+          "name": "goal",
+          "default": "sell within two weeks at a fair price"
+        },
+        {
+          "name": "item",
+          "default": "standing desk with electric height adjustment"
+        },
+        {
+          "name": "notes",
+          "default": "small scratch on the front edge, one motor makes a light hum, original manual lost"
+        },
+        {
+          "name": "original_price",
+          "default": "450 EUR"
+        },
+        {
+          "name": "photos",
+          "default": "front view, top surface close-up, control panel, legs at full height"
+        },
+        {
+          "name": "platform",
+          "default": "local classifieds marketplace"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c7020eba25e5.json"
     },
     {
       "id": "opl_76afbd0bef7c",
@@ -1188,15 +1238,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_69b984fc92b8.json"
-    },
-    {
-      "id": "opl_a49f447c5385",
-      "slug": "simple-voice-note-transcriber",
-      "title": "Simple Voice Note Transcriber",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a49f447c5385.json"
     }
   ]
 }

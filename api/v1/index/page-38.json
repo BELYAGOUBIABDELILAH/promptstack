@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T00:21:21.042Z",
+  "last_updated": "2026-12-11T01:21:12.654Z",
   "page": 38,
   "per_page": 100,
-  "total": 3894,
+  "total": 3895,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_fbbf6ce6fde3",
+      "slug": "understand-error-handling-patterns",
+      "title": "Understand Error Handling Patterns",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fbbf6ce6fde3.json"
+    },
     {
       "id": "opl_8769d160ffc0",
       "slug": "understand-third-party-library-error",
@@ -1284,15 +1293,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_10d1b10cbfc0.json"
-    },
-    {
-      "id": "opl_51c204187c55",
-      "slug": "web-app-ui",
-      "title": "WEB APP UI",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_51c204187c55.json"
     }
   ]
 }

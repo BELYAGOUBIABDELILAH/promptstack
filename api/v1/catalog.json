@@ -17711,6 +17711,56 @@
     "snippet": "--- name: second-opinion description: Second Opinion from Codex and Gemini CLI for Claude Code --- # Second Opinion When invoked: 1. **Summarize the problem** from conversation"
   },
   {
+    "id": "opl_c7020eba25e5",
+    "title": "Secondhand Item Resale Listing Builder (JSON)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "secondhand-item-resale-listing-builder-json",
+    "variables": [
+      {
+        "name": "age_usage",
+        "default": "bought three years ago, used daily in a home office"
+      },
+      {
+        "name": "brand_model",
+        "default": "unknown brand, about 140 x 70 cm top"
+      },
+      {
+        "name": "comparables",
+        "default": "optional pasted prices of similar items currently for sale or sold"
+      },
+      {
+        "name": "delivery",
+        "default": "pickup only, third floor with an elevator"
+      },
+      {
+        "name": "goal",
+        "default": "sell within two weeks at a fair price"
+      },
+      {
+        "name": "item",
+        "default": "standing desk with electric height adjustment"
+      },
+      {
+        "name": "notes",
+        "default": "small scratch on the front edge, one motor makes a light hum, original manual lost"
+      },
+      {
+        "name": "original_price",
+        "default": "450 EUR"
+      },
+      {
+        "name": "photos",
+        "default": "front view, top surface close-up, control panel, legs at full height"
+      },
+      {
+        "name": "platform",
+        "default": "local classifieds marketplace"
+      }
+    ],
+    "snippet": "{ \"role\": \"Experienced secondhand marketplace seller who writes honest, fast-selling listings and prices used items from real evidence\", \"task\": \"Turn my notes and photo descri"
+  },
+  {
     "id": "opl_76afbd0bef7c",
     "title": "Secrets Management taste",
     "category": "Coding & Development",

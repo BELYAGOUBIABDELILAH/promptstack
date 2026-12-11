@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1420 prompts in this category**
+**1421 prompts in this category**
 
 ## Table of Contents
 
@@ -1125,6 +1125,7 @@
 - [Script Generation Agent](script-generation-agent.md)
 - [Search GitLab Documentation](search-gitlab-documentation.md)
 - [Second Opinion](second-opinion.md)
+- [Secondhand Item Resale Listing Builder (JSON)](secondhand-item-resale-listing-builder-json.md)
 - [Secrets Management taste](secrets-management-taste.md)
 - [Secteur Bancaire - Analyse rapide d’un tableau de données](secteur-bancaire-analyse-rapide-d-un-tableau-de-donn-es.md)
 - [Secure Password Generator Tool](secure-password-generator-tool.md)

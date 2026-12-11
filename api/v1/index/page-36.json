@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T00:21:21.042Z",
+  "last_updated": "2026-12-11T01:21:12.654Z",
   "page": 36,
   "per_page": 100,
-  "total": 3894,
+  "total": 3895,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_c299da4cd577",
+      "slug": "tech-stack-optimiser",
+      "title": "Tech Stack Optimiser",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c299da4cd577.json"
+    },
     {
       "id": "opl_422aa78cb47b",
       "slug": "tech-tool-finder",
@@ -997,15 +1006,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_44843dff7ea1.json"
-    },
-    {
-      "id": "opl_74d2baa1122b",
-      "slug": "todo-comment-debt-tracker",
-      "title": "TODO Comment Debt Tracker",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_74d2baa1122b.json"
     }
   ]
 }

@@ -1,12 +1,42 @@
 {
-  "last_updated": "2026-12-11T00:21:21.042Z",
+  "last_updated": "2026-12-11T01:21:12.654Z",
   "page": 35,
   "per_page": 100,
-  "total": 3894,
+  "total": 3895,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_1a74c370a4ba",
+      "slug": "subscription-and-recurring-charges-audit-json",
+      "title": "Subscription and Recurring Charges Audit (JSON)",
+      "category": "Security",
+      "folder": "security",
+      "variables": [
+        {
+          "name": "currency",
+          "default": "USD"
+        },
+        {
+          "name": "goal",
+          "default": "Free up at least 80 per month for an emergency fund"
+        },
+        {
+          "name": "income",
+          "default": "4200"
+        },
+        {
+          "name": "statement",
+          "default": "Paste 2 to 3 months of bank or card lines here, one per line, in the form date | description | amount. Example: 2026-08-03 | SPOTIFY P1A2B3 | 11.99"
+        },
+        {
+          "name": "values",
+          "default": "Music and one video service for family evenings, cloud backup for photos, my gym because I actually go twice a week"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1a74c370a4ba.json"
+    },
     {
       "id": "opl_600b8bc5003a",
       "slug": "subtitled-content-for-language-learners",
@@ -1008,15 +1038,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_52be0241d54b.json"
-    },
-    {
-      "id": "opl_c299da4cd577",
-      "slug": "tech-stack-optimiser",
-      "title": "Tech Stack Optimiser",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c299da4cd577.json"
     }
   ]
 }
