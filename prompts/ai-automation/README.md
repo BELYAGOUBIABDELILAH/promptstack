@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**230 prompts in this category**
+**231 prompts in this category**
 
 ## Table of Contents
 
@@ -122,6 +122,7 @@
 - [Information Gathering Prompt](information-gathering-prompt.md)
 - [Instagram UI Torn Paper Reveal](instagram-ui-torn-paper-reveal.md)
 - [Japan](japan.md)
+- [Japanese Maki-e Gold Lacquer Panel of Moon-Viewing Rabbits in Pampas Grass](japanese-maki-e-gold-lacquer-panel-of-moon-viewing-rabbits-i.md)
 - [jessica](jessica.md)
 - [Job Hunt Tooling Assistant](job-hunt-tooling-assistant.md)
 - [Job search agent](job-search-agent.md)
