@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**302 prompts in this category**
+**301 prompts in this category**
 
 ## Table of Contents
 
@@ -267,7 +267,6 @@
 - [SEO diagnosis](seo-diagnosis.md)
 - [Serverless Functions taste](serverless-functions-taste.md)
 - [Sexycity](sexycity.md)
-- [Shell Scripting taste](shell-scripting-taste.md)
 - [Shower Glass Silhouette](shower-glass-silhouette.md)
 - [simmerdeep](simmerdeep.md)
 - [Sistem ve Ağ Güvenliği Temalı Kısa Film Promptu](sistem-ve-a-g-venli-i-temal-k-sa-film-promptu.md)

@@ -1,7 +1,7 @@
 # Shell Scripting taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -30,4 +30,4 @@
 > - Stick to POSIX sh only when the script must run in minimal containers; otherwise target bash 4+. Confidence: 0.70
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
