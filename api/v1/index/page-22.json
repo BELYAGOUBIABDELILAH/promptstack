@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 22,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_84764590feab",
+      "slug": "linux-hardware-finder",
+      "title": "Linux Hardware Finder",
+      "category": "Documentation",
+      "folder": "documentation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_84764590feab.json"
+    },
     {
       "id": "opl_34f777f2997b",
       "slug": "linux-log-analyst",
@@ -1127,15 +1136,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ede33433eeff.json"
-    },
-    {
-      "id": "opl_eea7e06f46c7",
-      "slug": "marcos-shortcuts",
-      "title": "Marcos & Shortcuts",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eea7e06f46c7.json"
     }
   ]
 }

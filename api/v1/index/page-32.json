@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 32,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_505a17665fcf",
+      "slug": "screenshot-to-csv",
+      "title": "Screenshot To CSV",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_505a17665fcf.json"
+    },
     {
       "id": "opl_37d5e6ed6550",
       "slug": "screenshot-to-custom-text-format",
@@ -1229,15 +1238,6 @@
       "folder": "sales-business",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a57acf5c8bce.json"
-    },
-    {
-      "id": "opl_e7ae43964530",
-      "slug": "simmerdeep",
-      "title": "simmerdeep",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e7ae43964530.json"
     }
   ]
 }

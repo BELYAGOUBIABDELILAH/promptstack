@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 33,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_e7ae43964530",
+      "slug": "simmerdeep",
+      "title": "simmerdeep",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e7ae43964530.json"
+    },
     {
       "id": "opl_2b311b1343e8",
       "slug": "simple-data-editor",
@@ -1088,15 +1097,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2f425ede7f3e.json"
-    },
-    {
-      "id": "opl_a055d0735baf",
-      "slug": "sprint-prioritizer",
-      "title": "Sprint Prioritizer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a055d0735baf.json"
     }
   ]
 }

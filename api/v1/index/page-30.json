@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 30,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_1ecf3335433f",
+      "slug": "rags-to-riches-motivational-short-video",
+      "title": "Rags to Riches Motivational Short Video",
+      "category": "Product & Strategy",
+      "folder": "product-strategy",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1ecf3335433f.json"
+    },
     {
       "id": "opl_4e1c6d034497",
       "slug": "rags-to-riches-young-man-character-sheet",
@@ -1151,15 +1160,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_42f583c31ae2.json"
-    },
-    {
-      "id": "opl_0a0ca2ea2687",
-      "slug": "research-topics",
-      "title": "Research topics",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0a0ca2ea2687.json"
     }
   ]
 }

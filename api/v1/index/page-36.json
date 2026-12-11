@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 36,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_6802d60e43f5",
+      "slug": "tech-diagnostic-utility",
+      "title": "Tech Diagnostic Utility",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6802d60e43f5.json"
+    },
     {
       "id": "opl_cfe09f0ac2df",
       "slug": "tech-product-finder",
@@ -984,28 +993,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f1e90823beca.json"
-    },
-    {
-      "id": "opl_d739f25311aa",
-      "slug": "timeline",
-      "title": "timeline",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "any_dates_marked_uncertain",
-          "default": null
-        },
-        {
-          "name": "any_events_where_sequence_is_unclear",
-          "default": null
-        },
-        {
-          "name": "event_description",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d739f25311aa.json"
     }
   ]
 }

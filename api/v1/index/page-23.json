@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 23,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_eea7e06f46c7",
+      "slug": "marcos-shortcuts",
+      "title": "Marcos & Shortcuts",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eea7e06f46c7.json"
+    },
     {
       "id": "opl_4c1ac06023ab",
       "slug": "markdown-accessibility-and-alt-text-checker",
@@ -1154,15 +1163,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f6de879debf.json"
-    },
-    {
-      "id": "opl_1c4c4541149e",
-      "slug": "minimalist-editorial-beauty-analysis-with-east-asian-model",
-      "title": "Minimalist Editorial Beauty Analysis with East Asian Model",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1c4c4541149e.json"
     }
   ]
 }

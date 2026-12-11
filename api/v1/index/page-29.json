@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 29,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_9cfd712391d5",
+      "slug": "project-proposal-generator",
+      "title": "Project Proposal Generator",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9cfd712391d5.json"
+    },
     {
       "id": "opl_2674ad3bc1a3",
       "slug": "project-report-and-prototype-analysis",
@@ -1141,15 +1150,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2af2d8b4afec.json"
-    },
-    {
-      "id": "opl_1ecf3335433f",
-      "slug": "rags-to-riches-motivational-short-video",
-      "title": "Rags to Riches Motivational Short Video",
-      "category": "Product & Strategy",
-      "folder": "product-strategy",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1ecf3335433f.json"
     }
   ]
 }

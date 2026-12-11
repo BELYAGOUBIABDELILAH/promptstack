@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 25,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_a0536087661c",
+      "slug": "neon-flow-grid-snake",
+      "title": "Neon Flow Grid Snake",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a0536087661c.json"
+    },
     {
       "id": "opl_8314f670941e",
       "slug": "neon-koi-pond-under-a-rainy-tokyo-alley",
@@ -1119,15 +1128,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f1bf92d0669c.json"
-    },
-    {
-      "id": "opl_4095bd7546e3",
-      "slug": "openapi-spec-drift-checker",
-      "title": "OpenAPI Spec Drift Checker",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4095bd7546e3.json"
     }
   ]
 }

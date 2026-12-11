@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 26,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_4095bd7546e3",
+      "slug": "openapi-spec-drift-checker",
+      "title": "OpenAPI Spec Drift Checker",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4095bd7546e3.json"
+    },
     {
       "id": "opl_fafcb4fdd3fc",
       "slug": "openapi-spec-taste",
@@ -1101,28 +1110,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_158857fdb1c4.json"
-    },
-    {
-      "id": "opl_201d71f2bec8",
-      "slug": "personalized-gpt-assistant-prompt",
-      "title": "Personalized GPT Assistant Prompt",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "language",
-          "default": "English"
-        },
-        {
-          "name": "tone",
-          "default": "professional"
-        },
-        {
-          "name": "topic",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_201d71f2bec8.json"
     }
   ]
 }

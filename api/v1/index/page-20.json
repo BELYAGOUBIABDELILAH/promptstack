@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 20,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_486d18bf145d",
+      "slug": "internal-project-proposal-for-hospital-collaboration",
+      "title": "Internal Project Proposal for Hospital Collaboration",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "hospitalName",
+          "default": "XX Hospital"
+        },
+        {
+          "name": "projectName",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_486d18bf145d.json"
+    },
     {
       "id": "opl_c9d7208efe67",
       "slug": "internationalization-taste",
@@ -1051,15 +1069,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a1303328a2ac.json"
-    },
-    {
-      "id": "opl_f358b86082cf",
-      "slug": "kafka-streaming-taste",
-      "title": "Kafka Streaming taste",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f358b86082cf.json"
     }
   ]
 }

@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 37,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_d739f25311aa",
+      "slug": "timeline",
+      "title": "timeline",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "any_dates_marked_uncertain",
+          "default": null
+        },
+        {
+          "name": "any_events_where_sequence_is_unclear",
+          "default": null
+        },
+        {
+          "name": "event_description",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d739f25311aa.json"
+    },
     {
       "id": "opl_858c66a85690",
       "slug": "tiny-astronaut-tending-a-mars-rooftop-garden",
@@ -1132,15 +1154,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c81741911356.json"
-    },
-    {
-      "id": "opl_29b2f21e5018",
-      "slug": "understand-class-hierarchy-and-inheritance",
-      "title": "Understand Class Hierarchy and Inheritance",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_29b2f21e5018.json"
     }
   ]
 }

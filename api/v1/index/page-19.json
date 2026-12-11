@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 19,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_9be9fff297fd",
+      "slug": "hyperrealistic-food-video-creator",
+      "title": "Hyperrealistic Food Video Creator",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "platform",
+          "default": "menus"
+        },
+        {
+          "name": "usage",
+          "default": "advertisements"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9be9fff297fd.json"
+    },
     {
       "id": "opl_4868396a5b62",
       "slug": "hypnotherapist",
@@ -1184,24 +1202,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f3de0e6a1e14.json"
-    },
-    {
-      "id": "opl_486d18bf145d",
-      "slug": "internal-project-proposal-for-hospital-collaboration",
-      "title": "Internal Project Proposal for Hospital Collaboration",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "hospitalName",
-          "default": "XX Hospital"
-        },
-        {
-          "name": "projectName",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_486d18bf145d.json"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 17,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
@@ -321,6 +321,15 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b034298d27c3.json"
+    },
+    {
+      "id": "opl_603501fddd42",
+      "slug": "god-of-prompt",
+      "title": "God of Prompt",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_603501fddd42.json"
     },
     {
       "id": "opl_84624b238958",
@@ -991,32 +1000,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cf64955d5b01.json"
-    },
-    {
-      "id": "opl_c0a0e2004b94",
-      "slug": "handle-the-bug-in-feature",
-      "title": "Handle the bug in feature",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "actual_issue",
-          "default": null
-        },
-        {
-          "name": "code_snippet",
-          "default": null
-        },
-        {
-          "name": "expected_behavior",
-          "default": null
-        },
-        {
-          "name": "feature_description",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0a0e2004b94.json"
     }
   ]
 }

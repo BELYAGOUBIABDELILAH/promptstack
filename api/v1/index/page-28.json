@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 28,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_3cc15bc67dda",
+      "slug": "poet",
+      "title": "Poet",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3cc15bc67dda.json"
+    },
     {
       "id": "opl_7717e33dc2bb",
       "slug": "poetry-meter-and-rhyme-checker",
@@ -1266,15 +1275,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8255d2fd2f45.json"
-    },
-    {
-      "id": "opl_9cfd712391d5",
-      "slug": "project-proposal-generator",
-      "title": "Project Proposal Generator",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9cfd712391d5.json"
     }
   ]
 }

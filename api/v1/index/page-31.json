@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T11:21:05.204Z",
+  "last_updated": "2026-12-11T12:21:18.030Z",
   "page": 31,
   "per_page": 100,
-  "total": 3898,
+  "total": 3899,
   "total_pages": 39,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_0a0ca2ea2687",
+      "slug": "research-topics",
+      "title": "Research topics",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0a0ca2ea2687.json"
+    },
     {
       "id": "opl_707f0d086bf8",
       "slug": "research-weapon",
@@ -1181,15 +1190,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f445e90a6a31.json"
-    },
-    {
-      "id": "opl_505a17665fcf",
-      "slug": "screenshot-to-csv",
-      "title": "Screenshot To CSV",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_505a17665fcf.json"
     }
   ]
 }

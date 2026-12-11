@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1425 prompts in this category**
+**1426 prompts in this category**
 
 ## Table of Contents
 
@@ -608,6 +608,7 @@
 - [Glyth_Maker](glyth-maker.md)
 - [Go Service taste](go-service-taste.md)
 - [Goal Documenter](goal-documenter.md)
+- [God of Prompt](god-of-prompt.md)
 - [Google AI Guide](google-ai-guide.md)
 - [Google Apps Script Wizard](google-apps-script-wizard.md)
 - [GOT Title](got-title.md)
