@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**756 prompts in this category**
+**755 prompts in this category**
 
 ## Table of Contents
 
@@ -744,7 +744,6 @@
 - [VLSI asic design verification engineer](vlsi-asic-design-verification-engineer.md)
 - [VR Horror Death Chatroom Simulator](vr-horror-death-chatroom-simulator.md)
 - [Watercolor Cutaway of a Busy Harbor Fish Market at Dawn](watercolor-cutaway-of-a-busy-harbor-fish-market-at-dawn.md)
-- [Web Accessibility taste](web-accessibility-taste.md)
 - [Website Creation Command](website-creation-command.md)
 - [Wet Plate Collodion Tintype of a Village Cobbler at His Workbench](wet-plate-collodion-tintype-of-a-village-cobbler-at-his-workbench.md)
 - [Where the Kami Still Walk](where-the-kami-still-walk.md)

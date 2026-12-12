@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1432 prompts in this category**
+**1433 prompts in this category**
 
 ## Table of Contents
 
@@ -1405,6 +1405,7 @@
 - [Vulnerability Auditor Agent Role](vulnerability-auditor-agent-role.md)
 - [watchlist](watchlist.md)
 - [Weather Dashboard](weather-dashboard.md)
+- [Web Accessibility taste](web-accessibility-taste.md)
 - [Web App for Task Management and Scheduling](web-app-for-task-management-and-scheduling.md)
 - [Web App Security Code Review (OWASP) - Public Test](web-app-security-code-review-owasp-public-test.md)
 - [Web Application Testing Skill](web-application-testing-skill.md)
