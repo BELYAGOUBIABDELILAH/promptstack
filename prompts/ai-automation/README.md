@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**233 prompts in this category**
+**234 prompts in this category**
 
 ## Table of Contents
 
@@ -199,6 +199,7 @@
 - [Social Media Post Analyzer](social-media-post-analyzer.md)
 - [Solo Indie Steam Game Feasibility Planner](solo-indie-steam-game-feasibility-planner.md)
 - [Stained Glass Window of a Fox Under a Harvest Moon](stained-glass-window-of-a-fox-under-a-harvest-moon.md)
+- [Steam Locomotive Crossing a Stone Viaduct over an Autumn River Valley](steam-locomotive-crossing-a-stone-viaduct-over-an-autumn-riv.md)
 - [Step 2: Outline Creation](step-2-outline-creation.md)
 - [Stock Chart Reading and Trade Levels Skill](stock-chart-reading-and-trade-levels-skill.md)
 - [Streaming Platform for Traders Prompt Builder](streaming-platform-for-traders-prompt-builder.md)
