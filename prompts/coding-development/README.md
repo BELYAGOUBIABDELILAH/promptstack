@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1433 prompts in this category**
+**1434 prompts in this category**
 
 ## Table of Contents
 
@@ -957,6 +957,7 @@
 - [Pharmacy chronic patient crm](pharmacy-chronic-patient-crm.md)
 - [Philosopher Worldview Breakdown Framework](philosopher-worldview-breakdown-framework.md)
 - [Photography Trip Planning — Research-Backed Itinerary Builder](photography-trip-planning-research-backed-itinerary-builder.md)
+- [Photoreal Macro of Frost Crystals on a Red Maple Leaf at Sunrise](photoreal-macro-of-frost-crystals-on-a-red-maple-leaf-at-sun.md)
 - [Photorealistic 4K Reference Image Enhancement](photorealistic-4k-reference-image-enhancement.md)
 - [Photorealistic Selfie Portrait Description](photorealistic-selfie-portrait-description.md)
 - [PHP Interpreter](php-interpreter.md)
