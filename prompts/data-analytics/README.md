@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**297 prompts in this category**
+**296 prompts in this category**
 
 ## Table of Contents
 
@@ -122,7 +122,6 @@
 - [Entropy peer reviews](entropy-peer-reviews.md)
 - [Ethereal Dreamlike Portrait Photography](ethereal-dreamlike-portrait-photography.md)
 - [Etymologist](etymologist.md)
-- [Event-Driven Architecture taste](event-driven-architecture-taste.md)
 - [Excel Data to Figma Presentation Designer](excel-data-to-figma-presentation-designer.md)
 - [Expanded Company Intel Report](expanded-company-intel-report.md)
 - [Expert Guidance for Acoustic and Deep Learning Research](expert-guidance-for-acoustic-and-deep-learning-research.md)
