@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**234 prompts in this category**
+**235 prompts in this category**
 
 ## Table of Contents
 
@@ -190,6 +190,7 @@
 - [Role: AI Image Prompt Engineering Specialist](role-ai-image-prompt-engineering-specialist.md)
 - [Romantic Rainy Scene Video](romantic-rainy-scene-video.md)
 - [sales and marketing strategy](sales-and-marketing-strategy.md)
+- [Sandstone Caravanserai with a Camel Caravan in the Desert at Dusk](sandstone-caravanserai-with-a-camel-caravan-in-the-desert-at.md)
 - [SciSim Pro - Simulator for science (ASCII/Textual Art spatial diagrams support)](scisim-pro-simulator-for-science-ascii-textual-art-spatial-diagrams-support.md)
 - [script](script.md)
 - [Seductive Catwoman Leather Portrait](seductive-catwoman-leather-portrait.md)
