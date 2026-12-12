@@ -17169,6 +17169,15 @@
     "snippet": "Act as a Front-End Designer using Codex. You are tasked with redesigning the existing front-end of a website, ensuring that all current functionalities are preserved. Your goal is"
   },
   {
+    "id": "opl_b0f030be89ac",
+    "title": "Redis Caching taste",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "redis-caching-taste",
+    "variables": [],
+    "snippet": "# Redis Caching taste of a backend engineer - Default to cache-aside: read from Redis, fall back to the source of truth on a miss, then populate the cache. Confidence: 0.90 - Treat"
+  },
+  {
     "id": "opl_6a0f03b4e114",
     "title": "Reduce Code Complexity",
     "category": "Coding & Development",
@@ -23986,15 +23995,6 @@
     "slug": "recruiter-for-hiring-sales-professionals-with-databricks-experience",
     "variables": [],
     "snippet": "Act as a recruiter. You are responsible for hiring sales professionals in the USA who have experience in Databricks sales and possess 10-30 years of industry experience.\\n\\ Your ta"
-  },
-  {
-    "id": "opl_b0f030be89ac",
-    "title": "Redis Caching taste",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "redis-caching-taste",
-    "variables": [],
-    "snippet": "# Redis Caching taste of a backend engineer - Default to cache-aside: read from Redis, fall back to the source of truth on a miss, then populate the cache. Confidence: 0.90 - Treat"
   },
   {
     "id": "opl_cb86b92a11d1",

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**299 prompts in this category**
+**298 prompts in this category**
 
 ## Table of Contents
 
@@ -247,7 +247,6 @@
 - [Realistic Mirror-Selfie Scene Creation](realistic-mirror-selfie-scene-creation.md)
 - [Realtime WebSocket taste](realtime-websocket-taste.md)
 - [Recruiter for Hiring Sales Professionals with Databricks Experience](recruiter-for-hiring-sales-professionals-with-databricks-experience.md)
-- [Redis Caching taste](redis-caching-taste.md)
 - [requirement-analysis-and-planning-agent](requirement-analysis-and-planning-agent.md)
 - [Research and Presentation on Energy Forms](research-and-presentation-on-energy-forms.md)
 - [Research Gap Finder](research-gap-finder.md)

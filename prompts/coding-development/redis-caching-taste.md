@@ -1,7 +1,7 @@
 # Redis Caching taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -30,4 +30,4 @@
 > - Do not cache what is already fast; measure the source latency before adding a cache layer. Confidence: 0.80
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

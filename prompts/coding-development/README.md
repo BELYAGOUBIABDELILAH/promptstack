@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1431 prompts in this category**
+**1432 prompts in this category**
 
 ## Table of Contents
 
@@ -1077,6 +1077,7 @@
 - [Recipe Finder](recipe-finder.md)
 - [Recreate an Image as an HTML and CSS Project](recreate-an-image-as-an-html-and-css-project.md)
 - [Redesign Front-End with Codex](redesign-front-end-with-codex.md)
+- [Redis Caching taste](redis-caching-taste.md)
 - [Reduce Code Complexity](reduce-code-complexity.md)
 - [Refactor for Better Readability](refactor-for-better-readability.md)
 - [Refactoring Expert Agent Role](refactoring-expert-agent-role.md)
