@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-12T00:21:12.203Z",
+  "last_updated": "2026-12-12T01:21:09.240Z",
   "page": 39,
   "per_page": 100,
-  "total": 3900,
-  "total_pages": 39,
-  "next": null,
+  "total": 3901,
+  "total_pages": 40,
+  "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_256df937b88a",
+      "slug": "water-balance-management-platform-design",
+      "title": "Water Balance Management Platform Design",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "alertThreshold",
+          "default": "low"
+        },
+        {
+          "name": "dailyWaterRequirement",
+          "default": null
+        },
+        {
+          "name": "maintenanceFrequency",
+          "default": "weekly"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_256df937b88a.json"
+    },
     {
       "id": "opl_f4f1c4b6b066",
       "slug": "watercolor-cutaway-of-a-busy-harbor-fish-market-at-dawn",
@@ -1204,28 +1226,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5f45fcccf1e2.json"
-    },
-    {
-      "id": "opl_ad93e0bfc503",
-      "slug": "untitled-7",
-      "title": "资深卖货短视频脚本创作者",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "keyFeatures",
-          "default": null
-        },
-        {
-          "name": "productName",
-          "default": null
-        },
-        {
-          "name": "targetAudience",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ad93e0bfc503.json"
     }
   ]
 }

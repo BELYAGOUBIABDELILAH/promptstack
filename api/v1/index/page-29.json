@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-12T00:21:12.203Z",
+  "last_updated": "2026-12-12T01:21:09.240Z",
   "page": 29,
   "per_page": 100,
-  "total": 3900,
-  "total_pages": 39,
+  "total": 3901,
+  "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
@@ -435,6 +435,15 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_370a4b9066f6.json"
+    },
+    {
+      "id": "opl_55db2822d19d",
+      "slug": "prompt-vault-manager",
+      "title": "Prompt Vault Manager",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_55db2822d19d.json"
     },
     {
       "id": "opl_bdbbaec90fcb",
@@ -1141,15 +1150,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bb372e063446.json"
-    },
-    {
-      "id": "opl_32df1a87c7a7",
-      "slug": "rag-embedding-advisor",
-      "title": "RAG Embedding Advisor",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_32df1a87c7a7.json"
     }
   ]
 }

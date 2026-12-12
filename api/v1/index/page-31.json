@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-12T00:21:12.203Z",
+  "last_updated": "2026-12-12T01:21:09.240Z",
   "page": 31,
   "per_page": 100,
-  "total": 3900,
-  "total_pages": 39,
+  "total": 3901,
+  "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_95f4122ade39",
+      "slug": "research-project-analysis-and-ipd-feasibility-recommendation",
+      "title": "Research Project Analysis and IPD Feasibility Recommendations",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "industryTrends",
+          "default": null
+        },
+        {
+          "name": "projectDetails",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_95f4122ade39.json"
+    },
     {
       "id": "opl_42f583c31ae2",
       "slug": "research-prompt-mistral",
@@ -1186,15 +1204,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b40c6e4a8fab.json"
-    },
-    {
-      "id": "opl_4c5b78ee233a",
-      "slug": "screenplay-script-with-cinematography-details",
-      "title": "Screenplay Script with Cinematography Details",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4c5b78ee233a.json"
     }
   ]
 }

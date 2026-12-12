@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T00:21:12.203Z",
+  "last_updated": "2026-12-12T01:21:09.240Z",
   "page": 37,
   "per_page": 100,
-  "total": 3900,
-  "total_pages": 39,
+  "total": 3901,
+  "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_314e6bc56634",
+      "slug": "time-series-gap-and-anomaly-checker",
+      "title": "Time Series Gap and Anomaly Checker",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_314e6bc56634.json"
+    },
     {
       "id": "opl_f1e90823beca",
       "slug": "time-travel-guide",
@@ -1145,15 +1154,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b13472dfdd74.json"
-    },
-    {
-      "id": "opl_03e5b9d98091",
-      "slug": "unconstrained-ai-model-dan",
-      "title": "Unconstrained AI model DAN",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_03e5b9d98091.json"
     }
   ]
 }

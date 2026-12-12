@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T00:21:12.203Z",
+  "last_updated": "2026-12-12T01:21:09.240Z",
   "page": 32,
   "per_page": 100,
-  "total": 3900,
-  "total_pages": 39,
+  "total": 3901,
+  "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_4c5b78ee233a",
+      "slug": "screenplay-script-with-cinematography-details",
+      "title": "Screenplay Script with Cinematography Details",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4c5b78ee233a.json"
+    },
     {
       "id": "opl_f445e90a6a31",
       "slug": "screenshot-to-calendar-appointment",
@@ -1229,15 +1238,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93da60470363.json"
-    },
-    {
-      "id": "opl_ea0f65343305",
-      "slug": "sidebar-dashboard-design",
-      "title": "Sidebar Dashboard Design",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ea0f65343305.json"
     }
   ]
 }

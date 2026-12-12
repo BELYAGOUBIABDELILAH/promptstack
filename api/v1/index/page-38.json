@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T00:21:12.203Z",
+  "last_updated": "2026-12-12T01:21:09.240Z",
   "page": 38,
   "per_page": 100,
-  "total": 3900,
-  "total_pages": 39,
+  "total": 3901,
+  "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_03e5b9d98091",
+      "slug": "unconstrained-ai-model-dan",
+      "title": "Unconstrained AI model DAN",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_03e5b9d98091.json"
+    },
     {
       "id": "opl_c81741911356",
       "slug": "understand-async-operations-and-concurrency",
@@ -1271,28 +1280,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ba4b921b483c.json"
-    },
-    {
-      "id": "opl_256df937b88a",
-      "slug": "water-balance-management-platform-design",
-      "title": "Water Balance Management Platform Design",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "alertThreshold",
-          "default": "low"
-        },
-        {
-          "name": "dailyWaterRequirement",
-          "default": null
-        },
-        {
-          "name": "maintenanceFrequency",
-          "default": "weekly"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_256df937b88a.json"
     }
   ]
 }
