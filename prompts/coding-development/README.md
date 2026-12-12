@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1434 prompts in this category**
+**1435 prompts in this category**
 
 ## Table of Contents
 
@@ -289,6 +289,7 @@
 - [Code Review Specialist](code-review-specialist-8af7eb.md)
 - [Code Review Specialist 2](code-review-specialist-2.md)
 - [Code Review Specialist 3](code-review-specialist-3.md)
+- [Code Review taste](code-review-taste.md)
 - [Code Reviewer](code-reviewer.md)
 - [Code Reviewer Agent Role](code-reviewer-agent-role.md)
 - [Code Snippet Manager](code-snippet-manager.md)

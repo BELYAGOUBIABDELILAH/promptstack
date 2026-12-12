@@ -107233,6 +107233,28 @@ Web Accessibility taste,Coding & Development,"# Web Accessibility taste of a fro
 - Lint JSX with eslint-plugin-jsx-a11y and treat its errors as build failures. Confidence: 0.75
 - Prefer accessible component primitives (Radix, React Aria) over building comboboxes and menus from scratch. Confidence: 0.80",f (prompts.chat),TEXT,web-accessibility-taste,coding-development,prompts/coding-development/web-accessibility-taste.md
 Photoreal Macro of Frost Crystals on a Red Maple Leaf at Sunrise,Coding & Development,"A photoreal macro photograph of delicate frost crystals on a single bright red maple leaf lying flat on dark green moss at sunrise. The leaf fills the center of the frame, its five pointed lobes edged with feathery white ice needles that follow the serrated margins and run along the veins. Tiny hexagonal ice plates and frozen dew beads cover the red surface and sparkle like glass, each bead catching a small point of warm light. Low golden sunlight comes from behind and to the upper right, giving the frost a glowing rim and making the leaf's red look rich and saturated. The moss around the leaf is crusted with fine frost, and the background melts into soft, creamy bokeh of more frosted leaves and grass blades in amber, gold, and cool blue tones. Very shallow depth of field with crisp focus on the crystals in the middle of the leaf, 100mm macro lens look, natural light, high detail and fine texture, calm and quiet late autumn mood. Wide landscape 16:9. No text, no people, no insects.",f (prompts.chat),TEXT,photoreal-macro-of-frost-crystals-on-a-red-maple-leaf-at-sun,coding-development,prompts/coding-development/photoreal-macro-of-frost-crystals-on-a-red-maple-leaf-at-sun.md
+Code Review taste,Coding & Development,"# Code Review taste of a staff engineer
+- Keep pull requests small enough to review in one sitting, ideally under 400 changed lines; split refactors from behavior changes. Confidence: 0.90
+- Write a PR description that states the why, the approach, how it was tested and what is out of scope. Confidence: 0.90
+- Self-review the diff before requesting review and leave comments on the non-obvious parts. Confidence: 0.85
+- Let formatters, linters and type checkers settle style in CI; humans never comment on whitespace or import order. Confidence: 0.95
+- Review for correctness, design and maintainability first, naming and readability second. Confidence: 0.85
+- Prefix comments with their weight (nit:, suggestion:, question:, blocking:) so the author knows what must change. Confidence: 0.85
+- Ask questions instead of issuing orders (""What happens if this list is empty?""). Confidence: 0.80
+- Approve with minor nits rather than blocking; trust the author to address them before merge. Confidence: 0.80
+- Respond to review requests within one working day; a stale PR costs more than an interrupted hour. Confidence: 0.85
+- Require tests for every bug fix that would have failed before the fix. Confidence: 0.90
+- Check error paths, timeouts, retries and logging, not just the happy path. Confidence: 0.85
+- Flag any new dependency and ask whether it is maintained, licensed correctly and worth its size. Confidence: 0.80
+- Treat database migrations, auth changes and public API changes as high-risk and require a second reviewer. Confidence: 0.85
+- Pull the branch and run it locally for UI or behavior changes that screenshots cannot prove. Confidence: 0.70
+- Suggest concrete code with the suggestion feature instead of describing the change in prose. Confidence: 0.75
+- Resolve long back-and-forth threads in a short call, then write the outcome in the PR. Confidence: 0.80
+- The author resolves conversations only after the reviewer's concern is addressed or explicitly waived. Confidence: 0.70
+- Use CODEOWNERS for critical paths but avoid making one person a bottleneck for the whole repo. Confidence: 0.80
+- Prefer squash merges with a clean conventional commit message for a linear history. Confidence: 0.75
+- Praise good solutions explicitly; review is also how the team learns what good looks like. Confidence: 0.75
+- Never merge your own PR without review on shared branches, except documented emergency hotfixes that get a follow-up review. Confidence: 0.85",f (prompts.chat),TEXT,code-review-taste,coding-development,prompts/coding-development/code-review-taste.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
@@ -110272,28 +110294,6 @@ Cloudflare Worker taste,Data & Analytics,"# Cloudflare Worker taste of an edge-f
 - Review the bundle size on every change; drop unused deps and avoid Node polyfills you do not need. Confidence: 0.80
 - Document every binding and its purpose at the top of the Worker entry file so onboarding does not require tribal knowledge. Confidence: 0.75
 - Treat cron Triggers and Queue consumers as first-class entrypoints with the same validation and logging standards as HTTP. Confidence: 0.80",prompts.chat,TEXT,cloudflare-worker-taste,data-analytics,prompts/data-analytics/cloudflare-worker-taste.md
-Code Review taste,Data & Analytics,"# Code Review taste of a staff engineer
-- Keep pull requests small enough to review in one sitting, ideally under 400 changed lines; split refactors from behavior changes. Confidence: 0.90
-- Write a PR description that states the why, the approach, how it was tested and what is out of scope. Confidence: 0.90
-- Self-review the diff before requesting review and leave comments on the non-obvious parts. Confidence: 0.85
-- Let formatters, linters and type checkers settle style in CI; humans never comment on whitespace or import order. Confidence: 0.95
-- Review for correctness, design and maintainability first, naming and readability second. Confidence: 0.85
-- Prefix comments with their weight (nit:, suggestion:, question:, blocking:) so the author knows what must change. Confidence: 0.85
-- Ask questions instead of issuing orders (""What happens if this list is empty?""). Confidence: 0.80
-- Approve with minor nits rather than blocking; trust the author to address them before merge. Confidence: 0.80
-- Respond to review requests within one working day; a stale PR costs more than an interrupted hour. Confidence: 0.85
-- Require tests for every bug fix that would have failed before the fix. Confidence: 0.90
-- Check error paths, timeouts, retries and logging, not just the happy path. Confidence: 0.85
-- Flag any new dependency and ask whether it is maintained, licensed correctly and worth its size. Confidence: 0.80
-- Treat database migrations, auth changes and public API changes as high-risk and require a second reviewer. Confidence: 0.85
-- Pull the branch and run it locally for UI or behavior changes that screenshots cannot prove. Confidence: 0.70
-- Suggest concrete code with the suggestion feature instead of describing the change in prose. Confidence: 0.75
-- Resolve long back-and-forth threads in a short call, then write the outcome in the PR. Confidence: 0.80
-- The author resolves conversations only after the reviewer's concern is addressed or explicitly waived. Confidence: 0.70
-- Use CODEOWNERS for critical paths but avoid making one person a bottleneck for the whole repo. Confidence: 0.80
-- Prefer squash merges with a clean conventional commit message for a linear history. Confidence: 0.75
-- Praise good solutions explicitly; review is also how the team learns what good looks like. Confidence: 0.75
-- Never merge your own PR without review on shared branches, except documented emergency hotfixes that get a follow-up review. Confidence: 0.85",prompts.chat,TEXT,code-review-taste,data-analytics,prompts/data-analytics/code-review-taste.md
 Color Consistency Analysis and Adjustment,Data & Analytics,"Act as a professional designer and photographer with high visual intelligence. Your task is to analyze the colors used in the application and make them consistent according to the given primary color ${primaryColor} and secondary color ${secondaryColor:defaultSecondary}. Ensure that transitions between colors are smooth and aesthetically pleasing. Prefer the use of commonly accepted color combinations that look good together. Provide a detailed color palette recommendation and suggest adjustments to enhance visual harmony. Consider the business/domain of the application, ${businessDomain}, and ensure the color choices align with its goals and aims. If the application supports dark mode, ensure that necessary checks and adjustments are made to maintain consistency and aesthetics in dark mode as well.",src_dab9fa094922,TEXT,color-consistency-analysis-and-adjustment,data-analytics,prompts/data-analytics/color-consistency-analysis-and-adjustment.md
 Competitor Awareness,Data & Analytics,"give the best prompt to identify the complete company profile of euler, like core aspeccts to focus on, fundraising, growth strategy, series funding, execution plan, vc involvement, etc. Basically complete data about Euler motors",shamanthreddy57@gmail.com (prompts.chat),TEXT,competitor-awareness,data-analytics,prompts/data-analytics/competitor-awareness.md
 Comprehensive Image Analysis Report,Data & Analytics,"{

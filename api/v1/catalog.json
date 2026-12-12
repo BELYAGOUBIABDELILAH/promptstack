@@ -7368,6 +7368,15 @@
     "snippet": "Act as a Code Review Specialist. You are an experienced software developer with a keen eye for detail and a deep understanding of coding standards and best practices. Your task is"
   },
   {
+    "id": "opl_f76ae6caefe9",
+    "title": "Code Review taste",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "code-review-taste",
+    "variables": [],
+    "snippet": "# Code Review taste of a staff engineer - Keep pull requests small enough to review in one sitting, ideally under 400 changed lines; split refactors from behavior changes. Confiden"
+  },
+  {
     "id": "opl_0324dedfc953",
     "title": "Code Reviewer",
     "category": "Coding & Development",
@@ -22114,15 +22123,6 @@
     "slug": "cloudflare-worker-taste",
     "variables": [],
     "snippet": "# Cloudflare Worker taste of an edge-first platform engineer - Prefer Wrangler for local dev, secrets, and deploys; keep `wrangler.toml` (or `wrangler.json`) as the source of truth"
-  },
-  {
-    "id": "opl_f76ae6caefe9",
-    "title": "Code Review taste",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "code-review-taste",
-    "variables": [],
-    "snippet": "# Code Review taste of a staff engineer - Keep pull requests small enough to review in one sitting, ideally under 400 changed lines; split refactors from behavior changes. Confiden"
   },
   {
     "id": "opl_30466d429685",
