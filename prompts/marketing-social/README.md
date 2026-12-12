@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**278 prompts in this category**
+**279 prompts in this category**
 
 ## Table of Contents
 
@@ -57,6 +57,7 @@
 - [Cinematic Sunset Boat Scene](cinematic-sunset-boat-scene.md)
 - [Cinematic Video Essay Director](cinematic-video-essay-director.md)
 - [Claymation Diorama of a Frog Band Playing on Lily Pads at Dusk](claymation-diorama-of-a-frog-band-playing-on-lily-pads-at-du.md)
+- [Cliffside Himalayan Monastery at Misty Dawn (Image-to-Video Animation)](cliffside-himalayan-monastery-at-misty-dawn-image-to-video-a.md)
 - [Cliffside Himalayan Monastery with Prayer Flags at Misty Dawn](cliffside-himalayan-monastery-with-prayer-flags-at-misty-daw.md)
 - [Coach for Identifying Growth-Limiting Patterns](coach-for-identifying-growth-limiting-patterns.md)
 - [Cold Email Expert](cold-email-expert.md)
