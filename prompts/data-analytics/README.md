@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**300 prompts in this category**
+**299 prompts in this category**
 
 ## Table of Contents
 
@@ -144,7 +144,6 @@
 - [görsel](g-rsel.md)
 - [Grant Finder](grant-finder.md)
 - [Graph Explorer Assistant](graph-explorer-assistant.md)
-- [GraphQL API taste](graphql-api-taste.md)
 - [Greenhouse care system](greenhouse-care-system.md)
 - [Grok Research Agent](grok-research-agent.md)
 - [gRPC Service taste](grpc-service-taste.md)

@@ -1,7 +1,7 @@
 # GraphQL API taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -30,4 +30,4 @@
 > - Document every type and field with schema descriptions; the schema is the API reference. Confidence: 0.85
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

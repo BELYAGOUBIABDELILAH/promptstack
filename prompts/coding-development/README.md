@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1430 prompts in this category**
+**1431 prompts in this category**
 
 ## Table of Contents
 
@@ -617,6 +617,7 @@
 - [GPT-5 | EXPERT PROMPT ENGINEER MODE (CONDENSED)](gpt-5-expert-prompt-engineer-mode-condensed.md)
 - [Gradle Build taste](gradle-build-taste.md)
 - [Grafana](grafana.md)
+- [GraphQL API taste](graphql-api-taste.md)
 - [Gravity Flux Flappy Engine](gravity-flux-flappy-engine.md)
 - [Gravity Shift: Low-Poly Physics Platformer](gravity-shift-low-poly-physics-platformer.md)
 - [Grid-Based Match-3 Chain Reaction Logic](grid-based-match-3-chain-reaction-logic.md)
