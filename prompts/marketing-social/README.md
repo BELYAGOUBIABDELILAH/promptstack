@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**283 prompts in this category**
+**284 prompts in this category**
 
 ## Table of Contents
 
@@ -33,6 +33,7 @@
 - [Assistente de Geração de Imagens com Identidade Visual Padrão](assistente-de-gera-o-de-imagens-com-identidade-visual-padr-o.md)
 - [Augmented Reality Real Estate Staging](augmented-reality-real-estate-staging.md)
 - [Balcony Coffee (morning haze, plant vibe)](balcony-coffee-morning-haze-plant-vibe.md)
+- [bank po](bank-po.md)
 - [bank po strategy](bank-po-strategy.md)
 - [Barong 1](barong-1.md)
 - [Barong 2](barong-2.md)
