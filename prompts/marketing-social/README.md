@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**279 prompts in this category**
+**280 prompts in this category**
 
 ## Table of Contents
 
@@ -229,6 +229,7 @@
 - [Sarcastic AI Personality](sarcastic-ai-personality.md)
 - [Scan Email Thread For Action Requests](scan-email-thread-for-action-requests.md)
 - [Screw Identifier](screw-identifier.md)
+- [Scrimshaw Engraving of a Clipper Ship and a Sea Serpent in a Storm](scrimshaw-engraving-of-a-clipper-ship-and-a-sea-serpent-in-a.md)
 - [Second-Hand Purchase Inspector](second-hand-purchase-inspector.md)
 - [Secteur Bancaire - Création d’un texte marketing simple](secteur-bancaire-cr-ation-d-un-texte-marketing-simple.md)
 - [Sentence Expansion and Completion Assistant](sentence-expansion-and-completion-assistant.md)
