@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-12T04:21:14.118Z",
+  "last_updated": "2026-12-12T06:21:19.810Z",
   "page": 33,
   "per_page": 100,
-  "total": 3901,
+  "total": 3902,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_93da60470363",
+      "slug": "shower-glass-silhouette",
+      "title": "Shower Glass Silhouette",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "part",
+          "default": null
+        },
+        {
+          "name": "subject",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93da60470363.json"
+    },
     {
       "id": "opl_ea0f65343305",
       "slug": "sidebar-dashboard-design",
@@ -1088,15 +1106,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_483182b74fdf.json"
-    },
-    {
-      "id": "opl_f9e76b2408c2",
-      "slug": "sprezzatura",
-      "title": "Sprezzatura",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f9e76b2408c2.json"
     }
   ]
 }

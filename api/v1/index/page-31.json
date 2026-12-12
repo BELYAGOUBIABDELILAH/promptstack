@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T04:21:14.118Z",
+  "last_updated": "2026-12-12T06:21:19.810Z",
   "page": 31,
   "per_page": 100,
-  "total": 3901,
+  "total": 3902,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_43d2da139680",
+      "slug": "research-problems-faced-by-a-user-persona",
+      "title": "Research Problems Faced by a User Persona",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_43d2da139680.json"
+    },
     {
       "id": "opl_95f4122ade39",
       "slug": "research-project-analysis-and-ipd-feasibility-recommendation",
@@ -1195,15 +1204,6 @@
       "folder": "documentation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e82f92f5b72.json"
-    },
-    {
-      "id": "opl_b40c6e4a8fab",
-      "slug": "scratchboard-illustration-of-a-barn-owl-in-a-moonlit-barn",
-      "title": "Scratchboard Illustration of a Barn Owl in a Moonlit Barn",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b40c6e4a8fab.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T04:21:14.118Z",
+  "last_updated": "2026-12-12T06:21:19.810Z",
   "page": 32,
   "per_page": 100,
-  "total": 3901,
+  "total": 3902,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_b40c6e4a8fab",
+      "slug": "scratchboard-illustration-of-a-barn-owl-in-a-moonlit-barn",
+      "title": "Scratchboard Illustration of a Barn Owl in a Moonlit Barn",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b40c6e4a8fab.json"
+    },
     {
       "id": "opl_4c5b78ee233a",
       "slug": "screenplay-script-with-cinematography-details",
@@ -1220,24 +1229,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9df02b723891.json"
-    },
-    {
-      "id": "opl_93da60470363",
-      "slug": "shower-glass-silhouette",
-      "title": "Shower Glass Silhouette",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "part",
-          "default": null
-        },
-        {
-          "name": "subject",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93da60470363.json"
     }
   ]
 }

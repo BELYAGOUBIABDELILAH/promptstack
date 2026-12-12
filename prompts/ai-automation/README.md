@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**232 prompts in this category**
+**233 prompts in this category**
 
 ## Table of Contents
 
@@ -178,6 +178,7 @@
 - [Realistic Amateur Phone Photo with WhatsApp Chat](realistic-amateur-phone-photo-with-whatsapp-chat.md)
 - [Realistic Mirror-Selfie Image Prompt](realistic-mirror-selfie-image-prompt.md)
 - [Relationship Coach](relationship-coach.md)
+- [Rental Apartment Viewing Scorecard and Comparison (JSON)](rental-apartment-viewing-scorecard-and-comparison-json.md)
 - [Rental Lease Clause Review for Tenants (JSON)](rental-lease-clause-review-for-tenants-json.md)
 - [Reply-Focused Cold Email Builder](reply-focused-cold-email-builder.md)
 - [Research topics](research-topics.md)

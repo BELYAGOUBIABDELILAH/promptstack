@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T04:21:14.118Z",
+  "last_updated": "2026-12-12T06:21:19.810Z",
   "page": 36,
   "per_page": 100,
-  "total": 3901,
+  "total": 3902,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_5bb5bb62879e",
+      "slug": "tech-career-pathfinder",
+      "title": "Tech Career Pathfinder",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5bb5bb62879e.json"
+    },
     {
       "id": "opl_31fbc389edbb",
       "slug": "tech-courses-and-certifications",
@@ -984,15 +993,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d182c1d2b3c.json"
-    },
-    {
-      "id": "opl_10bd59da3f51",
-      "slug": "time-management-and-calculating-for-my-employees-to-be-signe",
-      "title": "Time management and calculating for my employees to be signed in by email",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_10bd59da3f51.json"
     }
   ]
 }

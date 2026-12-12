@@ -2158,6 +2158,40 @@
     "snippet": "I want you to act as a relationship coach. I will provide some details about the two people involved in a conflict, and it will be your job to come up with suggestions on how they"
   },
   {
+    "id": "opl_e1518a6e4b58",
+    "title": "Rental Apartment Viewing Scorecard and Comparison (JSON)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "rental-apartment-viewing-scorecard-and-comparison-json",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "city center or close by, max 1,400 per month including bills"
+      },
+      {
+        "name": "commute",
+        "default": "office near the central station, three days a week"
+      },
+      {
+        "name": "dealbreakers",
+        "default": "no pets allowed, visible mold, no washing machine space"
+      },
+      {
+        "name": "household",
+        "default": "two adults, one works from home, a small dog"
+      },
+      {
+        "name": "notes",
+        "default": "paste notes per apartment: address or nickname, rent, deposit, bills included, size, floor, lift, heating type, windows, noise, damp signs, appliances, landlord comments, photos you took"
+      },
+      {
+        "name": "priorities",
+        "default": "commute 25, natural light and quiet 20, total monthly cost 20, condition and damp 15, kitchen and storage 10, outdoor space 10"
+      }
+    ],
+    "snippet": "{ \"role\": \"Practical home-search advisor who helps renters judge apartment viewings with clear, evidence-based scores\", \"task\": \"Turn my notes and photo descriptions from one o"
+  },
+  {
     "id": "opl_c599c0249f60",
     "title": "Rental Lease Clause Review for Tenants (JSON)",
     "category": "AI & Automation",

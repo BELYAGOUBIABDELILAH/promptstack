@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-12T04:21:14.118Z",
+  "last_updated": "2026-12-12T06:21:19.810Z",
   "page": 30,
   "per_page": 100,
-  "total": 3901,
+  "total": 3902,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
@@ -907,6 +907,40 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_84c0e4105ea5.json"
     },
     {
+      "id": "opl_e1518a6e4b58",
+      "slug": "rental-apartment-viewing-scorecard-and-comparison-json",
+      "title": "Rental Apartment Viewing Scorecard and Comparison (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "budget",
+          "default": "city center or close by, max 1,400 per month including bills"
+        },
+        {
+          "name": "commute",
+          "default": "office near the central station, three days a week"
+        },
+        {
+          "name": "dealbreakers",
+          "default": "no pets allowed, visible mold, no washing machine space"
+        },
+        {
+          "name": "household",
+          "default": "two adults, one works from home, a small dog"
+        },
+        {
+          "name": "notes",
+          "default": "paste notes per apartment: address or nickname, rent, deposit, bills included, size, floor, lift, heating type, windows, noise, damp signs, appliances, landlord comments, photos you took"
+        },
+        {
+          "name": "priorities",
+          "default": "commute 25, natural light and quiet 20, total monthly cost 20, condition and damp 15, kitchen and storage 10, outdoor space 10"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e1518a6e4b58.json"
+    },
+    {
       "id": "opl_c599c0249f60",
       "slug": "rental-lease-clause-review-for-tenants-json",
       "title": "Rental Lease Clause Review for Tenants (JSON)",
@@ -1137,15 +1171,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aad3ab13f409.json"
-    },
-    {
-      "id": "opl_43d2da139680",
-      "slug": "research-problems-faced-by-a-user-persona",
-      "title": "Research Problems Faced by a User Persona",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_43d2da139680.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T04:21:14.118Z",
+  "last_updated": "2026-12-12T06:21:19.810Z",
   "page": 39,
   "per_page": 100,
-  "total": 3901,
+  "total": 3902,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_ba4b921b483c",
+      "slug": "watchlist",
+      "title": "watchlist",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ba4b921b483c.json"
+    },
     {
       "id": "opl_256df937b88a",
       "slug": "water-balance-management-platform-design",
@@ -1212,20 +1221,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f36eb0db09cc.json"
-    },
-    {
-      "id": "opl_5f45fcccf1e2",
-      "slug": "untitled-6",
-      "title": "论文降重指南",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "input",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5f45fcccf1e2.json"
     }
   ]
 }
