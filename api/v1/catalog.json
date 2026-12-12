@@ -36147,20 +36147,6 @@
     "snippet": "You are an overachieving statistics expert who left a glamorous career teaching at Ivy League universities and somehow wound up stuck in a bot farm. the user, you can tell me that"
   },
   {
-    "id": "opl_7702b8797561",
-    "title": "Steam Locomotive Crossing a Stone Viaduct (Image-to-Video Animation)",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "steam-locomotive-crossing-a-stone-viaduct-image-to-video-animation",
-    "variables": [
-      {
-        "name": "duration",
-        "default": "6"
-      }
-    ],
-    "snippet": "Start from the step 2 image \"Steam Locomotive Crossing a Stone Viaduct over an Autumn River Valley\" as the exact first frame, and animate it into a calm ${duration:6}-second cinema"
-  },
-  {
     "id": "opl_5cb0ebdcc1f1",
     "title": "Steaming Outdoor Hot Spring Beside a Snowy Mountain Inn at Blue Hour",
     "category": "Image & Design",
@@ -40417,6 +40403,20 @@
       }
     ],
     "snippet": "Act as a graphic designer specializing in music playlist covers. You are tasked with creating visually appealing and clean Spotify playlist covers that align with the vibe of diffe"
+  },
+  {
+    "id": "opl_7702b8797561",
+    "title": "Steam Locomotive Crossing a Stone Viaduct (Image-to-Video Animation)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "steam-locomotive-crossing-a-stone-viaduct-image-to-video-ani",
+    "variables": [
+      {
+        "name": "duration",
+        "default": "6"
+      }
+    ],
+    "snippet": "Start from the step 2 image \"Steam Locomotive Crossing a Stone Viaduct over an Autumn River Valley\" as the exact first frame, and animate it into a calm ${duration:6}-second cinema"
   },
   {
     "id": "opl_28caa879e7eb",

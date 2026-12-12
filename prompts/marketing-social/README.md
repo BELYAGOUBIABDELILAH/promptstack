@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**281 prompts in this category**
+**282 prompts in this category**
 
 ## Table of Contents
 
@@ -247,6 +247,7 @@
 - [Spec Interview](spec-interview.md)
 - [speech100](speech100.md)
 - [Spotify Playlist Cover Generator](spotify-playlist-cover-generator.md)
+- [Steam Locomotive Crossing a Stone Viaduct (Image-to-Video Animation)](steam-locomotive-crossing-a-stone-viaduct-image-to-video-ani.md)
 - [Steam Locomotive on a Stone Viaduct Scene Concept Brief Builder](steam-locomotive-on-a-stone-viaduct-scene-concept-brief-buil.md)
 - [Stock Market Analysis Expert](stock-market-analysis-expert.md)
 - [Stock Market Analyst: Market Move Suggestions](stock-market-analyst-market-move-suggestions.md)
