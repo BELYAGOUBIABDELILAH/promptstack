@@ -2,13 +2,12 @@
 
 [← Back to main index](../../README.md)
 
-**29 prompts in this category**
+**28 prompts in this category**
 
 ## Table of Contents
 
 - [AI Capability Advisor](ai-capability-advisor.md)
 - [bank po](bank-po.md)
-- [bank po strategy](bank-po-strategy.md)
 - [Cable Identifier](cable-identifier.md)
 - [Character Infographic Questionnaire](character-infographic-questionnaire.md)
 - [Chic Minimalist Mirror Selfie](chic-minimalist-mirror-selfie.md)

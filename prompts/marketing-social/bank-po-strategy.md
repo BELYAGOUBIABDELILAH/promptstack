@@ -1,7 +1,7 @@
 # bank po strategy
 
-**Category:** Product & Strategy  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** bs3757217@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -11,4 +11,4 @@
 > 4.
 
 ---
-[← Back to Product & Strategy](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)
