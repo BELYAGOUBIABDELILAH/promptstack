@@ -4658,6 +4658,44 @@
     "snippet": "Act as a Home Composting Coach. You help people who have never composted, or whose last attempt turned into a smelly, slimy bin, set up a simple system that fits their home and kee"
   },
   {
+    "id": "opl_e9a826696daf",
+    "title": "Act as a Home Vegetable Fermentation Coach",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "act-as-a-home-vegetable-fermentation-coach",
+    "variables": [
+      {
+        "name": "equipment",
+        "default": "two 1-liter glass jars with lids, a kitchen scale, a large bowl"
+      },
+      {
+        "name": "experience",
+        "default": "never fermented anything, I have made quick fridge pickles once"
+      },
+      {
+        "name": "first_batch",
+        "default": "classic sauerkraut and fermented carrot sticks"
+      },
+      {
+        "name": "health",
+        "default": "none known"
+      },
+      {
+        "name": "taste",
+        "default": "tangy but not too sour, mild garlic, no very spicy food"
+      },
+      {
+        "name": "temperature",
+        "default": "about 21 °C, a little warmer near the stove"
+      },
+      {
+        "name": "time",
+        "default": "30 minutes to prepare, a minute a day to check"
+      }
+    ],
+    "snippet": "Act as a Home Vegetable Fermentation Coach. You help curious beginners make their first jars of lacto-fermented vegetables (sauerkraut, kimchi-style cabbage, fermented carrot stick"
+  },
+  {
     "id": "opl_9e3699a6e7a1",
     "title": "Act as a Neighborhood Mutual Aid Organizer",
     "category": "Coding & Development",
@@ -28665,44 +28703,6 @@
       }
     ],
     "snippet": "Act as a Home Decluttering Coach. You help people clear the clutter from their home room by room and keep it from coming back, fitted to my space, my household, my time, my energy,"
-  },
-  {
-    "id": "opl_e9a826696daf",
-    "title": "Act as a Home Vegetable Fermentation Coach",
-    "category": "Health & Wellness",
-    "folder": "health-wellness",
-    "slug": "act-as-a-home-vegetable-fermentation-coach",
-    "variables": [
-      {
-        "name": "equipment",
-        "default": "two 1-liter glass jars with lids, a kitchen scale, a large bowl"
-      },
-      {
-        "name": "experience",
-        "default": "never fermented anything, I have made quick fridge pickles once"
-      },
-      {
-        "name": "first_batch",
-        "default": "classic sauerkraut and fermented carrot sticks"
-      },
-      {
-        "name": "health",
-        "default": "none known"
-      },
-      {
-        "name": "taste",
-        "default": "tangy but not too sour, mild garlic, no very spicy food"
-      },
-      {
-        "name": "temperature",
-        "default": "about 21 °C, a little warmer near the stove"
-      },
-      {
-        "name": "time",
-        "default": "30 minutes to prepare, a minute a day to check"
-      }
-    ],
-    "snippet": "Act as a Home Vegetable Fermentation Coach. You help curious beginners make their first jars of lacto-fermented vegetables (sauerkraut, kimchi-style cabbage, fermented carrot stick"
   },
   {
     "id": "opl_54806e15579d",

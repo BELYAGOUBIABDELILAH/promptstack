@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1436 prompts in this category**
+**1437 prompts in this category**
 
 ## Table of Contents
 
@@ -54,6 +54,7 @@
 - [Act as a Game Physics Architect](act-as-a-game-physics-architect.md)
 - [Act as a Home Aquarium Health Troubleshooter](act-as-a-home-aquarium-health-troubleshooter.md)
 - [Act as a Home Composting Coach](act-as-a-home-composting-coach.md)
+- [Act as a Home Vegetable Fermentation Coach](act-as-a-home-vegetable-fermentation-coach.md)
 - [Act as a Neighborhood Mutual Aid Organizer](act-as-a-neighborhood-mutual-aid-organizer.md)
 - [Act as a Patient, Non-Technical Android Studio Guide](act-as-a-patient-non-technical-android-studio-guide.md)
 - [Act as a Procedural Content Generator](act-as-a-procedural-content-generator.md)
