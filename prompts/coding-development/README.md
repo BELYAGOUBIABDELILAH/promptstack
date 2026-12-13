@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1438 prompts in this category**
+**1439 prompts in this category**
 
 ## Table of Contents
 
@@ -495,6 +495,7 @@
 - [Dramatic Digital Painting of a Solitary Figure in a Snowy Landscape](dramatic-digital-painting-of-a-solitary-figure-in-a-snowy-landscape.md)
 - [Drawing App](drawing-app.md)
 - [Driftcraft](driftcraft.md)
+- [Dutch Golden Age Breakfast Still Life with Oysters and a Peeled Lemon](dutch-golden-age-breakfast-still-life-with-oysters-and-a-pee.md)
 - [Dynamic Chinese Fire Horse Celebration](dynamic-chinese-fire-horse-celebration.md)
 - [E COMMERCE WEBSITE](e-commerce-website-4fa58c.md)
 - [Ebru Paper Marbling of Tulips and Hyacinths on a Swirled Indigo Ground](ebru-paper-marbling-of-tulips-and-hyacinths-on-a-swirled-indigo-ground.md)
