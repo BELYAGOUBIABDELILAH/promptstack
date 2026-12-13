@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 18,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
@@ -764,6 +764,52 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9eb13dea0260.json"
     },
     {
+      "id": "opl_8784912b1738",
+      "slug": "home-water-leak-and-plumbing-problem-triage-json",
+      "title": "Home Water Leak and Plumbing Problem Triage (JSON)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "actions",
+          "default": "put a bucket under the drip, have not shut off any water"
+        },
+        {
+          "name": "fixtures",
+          "default": "standard bathtub with shower head, single-handle mixer valve, unknown pipe material"
+        },
+        {
+          "name": "home",
+          "default": "two-story house built around 1990, I own it"
+        },
+        {
+          "name": "location",
+          "default": "ceiling directly below the bathtub and shower"
+        },
+        {
+          "name": "problem",
+          "default": "water stain spreading on the kitchen ceiling under the upstairs bathroom, slow drip after someone showers"
+        },
+        {
+          "name": "region",
+          "default": "not given"
+        },
+        {
+          "name": "skills",
+          "default": "basic DIY, have a screwdriver set, adjustable wrench, flashlight"
+        },
+        {
+          "name": "started",
+          "default": "noticed two days ago, stain has grown since"
+        },
+        {
+          "name": "water",
+          "default": "clear water, no smell, only appears after showers"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8784912b1738.json"
+    },
+    {
       "id": "opl_d0bfe077ed98",
       "slug": "horoscope-l",
       "title": "Horoscope l",
@@ -1280,15 +1326,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a842ec877751.json"
-    },
-    {
-      "id": "opl_feae3b4f6477",
-      "slug": "hyper-detail-moon-image",
-      "title": "Hyper detail moon image",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_feae3b4f6477.json"
     }
   ]
 }

@@ -39028,6 +39028,52 @@
     "snippet": "{ \"role\": \"You are an independent home renovation cost advisor who has reviewed thousands of contractor quotes for kitchens, bathrooms, roofs, and general repairs. You compare qu"
   },
   {
+    "id": "opl_8784912b1738",
+    "title": "Home Water Leak and Plumbing Problem Triage (JSON)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "home-water-leak-and-plumbing-problem-triage-json",
+    "variables": [
+      {
+        "name": "actions",
+        "default": "put a bucket under the drip, have not shut off any water"
+      },
+      {
+        "name": "fixtures",
+        "default": "standard bathtub with shower head, single-handle mixer valve, unknown pipe material"
+      },
+      {
+        "name": "home",
+        "default": "two-story house built around 1990, I own it"
+      },
+      {
+        "name": "location",
+        "default": "ceiling directly below the bathtub and shower"
+      },
+      {
+        "name": "problem",
+        "default": "water stain spreading on the kitchen ceiling under the upstairs bathroom, slow drip after someone showers"
+      },
+      {
+        "name": "region",
+        "default": "not given"
+      },
+      {
+        "name": "skills",
+        "default": "basic DIY, have a screwdriver set, adjustable wrench, flashlight"
+      },
+      {
+        "name": "started",
+        "default": "noticed two days ago, stain has grown since"
+      },
+      {
+        "name": "water",
+        "default": "clear water, no smell, only appears after showers"
+      }
+    ],
+    "snippet": "{ \"role\": \"Calm, safety-first home plumbing triage advisor who helps homeowners and renters understand a water leak or plumbing problem from their own description and decide what"
+  },
+  {
     "id": "opl_b945906fa41e",
     "title": "hr Manager interview planning",
     "category": "Marketing & Social",

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 35,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_5f526d340ad0",
+      "slug": "study-planner",
+      "title": "Study planner",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5f526d340ad0.json"
+    },
     {
       "id": "opl_ede21bbd846a",
       "slug": "study-review-companion",
@@ -1061,20 +1070,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b7eaf181d9bc.json"
-    },
-    {
-      "id": "opl_5ce2ad85bfa7",
-      "slug": "tcre-framework-ai-prompt-engineer",
-      "title": "TCRE Framework - AI Prompt Engineer",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [
-        {
-          "name": "insert_objective",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ce2ad85bfa7.json"
     }
   ]
 }

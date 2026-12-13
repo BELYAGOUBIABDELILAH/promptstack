@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 31,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_5c92d7367097",
+      "slug": "research-documents-for-a-blog-post",
+      "title": "Research Documents for a Blog Post",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5c92d7367097.json"
+    },
     {
       "id": "opl_46bf64197f1e",
       "slug": "research-gap-finder",
@@ -1104,32 +1113,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_27b3ce1a4ec8.json"
-    },
-    {
-      "id": "opl_aa0bf40ae54f",
-      "slug": "scientific-drawing-assistant",
-      "title": "Scientific Drawing Assistant",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "colorScheme",
-          "default": "monochrome"
-        },
-        {
-          "name": "journalGuidelines",
-          "default": null
-        },
-        {
-          "name": "preferredTool",
-          "default": "Illustrator"
-        },
-        {
-          "name": "scientificConcept",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aa0bf40ae54f.json"
     }
   ]
 }

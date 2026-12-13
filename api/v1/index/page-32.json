@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 32,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_aa0bf40ae54f",
+      "slug": "scientific-drawing-assistant",
+      "title": "Scientific Drawing Assistant",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "colorScheme",
+          "default": "monochrome"
+        },
+        {
+          "name": "journalGuidelines",
+          "default": null
+        },
+        {
+          "name": "preferredTool",
+          "default": "Illustrator"
+        },
+        {
+          "name": "scientificConcept",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aa0bf40ae54f.json"
+    },
     {
       "id": "opl_9ff13f495dbd",
       "slug": "scientific-paper-drafting-assistant",
@@ -1281,28 +1307,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_063cf790bc33.json"
-    },
-    {
-      "id": "opl_d21d5a7442cd",
-      "slug": "shop",
-      "title": "shop",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "ideal_buyer",
-          "default": null
-        },
-        {
-          "name": "what_reviewers_complain_about",
-          "default": null
-        },
-        {
-          "name": "what_reviewers_love",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d21d5a7442cd.json"
     }
   ]
 }

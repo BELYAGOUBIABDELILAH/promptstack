@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 34,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_59a72110b787",
+      "slug": "sports-events-weekly-listings-prompt",
+      "title": "Sports Events Weekly Listings Prompt",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_59a72110b787.json"
+    },
     {
       "id": "opl_d0cecdd5bfcc",
       "slug": "sports-research-assistant",
@@ -1169,15 +1178,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ffceb77f0ad2.json"
-    },
-    {
-      "id": "opl_5f526d340ad0",
-      "slug": "study-planner",
-      "title": "Study planner",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5f526d340ad0.json"
     }
   ]
 }

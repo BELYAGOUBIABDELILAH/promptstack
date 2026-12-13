@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 26,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_e469d0d4622f",
+      "slug": "open-source-project-size-comparison",
+      "title": "Open Source Project Size Comparison",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e469d0d4622f.json"
+    },
     {
       "id": "opl_0ed82d7b2172",
       "slug": "open-source-software-finder",
@@ -1077,15 +1086,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_716e5f075e80.json"
-    },
-    {
-      "id": "opl_dbac5719f280",
-      "slug": "personal-trainer",
-      "title": "Personal Trainer",
-      "category": "Health & Wellness",
-      "folder": "health-wellness",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dbac5719f280.json"
     }
   ]
 }

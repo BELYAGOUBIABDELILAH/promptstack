@@ -1,12 +1,42 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 28,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_3bf917ea4cec",
+      "slug": "plc-fault-tracer-from-an-operator-symptom",
+      "title": "PLC Fault Tracer From an Operator Symptom",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "Operator symptom",
+          "default": "Conveyor 3 starts, then drops out after a few seconds"
+        },
+        {
+          "name": "Paste block sources",
+          "default": null
+        },
+        {
+          "name": "Paste I/O list",
+          "default": null
+        },
+        {
+          "name": "Platform and version",
+          "default": null
+        },
+        {
+          "name": "Tag that misbehaves",
+          "default": "the motor run output"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3bf917ea4cec.json"
+    },
     {
       "id": "opl_0347bf4355c5",
       "slug": "plc-program-reader",
@@ -1385,15 +1415,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_badf0fb03bad.json"
-    },
-    {
-      "id": "opl_5c358c0870c7",
-      "slug": "project-management-app-finder",
-      "title": "Project Management App Finder",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5c358c0870c7.json"
     }
   ]
 }

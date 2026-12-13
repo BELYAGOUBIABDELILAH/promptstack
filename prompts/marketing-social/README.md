@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**286 prompts in this category**
+**287 prompts in this category**
 
 ## Table of Contents
 
@@ -133,6 +133,7 @@
 - [High Conversion Cold Email](high-conversion-cold-email.md)
 - [High-Ranking SEO Content Creator](high-ranking-seo-content-creator.md)
 - [Home Renovation Contractor Quote Comparison (JSON)](home-renovation-contractor-quote-comparison-json.md)
+- [Home Water Leak and Plumbing Problem Triage (JSON)](home-water-leak-and-plumbing-problem-triage-json.md)
 - [hr Manager interview planning](hr-manager-interview-planning.md)
 - [Hyperrealistic Food Photo Creator](hyperrealistic-food-photo-creator.md)
 - [Hyperrealistic Food Video Creator](hyperrealistic-food-video-creator.md)

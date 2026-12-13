@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 30,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_54407202250c",
+      "slug": "quoter",
+      "title": "Quoter",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_54407202250c.json"
+    },
     {
       "id": "opl_e9b0d210c4bb",
       "slug": "qwen-3-7-analyse-and-assess-with-pros-and-cons-the-promptsch",
@@ -1167,15 +1176,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_05f75d1f377a.json"
-    },
-    {
-      "id": "opl_5c92d7367097",
-      "slug": "research-documents-for-a-blog-post",
-      "title": "Research Documents for a Blog Post",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5c92d7367097.json"
     }
   ]
 }

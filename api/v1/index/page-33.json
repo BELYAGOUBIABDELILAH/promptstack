@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 33,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_d21d5a7442cd",
+      "slug": "shop",
+      "title": "shop",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "ideal_buyer",
+          "default": null
+        },
+        {
+          "name": "what_reviewers_complain_about",
+          "default": null
+        },
+        {
+          "name": "what_reviewers_love",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d21d5a7442cd.json"
+    },
     {
       "id": "opl_cd0486ec5d66",
       "slug": "shopping-list-generator-non-food",
@@ -1088,15 +1110,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5aa48f7c5f82.json"
-    },
-    {
-      "id": "opl_59a72110b787",
-      "slug": "sports-events-weekly-listings-prompt",
-      "title": "Sports Events Weekly Listings Prompt",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_59a72110b787.json"
     }
   ]
 }

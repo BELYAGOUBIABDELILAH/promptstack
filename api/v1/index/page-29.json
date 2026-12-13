@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 29,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_5c358c0870c7",
+      "slug": "project-management-app-finder",
+      "title": "Project Management App Finder",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5c358c0870c7.json"
+    },
     {
       "id": "opl_89ba0d2aef85",
       "slug": "project-manager",
@@ -1136,15 +1145,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_25ed4ed275e8.json"
-    },
-    {
-      "id": "opl_54407202250c",
-      "slug": "quoter",
-      "title": "Quoter",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_54407202250c.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 27,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_dbac5719f280",
+      "slug": "personal-trainer",
+      "title": "Personal Trainer",
+      "category": "Health & Wellness",
+      "folder": "health-wellness",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dbac5719f280.json"
+    },
     {
       "id": "opl_7aaa44b903db",
       "slug": "personality-analyst",
@@ -1172,36 +1181,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_404365968427.json"
-    },
-    {
-      "id": "opl_3bf917ea4cec",
-      "slug": "plc-fault-tracer-from-an-operator-symptom",
-      "title": "PLC Fault Tracer From an Operator Symptom",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "Operator symptom",
-          "default": "Conveyor 3 starts, then drops out after a few seconds"
-        },
-        {
-          "name": "Paste block sources",
-          "default": null
-        },
-        {
-          "name": "Paste I/O list",
-          "default": null
-        },
-        {
-          "name": "Platform and version",
-          "default": null
-        },
-        {
-          "name": "Tag that misbehaves",
-          "default": "the motor run output"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3bf917ea4cec.json"
     }
   ]
 }

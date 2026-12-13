@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T15:21:13.888Z",
+  "last_updated": "2026-12-13T16:21:02.903Z",
   "page": 25,
   "per_page": 100,
-  "total": 3906,
+  "total": 3907,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_ffc72ffb7ebc",
+      "slug": "nature",
+      "title": "Nature",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ffc72ffb7ebc.json"
+    },
     {
       "id": "opl_9db571502ee7",
       "slug": "navigate-large-codebase-quickly",
@@ -1114,15 +1123,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e4be92f4244b.json"
-    },
-    {
-      "id": "opl_e469d0d4622f",
-      "slug": "open-source-project-size-comparison",
-      "title": "Open Source Project Size Comparison",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e469d0d4622f.json"
     }
   ]
 }
