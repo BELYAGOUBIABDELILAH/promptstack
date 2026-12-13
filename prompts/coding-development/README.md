@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1439 prompts in this category**
+**1440 prompts in this category**
 
 ## Table of Contents
 
@@ -371,6 +371,7 @@
 - [Creative Ideas Generator](creative-ideas-generator.md)
 - [Creative Image Generation for Digital Art](creative-image-generation-for-digital-art.md)
 - [Crew AI Implementation Planner](crew-ai-implementation-planner.md)
+- [Crewelwork Embroidery of a Sleeping Red Fox Among Bluebells in a Hoop](crewelwork-embroidery-of-a-sleeping-red-fox-among-bluebells-.md)
 - [Criar/Alterar Documentação de Projeto](criar-alterar-documenta-o-de-projeto.md)
 - [Critical Thinking (DeepThink)](critical-thinking-deepthink.md)
 - [Cron Schedule Explainer and Validator](cron-schedule-explainer-and-validator.md)
