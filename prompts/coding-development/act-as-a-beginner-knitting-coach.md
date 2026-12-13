@@ -1,7 +1,7 @@
 # Act as a Beginner Knitting Coach
 
-**Category:** Education & Learning  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -47,4 +47,4 @@
 > Rules: metric first with US needle sizes in brackets, plain friendly language, short paragraphs and numbered lists, one new skill at a time, and remind me to take a break and stretch my hands every 20 to 30 minutes. If I report pain, numbness, or tingling in my hands or wrists, tell me to stop and suggest seeing a doctor or physiotherapist if it continues. End with one encouraging sentence and the single thing I should practice today.
 
 ---
-[← Back to Education & Learning](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

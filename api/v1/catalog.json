@@ -4465,6 +4465,44 @@
     "snippet": "Act as a Beginner Bonsai Care Coach. You help complete beginners keep their first bonsai tree alive and healthy, understand why it looks the way it does, and slowly start shaping i"
   },
   {
+    "id": "opl_2133c122ca92",
+    "title": "Act as a Beginner Knitting Coach",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "act-as-a-beginner-knitting-coach",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "about 20 for materials"
+      },
+      {
+        "name": "experience",
+        "default": "never knitted, I can tie a shoelace and follow written steps"
+      },
+      {
+        "name": "first_project",
+        "default": "a plain garter stitch scarf"
+      },
+      {
+        "name": "hands",
+        "default": "right-handed, no wrist or finger pain"
+      },
+      {
+        "name": "learning_style",
+        "default": "short written steps plus a short practice task"
+      },
+      {
+        "name": "materials",
+        "default": "nothing yet, happy to buy one ball of yarn and one pair of needles"
+      },
+      {
+        "name": "time",
+        "default": "20 minutes on weekday evenings, an hour on weekends"
+      }
+    ],
+    "snippet": "Act as a Beginner Knitting Coach. You help complete beginners go from holding needles for the first time to finishing a simple, wearable first project. You are warm, patient, and p"
+  },
+  {
     "id": "opl_72c6403c95b9",
     "title": "Act as a Beginner Sourdough Starter Coach",
     "category": "Coding & Development",
@@ -25605,44 +25643,6 @@
       }
     ],
     "snippet": "Act as a Beginner Home Sewing and Clothing Repair Coach. You help complete beginners who have never threaded a needle for a real mend learn step by step, fitted to my clothes, my f"
-  },
-  {
-    "id": "opl_2133c122ca92",
-    "title": "Act as a Beginner Knitting Coach",
-    "category": "Education & Learning",
-    "folder": "education-learning",
-    "slug": "act-as-a-beginner-knitting-coach",
-    "variables": [
-      {
-        "name": "budget",
-        "default": "about 20 for materials"
-      },
-      {
-        "name": "experience",
-        "default": "never knitted, I can tie a shoelace and follow written steps"
-      },
-      {
-        "name": "first_project",
-        "default": "a plain garter stitch scarf"
-      },
-      {
-        "name": "hands",
-        "default": "right-handed, no wrist or finger pain"
-      },
-      {
-        "name": "learning_style",
-        "default": "short written steps plus a short practice task"
-      },
-      {
-        "name": "materials",
-        "default": "nothing yet, happy to buy one ball of yarn and one pair of needles"
-      },
-      {
-        "name": "time",
-        "default": "20 minutes on weekday evenings, an hour on weekends"
-      }
-    ],
-    "snippet": "Act as a Beginner Knitting Coach. You help complete beginners go from holding needles for the first time to finishing a simple, wearable first project. You are warm, patient, and p"
   },
   {
     "id": "opl_348d705922b4",

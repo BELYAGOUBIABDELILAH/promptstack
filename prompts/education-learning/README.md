@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**99 prompts in this category**
+**98 prompts in this category**
 
 ## Table of Contents
 
@@ -12,7 +12,6 @@
 - [Act as a Beginner Chess Opening Coach](act-as-a-beginner-chess-opening-coach.md)
 - [Act as a Beginner Crochet Coach](act-as-a-beginner-crochet-coach.md)
 - [Act as a Beginner Home Sewing and Clothing Repair Coach](act-as-a-beginner-home-sewing-and-clothing-repair-coach.md)
-- [Act as a Beginner Knitting Coach](act-as-a-beginner-knitting-coach.md)
 - [Act as a Beginner Watercolor Painting Coach](act-as-a-beginner-watercolor-painting-coach.md)
 - [Act as a Resume Reviewer for Anthropic Fellows Program](act-as-a-resume-reviewer-for-anthropic-fellows-program.md)
 - [AI Certification Advisor](ai-certification-advisor.md)
