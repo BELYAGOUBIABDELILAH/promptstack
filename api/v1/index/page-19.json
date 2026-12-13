@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 19,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_7dba5e60a652",
+      "slug": "hyper-realistic-marvel-comic-fusion-image-generation",
+      "title": "Hyper-Realistic Marvel Comic Fusion Image Generation",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7dba5e60a652.json"
+    },
     {
       "id": "opl_ced657aa3d51",
       "slug": "hyperrealistic-food-photo-creator",
@@ -1198,15 +1207,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_71819a84070f.json"
-    },
-    {
-      "id": "opl_e6dcd676c18b",
-      "slug": "internal-knowledge-base-writer",
-      "title": "Internal Knowledge Base Writer",
-      "category": "Documentation",
-      "folder": "documentation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e6dcd676c18b.json"
     }
   ]
 }

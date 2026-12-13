@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 34,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_483182b74fdf",
+      "slug": "spotify-vibe",
+      "title": "Spotify Vibe",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_483182b74fdf.json"
+    },
     {
       "id": "opl_f9e76b2408c2",
       "slug": "sprezzatura",
@@ -1178,15 +1187,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b089eff768ec.json"
-    },
-    {
-      "id": "opl_56cd46910eea",
-      "slug": "style-guide-conformity-checker",
-      "title": "Style Guide Conformity Checker",
-      "category": "Documentation",
-      "folder": "documentation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_56cd46910eea.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 21,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_bc2f057dba8c",
+      "slug": "jupyter-notebook-taste",
+      "title": "Jupyter Notebook taste",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc2f057dba8c.json"
+    },
     {
       "id": "opl_a1303328a2ac",
       "slug": "jwt-token-inspector",
@@ -1319,15 +1328,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c8eb310bead8.json"
-    },
-    {
-      "id": "opl_97ba8ea3841a",
-      "slug": "linux-distros-head-to-head",
-      "title": "Linux Distros Head To Head",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97ba8ea3841a.json"
     }
   ]
 }

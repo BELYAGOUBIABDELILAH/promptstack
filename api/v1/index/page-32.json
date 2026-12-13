@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 32,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_6e82f92f5b72",
+      "slug": "scope-of-service-outliner-sla",
+      "title": "Scope Of Service Outliner (SLA)",
+      "category": "Documentation",
+      "folder": "documentation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e82f92f5b72.json"
+    },
     {
       "id": "opl_b40c6e4a8fab",
       "slug": "scratchboard-illustration-of-a-barn-owl-in-a-moonlit-barn",
@@ -1220,15 +1229,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3e7755133515.json"
-    },
-    {
-      "id": "opl_9df02b723891",
-      "slug": "showcase-top-repositories",
-      "title": "Showcase Top Repositories",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9df02b723891.json"
     }
   ]
 }

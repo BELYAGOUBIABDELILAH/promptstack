@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 39,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_f2ea78b34014",
+      "slug": "wary-bear-in-a-hostile-woodland",
+      "title": "Wary Bear in a Hostile Woodland",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f2ea78b34014.json"
+    },
     {
       "id": "opl_ba4b921b483c",
       "slug": "watchlist",
@@ -1199,28 +1208,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ed3955766c66.json"
-    },
-    {
-      "id": "opl_f36eb0db09cc",
-      "slug": "untitled-5",
-      "title": "自动写作、图片生成与发布工具",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "length",
-          "default": "500-1000"
-        },
-        {
-          "name": "platform",
-          "default": null
-        },
-        {
-          "name": "topic",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f36eb0db09cc.json"
     }
   ]
 }

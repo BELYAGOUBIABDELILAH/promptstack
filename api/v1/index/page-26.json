@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 26,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_83f48bc8189d",
+      "slug": "openai-create-plan-skill",
+      "title": "OpenAI Create Plan Skill",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_83f48bc8189d.json"
+    },
     {
       "id": "opl_f1bf92d0669c",
       "slug": "openapi-api-finder",
@@ -1072,15 +1081,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d97491f33a37.json"
-    },
-    {
-      "id": "opl_9dc91723c120",
-      "slug": "personalized-digital-avatar-generator",
-      "title": "Personalized Digital Avatar Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9dc91723c120.json"
     }
   ]
 }

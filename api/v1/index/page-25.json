@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 25,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_f8e831bd97f8",
+      "slug": "needle-felted-wool-red-panda-on-a-mossy-branch",
+      "title": "Needle-Felted Wool Red Panda on a Mossy Branch",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f8e831bd97f8.json"
+    },
     {
       "id": "opl_6b3941ff33dc",
       "slug": "neo4j-helper",
@@ -1119,15 +1128,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_61f9bb84d1cb.json"
-    },
-    {
-      "id": "opl_83f48bc8189d",
-      "slug": "openai-create-plan-skill",
-      "title": "OpenAI Create Plan Skill",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_83f48bc8189d.json"
     }
   ]
 }

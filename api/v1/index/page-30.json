@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 30,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_bb372e063446",
+      "slug": "rag-and-vector-storage-consultant",
+      "title": "RAG And Vector Storage Consultant",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bb372e063446.json"
+    },
     {
       "id": "opl_32df1a87c7a7",
       "slug": "rag-embedding-advisor",
@@ -1162,15 +1171,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4574a14644bc.json"
-    },
-    {
-      "id": "opl_aad3ab13f409",
-      "slug": "research-paper-feature-diagram",
-      "title": "Research Paper Feature Diagram",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aad3ab13f409.json"
     }
   ]
 }

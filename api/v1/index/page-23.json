@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 23,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_90bf160fbec3",
+      "slug": "map",
+      "title": "MAP",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_90bf160fbec3.json"
+    },
     {
       "id": "opl_ede33433eeff",
       "slug": "map-component-dependencies",
@@ -1141,15 +1150,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_835166ad7289.json"
-    },
-    {
-      "id": "opl_877352dcca09",
-      "slug": "minimal-studio-portrait",
-      "title": "Minimal Studio Portrait — باشه، هرچی تو بگی",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_877352dcca09.json"
     }
   ]
 }

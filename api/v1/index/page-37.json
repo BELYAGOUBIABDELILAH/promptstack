@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 37,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_6d182c1d2b3c",
+      "slug": "time-layer-photography",
+      "title": "Time Layer Photography",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "era1",
+          "default": "1890s sepia Ottoman period"
+        },
+        {
+          "name": "era2",
+          "default": "1960s faded color"
+        },
+        {
+          "name": "era3",
+          "default": "present day digital clarity"
+        },
+        {
+          "name": "location",
+          "default": "Galata Tower, Istanbul"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d182c1d2b3c.json"
+    },
     {
       "id": "opl_10bd59da3f51",
       "slug": "time-management-and-calculating-for-my-employees-to-be-signe",
@@ -1145,15 +1171,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eaa80c412019.json"
-    },
-    {
-      "id": "opl_f9c137f76e03",
-      "slug": "ultrathinker",
-      "title": "Ultrathinker",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f9c137f76e03.json"
     }
   ]
 }

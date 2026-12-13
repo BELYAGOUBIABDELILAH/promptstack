@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 27,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_9dc91723c120",
+      "slug": "personalized-digital-avatar-generator",
+      "title": "Personalized Digital Avatar Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9dc91723c120.json"
+    },
     {
       "id": "opl_158857fdb1c4",
       "slug": "personalized-exam-preparation-tutor",
@@ -1210,108 +1219,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e6bdbb8ce13.json"
-    },
-    {
-      "id": "opl_bc879dbe039e",
-      "slug": "podcast-show-notes-structurer",
-      "title": "Podcast Show Notes Structurer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "call_to_action",
-          "default": null
-        },
-        {
-          "name": "chapter_1",
-          "default": null
-        },
-        {
-          "name": "chapter_2",
-          "default": null
-        },
-        {
-          "name": "duration",
-          "default": null
-        },
-        {
-          "name": "episode_number",
-          "default": null
-        },
-        {
-          "name": "episode_title",
-          "default": null
-        },
-        {
-          "name": "full_summary_paragraph",
-          "default": null
-        },
-        {
-          "name": "guest_bio",
-          "default": null
-        },
-        {
-          "name": "guest_name",
-          "default": null
-        },
-        {
-          "name": "host",
-          "default": null
-        },
-        {
-          "name": "music_credit",
-          "default": null
-        },
-        {
-          "name": "offset",
-          "default": null
-        },
-        {
-          "name": "platform",
-          "default": null
-        },
-        {
-          "name": "post_with_quote_or_takeaway",
-          "default": null
-        },
-        {
-          "name": "preview_summary_two_sentences",
-          "default": null
-        },
-        {
-          "name": "producer",
-          "default": null
-        },
-        {
-          "name": "quote",
-          "default": null
-        },
-        {
-          "name": "resource",
-          "default": null
-        },
-        {
-          "name": "show_name",
-          "default": null
-        },
-        {
-          "name": "speaker",
-          "default": null
-        },
-        {
-          "name": "sponsor_disclosure",
-          "default": null
-        },
-        {
-          "name": "time",
-          "default": null
-        },
-        {
-          "name": "url_or_check",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc879dbe039e.json"
     }
   ]
 }

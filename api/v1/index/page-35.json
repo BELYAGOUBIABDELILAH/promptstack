@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 35,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_56cd46910eea",
+      "slug": "style-guide-conformity-checker",
+      "title": "Style Guide Conformity Checker",
+      "category": "Documentation",
+      "folder": "documentation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_56cd46910eea.json"
+    },
     {
       "id": "opl_d1fe27250ac8",
       "slug": "stylelint-plugin-author",
@@ -1048,15 +1057,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e5d81b2b7d0e.json"
-    },
-    {
-      "id": "opl_9fa7dba03d5b",
-      "slug": "team-proposal-for-conference-event",
-      "title": "Team Proposal for Conference Event",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9fa7dba03d5b.json"
     }
   ]
 }

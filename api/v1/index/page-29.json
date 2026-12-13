@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 29,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_4ad9a427ef30",
+      "slug": "project-name-ideator",
+      "title": "Project Name Ideator",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ad9a427ef30.json"
+    },
     {
       "id": "opl_8255d2fd2f45",
       "slug": "project-pivot-advisor",
@@ -1141,15 +1150,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c8d1e2d16c6d.json"
-    },
-    {
-      "id": "opl_bb372e063446",
-      "slug": "rag-and-vector-storage-consultant",
-      "title": "RAG And Vector Storage Consultant",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bb372e063446.json"
     }
   ]
 }

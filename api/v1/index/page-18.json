@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 18,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
@@ -618,6 +618,48 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7fcc858b3a24.json"
     },
     {
+      "id": "opl_2a29238d67a3",
+      "slug": "home-office-desk-ergonomics-assessment-json",
+      "title": "Home Office Desk Ergonomics Assessment (JSON)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "budget",
+          "default": "up to 80 for changes, prefer reusing what I have"
+        },
+        {
+          "name": "chair",
+          "default": "dining chair without armrests, seat height 46 cm, no lumbar support"
+        },
+        {
+          "name": "desk",
+          "default": "fixed kitchen table, height 76 cm"
+        },
+        {
+          "name": "devices",
+          "default": "15-inch laptop on the table, no external monitor, built-in keyboard and trackpad"
+        },
+        {
+          "name": "discomfort",
+          "default": "neck stiffness by the afternoon, tingling right wrist after long days, lower back ache"
+        },
+        {
+          "name": "measurements",
+          "default": "height 172 cm, seated elbow height above floor 66 cm, eye height seated 118 cm"
+        },
+        {
+          "name": "room",
+          "default": "window directly behind the screen, ceiling light only, quiet room"
+        },
+        {
+          "name": "work_pattern",
+          "default": "remote software support, about 8 hours a day, mostly typing and reading"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2a29238d67a3.json"
+    },
+    {
       "id": "opl_ce6cf56a1c75",
       "slug": "home-preparedness-expert",
       "title": "Home Preparedness Expert",
@@ -1190,15 +1232,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c05d7309658a.json"
-    },
-    {
-      "id": "opl_7dba5e60a652",
-      "slug": "hyper-realistic-marvel-comic-fusion-image-generation",
-      "title": "Hyper-Realistic Marvel Comic Fusion Image Generation",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7dba5e60a652.json"
     }
   ]
 }

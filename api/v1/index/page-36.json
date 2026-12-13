@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 36,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_9fa7dba03d5b",
+      "slug": "team-proposal-for-conference-event",
+      "title": "Team Proposal for Conference Event",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9fa7dba03d5b.json"
+    },
     {
       "id": "opl_5bb5bb62879e",
       "slug": "tech-career-pathfinder",
@@ -967,32 +976,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c43da9d3f3e8.json"
-    },
-    {
-      "id": "opl_6d182c1d2b3c",
-      "slug": "time-layer-photography",
-      "title": "Time Layer Photography",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "era1",
-          "default": "1890s sepia Ottoman period"
-        },
-        {
-          "name": "era2",
-          "default": "1960s faded color"
-        },
-        {
-          "name": "era3",
-          "default": "present day digital clarity"
-        },
-        {
-          "name": "location",
-          "default": "Galata Tower, Istanbul"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6d182c1d2b3c.json"
     }
   ]
 }

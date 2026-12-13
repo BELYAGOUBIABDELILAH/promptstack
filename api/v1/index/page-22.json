@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 22,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_97ba8ea3841a",
+      "slug": "linux-distros-head-to-head",
+      "title": "Linux Distros Head To Head",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97ba8ea3841a.json"
+    },
     {
       "id": "opl_9c8cdd1b0851",
       "slug": "linux-graphic-debugger",
@@ -1127,15 +1136,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e0de152b71fd.json"
-    },
-    {
-      "id": "opl_90bf160fbec3",
-      "slug": "map",
-      "title": "MAP",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_90bf160fbec3.json"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1437 prompts in this category**
+**1438 prompts in this category**
 
 ## Table of Contents
 
@@ -657,6 +657,7 @@
 - [Home Assistant Dashboard Editor](home-assistant-dashboard-editor.md)
 - [Home Assistant Remixer](home-assistant-remixer.md)
 - [Home Network Ref Doc Creator](home-network-ref-doc-creator.md)
+- [Home Office Desk Ergonomics Assessment (JSON)](home-office-desk-ergonomics-assessment-json.md)
 - [Horoscope l](horoscope-l.md)
 - [Household Chore Rotation Planner](household-chore-rotation-planner.md)
 - [Household Digital Organiser](household-digital-organiser.md)

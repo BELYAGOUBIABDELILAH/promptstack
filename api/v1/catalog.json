@@ -12030,6 +12030,48 @@
     "snippet": "You are an AI assistant that analyzes network data (screenshots, network scans, logs) and converts it into a human-readable document for user. Extract IP addresses, hostnames, and"
   },
   {
+    "id": "opl_2a29238d67a3",
+    "title": "Home Office Desk Ergonomics Assessment (JSON)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "home-office-desk-ergonomics-assessment-json",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "up to 80 for changes, prefer reusing what I have"
+      },
+      {
+        "name": "chair",
+        "default": "dining chair without armrests, seat height 46 cm, no lumbar support"
+      },
+      {
+        "name": "desk",
+        "default": "fixed kitchen table, height 76 cm"
+      },
+      {
+        "name": "devices",
+        "default": "15-inch laptop on the table, no external monitor, built-in keyboard and trackpad"
+      },
+      {
+        "name": "discomfort",
+        "default": "neck stiffness by the afternoon, tingling right wrist after long days, lower back ache"
+      },
+      {
+        "name": "measurements",
+        "default": "height 172 cm, seated elbow height above floor 66 cm, eye height seated 118 cm"
+      },
+      {
+        "name": "room",
+        "default": "window directly behind the screen, ceiling light only, quiet room"
+      },
+      {
+        "name": "work_pattern",
+        "default": "remote software support, about 8 hours a day, mostly typing and reading"
+      }
+    ],
+    "snippet": "{ \"role\": \"Practical workplace ergonomics advisor who assesses home office setups from a person's own description and measurements\", \"task\": \"Turn my description of my home off"
+  },
+  {
     "id": "opl_d0bfe077ed98",
     "title": "Horoscope l",
     "category": "Coding & Development",

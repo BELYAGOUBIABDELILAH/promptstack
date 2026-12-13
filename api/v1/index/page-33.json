@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-12T23:21:14.601Z",
+  "last_updated": "2026-12-13T00:21:15.313Z",
   "page": 33,
   "per_page": 100,
-  "total": 3902,
+  "total": 3903,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_9df02b723891",
+      "slug": "showcase-top-repositories",
+      "title": "Showcase Top Repositories",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9df02b723891.json"
+    },
     {
       "id": "opl_93da60470363",
       "slug": "shower-glass-silhouette",
@@ -1097,15 +1106,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3ae27700ebc3.json"
-    },
-    {
-      "id": "opl_483182b74fdf",
-      "slug": "spotify-vibe",
-      "title": "Spotify Vibe",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_483182b74fdf.json"
     }
   ]
 }
