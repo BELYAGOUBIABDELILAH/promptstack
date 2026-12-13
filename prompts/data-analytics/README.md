@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**296 prompts in this category**
+**295 prompts in this category**
 
 ## Table of Contents
 
@@ -92,7 +92,6 @@
 - [Data Analysis Dashboard](data-analysis-dashboard.md)
 - [Data Clustering Assistant (Entity Grouping)](data-clustering-assistant-entity-grouping.md)
 - [Data Dashboards Info](data-dashboards-info.md)
-- [Data Pipeline taste](data-pipeline-taste.md)
 - [Data Pipeline Testing Agent](data-pipeline-testing-agent.md)
 - [Data Scientist](data-scientist.md)
 - [Data Source Scout](data-source-scout.md)

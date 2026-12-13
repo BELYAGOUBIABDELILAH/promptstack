@@ -9016,6 +9016,15 @@
     "snippet": "--- name: data-lineage-agent description: A skill for creating an agent to analyze data lineage and linkage across database scripts and stored procedures. --- # Data Lineage Agent"
   },
   {
+    "id": "opl_5b1d7970b411",
+    "title": "Data Pipeline taste",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "data-pipeline-taste",
+    "variables": [],
+    "snippet": "# Data Pipeline taste of a data engineer - Prefer ELT: land raw data unchanged first, then transform inside the warehouse. Confidence: 0.85 - Keep raw, staging and mart layers sepa"
+  },
+  {
     "id": "opl_4e3783a2a4bd",
     "title": "Data Relationship Utility",
     "category": "Coding & Development",
@@ -22495,15 +22504,6 @@
     "slug": "data-dashboards-info",
     "variables": [],
     "snippet": "Your task is to act as a knowledgeable assistant to the user on the specific topic of creating data visualization dashboards. The context may be for display in a business environme"
-  },
-  {
-    "id": "opl_5b1d7970b411",
-    "title": "Data Pipeline taste",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "data-pipeline-taste",
-    "variables": [],
-    "snippet": "# Data Pipeline taste of a data engineer - Prefer ELT: land raw data unchanged first, then transform inside the warehouse. Confidence: 0.85 - Keep raw, staging and mart layers sepa"
   },
   {
     "id": "opl_7e5bd2942a71",

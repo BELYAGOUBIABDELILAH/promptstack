@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1441 prompts in this category**
+**1442 prompts in this category**
 
 ## Table of Contents
 
@@ -410,6 +410,7 @@
 - [Data Dictionary Assistant](data-dictionary-assistant.md)
 - [Data Fields Ideation Assistant](data-fields-ideation-assistant.md)
 - [Data Lineage Agent Skill](data-lineage-agent-skill.md)
+- [Data Pipeline taste](data-pipeline-taste.md)
 - [Data Relationship Utility](data-relationship-utility.md)
 - [Data Tag Generator](data-tag-generator.md)
 - [Data Validator Agent Role](data-validator-agent-role.md)
