@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**295 prompts in this category**
+**294 prompts in this category**
 
 ## Table of Contents
 
@@ -160,7 +160,6 @@
 - [Israel Shopping Assistant 2](israel-shopping-assistant-2.md)
 - [Issue Brief Generator](issue-brief-generator.md)
 - [Issue Closure Rate Comparison](issue-closure-rate-comparison.md)
-- [Jetpack Compose Android App taste](jetpack-compose-android-app-taste.md)
 - [JSON Schema To Markdown Table](json-schema-to-markdown-table.md)
 - [Jupyter Notebook taste](jupyter-notebook-taste.md)
 - [Kafka Streaming taste](kafka-streaming-taste.md)

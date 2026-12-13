@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1442 prompts in this category**
+**1443 prompts in this category**
 
 ## Table of Contents
 
@@ -733,6 +733,7 @@
 - [JavaScript Console](javascript-console.md)
 - [Javascript Help](javascript-help.md)
 - [Jet Lag Sleep Shift Planner](jet-lag-sleep-shift-planner.md)
+- [Jetpack Compose Android App taste](jetpack-compose-android-app-taste.md)
 - [Job "EOI" Email Generator](job-eoi-email-generator.md)
 - [Job and Internship Tracker for Google Sheets](job-and-internship-tracker-for-google-sheets.md)
 - [Job Fit](job-fit.md)
