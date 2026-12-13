@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**288 prompts in this category**
+**289 prompts in this category**
 
 ## Table of Contents
 
@@ -152,6 +152,7 @@
 - [Kakashi](kakashi.md)
 - [Kids Birthday Party Plan Builder (YAML)](kids-birthday-party-plan-builder-yaml.md)
 - [Landing Page Vibe Coding](landing-page-vibe-coding.md)
+- [Lantern-Lit Old Town River with a Roofed Footbridge and a Rowboat at Dusk](lantern-lit-old-town-river-with-a-roofed-footbridge-and-a-ro.md)
 - [Lead Gen Platform Advice](lead-gen-platform-advice.md)
 - [Legal AI Amplifier](legal-ai-amplifier.md)
 - [Legebdary Exploded View Prompt For nanobanana](legebdary-exploded-view-prompt-for-nanobanana.md)
