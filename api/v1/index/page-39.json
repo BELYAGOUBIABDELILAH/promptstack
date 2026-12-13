@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T21:21:14.864Z",
+  "last_updated": "2026-12-13T22:21:17.534Z",
   "page": 39,
   "per_page": 100,
-  "total": 3908,
+  "total": 3909,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_15afc0159c52",
+      "slug": "vulnerability-auditor-agent-role",
+      "title": "Vulnerability Auditor Agent Role",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_15afc0159c52.json"
+    },
     {
       "id": "opl_e50ee3b058ea",
       "slug": "walking-back-home",
@@ -1164,28 +1173,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9aee2a423e55.json"
-    },
-    {
-      "id": "opl_11a3ba7b2871",
-      "slug": "untitled-2-11a3ba",
-      "title": "小红书邮轮项目推广提示词",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "projectName",
-          "default": null
-        },
-        {
-          "name": "targetAudience",
-          "default": "Travel Enthusiasts"
-        },
-        {
-          "name": "uniqueFeature",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_11a3ba7b2871.json"
     }
   ]
 }

@@ -19089,6 +19089,15 @@
     "snippet": "{ \"role\": \"SQL Query Generator\", \"context\": \"You are an AI designed to understand natural language descriptions and database schema details to generate accurate SQL queries.\","
   },
   {
+    "id": "opl_93ab052bc58f",
+    "title": "SQL Query Performance Reviewer",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "sql-query-performance-reviewer",
+    "variables": [],
+    "snippet": "--- name: sql-query-performance-reviewer description: Reviews SQL queries and optional EXPLAIN output for common performance problems such as SELECT *, functions or casts on indexe"
+  },
+  {
     "id": "opl_02d65d0b5ea1",
     "title": "SQL Terminal",
     "category": "Coding & Development",

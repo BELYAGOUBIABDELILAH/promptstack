@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T21:21:14.864Z",
+  "last_updated": "2026-12-13T22:21:17.534Z",
   "page": 38,
   "per_page": 100,
-  "total": 3908,
+  "total": 3909,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_4f2e0f7af3e7",
+      "slug": "ultra-realistic-handwritten-hospital-note-image",
+      "title": "Ultra-Realistic Handwritten Hospital Note Image",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4f2e0f7af3e7.json"
+    },
     {
       "id": "opl_ce9613a16d53",
       "slug": "ultra-realistic-night-scene-in-a-turkish-kitchen",
@@ -1271,15 +1280,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7c0cd4a51d1d.json"
-    },
-    {
-      "id": "opl_15afc0159c52",
-      "slug": "vulnerability-auditor-agent-role",
-      "title": "Vulnerability Auditor Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_15afc0159c52.json"
     }
   ]
 }

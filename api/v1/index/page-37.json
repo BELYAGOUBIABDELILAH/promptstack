@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T21:21:14.864Z",
+  "last_updated": "2026-12-13T22:21:17.534Z",
   "page": 37,
   "per_page": 100,
-  "total": 3908,
+  "total": 3909,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_20882e97c59c",
+      "slug": "tic-tac-toe-game",
+      "title": "Tic-Tac-Toe Game",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_20882e97c59c.json"
+    },
     {
       "id": "opl_90be54191b8d",
       "slug": "ticket-to-pr",
@@ -1162,15 +1171,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_96fb5f51dcb8.json"
-    },
-    {
-      "id": "opl_4f2e0f7af3e7",
-      "slug": "ultra-realistic-handwritten-hospital-note-image",
-      "title": "Ultra-Realistic Handwritten Hospital Note Image",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4f2e0f7af3e7.json"
     }
   ]
 }
