@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 24,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_af2e8beee874",
+      "slug": "miniature-world-inside-a-vintage-pocket-watch",
+      "title": "Miniature World Inside a Vintage Pocket Watch",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "aspect_ratio",
+          "default": "16:9"
+        },
+        {
+          "name": "scene",
+          "default": "a misty alpine valley with a winding river, pine forests and a little stone village"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_af2e8beee874.json"
+    },
     {
       "id": "opl_835166ad7289",
       "slug": "minimal-studio-iphone-candid-pro-quality-but-awkward-framing",
@@ -1024,15 +1042,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9db571502ee7.json"
-    },
-    {
-      "id": "opl_565f0bd783b4",
-      "slug": "nbx",
-      "title": "NBX",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_565f0bd783b4.json"
     }
   ]
 }

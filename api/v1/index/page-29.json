@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 29,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_5723ca04a8a4",
+      "slug": "project-marketing",
+      "title": "project marketing",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5723ca04a8a4.json"
+    },
     {
       "id": "opl_830a807b1bbd",
       "slug": "project-name-and-title-generator",
@@ -1136,15 +1145,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e9b0d210c4bb.json"
-    },
-    {
-      "id": "opl_226f87d1647d",
-      "slug": "r-programming-interpreter",
-      "title": "R Programming Interpreter",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_226f87d1647d.json"
     }
   ]
 }

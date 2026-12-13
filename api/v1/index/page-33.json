@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 33,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_fb37fb995c83",
+      "slug": "shortcut-key-creation-assistant",
+      "title": "Shortcut Key Creation Assistant",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fb37fb995c83.json"
+    },
     {
       "id": "opl_3e7755133515",
       "slug": "show-direct-impact",
@@ -1088,24 +1097,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d0cecdd5bfcc.json"
-    },
-    {
-      "id": "opl_383b13944508",
-      "slug": "spotify-playlist-cover-generator",
-      "title": "Spotify Playlist Cover Generator",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "category",
-          "default": null
-        },
-        {
-          "name": "playlistName",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_383b13944508.json"
     }
   ]
 }

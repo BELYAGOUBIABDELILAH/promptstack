@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 26,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_da232d04fc7b",
+      "slug": "open-source-product-analysis-and-duplication",
+      "title": "Open-Source Product Analysis and Duplication",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "productName",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_da232d04fc7b.json"
+    },
     {
       "id": "opl_61f9bb84d1cb",
       "slug": "openai-assistants",
@@ -1072,15 +1086,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7aaa44b903db.json"
-    },
-    {
-      "id": "opl_113c6b8e2f03",
-      "slug": "personality-sketcher",
-      "title": "Personality Sketcher",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_113c6b8e2f03.json"
     }
   ]
 }

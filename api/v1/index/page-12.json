@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 12,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prompts": [
+    {
+      "id": "opl_eabde3c2a7db",
+      "slug": "data-tag-generator",
+      "title": "Data Tag Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eabde3c2a7db.json"
+    },
     {
       "id": "opl_44c31bd3ffdc",
       "slug": "data-transformer",
@@ -1182,15 +1191,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5d903630a005.json"
-    },
-    {
-      "id": "opl_93311fa52572",
-      "slug": "diagnose-customer-issue-from-logs",
-      "title": "Diagnose Customer Issue from Logs",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93311fa52572.json"
     }
   ]
 }

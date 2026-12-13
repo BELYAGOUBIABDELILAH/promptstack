@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 30,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_226f87d1647d",
+      "slug": "r-programming-interpreter",
+      "title": "R Programming Interpreter",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_226f87d1647d.json"
+    },
     {
       "id": "opl_c8d1e2d16c6d",
       "slug": "radical-responsibility-mirror-shadow-work",
@@ -1167,15 +1176,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_46bf64197f1e.json"
-    },
-    {
-      "id": "opl_3fedab5ae78d",
-      "slug": "research-methodology-design-for-health-literacy-and-medication-adherence-in-aotearoa-new-zealand",
-      "title": "Research Methodology Design for Health Literacy and Medication Adherence in Aotearoa New Zealand",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3fedab5ae78d.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 31,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_3fedab5ae78d",
+      "slug": "research-methodology-design-for-health-literacy-and-medication-adherence-in-aotearoa-new-zealand",
+      "title": "Research Methodology Design for Health Literacy and Medication Adherence in Aotearoa New Zealand",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3fedab5ae78d.json"
+    },
     {
       "id": "opl_4574a14644bc",
       "slug": "research-nri-nro-account-services-in-india",
@@ -1121,32 +1130,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9ff13f495dbd.json"
-    },
-    {
-      "id": "opl_743c7082ea93",
-      "slug": "scientific-paper-drafting-for-analytical-data",
-      "title": "Scientific Paper Drafting for Analytical Data",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "journalName",
-          "default": "Journal Name"
-        },
-        {
-          "name": "language",
-          "default": "English"
-        },
-        {
-          "name": "length",
-          "default": "medium"
-        },
-        {
-          "name": "topic",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_743c7082ea93.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 6,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-7.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-5.json",
   "prompts": [
+    {
+      "id": "opl_dce0aa9bcc12",
+      "slug": "based-on-everything-you-know-about-me-carve-this-pumpkin-per",
+      "title": "Based on Everything You Know About Me, Carve This Pumpkin (Personalized Jack-o'-Lantern)",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dce0aa9bcc12.json"
+    },
     {
       "id": "opl_0173ef0e834e",
       "slug": "based-on-everything-you-know-about-me-roast-and-don-t-hold-back-say-it-in-portuguese-slang-just-like-this-but-add-way-mo",
@@ -1118,15 +1127,6 @@
       "folder": "business-career",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1ce512b31f8a.json"
-    },
-    {
-      "id": "opl_fbda5ab60d6c",
-      "slug": "business-card-image-to-text",
-      "title": "Business Card Image To Text",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fbda5ab60d6c.json"
     }
   ]
 }

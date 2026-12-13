@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 39,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_834ed4796632",
+      "slug": "war",
+      "title": "war",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_834ed4796632.json"
+    },
     {
       "id": "opl_ad2d63646dda",
       "slug": "warm-toned-creative-scene-with-paper-figures",
@@ -1194,15 +1203,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0aec25f3c003.json"
-    },
-    {
-      "id": "opl_bbc49b5106c9",
-      "slug": "untitled-bbc49b",
-      "title": "电商选品助手",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bbc49b5106c9.json"
     }
   ]
 }

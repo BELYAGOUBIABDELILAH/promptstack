@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 25,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_565f0bd783b4",
+      "slug": "nbx",
+      "title": "NBX",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_565f0bd783b4.json"
+    },
     {
       "id": "opl_f68a11b5defc",
       "slug": "needle-felted-wool-mice-picnic-under-red-toadstools",
@@ -1114,20 +1123,6 @@
       "folder": "documentation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0ed82d7b2172.json"
-    },
-    {
-      "id": "opl_da232d04fc7b",
-      "slug": "open-source-product-analysis-and-duplication",
-      "title": "Open-Source Product Analysis and Duplication",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "productName",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_da232d04fc7b.json"
     }
   ]
 }

@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 8,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-9.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-7.json",
   "prompts": [
+    {
+      "id": "opl_c4cc70559616",
+      "slug": "china-business-law-assistant",
+      "title": "China Business Law Assistant",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [
+        {
+          "name": "businessType",
+          "default": null
+        },
+        {
+          "name": "legalIssue",
+          "default": null
+        },
+        {
+          "name": "region",
+          "default": "China"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c4cc70559616.json"
+    },
     {
       "id": "opl_032ffe51f26b",
       "slug": "chinese-hookah-training-program",
@@ -1211,15 +1233,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_33b16c1ca364.json"
-    },
-    {
-      "id": "opl_b85ea91ae011",
-      "slug": "code-review-security-focus",
-      "title": "Code Review (Security Focus)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b85ea91ae011.json"
     }
   ]
 }

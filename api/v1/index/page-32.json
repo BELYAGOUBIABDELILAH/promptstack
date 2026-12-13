@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 32,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_743c7082ea93",
+      "slug": "scientific-paper-drafting-for-analytical-data",
+      "title": "Scientific Paper Drafting for Analytical Data",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "journalName",
+          "default": "Journal Name"
+        },
+        {
+          "name": "language",
+          "default": "English"
+        },
+        {
+          "name": "length",
+          "default": "medium"
+        },
+        {
+          "name": "topic",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_743c7082ea93.json"
+    },
     {
       "id": "opl_b1c0554b4e3d",
       "slug": "scisim-pro-simulator-for-science-ascii-textual-art-spatial-diagrams-support",
@@ -1277,15 +1303,6 @@
       "folder": "product-strategy",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd0486ec5d66.json"
-    },
-    {
-      "id": "opl_fb37fb995c83",
-      "slug": "shortcut-key-creation-assistant",
-      "title": "Shortcut Key Creation Assistant",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fb37fb995c83.json"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1440 prompts in this category**
+**1441 prompts in this category**
 
 ## Table of Contents
 
@@ -184,6 +184,7 @@
 - [Backend Architect Agent Role](backend-architect-agent-role.md)
 - [Backup & Restore Agent Role](backup-restore-agent-role.md)
 - [Backup Assistant](backup-assistant.md)
+- [Backup Retention Policy Planner](backup-retention-policy-planner.md)
 - [Ball Puppet](ball-puppet.md)
 - [Banking System App Development with CRUD Operations](banking-system-app-development-with-crud-operations.md)
 - [Banner Slogan and Subtext Generator](banner-slogan-and-subtext-generator.md)

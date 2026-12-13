@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 23,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_557ed60d93dd",
+      "slug": "manimal",
+      "title": "Manimal",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_557ed60d93dd.json"
+    },
     {
       "id": "opl_e0de152b71fd",
       "slug": "manufacturing-workflow-optimization-with-or-tools",
@@ -1145,24 +1154,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5b5f082dde5a.json"
-    },
-    {
-      "id": "opl_af2e8beee874",
-      "slug": "miniature-world-inside-a-vintage-pocket-watch",
-      "title": "Miniature World Inside a Vintage Pocket Watch",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "aspect_ratio",
-          "default": "16:9"
-        },
-        {
-          "name": "scene",
-          "default": "a misty alpine valley with a winding river, pine forests and a little stone village"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_af2e8beee874.json"
     }
   ]
 }

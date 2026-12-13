@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 21,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_7bb07164997f",
+      "slug": "json-to-openapi-json-converter",
+      "title": "JSON To OpenAPI JSON Converter",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7bb07164997f.json"
+    },
     {
       "id": "opl_74cf8b3d3d36",
       "slug": "juicestain-s-art-breakthrough",
@@ -1319,15 +1328,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3080811fe387.json"
-    },
-    {
-      "id": "opl_a8d6195dfcbf",
-      "slug": "linux-terminal-master",
-      "title": "Linux - Terminal Master",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a8d6195dfcbf.json"
     }
   ]
 }

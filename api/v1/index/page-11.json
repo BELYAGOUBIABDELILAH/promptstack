@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-13T05:21:18.978Z",
+  "last_updated": "2026-12-13T06:21:17.706Z",
   "page": 11,
   "per_page": 100,
-  "total": 3904,
+  "total": 3905,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prompts": [
+    {
+      "id": "opl_5d8dabb04406",
+      "slug": "creative-storytelling-guide",
+      "title": "Creative Storytelling Guide",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "centralTheme",
+          "default": "adventure"
+        },
+        {
+          "name": "genre",
+          "default": "fantasy"
+        },
+        {
+          "name": "narrativeVoice",
+          "default": "third-person"
+        },
+        {
+          "name": "wordCount",
+          "default": "1000"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5d8dabb04406.json"
+    },
     {
       "id": "opl_ad896a1c6058",
       "slug": "creative-writing-adventure",
@@ -1298,15 +1324,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_37844f5775bf.json"
-    },
-    {
-      "id": "opl_eabde3c2a7db",
-      "slug": "data-tag-generator",
-      "title": "Data Tag Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eabde3c2a7db.json"
     }
   ]
 }
