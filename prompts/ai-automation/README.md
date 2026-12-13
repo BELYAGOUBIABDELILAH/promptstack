@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**235 prompts in this category**
+**236 prompts in this category**
 
 ## Table of Contents
 
@@ -221,6 +221,7 @@
 - [Translation Dictionary](translation-dictionary.md)
 - [trello-integration-skill](trello-integration-skill.md)
 - [Tri-Panel Collage Portrait](tri-panel-collage-portrait.md)
+- [Ukrainian Petrykivka Folk Painting of Twin Firebirds Above a Sunflower](ukrainian-petrykivka-folk-painting-of-twin-firebirds-above-a.md)
 - [Ultimate Seedance 2.0 Prompt Engineering](ultimate-seedance-2-0-prompt-engineering.md)
 - [Ultimate Stake.us Dice Wagering Strategy Builder — Rollover & Playthrough Completion](ultimate-stake-us-dice-wagering-strategy-builder-rollover-playthrough-completion.md)
 - [Unbiased English Literature Character Analysis AI Assistant](unbiased-english-literature-character-analysis-ai-assistant.md)
