@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 21,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_f7984c7ddbd2",
+      "slug": "json-to-natural-language",
+      "title": "JSON To Natural Language",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f7984c7ddbd2.json"
+    },
     {
       "id": "opl_7bb07164997f",
       "slug": "json-to-openapi-json-converter",
@@ -1319,15 +1328,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_81a836ce8d37.json"
-    },
-    {
-      "id": "opl_3080811fe387",
-      "slug": "linting-and-formatting-taste",
-      "title": "Linting and Formatting taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3080811fe387.json"
     }
   ]
 }

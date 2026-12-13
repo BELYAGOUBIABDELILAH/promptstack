@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 31,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_46bf64197f1e",
+      "slug": "research-gap-finder",
+      "title": "Research Gap Finder",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_46bf64197f1e.json"
+    },
     {
       "id": "opl_3fedab5ae78d",
       "slug": "research-methodology-design-for-health-literacy-and-medication-adherence-in-aotearoa-new-zealand",
@@ -1121,15 +1130,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aa0bf40ae54f.json"
-    },
-    {
-      "id": "opl_9ff13f495dbd",
-      "slug": "scientific-paper-drafting-assistant",
-      "title": "Scientific Paper Drafting Assistant",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9ff13f495dbd.json"
     }
   ]
 }

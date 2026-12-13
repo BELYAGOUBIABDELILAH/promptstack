@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 28,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_0347bf4355c5",
+      "slug": "plc-program-reader",
+      "title": "PLC Program Reader",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "Language",
+          "default": "Ladder"
+        },
+        {
+          "name": "Paste the I/O list or write NONE",
+          "default": null
+        },
+        {
+          "name": "Paste the rungs as text",
+          "default": null
+        },
+        {
+          "name": "Platform and version",
+          "default": "any IEC 61131-3 platform"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0347bf4355c5.json"
+    },
     {
       "id": "opl_ae03946ac6d3",
       "slug": "plug-type-identiifer",
@@ -1368,15 +1394,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5c358c0870c7.json"
-    },
-    {
-      "id": "opl_89ba0d2aef85",
-      "slug": "project-manager",
-      "title": "Project Manager",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_89ba0d2aef85.json"
     }
   ]
 }

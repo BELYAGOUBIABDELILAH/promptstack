@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 24,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_5b5f082dde5a",
+      "slug": "miniature-objects-and-molecules",
+      "title": "Miniature Objects and Molecules",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "input_language",
+          "default": null
+        },
+        {
+          "name": "input_object",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5b5f082dde5a.json"
+    },
     {
       "id": "opl_af2e8beee874",
       "slug": "miniature-world-inside-a-vintage-pocket-watch",
@@ -1033,15 +1051,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ffc72ffb7ebc.json"
-    },
-    {
-      "id": "opl_9db571502ee7",
-      "slug": "navigate-large-codebase-quickly",
-      "title": "Navigate Large Codebase Quickly",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9db571502ee7.json"
     }
   ]
 }

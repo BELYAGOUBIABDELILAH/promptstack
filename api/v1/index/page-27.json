@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 27,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_7aaa44b903db",
+      "slug": "personality-analyst",
+      "title": "Personality Analyst",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7aaa44b903db.json"
+    },
     {
       "id": "opl_113c6b8e2f03",
       "slug": "personality-sketcher",
@@ -1193,32 +1202,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3bf917ea4cec.json"
-    },
-    {
-      "id": "opl_0347bf4355c5",
-      "slug": "plc-program-reader",
-      "title": "PLC Program Reader",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "Language",
-          "default": "Ladder"
-        },
-        {
-          "name": "Paste the I/O list or write NONE",
-          "default": null
-        },
-        {
-          "name": "Paste the rungs as text",
-          "default": null
-        },
-        {
-          "name": "Platform and version",
-          "default": "any IEC 61131-3 platform"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0347bf4355c5.json"
     }
   ]
 }

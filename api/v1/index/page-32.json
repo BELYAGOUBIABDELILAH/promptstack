@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 32,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_9ff13f495dbd",
+      "slug": "scientific-paper-drafting-assistant",
+      "title": "Scientific Paper Drafting Assistant",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9ff13f495dbd.json"
+    },
     {
       "id": "opl_743c7082ea93",
       "slug": "scientific-paper-drafting-for-analytical-data",
@@ -1294,15 +1303,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d21d5a7442cd.json"
-    },
-    {
-      "id": "opl_cd0486ec5d66",
-      "slug": "shopping-list-generator-non-food",
-      "title": "Shopping List Generator (Non-Food)",
-      "category": "Product & Strategy",
-      "folder": "product-strategy",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd0486ec5d66.json"
     }
   ]
 }

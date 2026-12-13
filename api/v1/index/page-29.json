@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 29,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_89ba0d2aef85",
+      "slug": "project-manager",
+      "title": "Project Manager",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_89ba0d2aef85.json"
+    },
     {
       "id": "opl_5723ca04a8a4",
       "slug": "project-marketing",
@@ -1136,15 +1145,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_54407202250c.json"
-    },
-    {
-      "id": "opl_e9b0d210c4bb",
-      "slug": "qwen-3-7-analyse-and-assess-with-pros-and-cons-the-promptsch",
-      "title": "Qwen 3.7 analyse and assess with pros and cons the promptschat library",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e9b0d210c4bb.json"
     }
   ]
 }

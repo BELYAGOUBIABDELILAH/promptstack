@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 19,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_add7a10c45da",
+      "slug": "hyper-realistic-3d-isometric-ottoman-masterpiece",
+      "title": "Hyper-Realistic 3D Isometric Ottoman Masterpiece",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "event",
+          "default": "the Conquest of Constantinople (1453)"
+        },
+        {
+          "name": "name",
+          "default": "Fatih Sultan Mehmet"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_add7a10c45da.json"
+    },
     {
       "id": "opl_bc0bf6f6118c",
       "slug": "hyper-realistic-cinematic-pre-dawn-scene-in-ancient-mecca",
@@ -1198,15 +1216,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_be57fee3a0a7.json"
-    },
-    {
-      "id": "opl_a115f383422e",
-      "slug": "interdisciplinary-connections-and-applications",
-      "title": "Interdisciplinary Connections and Applications",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a115f383422e.json"
     }
   ]
 }

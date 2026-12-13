@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 22,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_3080811fe387",
+      "slug": "linting-and-formatting-taste",
+      "title": "Linting and Formatting taste",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3080811fe387.json"
+    },
     {
       "id": "opl_a8d6195dfcbf",
       "slug": "linux-terminal-master",
@@ -1114,15 +1123,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eeb5364a6a12.json"
-    },
-    {
-      "id": "opl_3211548fb5f0",
-      "slug": "manim-code",
-      "title": "Manim Code",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3211548fb5f0.json"
     }
   ]
 }

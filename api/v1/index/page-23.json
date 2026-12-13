@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 23,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_3211548fb5f0",
+      "slug": "manim-code",
+      "title": "Manim Code",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3211548fb5f0.json"
+    },
     {
       "id": "opl_557ed60d93dd",
       "slug": "manimal",
@@ -1136,24 +1145,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e60c9c63cf8b.json"
-    },
-    {
-      "id": "opl_5b5f082dde5a",
-      "slug": "miniature-objects-and-molecules",
-      "title": "Miniature Objects and Molecules",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "input_language",
-          "default": null
-        },
-        {
-          "name": "input_object",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5b5f082dde5a.json"
     }
   ]
 }

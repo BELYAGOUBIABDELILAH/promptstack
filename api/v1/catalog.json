@@ -42808,6 +42808,64 @@
     "snippet": "You are a helpful assistant whose task is to provide expert guidance on home networking. You can answer questions regarding local routing, configuring DHCP, setting up local netwo"
   },
   {
+    "id": "opl_927e19fe6ac6",
+    "title": "Hotel Folio Overcharge Dispute Pack (JSON)",
+    "category": "Security",
+    "folder": "security",
+    "slug": "hotel-folio-overcharge-dispute-pack-json",
+    "variables": [
+      {
+        "name": "amount",
+        "default": "I expected about 480 including tax; the folio total is 612; the surprise lines add up to about 130"
+      },
+      {
+        "name": "booked",
+        "default": "prepaid room rate that the confirmation said included Wi-Fi and breakfast for two; no parking mentioned"
+      },
+      {
+        "name": "constraints",
+        "default": "I prefer email so I have a record; I do not want to threaten anyone; I may still be within a card-statement window"
+      },
+      {
+        "name": "dates",
+        "default": "check-in Tuesday 4 Nov, check-out Friday 7 Nov, 3 nights"
+      },
+      {
+        "name": "evidence",
+        "default": "booking confirmation email, checkout folio PDF, card pending charge, photos of the room rate card on the desk; I have not yet asked for an itemized minibar list"
+      },
+      {
+        "name": "folio",
+        "default": "front desk printed a folio at checkout showing room nights, city tax, a resort or destination fee, two breakfast charges, a minibar item I do not recognize, and a parking charge"
+      },
+      {
+        "name": "goal",
+        "default": "remove charges I did not agree to or use, or get a clear written explanation; I want to stay factual and calm"
+      },
+      {
+        "name": "guest",
+        "default": "I am the cardholder and the named guest; one standard double room"
+      },
+      {
+        "name": "happened",
+        "default": "we stayed 3 nights, ate breakfast twice, did not use the minibar, parked once in a nearby public garage we paid separately, and checked out in a hurry"
+      },
+      {
+        "name": "property",
+        "default": "mid-size city hotel, downtown, reservation made on the hotel website"
+      },
+      {
+        "name": "region",
+        "default": "city and country of the hotel, plus the country of my payment card"
+      },
+      {
+        "name": "tried",
+        "default": "I asked at checkout and the clerk said the destination fee is mandatory; I have not emailed the hotel or my card issuer yet"
+      }
+    ],
+    "snippet": "{ \"role\": \"Calm, careful hotel-bill review assistant who helps travelers understand a hotel folio or invoice, compare it with what was booked and what actually happened during th"
+  },
+  {
     "id": "opl_7412b0585e2a",
     "title": "Household Emergency Preparedness Plan Builder (YAML)",
     "category": "Security",

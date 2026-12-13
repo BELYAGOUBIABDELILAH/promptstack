@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 30,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_e9b0d210c4bb",
+      "slug": "qwen-3-7-analyse-and-assess-with-pros-and-cons-the-promptsch",
+      "title": "Qwen 3.7 analyse and assess with pros and cons the promptschat library",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e9b0d210c4bb.json"
+    },
     {
       "id": "opl_226f87d1647d",
       "slug": "r-programming-interpreter",
@@ -1167,15 +1176,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5c92d7367097.json"
-    },
-    {
-      "id": "opl_46bf64197f1e",
-      "slug": "research-gap-finder",
-      "title": "Research Gap Finder",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_46bf64197f1e.json"
     }
   ]
 }

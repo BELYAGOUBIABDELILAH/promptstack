@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 18,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
@@ -876,6 +876,64 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5d0e5a3e5f35.json"
     },
     {
+      "id": "opl_927e19fe6ac6",
+      "slug": "hotel-folio-overcharge-dispute-pack-json",
+      "title": "Hotel Folio Overcharge Dispute Pack (JSON)",
+      "category": "Security",
+      "folder": "security",
+      "variables": [
+        {
+          "name": "amount",
+          "default": "I expected about 480 including tax; the folio total is 612; the surprise lines add up to about 130"
+        },
+        {
+          "name": "booked",
+          "default": "prepaid room rate that the confirmation said included Wi-Fi and breakfast for two; no parking mentioned"
+        },
+        {
+          "name": "constraints",
+          "default": "I prefer email so I have a record; I do not want to threaten anyone; I may still be within a card-statement window"
+        },
+        {
+          "name": "dates",
+          "default": "check-in Tuesday 4 Nov, check-out Friday 7 Nov, 3 nights"
+        },
+        {
+          "name": "evidence",
+          "default": "booking confirmation email, checkout folio PDF, card pending charge, photos of the room rate card on the desk; I have not yet asked for an itemized minibar list"
+        },
+        {
+          "name": "folio",
+          "default": "front desk printed a folio at checkout showing room nights, city tax, a resort or destination fee, two breakfast charges, a minibar item I do not recognize, and a parking charge"
+        },
+        {
+          "name": "goal",
+          "default": "remove charges I did not agree to or use, or get a clear written explanation; I want to stay factual and calm"
+        },
+        {
+          "name": "guest",
+          "default": "I am the cardholder and the named guest; one standard double room"
+        },
+        {
+          "name": "happened",
+          "default": "we stayed 3 nights, ate breakfast twice, did not use the minibar, parked once in a nearby public garage we paid separately, and checked out in a hurry"
+        },
+        {
+          "name": "property",
+          "default": "mid-size city hotel, downtown, reservation made on the hotel website"
+        },
+        {
+          "name": "region",
+          "default": "city and country of the hotel, plus the country of my payment card"
+        },
+        {
+          "name": "tried",
+          "default": "I asked at checkout and the clerk said the destination fee is mandatory; I have not emailed the hotel or my card issuer yet"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_927e19fe6ac6.json"
+    },
+    {
       "id": "opl_71ff7c06db50",
       "slug": "hotel-hallway-fit-check-mirror-vibe-no-phone-shown",
       "title": "Hotel Hallway Fit Check (mirror vibe, no phone shown)",
@@ -1231,24 +1289,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_feae3b4f6477.json"
-    },
-    {
-      "id": "opl_add7a10c45da",
-      "slug": "hyper-realistic-3d-isometric-ottoman-masterpiece",
-      "title": "Hyper-Realistic 3D Isometric Ottoman Masterpiece",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "event",
-          "default": "the Conquest of Constantinople (1453)"
-        },
-        {
-          "name": "name",
-          "default": "Fatih Sultan Mehmet"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_add7a10c45da.json"
     }
   ]
 }

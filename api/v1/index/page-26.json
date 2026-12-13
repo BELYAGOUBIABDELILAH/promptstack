@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 26,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_0ed82d7b2172",
+      "slug": "open-source-software-finder",
+      "title": "Open Source Software Finder",
+      "category": "Documentation",
+      "folder": "documentation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0ed82d7b2172.json"
+    },
     {
       "id": "opl_da232d04fc7b",
       "slug": "open-source-product-analysis-and-duplication",
@@ -1077,15 +1086,6 @@
       "folder": "health-wellness",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dbac5719f280.json"
-    },
-    {
-      "id": "opl_7aaa44b903db",
-      "slug": "personality-analyst",
-      "title": "Personality Analyst",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7aaa44b903db.json"
     }
   ]
 }

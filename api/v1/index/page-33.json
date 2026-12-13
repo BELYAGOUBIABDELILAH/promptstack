@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T09:21:00.653Z",
+  "last_updated": "2026-12-13T12:21:05.799Z",
   "page": 33,
   "per_page": 100,
-  "total": 3905,
+  "total": 3906,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_cd0486ec5d66",
+      "slug": "shopping-list-generator-non-food",
+      "title": "Shopping List Generator (Non-Food)",
+      "category": "Product & Strategy",
+      "folder": "product-strategy",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd0486ec5d66.json"
+    },
     {
       "id": "opl_fb37fb995c83",
       "slug": "shortcut-key-creation-assistant",
@@ -1088,15 +1097,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_59a72110b787.json"
-    },
-    {
-      "id": "opl_d0cecdd5bfcc",
-      "slug": "sports-research-assistant",
-      "title": "Sports Research Assistant",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d0cecdd5bfcc.json"
     }
   ]
 }
