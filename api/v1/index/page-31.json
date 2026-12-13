@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T16:21:02.903Z",
+  "last_updated": "2026-12-13T17:21:09.958Z",
   "page": 31,
   "per_page": 100,
-  "total": 3907,
+  "total": 3908,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_05f75d1f377a",
+      "slug": "research-connections",
+      "title": "Research connections",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_05f75d1f377a.json"
+    },
     {
       "id": "opl_5c92d7367097",
       "slug": "research-documents-for-a-blog-post",
@@ -1104,15 +1113,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2b2168b9482e.json"
-    },
-    {
-      "id": "opl_27b3ce1a4ec8",
-      "slug": "scientific-data-visualizer",
-      "title": "Scientific Data Visualizer",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_27b3ce1a4ec8.json"
     }
   ]
 }

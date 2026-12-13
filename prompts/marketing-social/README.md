@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**287 prompts in this category**
+**288 prompts in this category**
 
 ## Table of Contents
 
@@ -150,6 +150,7 @@
 - [Iznik Ceramic Tile Panel of Tulips, Carnations, and a Cypress Tree](iznik-ceramic-tile-panel-of-tulips-carnations-and-a-cypress-.md)
 - [Juicestain’s art breakthrough](juicestain-s-art-breakthrough.md)
 - [Kakashi](kakashi.md)
+- [Kids Birthday Party Plan Builder (YAML)](kids-birthday-party-plan-builder-yaml.md)
 - [Landing Page Vibe Coding](landing-page-vibe-coding.md)
 - [Lead Gen Platform Advice](lead-gen-platform-advice.md)
 - [Legal AI Amplifier](legal-ai-amplifier.md)

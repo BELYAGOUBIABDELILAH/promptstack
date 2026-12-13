@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T16:21:02.903Z",
+  "last_updated": "2026-12-13T17:21:09.958Z",
   "page": 26,
   "per_page": 100,
-  "total": 3907,
+  "total": 3908,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_e4be92f4244b",
+      "slug": "open-source-mcp-finder",
+      "title": "Open Source MCP Finder",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e4be92f4244b.json"
+    },
     {
       "id": "opl_e469d0d4622f",
       "slug": "open-source-project-size-comparison",
@@ -1077,15 +1086,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2b850d0dc0f1.json"
-    },
-    {
-      "id": "opl_716e5f075e80",
-      "slug": "personal-stylist",
-      "title": "Personal Stylist",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_716e5f075e80.json"
     }
   ]
 }

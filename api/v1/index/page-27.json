@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T16:21:02.903Z",
+  "last_updated": "2026-12-13T17:21:09.958Z",
   "page": 27,
   "per_page": 100,
-  "total": 3907,
+  "total": 3908,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_716e5f075e80",
+      "slug": "personal-stylist",
+      "title": "Personal Stylist",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_716e5f075e80.json"
+    },
     {
       "id": "opl_dbac5719f280",
       "slug": "personal-trainer",
@@ -1155,32 +1164,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d393a211cb87.json"
-    },
-    {
-      "id": "opl_404365968427",
-      "slug": "plc-comment-translator",
-      "title": "PLC Comment Translator",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "Max length",
-          "default": "the same length as the original, because HMI fields and comment columns have limits"
-        },
-        {
-          "name": "Paste comments or tag table export",
-          "default": null
-        },
-        {
-          "name": "Source language",
-          "default": "Italian"
-        },
-        {
-          "name": "Target language",
-          "default": "English"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_404365968427.json"
     }
   ]
 }

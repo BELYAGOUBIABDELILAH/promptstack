@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T16:21:02.903Z",
+  "last_updated": "2026-12-13T17:21:09.958Z",
   "page": 34,
   "per_page": 100,
-  "total": 3907,
+  "total": 3908,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_5aa48f7c5f82",
+      "slug": "spontaneous-neon-bar-snapshot",
+      "title": "Spontaneous Neon Bar Snapshot",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5aa48f7c5f82.json"
+    },
     {
       "id": "opl_59a72110b787",
       "slug": "sports-events-weekly-listings-prompt",
@@ -1156,28 +1165,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_66ae9cd90bc1.json"
-    },
-    {
-      "id": "opl_ffceb77f0ad2",
-      "slug": "study-method-prompts",
-      "title": "Study Method Prompts",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "domain",
-          "default": null
-        },
-        {
-          "name": "subject",
-          "default": null
-        },
-        {
-          "name": "topic",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ffceb77f0ad2.json"
     }
   ]
 }

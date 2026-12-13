@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-13T16:21:02.903Z",
+  "last_updated": "2026-12-13T17:21:09.958Z",
   "page": 28,
   "per_page": 100,
-  "total": 3907,
+  "total": 3908,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_404365968427",
+      "slug": "plc-comment-translator",
+      "title": "PLC Comment Translator",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "Max length",
+          "default": "the same length as the original, because HMI fields and comment columns have limits"
+        },
+        {
+          "name": "Paste comments or tag table export",
+          "default": null
+        },
+        {
+          "name": "Source language",
+          "default": "Italian"
+        },
+        {
+          "name": "Target language",
+          "default": "English"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_404365968427.json"
+    },
     {
       "id": "opl_3bf917ea4cec",
       "slug": "plc-fault-tracer-from-an-operator-symptom",
@@ -1397,24 +1423,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_25852e884e42.json"
-    },
-    {
-      "id": "opl_badf0fb03bad",
-      "slug": "project-evaluation-for-production-decision",
-      "title": "Project Evaluation for Production Decision",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "evaluationDate",
-          "default": null
-        },
-        {
-          "name": "projectName",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_badf0fb03bad.json"
     }
   ]
 }

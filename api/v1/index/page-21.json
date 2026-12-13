@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-13T16:21:02.903Z",
+  "last_updated": "2026-12-13T17:21:09.958Z",
   "page": 21,
   "per_page": 100,
-  "total": 3907,
+  "total": 3908,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
@@ -145,6 +145,52 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1cab1e7ff822.json"
+    },
+    {
+      "id": "opl_899cd9ff0834",
+      "slug": "kids-birthday-party-plan-builder-yaml",
+      "title": "Kids Birthday Party Plan Builder (YAML)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "budget",
+          "default": "about 250 total"
+        },
+        {
+          "name": "child",
+          "default": "Maya, turning 6"
+        },
+        {
+          "name": "date",
+          "default": "Saturday, 15:00 to 17:00"
+        },
+        {
+          "name": "dietary",
+          "default": "one child with a peanut allergy, one vegetarian family"
+        },
+        {
+          "name": "guests",
+          "default": "12 children aged 5 to 7, about 6 parents may stay"
+        },
+        {
+          "name": "helpers",
+          "default": "two parents, one grandparent, and an older cousin aged 14"
+        },
+        {
+          "name": "interests",
+          "default": "dinosaurs, drawing, and dancing"
+        },
+        {
+          "name": "style",
+          "default": "homemade feel, low waste, no screens"
+        },
+        {
+          "name": "venue",
+          "default": "our backyard with a covered patio, living room as backup"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_899cd9ff0834.json"
     },
     {
       "id": "opl_784b2f2d30e5",
@@ -1319,15 +1365,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4d0a439fcd79.json"
-    },
-    {
-      "id": "opl_76e156e9aa6a",
-      "slug": "linocut-print-of-a-crowded-european-christmas-market-at-night",
-      "title": "Linocut Print of a Crowded European Christmas Market at Night",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_76e156e9aa6a.json"
     }
   ]
 }

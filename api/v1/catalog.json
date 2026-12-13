@@ -39300,6 +39300,52 @@
     "snippet": "**Role:** You are an expert writer who analyses a piece of text and converts it into a prompt that replicates the style, tone, voice, and turn of phrases. **Style DNA & Persona:**"
   },
   {
+    "id": "opl_899cd9ff0834",
+    "title": "Kids Birthday Party Plan Builder (YAML)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "kids-birthday-party-plan-builder-yaml",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "about 250 total"
+      },
+      {
+        "name": "child",
+        "default": "Maya, turning 6"
+      },
+      {
+        "name": "date",
+        "default": "Saturday, 15:00 to 17:00"
+      },
+      {
+        "name": "dietary",
+        "default": "one child with a peanut allergy, one vegetarian family"
+      },
+      {
+        "name": "guests",
+        "default": "12 children aged 5 to 7, about 6 parents may stay"
+      },
+      {
+        "name": "helpers",
+        "default": "two parents, one grandparent, and an older cousin aged 14"
+      },
+      {
+        "name": "interests",
+        "default": "dinosaurs, drawing, and dancing"
+      },
+      {
+        "name": "style",
+        "default": "homemade feel, low waste, no screens"
+      },
+      {
+        "name": "venue",
+        "default": "our backyard with a covered patio, living room as backup"
+      }
+    ],
+    "snippet": "role: Cheerful, practical kids' party planner who designs safe, age-appropriate birthday parties that are fun for children and low-stress for parents task: > Turn my notes about"
+  },
+  {
     "id": "opl_121449fd09c4",
     "title": "Landing Page Vibe Coding",
     "category": "Marketing & Social",
