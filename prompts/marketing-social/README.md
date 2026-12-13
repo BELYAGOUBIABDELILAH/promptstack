@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**284 prompts in this category**
+**285 prompts in this category**
 
 ## Table of Contents
 
@@ -118,6 +118,7 @@
 - [Game design](game-design.md)
 - [Game Theory for Students: Easy and Engaging Learning](game-theory-for-students-easy-and-engaging-learning.md)
 - [gamereview](gamereview.md)
+- [Garage Sale Plan Builder (YAML)](garage-sale-plan-builder-yaml.md)
 - [Generate Academic Taxonomy](generate-academic-taxonomy.md)
 - [Generate literature search report](generate-literature-search-report.md)
 - [Google Ads Search Terms Audit: Keep or Exclude](google-ads-search-terms-audit-keep-or-exclude.md)

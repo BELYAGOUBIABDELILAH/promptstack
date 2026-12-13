@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 16,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
@@ -602,6 +602,48 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_133417c916e3.json"
     },
     {
+      "id": "opl_951c13988162",
+      "slug": "garage-sale-plan-builder-yaml",
+      "title": "Garage Sale Plan Builder (YAML)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "date",
+          "default": "Saturday, 08:00 to 13:00"
+        },
+        {
+          "name": "equipment",
+          "default": "two folding tables, a clothes rack, extension cord, masking tape"
+        },
+        {
+          "name": "goal",
+          "default": "clear at least 70 % of items and earn around 400"
+        },
+        {
+          "name": "helpers",
+          "default": "two adults and one teenager"
+        },
+        {
+          "name": "items",
+          "default": "kids' clothes and toys, kitchenware, two bikes, a bookshelf, books, garden tools, board games"
+        },
+        {
+          "name": "location",
+          "default": "driveway and open garage of a house on a quiet residential street"
+        },
+        {
+          "name": "payments",
+          "default": "cash and a mobile payment app"
+        },
+        {
+          "name": "rules",
+          "default": "not sure if a permit is needed"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_951c13988162.json"
+    },
+    {
       "id": "opl_630e6aa67ea8",
       "slug": "gaslighter",
       "title": "Gaslighter",
@@ -1118,64 +1160,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f4411d01041.json"
-    },
-    {
-      "id": "opl_19b42c45b957",
-      "slug": "github-actions-workflow-security-reviewer",
-      "title": "GitHub Actions Workflow Security Reviewer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "{",
-          "default": null
-        },
-        {
-          "name": "{ github.event.*",
-          "default": null
-        },
-        {
-          "name": "{ github.event.comment.body",
-          "default": null
-        },
-        {
-          "name": "{ github.event.pull_request.head.sha",
-          "default": null
-        },
-        {
-          "name": "{ github.event.pull_request.number",
-          "default": null
-        },
-        {
-          "name": "{ github.event.pull_request.title",
-          "default": null
-        },
-        {
-          "name": "{ github.head_ref",
-          "default": null
-        },
-        {
-          "name": "{ secrets.*",
-          "default": null
-        },
-        {
-          "name": "{ secrets.LABEL_TOKEN",
-          "default": null
-        },
-        {
-          "name": "{ secrets.NPM_TOKEN",
-          "default": null
-        },
-        {
-          "name": "{ secrets.X",
-          "default": null
-        },
-        {
-          "name": "{{{ {expr",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_19b42c45b957.json"
     }
   ]
 }

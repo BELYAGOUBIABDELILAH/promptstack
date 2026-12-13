@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 35,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_b089eff768ec",
+      "slug": "studying-for-exam",
+      "title": "studying for exam",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b089eff768ec.json"
+    },
     {
       "id": "opl_56cd46910eea",
       "slug": "style-guide-conformity-checker",
@@ -1048,15 +1057,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7a2912336bd3.json"
-    },
-    {
-      "id": "opl_e5d81b2b7d0e",
-      "slug": "teacher-of-react-js",
-      "title": "Teacher of React.js",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e5d81b2b7d0e.json"
     }
   ]
 }

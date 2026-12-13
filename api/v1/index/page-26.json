@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 26,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_61f9bb84d1cb",
+      "slug": "openai-assistants",
+      "title": "OpenAI Assistants",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_61f9bb84d1cb.json"
+    },
     {
       "id": "opl_83f48bc8189d",
       "slug": "openai-create-plan-skill",
@@ -1072,15 +1081,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_113c6b8e2f03.json"
-    },
-    {
-      "id": "opl_d97491f33a37",
-      "slug": "personalized-ai",
-      "title": "Personalized AI",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d97491f33a37.json"
     }
   ]
 }

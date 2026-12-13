@@ -1,12 +1,78 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 32,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_b1c0554b4e3d",
+      "slug": "scisim-pro-simulator-for-science-ascii-textual-art-spatial-diagrams-support",
+      "title": "SciSim Pro - Simulator for science (ASCII/Textual Art spatial diagrams support)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "attribute",
+          "default": null
+        },
+        {
+          "name": "cat",
+          "default": null
+        },
+        {
+          "name": "duration",
+          "default": null
+        },
+        {
+          "name": "entity",
+          "default": null
+        },
+        {
+          "name": "f_1",
+          "default": null
+        },
+        {
+          "name": "f_2",
+          "default": null
+        },
+        {
+          "name": "location",
+          "default": null
+        },
+        {
+          "name": "m_1",
+          "default": null
+        },
+        {
+          "name": "m_2",
+          "default": null
+        },
+        {
+          "name": "parameter",
+          "default": null
+        },
+        {
+          "name": "system_update",
+          "default": null
+        },
+        {
+          "name": "target",
+          "default": null
+        },
+        {
+          "name": "updated_forecast",
+          "default": null
+        },
+        {
+          "name": "updated_model",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b1c0554b4e3d.json"
+    },
     {
       "id": "opl_6e82f92f5b72",
       "slug": "scope-of-service-outliner-sla",
@@ -1220,15 +1286,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fb37fb995c83.json"
-    },
-    {
-      "id": "opl_3e7755133515",
-      "slug": "show-direct-impact",
-      "title": "Show Direct Impact",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3e7755133515.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 20,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_71819a84070f",
+      "slug": "internal-documentation-generation-assistant",
+      "title": "Internal Documentation Generation Assistant",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_71819a84070f.json"
+    },
     {
       "id": "opl_e6dcd676c18b",
       "slug": "internal-knowledge-base-writer",
@@ -1060,15 +1069,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7bb07164997f.json"
-    },
-    {
-      "id": "opl_74cf8b3d3d36",
-      "slug": "juicestain-s-art-breakthrough",
-      "title": "Juicestain’s art breakthrough",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_74cf8b3d3d36.json"
     }
   ]
 }

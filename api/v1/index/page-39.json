@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 39,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_ad2d63646dda",
+      "slug": "warm-toned-creative-scene-with-paper-figures",
+      "title": "Warm-Toned Creative Scene with Paper Figures",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ad2d63646dda.json"
+    },
     {
       "id": "opl_f2ea78b34014",
       "slug": "wary-bear-in-a-hostile-woodland",
@@ -1194,20 +1203,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bbc49b5106c9.json"
-    },
-    {
-      "id": "opl_ed3955766c66",
-      "slug": "untitled-4",
-      "title": "网络故障报告撰写",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "networkIssue",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ed3955766c66.json"
     }
   ]
 }

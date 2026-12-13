@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 33,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_3e7755133515",
+      "slug": "show-direct-impact",
+      "title": "Show Direct Impact",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3e7755133515.json"
+    },
     {
       "id": "opl_9df02b723891",
       "slug": "showcase-top-repositories",
@@ -1097,15 +1106,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_383b13944508.json"
-    },
-    {
-      "id": "opl_3ae27700ebc3",
-      "slug": "spotify-room-cinematic",
-      "title": "Spotify room cinematic",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3ae27700ebc3.json"
     }
   ]
 }

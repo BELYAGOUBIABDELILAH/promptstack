@@ -1,12 +1,70 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 17,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_19b42c45b957",
+      "slug": "github-actions-workflow-security-reviewer",
+      "title": "GitHub Actions Workflow Security Reviewer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "{",
+          "default": null
+        },
+        {
+          "name": "{ github.event.*",
+          "default": null
+        },
+        {
+          "name": "{ github.event.comment.body",
+          "default": null
+        },
+        {
+          "name": "{ github.event.pull_request.head.sha",
+          "default": null
+        },
+        {
+          "name": "{ github.event.pull_request.number",
+          "default": null
+        },
+        {
+          "name": "{ github.event.pull_request.title",
+          "default": null
+        },
+        {
+          "name": "{ github.head_ref",
+          "default": null
+        },
+        {
+          "name": "{ secrets.*",
+          "default": null
+        },
+        {
+          "name": "{ secrets.LABEL_TOKEN",
+          "default": null
+        },
+        {
+          "name": "{ secrets.NPM_TOKEN",
+          "default": null
+        },
+        {
+          "name": "{ secrets.X",
+          "default": null
+        },
+        {
+          "name": "{{{ {expr",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_19b42c45b957.json"
+    },
     {
       "id": "opl_6a38b1e21ac4",
       "slug": "github-code-structure-tutor",
@@ -974,32 +1032,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_32a3172186a3.json"
-    },
-    {
-      "id": "opl_cf64955d5b01",
-      "slug": "handle-bug-in-feature",
-      "title": "handle bug in feature",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "describe_feature",
-          "default": null
-        },
-        {
-          "name": "paste_relevant_code",
-          "default": null
-        },
-        {
-          "name": "what_is_happening",
-          "default": null
-        },
-        {
-          "name": "what_should_happen",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cf64955d5b01.json"
     }
   ]
 }

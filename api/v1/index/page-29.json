@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 29,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_830a807b1bbd",
+      "slug": "project-name-and-title-generator",
+      "title": "Project Name and Title Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_830a807b1bbd.json"
+    },
     {
       "id": "opl_4ad9a427ef30",
       "slug": "project-name-ideator",
@@ -1136,20 +1145,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_226f87d1647d.json"
-    },
-    {
-      "id": "opl_c8d1e2d16c6d",
-      "slug": "radical-responsibility-mirror-shadow-work",
-      "title": "Radical Responsibility Mirror (Shadow Work)",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "area_of_life",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c8d1e2d16c6d.json"
     }
   ]
 }

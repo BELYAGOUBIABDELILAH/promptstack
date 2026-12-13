@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 30,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_c8d1e2d16c6d",
+      "slug": "radical-responsibility-mirror-shadow-work",
+      "title": "Radical Responsibility Mirror (Shadow Work)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "area_of_life",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c8d1e2d16c6d.json"
+    },
     {
       "id": "opl_bb372e063446",
       "slug": "rag-and-vector-storage-consultant",
@@ -1162,15 +1176,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3fedab5ae78d.json"
-    },
-    {
-      "id": "opl_4574a14644bc",
-      "slug": "research-nri-nro-account-services-in-india",
-      "title": "Research NRI/NRO Account Services in India",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4574a14644bc.json"
     }
   ]
 }

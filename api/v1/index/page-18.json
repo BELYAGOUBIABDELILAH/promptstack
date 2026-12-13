@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 18,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_cf64955d5b01",
+      "slug": "handle-bug-in-feature",
+      "title": "handle bug in feature",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "describe_feature",
+          "default": null
+        },
+        {
+          "name": "paste_relevant_code",
+          "default": null
+        },
+        {
+          "name": "what_is_happening",
+          "default": null
+        },
+        {
+          "name": "what_should_happen",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cf64955d5b01.json"
+    },
     {
       "id": "opl_c0a0e2004b94",
       "slug": "handle-the-bug-in-feature",
@@ -1223,15 +1249,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc0bf6f6118c.json"
-    },
-    {
-      "id": "opl_c05d7309658a",
-      "slug": "hyper-realistic-clay-bust-from-photo-template",
-      "title": "Hyper-Realistic Clay Bust From Photo Template",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c05d7309658a.json"
     }
   ]
 }

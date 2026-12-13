@@ -38794,6 +38794,48 @@
     "snippet": "Objective: Write a critical game review evaluating user experience, pacing, and time investment. Focus on mechanics that create tedious busywork, and analyze how the game's \"meta\""
   },
   {
+    "id": "opl_951c13988162",
+    "title": "Garage Sale Plan Builder (YAML)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "garage-sale-plan-builder-yaml",
+    "variables": [
+      {
+        "name": "date",
+        "default": "Saturday, 08:00 to 13:00"
+      },
+      {
+        "name": "equipment",
+        "default": "two folding tables, a clothes rack, extension cord, masking tape"
+      },
+      {
+        "name": "goal",
+        "default": "clear at least 70 % of items and earn around 400"
+      },
+      {
+        "name": "helpers",
+        "default": "two adults and one teenager"
+      },
+      {
+        "name": "items",
+        "default": "kids' clothes and toys, kitchenware, two bikes, a bookshelf, books, garden tools, board games"
+      },
+      {
+        "name": "location",
+        "default": "driveway and open garage of a house on a quiet residential street"
+      },
+      {
+        "name": "payments",
+        "default": "cash and a mobile payment app"
+      },
+      {
+        "name": "rules",
+        "default": "not sure if a permit is needed"
+      }
+    ],
+    "snippet": "role: Organized, upbeat garage sale planner who helps households clear clutter and earn a fair amount in one well-run day task: > Turn my notes about the items I want to sell, my"
+  },
+  {
     "id": "opl_bbc272113238",
     "title": "Generate Academic Taxonomy",
     "category": "Marketing & Social",

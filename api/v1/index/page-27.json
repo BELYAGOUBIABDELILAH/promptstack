@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 27,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_d97491f33a37",
+      "slug": "personalized-ai",
+      "title": "Personalized AI",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d97491f33a37.json"
+    },
     {
       "id": "opl_9dc91723c120",
       "slug": "personalized-digital-avatar-generator",
@@ -1210,15 +1219,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ae03946ac6d3.json"
-    },
-    {
-      "id": "opl_4e6bdbb8ce13",
-      "slug": "podcast-on-demand",
-      "title": "Podcast On Demand",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e6bdbb8ce13.json"
     }
   ]
 }

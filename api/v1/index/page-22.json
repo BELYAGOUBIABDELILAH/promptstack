@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-13T00:21:15.313Z",
+  "last_updated": "2026-12-13T01:21:12.105Z",
   "page": 22,
   "per_page": 100,
-  "total": 3903,
+  "total": 3904,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_c8eb310bead8",
+      "slug": "linux-desktop-automation",
+      "title": "Linux Desktop Automation",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c8eb310bead8.json"
+    },
     {
       "id": "opl_97ba8ea3841a",
       "slug": "linux-distros-head-to-head",
@@ -1114,28 +1123,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_557ed60d93dd.json"
-    },
-    {
-      "id": "opl_e0de152b71fd",
-      "slug": "manufacturing-workflow-optimization-with-or-tools",
-      "title": "Manufacturing Workflow Optimization with OR-Tools",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "framework",
-          "default": "Angular"
-        },
-        {
-          "name": "language",
-          "default": ".NET"
-        },
-        {
-          "name": "toolkit",
-          "default": "OR-Tools"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e0de152b71fd.json"
     }
   ]
 }
