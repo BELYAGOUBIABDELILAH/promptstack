@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1444 prompts in this category**
+**1445 prompts in this category**
 
 ## Table of Contents
 
@@ -968,6 +968,7 @@
 - [Philosopher Worldview Breakdown Framework](philosopher-worldview-breakdown-framework.md)
 - [Photography Trip Planning — Research-Backed Itinerary Builder](photography-trip-planning-research-backed-itinerary-builder.md)
 - [Photoreal Macro of Frost Crystals on a Red Maple Leaf at Sunrise](photoreal-macro-of-frost-crystals-on-a-red-maple-leaf-at-sun.md)
+- [Photoreal Red Panda Napping on a Mossy Branch in a Misty Forest](photoreal-red-panda-napping-on-a-mossy-branch-in-a-misty-for.md)
 - [Photorealistic 4K Reference Image Enhancement](photorealistic-4k-reference-image-enhancement.md)
 - [Photorealistic Selfie Portrait Description](photorealistic-selfie-portrait-description.md)
 - [PHP Interpreter](php-interpreter.md)
