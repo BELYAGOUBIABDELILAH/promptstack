@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**754 prompts in this category**
+**753 prompts in this category**
 
 ## Table of Contents
 
@@ -738,7 +738,6 @@
 - [Vintage Cutaway Illustration of a Deep-Sea Research Submarine](vintage-cutaway-illustration-of-a-deep-sea-research-submarine.md)
 - [Vintage Food & Café Travel Diary: Photo + Scrapbook Journal Collage](vintage-food-cafe-travel-diary-photo-scrapbook-journal-collage.md)
 - [Vintage Invention Patent](vintage-invention-patent.md)
-- [Vintage Wind-Up Tin Toy Robots Parading on a Toy Shop Shelf](vintage-wind-up-tin-toy-robots-parading-on-a-toy-shop-shelf.md)
 - [Visual Media Analysis Expert Agent Role](visual-media-analysis-expert-agent-role.md)
 - [VLSI asic design verification engineer](vlsi-asic-design-verification-engineer.md)
 - [VR Horror Death Chatroom Simulator](vr-horror-death-chatroom-simulator.md)

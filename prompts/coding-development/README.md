@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1449 prompts in this category**
+**1450 prompts in this category**
 
 ## Table of Contents
 
@@ -1412,6 +1412,7 @@
 - [Video review and teacher](video-review-and-teacher.md)
 - [Vintage Black and White Photograph of Galata Tower](vintage-black-and-white-photograph-of-galata-tower.md)
 - [Vintage Monochrome Silhouette Selfie](vintage-monochrome-silhouette-selfie.md)
+- [Vintage Wind-Up Tin Toy Robots Parading on a Toy Shop Shelf](vintage-wind-up-tin-toy-robots-parading-on-a-toy-shop-shelf.md)
 - [Vision-to-json](vision-to-json.md)
 - [Visual Web Application Development](visual-web-application-development.md)
 - [Vite Frontend Tooling taste](vite-frontend-tooling-taste.md)
