@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 34,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_0aeb28ba80f9",
+      "slug": "sponsor-hall-of-fame",
+      "title": "Sponsor Hall of Fame",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0aeb28ba80f9.json"
+    },
     {
       "id": "opl_5aa48f7c5f82",
       "slug": "spontaneous-neon-bar-snapshot",
@@ -1147,15 +1156,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_06148d0b1f88.json"
-    },
-    {
-      "id": "opl_91cacf6ec726",
-      "slug": "studio-portrait-with-cinematic-lighting-and-bold-color-background",
-      "title": "Studio Portrait with Cinematic Lighting and Bold Color Background",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_91cacf6ec726.json"
     }
   ]
 }

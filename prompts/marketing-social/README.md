@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**289 prompts in this category**
+**290 prompts in this category**
 
 ## Table of Contents
 
@@ -88,6 +88,7 @@
 - [Custom Travel Plan Generator](custom-travel-plan-generator.md)
 - [Customizable Birthday Message Generator](customizable-birthday-message-generator.md)
 - [Customized Gift Idea Brainstorm Assistant](customized-gift-idea-brainstorm-assistant.md)
+- [Day Hike Safety and Turnaround Plan (JSON)](day-hike-safety-and-turnaround-plan-json.md)
 - [Detailed mirror-selfie room scene](detailed-mirror-selfie-room-scene.md)
 - [DiComPress: Dual-Language Semantic Compressor](dicompress-dual-language-semantic-compressor.md)
 - [distill](distill.md)

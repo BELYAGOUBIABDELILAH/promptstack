@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 13,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prompts": [
+    {
+      "id": "opl_5d903630a005",
+      "slug": "diabetes-treatment-advisor",
+      "title": "Diabetes Treatment Advisor",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5d903630a005.json"
+    },
     {
       "id": "opl_93311fa52572",
       "slug": "diagnose-customer-issue-from-logs",
@@ -1172,15 +1181,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4fa58c66cabe.json"
-    },
-    {
-      "id": "opl_985620aa7610",
-      "slug": "e-commerce-website",
-      "title": "E-commerce website",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_985620aa7610.json"
     }
   ]
 }

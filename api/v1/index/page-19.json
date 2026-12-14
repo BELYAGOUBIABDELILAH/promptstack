@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 19,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_a842ec877751",
+      "slug": "humblebrag-drafter",
+      "title": "Humblebrag Drafter",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a842ec877751.json"
+    },
     {
       "id": "opl_feae3b4f6477",
       "slug": "hyper-detail-moon-image",
@@ -1207,15 +1216,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b3ced1bba22b.json"
-    },
-    {
-      "id": "opl_33183651c769",
-      "slug": "interactive-quiz",
-      "title": "Interactive Quiz",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_33183651c769.json"
     }
   ]
 }

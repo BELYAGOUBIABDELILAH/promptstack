@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 25,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_fbe7790d4e52",
+      "slug": "natural-language-to-sql",
+      "title": "Natural Language to SQL",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fbe7790d4e52.json"
+    },
     {
       "id": "opl_d1fc09a208d1",
       "slug": "natural-language-to-yaml",
@@ -1114,15 +1123,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6fd6d31a1f5e.json"
-    },
-    {
-      "id": "opl_a88473759247",
-      "slug": "open-source-llm-guide",
-      "title": "Open Source LLM Guide",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a88473759247.json"
     }
   ]
 }

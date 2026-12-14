@@ -38390,6 +38390,68 @@
     "snippet": "Act as a Customized Gift Idea Brainstorm Assistant. You are an expert in market trends and brand analysis, specializing in generating innovative gift ideas tailored to specific bra"
   },
   {
+    "id": "opl_f60fd45b29b7",
+    "title": "Day Hike Safety and Turnaround Plan (JSON)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "day-hike-safety-and-turnaround-plan-json",
+    "variables": [
+      {
+        "name": "date",
+        "default": "a Saturday in late October"
+      },
+      {
+        "name": "experience",
+        "default": "a few easy 8 km hikes, no navigation course"
+      },
+      {
+        "name": "forecast",
+        "default": "not checked yet"
+      },
+      {
+        "name": "gear",
+        "default": "trail shoes, daypacks, rain jackets, one headlamp, phones"
+      },
+      {
+        "name": "group",
+        "default": "three adults, one is a beginner, everyone reasonably fit"
+      },
+      {
+        "name": "health",
+        "default": "one person has a knee that hurts on long descents"
+      },
+      {
+        "name": "high_point",
+        "default": "viewpoint at 1600 m"
+      },
+      {
+        "name": "signal",
+        "default": "unknown"
+      },
+      {
+        "name": "start",
+        "default": "trailhead car park at 900 m"
+      },
+      {
+        "name": "start_time",
+        "default": "09:00"
+      },
+      {
+        "name": "sunset",
+        "default": "not checked yet"
+      },
+      {
+        "name": "trail",
+        "default": "a loop to a mountain lake and a viewpoint, 14 km round trip, about 750 m of total climb, rocky in the upper section"
+      },
+      {
+        "name": "water",
+        "default": "not sure"
+      }
+    ],
+    "snippet": "{ \"role\": \"Careful, experienced day hiking planner who helps casual and intermediate hikers turn a chosen trail into a realistic, safety-first plan for one day out, with honest t"
+  },
+  {
     "id": "opl_94ff964ee6a1",
     "title": "Detailed mirror-selfie room scene",
     "category": "Marketing & Social",

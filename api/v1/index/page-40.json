@@ -1,12 +1,46 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 40,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": null,
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prompts": [
+    {
+      "id": "opl_9aee2a423e55",
+      "slug": "untitled-9aee2a",
+      "title": "商业演示设计专家指南",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "coreContent",
+          "default": null
+        },
+        {
+          "name": "existingMaterials",
+          "default": null
+        },
+        {
+          "name": "presentationGoals",
+          "default": null
+        },
+        {
+          "name": "presentationObjective",
+          "default": null
+        },
+        {
+          "name": "targetAudience",
+          "default": null
+        },
+        {
+          "name": "timeLimit",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9aee2a423e55.json"
+    },
     {
       "id": "opl_11a3ba7b2871",
       "slug": "untitled-2-11a3ba",

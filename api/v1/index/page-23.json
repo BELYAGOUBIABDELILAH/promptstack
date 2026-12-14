@@ -1,12 +1,58 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 23,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_91b2a4195058",
+      "slug": "man-in-a-city",
+      "title": "Man in a City",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "activity",
+          "default": "walking"
+        },
+        {
+          "name": "attire",
+          "default": "casual"
+        },
+        {
+          "name": "city",
+          "default": "Istanbul"
+        },
+        {
+          "name": "location",
+          "default": "Galata Tower"
+        },
+        {
+          "name": "location2",
+          "default": "Blue Mosque"
+        },
+        {
+          "name": "location3",
+          "default": "Bosphorus"
+        },
+        {
+          "name": "timeOfDay",
+          "default": "sunrise"
+        },
+        {
+          "name": "timeOfDay2",
+          "default": "noon"
+        },
+        {
+          "name": "timeOfDay3",
+          "default": "sunset"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_91b2a4195058.json"
+    },
     {
       "id": "opl_71615b661d9f",
       "slug": "manhattan-cocktail-cinematic-video",
@@ -1103,15 +1149,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_801d7e9b8cab.json"
-    },
-    {
-      "id": "opl_bf5922525f7d",
-      "slug": "minecraft-image",
-      "title": "Minecraft image",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf5922525f7d.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 28,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_d393a211cb87",
+      "slug": "playwright-e2e-taste",
+      "title": "Playwright E2E taste",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d393a211cb87.json"
+    },
     {
       "id": "opl_404365968427",
       "slug": "plc-comment-translator",
@@ -1414,15 +1423,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7397334d1d01.json"
-    },
-    {
-      "id": "opl_25852e884e42",
-      "slug": "project-builder",
-      "title": "Project Builder",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_25852e884e42.json"
     }
   ]
 }

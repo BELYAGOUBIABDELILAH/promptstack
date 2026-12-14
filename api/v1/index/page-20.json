@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 20,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_33183651c769",
+      "slug": "interactive-quiz",
+      "title": "Interactive Quiz",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_33183651c769.json"
+    },
     {
       "id": "opl_be57fee3a0a7",
       "slug": "interactive-quiz-application-for-tv-shows-and-movies",
@@ -1060,15 +1069,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_20d2c9ab447d.json"
-    },
-    {
-      "id": "opl_21d073c3a8ae",
-      "slug": "json-schema-to-markdown-table",
-      "title": "JSON Schema To Markdown Table",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_21d073c3a8ae.json"
     }
   ]
 }

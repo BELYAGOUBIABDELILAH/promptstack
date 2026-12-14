@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 39,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_7c0cd4a51d1d",
+      "slug": "vue-app-taste",
+      "title": "Vue App taste",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7c0cd4a51d1d.json"
+    },
     {
       "id": "opl_15afc0159c52",
       "slug": "vulnerability-auditor-agent-role",
@@ -1139,40 +1148,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b65067587389.json"
-    },
-    {
-      "id": "opl_9aee2a423e55",
-      "slug": "untitled-9aee2a",
-      "title": "商业演示设计专家指南",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "coreContent",
-          "default": null
-        },
-        {
-          "name": "existingMaterials",
-          "default": null
-        },
-        {
-          "name": "presentationGoals",
-          "default": null
-        },
-        {
-          "name": "presentationObjective",
-          "default": null
-        },
-        {
-          "name": "targetAudience",
-          "default": null
-        },
-        {
-          "name": "timeLimit",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9aee2a423e55.json"
     }
   ]
 }

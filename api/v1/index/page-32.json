@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 32,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_2b2168b9482e",
+      "slug": "scientific-calculator",
+      "title": "Scientific Calculator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2b2168b9482e.json"
+    },
     {
       "id": "opl_27b3ce1a4ec8",
       "slug": "scientific-data-visualizer",
@@ -1289,24 +1298,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_84dcfb2ca90f.json"
-    },
-    {
-      "id": "opl_cd88a6720bd1",
-      "slug": "shift-tracking-telegram-mini-app",
-      "title": "Shift Tracking Telegram Mini App",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "employeeRole",
-          "default": null
-        },
-        {
-          "name": "shiftDate",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd88a6720bd1.json"
     }
   ]
 }

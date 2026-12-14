@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 29,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_25852e884e42",
+      "slug": "project-builder",
+      "title": "Project Builder",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_25852e884e42.json"
+    },
     {
       "id": "opl_badf0fb03bad",
       "slug": "project-evaluation-for-production-decision",
@@ -1145,15 +1154,6 @@
       "folder": "games-fun",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f4f61d0abf68.json"
-    },
-    {
-      "id": "opl_788ce3359555",
-      "slug": "quizflix-app-development",
-      "title": "Quizflix App Development",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_788ce3359555.json"
     }
   ]
 }

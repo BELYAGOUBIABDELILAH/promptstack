@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 31,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_6a6d5b1ad354",
+      "slug": "research-and-presentation-on-energy-forms",
+      "title": "Research and Presentation on Energy Forms",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "energyForm",
+          "default": null
+        },
+        {
+          "name": "presentationLength",
+          "default": "10"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6a6d5b1ad354.json"
+    },
     {
       "id": "opl_05f75d1f377a",
       "slug": "research-connections",
@@ -1104,15 +1122,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_db18dda97381.json"
-    },
-    {
-      "id": "opl_2b2168b9482e",
-      "slug": "scientific-calculator",
-      "title": "Scientific Calculator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2b2168b9482e.json"
     }
   ]
 }

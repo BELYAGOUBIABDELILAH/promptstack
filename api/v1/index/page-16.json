@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-14T01:21:15.865Z",
+  "last_updated": "2026-12-14T03:21:11.662Z",
   "page": 16,
   "per_page": 100,
-  "total": 3909,
+  "total": 3910,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_0852cc08ab7e",
+      "slug": "flipbook-photo-animation-video-concept",
+      "title": "Flipbook Photo Animation Video Concept",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "The fox",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0852cc08ab7e.json"
+    },
     {
       "id": "opl_0c2d60f49b2a",
       "slug": "flirting-boy",
@@ -1151,15 +1165,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_43086193920c.json"
-    },
-    {
-      "id": "opl_973de974443f",
-      "slug": "git-workflow-taste",
-      "title": "Git Workflow taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_973de974443f.json"
     }
   ]
 }
