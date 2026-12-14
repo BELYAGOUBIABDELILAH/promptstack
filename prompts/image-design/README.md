@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**753 prompts in this category**
+**752 prompts in this category**
 
 ## Table of Contents
 
@@ -426,7 +426,6 @@
 - [Low-Poly Floating Island Windmill Farm (3D Render)](low-poly-floating-island-windmill-farm-3d-render.md)
 - [Luxury Contemporary Mansion FPV Walkthrough: Golden-Hour Rooftop Pool to Double-Height Interior (16:9 Real Estate Video)](luxury-contemporary-mansion-fpv-walkthrough-golden-hour-rooftop-pool-to-double-height-interior-16-9-real-estate-video.md)
 - [Luxury Ski Resort Selfie Scene Description](luxury-ski-resort-selfie-scene-description.md)
-- [Luxury Sunscreen Skincare Commercial (Vertical Video)](luxury-sunscreen-skincare-commercial-vertical-video.md)
 - [Macro Photo of a Moss Terrarium with a Tiny Cabin and Waterfall](macro-photo-of-a-moss-terrarium-with-a-tiny-cabin-and-waterfall.md)
 - [Makeup Artist](makeup-artist.md)
 - [Manhattan Mirage](manhattan-mirage.md)
