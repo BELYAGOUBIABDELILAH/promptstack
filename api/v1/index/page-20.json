@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T22:21:17.758Z",
+  "last_updated": "2026-12-14T23:21:09.220Z",
   "page": 20,
   "per_page": 100,
-  "total": 3912,
+  "total": 3913,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_40d2efc944e0",
+      "slug": "interactive-love-message-html-page",
+      "title": "Interactive Love Message HTML Page",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_40d2efc944e0.json"
+    },
     {
       "id": "opl_b3ced1bba22b",
       "slug": "interactive-place-review-generator",
@@ -1060,15 +1069,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5a2938845d3c.json"
-    },
-    {
-      "id": "opl_ae2293fa6f0a",
-      "slug": "json-assistance",
-      "title": "JSON Assistance",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ae2293fa6f0a.json"
     }
   ]
 }

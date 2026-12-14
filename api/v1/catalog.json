@@ -1431,6 +1431,60 @@
     "snippet": "A close-up photograph of a finished hand-embroidered hoop art piece lying on a weathered pale oak table, showing a tiny hillside meadow with a beekeeping scene stitched in colorful"
   },
   {
+    "id": "opl_74aed652f8fc",
+    "title": "Home Inspection Report Repair and Negotiation Plan (JSON)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "home-inspection-report-repair-and-negotiation-plan-json",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "about 15000 for repairs in the first year"
+      },
+      {
+        "name": "currency",
+        "default": "USD"
+      },
+      {
+        "name": "deadline",
+        "default": "7 days from today"
+      },
+      {
+        "name": "findings",
+        "default": "roof shingles near end of life with some curling; furnace 22 years old, works; water heater 14 years old; double-tapped breakers in the electrical panel; a few ungrounded outlets; minor efflorescence and one hairline crack in the basement wall; slow drain in the upstairs bathroom; missing handrail on basement stairs; GFCI missing in the kitchen; gutters clogged; attic insulation thin"
+      },
+      {
+        "name": "inspector_notes",
+        "default": "recommends an electrician and a roofer evaluate; no active leaks seen"
+      },
+      {
+        "name": "location",
+        "default": "a suburb with cold snowy winters and humid summers"
+      },
+      {
+        "name": "market",
+        "default": "balanced market, house has been listed for 30 days"
+      },
+      {
+        "name": "price",
+        "default": "420000"
+      },
+      {
+        "name": "priorities",
+        "default": "safety first, then avoiding big surprise costs in the next five years"
+      },
+      {
+        "name": "property",
+        "default": "a 1978 two-story detached house, 160 square meters, wood frame, basement"
+      },
+      {
+        "name": "skills",
+        "default": "can paint and do small fixes, no electrical or roofing work"
+      }
+    ],
+    "snippet": "{ \"role\": \"Practical, calm home buying advisor who helps first-time and repeat buyers turn a long, alarming home inspection report into a clear, prioritized list of what matters,"
+  },
+  {
     "id": "opl_37648fff3d61",
     "title": "How To AI This?",
     "category": "AI & Automation",

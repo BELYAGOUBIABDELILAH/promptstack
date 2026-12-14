@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T22:21:17.758Z",
+  "last_updated": "2026-12-14T23:21:09.220Z",
   "page": 21,
   "per_page": 100,
-  "total": 3912,
+  "total": 3913,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_ae2293fa6f0a",
+      "slug": "json-assistance",
+      "title": "JSON Assistance",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ae2293fa6f0a.json"
+    },
     {
       "id": "opl_20d2c9ab447d",
       "slug": "json-schema-editor-for-ai",
@@ -1321,28 +1330,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ef7a6282e92f.json"
-    },
-    {
-      "id": "opl_ba4d66da5799",
-      "slug": "linkedin-about-summary-draft-prompt",
-      "title": "LinkedIn: About/Summary draft prompt",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "industry",
-          "default": null
-        },
-        {
-          "name": "job_title",
-          "default": null
-        },
-        {
-          "name": "paste_summary",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ba4d66da5799.json"
     }
   ]
 }

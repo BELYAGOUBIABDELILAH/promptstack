@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-14T22:21:17.758Z",
+  "last_updated": "2026-12-14T23:21:09.220Z",
   "page": 27,
   "per_page": 100,
-  "total": 3912,
+  "total": 3913,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_91fb6efc530c",
+      "slug": "personal-insight-analyzer-from-past-chats",
+      "title": "Personal Insight Analyzer from Past Chats",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "chatLogs",
+          "default": null
+        },
+        {
+          "name": "outputFormat",
+          "default": "summary"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_91fb6efc530c.json"
+    },
     {
       "id": "opl_2cc8f966f5a7",
       "slug": "personal-knowledge-narrative-tool",
@@ -1150,15 +1168,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e7b47f799295.json"
-    },
-    {
-      "id": "opl_eb00461876d2",
-      "slug": "playful-fisheye-candid-portrait",
-      "title": "Playful Fisheye Candid Portrait",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eb00461876d2.json"
     }
   ]
 }

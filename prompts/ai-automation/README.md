@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**238 prompts in this category**
+**239 prompts in this category**
 
 ## Table of Contents
 
@@ -115,6 +115,7 @@
 - [Google Sheets Wizard](google-sheets-wizard.md)
 - [GRAPHICS](graphics.md)
 - [Hand-Embroidered Hoop Art of a Wildflower Beekeeping Meadow](hand-embroidered-hoop-art-of-a-wildflower-beekeeping-meadow.md)
+- [Home Inspection Report Repair and Negotiation Plan (JSON)](home-inspection-report-repair-and-negotiation-plan-json.md)
 - [How To AI This?](how-to-ai-this.md)
 - [Human-Like Creative Writing Challenge](human-like-creative-writing-challenge.md)
 - [Humanize AI Text](humanize-ai-text.md)

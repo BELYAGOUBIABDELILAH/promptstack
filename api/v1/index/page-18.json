@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-14T22:21:17.758Z",
+  "last_updated": "2026-12-14T23:21:09.220Z",
   "page": 18,
   "per_page": 100,
-  "total": 3912,
+  "total": 3913,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
@@ -694,6 +694,60 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_656aa62796f4.json"
     },
     {
+      "id": "opl_74aed652f8fc",
+      "slug": "home-inspection-report-repair-and-negotiation-plan-json",
+      "title": "Home Inspection Report Repair and Negotiation Plan (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "budget",
+          "default": "about 15000 for repairs in the first year"
+        },
+        {
+          "name": "currency",
+          "default": "USD"
+        },
+        {
+          "name": "deadline",
+          "default": "7 days from today"
+        },
+        {
+          "name": "findings",
+          "default": "roof shingles near end of life with some curling; furnace 22 years old, works; water heater 14 years old; double-tapped breakers in the electrical panel; a few ungrounded outlets; minor efflorescence and one hairline crack in the basement wall; slow drain in the upstairs bathroom; missing handrail on basement stairs; GFCI missing in the kitchen; gutters clogged; attic insulation thin"
+        },
+        {
+          "name": "inspector_notes",
+          "default": "recommends an electrician and a roofer evaluate; no active leaks seen"
+        },
+        {
+          "name": "location",
+          "default": "a suburb with cold snowy winters and humid summers"
+        },
+        {
+          "name": "market",
+          "default": "balanced market, house has been listed for 30 days"
+        },
+        {
+          "name": "price",
+          "default": "420000"
+        },
+        {
+          "name": "priorities",
+          "default": "safety first, then avoiding big surprise costs in the next five years"
+        },
+        {
+          "name": "property",
+          "default": "a 1978 two-story detached house, 160 square meters, wood frame, basement"
+        },
+        {
+          "name": "skills",
+          "default": "can paint and do small fixes, no electrical or roofing work"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_74aed652f8fc.json"
+    },
+    {
       "id": "opl_a837214a915b",
       "slug": "home-network-ref-doc-creator",
       "title": "Home Network Ref Doc Creator",
@@ -1358,15 +1412,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a4f793c62790.json"
-    },
-    {
-      "id": "opl_de711f96cdcf",
-      "slug": "humanize-ai-text",
-      "title": "Humanize AI Text",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_de711f96cdcf.json"
     }
   ]
 }

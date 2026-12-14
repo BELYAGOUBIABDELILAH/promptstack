@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T22:21:17.758Z",
+  "last_updated": "2026-12-14T23:21:09.220Z",
   "page": 36,
   "per_page": 100,
-  "total": 3912,
+  "total": 3913,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_dd2da298d5c6",
+      "slug": "takeaway",
+      "title": "Takeaway",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dd2da298d5c6.json"
+    },
     {
       "id": "opl_e3f0501ca6aa",
       "slug": "talent-coach",
@@ -967,15 +976,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_06fd8e8af52b.json"
-    },
-    {
-      "id": "opl_eb7c70456c9d",
-      "slug": "the-witcher-double-exposure-effect",
-      "title": "The Witcher - Double Exposure Effect",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eb7c70456c9d.json"
     }
   ]
 }

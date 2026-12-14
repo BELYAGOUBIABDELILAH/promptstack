@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T22:21:17.758Z",
+  "last_updated": "2026-12-14T23:21:09.220Z",
   "page": 38,
   "per_page": 100,
-  "total": 3912,
+  "total": 3913,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_2fc33f50ca7f",
+      "slug": "ultra-realistic-ankara-apartment-night-scene",
+      "title": "Ultra-Realistic Ankara Apartment Night Scene",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2fc33f50ca7f.json"
+    },
     {
       "id": "opl_65aca7113a6b",
       "slug": "ultra-realistic-ankara-indie-bar-scene-description",
@@ -1249,28 +1258,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf1747680624.json"
-    },
-    {
-      "id": "opl_3dfbc550f265",
-      "slug": "vr-headset-experience-simulator",
-      "title": "VR Headset Experience Simulator",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [
-        {
-          "name": "graphicQuality",
-          "default": "high"
-        },
-        {
-          "name": "platform",
-          "default": "Oculus"
-        },
-        {
-          "name": "scenario",
-          "default": "horror"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3dfbc550f265.json"
     }
   ]
 }

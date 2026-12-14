@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T22:21:17.758Z",
+  "last_updated": "2026-12-14T23:21:09.220Z",
   "page": 26,
   "per_page": 100,
-  "total": 3912,
+  "total": 3913,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_9281b0895bf3",
+      "slug": "open-issues-by-priority-and-health-status",
+      "title": "Open Issues by Priority and Health Status",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9281b0895bf3.json"
+    },
     {
       "id": "opl_525a1c05822a",
       "slug": "open-source-free-license-selection-assistant",
@@ -1068,24 +1077,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0120043966ea.json"
-    },
-    {
-      "id": "opl_91fb6efc530c",
-      "slug": "personal-insight-analyzer-from-past-chats",
-      "title": "Personal Insight Analyzer from Past Chats",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "chatLogs",
-          "default": null
-        },
-        {
-          "name": "outputFormat",
-          "default": "summary"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_91fb6efc530c.json"
     }
   ]
 }

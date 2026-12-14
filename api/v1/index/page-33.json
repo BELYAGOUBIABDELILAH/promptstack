@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-14T22:21:17.758Z",
+  "last_updated": "2026-12-14T23:21:09.220Z",
   "page": 33,
   "per_page": 100,
-  "total": 3912,
+  "total": 3913,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_02acb4c606cb",
+      "slug": "shell-script-agent-role",
+      "title": "Shell Script Agent Role",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "var",
+          "default": null
+        },
+        {
+          "name": "var//pattern/replacement",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_02acb4c606cb.json"
+    },
     {
       "id": "opl_57c05723732e",
       "slug": "shell-scripting-taste",
@@ -1115,15 +1133,6 @@
       "folder": "games-fun",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a2ddde78a719.json"
-    },
-    {
-      "id": "opl_856be45cf0a7",
-      "slug": "spoken-english-teacher-and-improver",
-      "title": "Spoken English Teacher and Improver",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_856be45cf0a7.json"
     }
   ]
 }

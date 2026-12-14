@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T22:21:17.758Z",
+  "last_updated": "2026-12-14T23:21:09.220Z",
   "page": 31,
   "per_page": 100,
-  "total": 3912,
+  "total": 3913,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_cb86b92a11d1",
+      "slug": "requirement-analysis-and-planning-agent",
+      "title": "requirement-analysis-and-planning-agent",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cb86b92a11d1.json"
+    },
     {
       "id": "opl_fbd9141852b7",
       "slug": "research-analyst",
@@ -1134,15 +1143,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e0c11649bc92.json"
-    },
-    {
-      "id": "opl_7095b14b6ffb",
-      "slug": "school-managment-erp",
-      "title": "School managment erp",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7095b14b6ffb.json"
     }
   ]
 }
