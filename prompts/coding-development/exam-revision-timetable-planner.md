@@ -1,7 +1,7 @@
 # Exam Revision Timetable Planner
 
-**Category:** Education & Learning  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -475,4 +475,4 @@
 >     sys.exit(main())
 
 ---
-[← Back to Education & Learning](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

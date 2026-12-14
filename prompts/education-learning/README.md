@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**98 prompts in this category**
+**97 prompts in this category**
 
 ## Table of Contents
 
@@ -42,7 +42,6 @@
 - [Educative video](educative-video.md)
 - [English Language Tutor for Turkish Speakers](english-language-tutor-for-turkish-speakers.md)
 - [English Teacher for Translation and Cultural Explanation](english-teacher-for-translation-and-cultural-explanation.md)
-- [Exam Revision Timetable Planner](exam-revision-timetable-planner.md)
 - [exam science study notes](exam-science-study-notes.md)
 - [Expert-Level Insights and Advanced Resources](expert-level-insights-and-advanced-resources.md)
 - [Explainer with Analogies](explainer-with-analogies.md)
