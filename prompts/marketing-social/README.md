@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**292 prompts in this category**
+**293 prompts in this category**
 
 ## Table of Contents
 
@@ -292,6 +292,7 @@
 - [Virtual Event Planner](virtual-event-planner.md)
 - [Weekend DIY Project Planner (YAML)](weekend-diy-project-planner-yaml.md)
 - [What friendship should be all about](what-friendship-should-be-all-about.md)
+- [White Church with a Red Roof Above a Black Sand Beach and Basalt Sea Stacks at Golden Hour](white-church-with-a-red-roof-above-a-black-sand-beach-and-ba.md)
 - [Wonder Land Adventure](wonder-land-adventure.md)
 - [YKS-YDT Vocabulary Acquisition Guide](yks-ydt-vocabulary-acquisition-guide.md)
 - [Young woman with mixed ethnicity features](young-woman-with-mixed-ethnicity-features.md)
