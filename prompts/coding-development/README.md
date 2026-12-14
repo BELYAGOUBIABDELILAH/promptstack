@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1452 prompts in this category**
+**1453 prompts in this category**
 
 ## Table of Contents
 
@@ -84,6 +84,7 @@
 - [AI And Automation](ai-and-automation.md)
 - [AI Assisted Doctor](ai-assisted-doctor.md)
 - [AI Developer Assistance](ai-developer-assistance.md)
+- [AI EMAIL SECURITY GUARDRAILS](ai-email-security-guardrails.md)
 - [AI Engineer](ai-engineer.md)
 - [AI Exam Mastery Tutor](ai-exam-mastery-tutor.md)
 - [AI For The Rest Of Us](ai-for-the-rest-of-us.md)
