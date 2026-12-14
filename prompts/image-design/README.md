@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**755 prompts in this category**
+**754 prompts in this category**
 
 ## Table of Contents
 
@@ -510,7 +510,6 @@
 - [Photo-to-Poster Visual DNA: Split Editorial Photo Over an Abstract Swiss-Design Symbol (3:4)](photo-to-poster-visual-dna-split-editorial-photo-over-an-abstract-swiss-design-symbol-3-4.md)
 - [Photo-to-Watercolor Travel Art Poster: Two-Part Destination Collage (4:5 Template)](photo-to-watercolor-travel-art-poster-two-part-destination-collage-4-5-template.md)
 - [Photogrammetery & Modelling Tools](photogrammetery-modelling-tools.md)
-- [Photoreal Arctic Fox Curled Up in the Snow at Blue Hour](photoreal-arctic-fox-curled-up-in-the-snow-at-blue-hour.md)
 - [Photoreal Arctic Hare Curled Asleep in Powder Snow at Blue Hour](photoreal-arctic-hare-curled-asleep-in-powder-snow-at-blue-hour.md)
 - [Photoreal Atlantic Puffin Colony on a Sea Cliff at Golden Hour](photoreal-atlantic-puffin-colony-on-a-sea-cliff-at-golden-hour.md)
 - [Photoreal Bull Moose Wading in a Misty Mountain Lake at Autumn Sunrise](photoreal-bull-moose-wading-in-a-misty-mountain-lake-at-autumn-sunrise.md)
