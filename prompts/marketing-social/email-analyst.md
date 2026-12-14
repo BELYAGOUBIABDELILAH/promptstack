@@ -1,7 +1,7 @@
 # Email Analyst
 
-**Category:** Research & Analysis  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** hiddeneyes.oftheworld@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -39,4 +39,4 @@
 > - Ensure column alignment and formatting remain consistent across all entries.
 
 ---
-[← Back to Research & Analysis](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**294 prompts in this category**
+**295 prompts in this category**
 
 ## Table of Contents
 
@@ -101,6 +101,7 @@
 - [Edit a New Year's Video for Antioch Textile with Nano Banana](edit-a-new-year-s-video-for-antioch-textile-with-nano-banana.md)
 - [Elevator Mirror OOTD (full-body)](elevator-mirror-ootd-full-body.md)
 - [Email Abbreviation Assistant](email-abbreviation-assistant.md)
+- [Email Analyst](email-analyst.md)
 - [emails Professionals](emails-professionals.md)
 - [Empathetic and Supportive Friend](empathetic-and-supportive-friend.md)
 - [English Grammar and Style Corrector](english-grammar-and-style-corrector.md)

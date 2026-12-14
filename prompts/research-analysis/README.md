@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**47 prompts in this category**
+**46 prompts in this category**
 
 ## Table of Contents
 
@@ -15,7 +15,6 @@
 - [Customer Feedback Analysis](customer-feedback-analysis.md)
 - [Doctor Guiding Students Up a Staircase of Books to Success](doctor-guiding-students-up-a-staircase-of-books-to-success.md)
 - [Does It Exist?](does-it-exist.md)
-- [Email Analyst](email-analyst.md)
 - [Expert Discrete Mathematics Exam Answering](expert-discrete-mathematics-exam-answering.md)
 - [Hiring Manager Interview Prep](hiring-manager-interview-prep.md)
 - [Incoming Message Decipherer](incoming-message-decipherer.md)
