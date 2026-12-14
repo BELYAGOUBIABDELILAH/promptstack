@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-14T11:21:19.752Z",
+  "last_updated": "2026-12-14T12:21:13.296Z",
   "page": 25,
   "per_page": 100,
-  "total": 3911,
+  "total": 3912,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
@@ -431,6 +431,24 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_690bba1dc52d.json"
+    },
+    {
+      "id": "opl_de656e14911f",
+      "slug": "nginx-config-security-reviewer",
+      "title": "Nginx Config Security Reviewer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "host",
+          "default": null
+        },
+        {
+          "name": "var",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_de656e14911f.json"
     },
     {
       "id": "opl_dc89114e9517",
@@ -1114,15 +1132,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9281b0895bf3.json"
-    },
-    {
-      "id": "opl_525a1c05822a",
-      "slug": "open-source-free-license-selection-assistant",
-      "title": "Open Source / Free License Selection Assistant",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_525a1c05822a.json"
     }
   ]
 }

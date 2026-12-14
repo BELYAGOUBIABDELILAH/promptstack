@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T11:21:19.752Z",
+  "last_updated": "2026-12-14T12:21:13.296Z",
   "page": 38,
   "per_page": 100,
-  "total": 3911,
+  "total": 3912,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_65aca7113a6b",
+      "slug": "ultra-realistic-ankara-indie-bar-scene-description",
+      "title": "Ultra-Realistic Ankara Indie Bar Scene Description",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_65aca7113a6b.json"
+    },
     {
       "id": "opl_03e984fb1cbb",
       "slug": "ultra-realistic-ankara-street-photo-with-surreal-element",
@@ -1262,24 +1271,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3dfbc550f265.json"
-    },
-    {
-      "id": "opl_9a678834565a",
-      "slug": "vr-horror-death-chatroom-simulator",
-      "title": "VR Horror Death Chatroom Simulator",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "environment",
-          "default": "abandoned_mansion"
-        },
-        {
-          "name": "intensity",
-          "default": "medium"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9a678834565a.json"
     }
   ]
 }

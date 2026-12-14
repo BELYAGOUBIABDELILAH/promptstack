@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1450 prompts in this category**
+**1451 prompts in this category**
 
 ## Table of Contents
 
@@ -910,6 +910,7 @@
 - [Next.js App Router taste](next-js-app-router-taste.md)
 - [Next.js React Comprehensive Clash of Clans Tool](next-js-react-comprehensive-clash-of-clans-tool.md)
 - [Next.js Specialized Front-End Developer](next-js-specialized-front-end-developer.md)
+- [Nginx Config Security Reviewer](nginx-config-security-reviewer.md)
 - [Nginx Config taste](nginx-config-taste.md)
 - [Night club](night-club.md)
 - [NixOS Linux Specialist](nixos-linux-specialist.md)

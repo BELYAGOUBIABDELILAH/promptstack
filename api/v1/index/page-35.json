@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T11:21:19.752Z",
+  "last_updated": "2026-12-14T12:21:13.296Z",
   "page": 35,
   "per_page": 100,
-  "total": 3911,
+  "total": 3912,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_970533f38fa4",
+      "slug": "student-tier",
+      "title": "Student Tier",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_970533f38fa4.json"
+    },
     {
       "id": "opl_06148d0b1f88",
       "slug": "studio-beauty-editorial-close-up-pro",
@@ -1083,15 +1092,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dd2da298d5c6.json"
-    },
-    {
-      "id": "opl_e3f0501ca6aa",
-      "slug": "talent-coach",
-      "title": "Talent Coach",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e3f0501ca6aa.json"
     }
   ]
 }

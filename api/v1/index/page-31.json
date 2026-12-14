@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T11:21:19.752Z",
+  "last_updated": "2026-12-14T12:21:13.296Z",
   "page": 31,
   "per_page": 100,
-  "total": 3911,
+  "total": 3912,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_fbd9141852b7",
+      "slug": "research-analyst",
+      "title": "Research Analyst",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fbd9141852b7.json"
+    },
     {
       "id": "opl_d541ad3979bd",
       "slug": "research-and-learn-to-become-top-in-your-field-of-knowledge",
@@ -1134,15 +1143,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7095b14b6ffb.json"
-    },
-    {
-      "id": "opl_81130f500c63",
-      "slug": "school-report-management-system-for-smp-negeri-7-sentani",
-      "title": "School Report Management System for SMP Negeri 7 Sentani",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_81130f500c63.json"
     }
   ]
 }

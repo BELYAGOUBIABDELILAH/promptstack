@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T11:21:19.752Z",
+  "last_updated": "2026-12-14T12:21:13.296Z",
   "page": 34,
   "per_page": 100,
-  "total": 3911,
+  "total": 3912,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_d82a75859f55",
+      "slug": "spoken-word-artist-persona",
+      "title": "Spoken Word Artist Persona",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d82a75859f55.json"
+    },
     {
       "id": "opl_53d0ffbce7e6",
       "slug": "spongebob-s-magic-conch-shell",
@@ -1147,15 +1156,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_43b313197e90.json"
-    },
-    {
-      "id": "opl_970533f38fa4",
-      "slug": "student-tier",
-      "title": "Student Tier",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_970533f38fa4.json"
     }
   ]
 }

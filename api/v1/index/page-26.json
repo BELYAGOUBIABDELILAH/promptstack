@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T11:21:19.752Z",
+  "last_updated": "2026-12-14T12:21:13.296Z",
   "page": 26,
   "per_page": 100,
-  "total": 3911,
+  "total": 3912,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_525a1c05822a",
+      "slug": "open-source-free-license-selection-assistant",
+      "title": "Open Source / Free License Selection Assistant",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_525a1c05822a.json"
+    },
     {
       "id": "opl_6fd6d31a1f5e",
       "slug": "open-source-contributor-guidelines",
@@ -1077,15 +1086,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_91fb6efc530c.json"
-    },
-    {
-      "id": "opl_2cc8f966f5a7",
-      "slug": "personal-knowledge-narrative-tool",
-      "title": "Personal Knowledge & Narrative Tool",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2cc8f966f5a7.json"
     }
   ]
 }

@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-14T11:21:19.752Z",
+  "last_updated": "2026-12-14T12:21:13.296Z",
   "page": 39,
   "per_page": 100,
-  "total": 3911,
+  "total": 3912,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_9a678834565a",
+      "slug": "vr-horror-death-chatroom-simulator",
+      "title": "VR Horror Death Chatroom Simulator",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "environment",
+          "default": "abandoned_mansion"
+        },
+        {
+          "name": "intensity",
+          "default": "medium"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9a678834565a.json"
+    },
     {
       "id": "opl_4a239b53c5c0",
       "slug": "vscode-codetour-expert-agent",
@@ -1139,15 +1157,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_66d7398a272d.json"
-    },
-    {
-      "id": "opl_6dca1c00c89c",
-      "slug": "zod-schema-validation-taste",
-      "title": "Zod Schema Validation taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6dca1c00c89c.json"
     }
   ]
 }
