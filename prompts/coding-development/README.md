@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1446 prompts in this category**
+**1447 prompts in this category**
 
 ## Table of Contents
 
@@ -798,6 +798,7 @@
 - [lit crit](lit-crit.md)
 - [Live Scam Threat Briefing](live-scam-threat-briefing.md)
 - [LLM API Guide](llm-api-guide.md)
+- [LLM Application taste](llm-application-taste.md)
 - [LLM Background Assistant](llm-background-assistant.md)
 - [LLM Guide](llm-guide.md)
 - [LLM Tool Debugger](llm-tool-debugger.md)

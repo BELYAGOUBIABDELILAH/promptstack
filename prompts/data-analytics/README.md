@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**294 prompts in this category**
+**293 prompts in this category**
 
 ## Table of Contents
 
@@ -170,7 +170,6 @@
 - [LinkedIn "About" Section Writer — 3 Professional Styles](linkedin-about-section-writer-3-professional-styles.md)
 - [Literature Reading Assistant](literature-reading-assistant.md)
 - [Live Stock market analysis](live-stock-market-analysis.md)
-- [LLM Application taste](llm-application-taste.md)
 - [LLM Approach Guide](llm-approach-guide.md)
 - [LLM Bias & Censorship Evaulator](llm-bias-censorship-evaulator.md)
 - [LLM Researcher](llm-researcher.md)
