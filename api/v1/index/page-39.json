@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 39,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_4a239b53c5c0",
+      "slug": "vscode-codetour-expert-agent",
+      "title": "VSCode CodeTour Expert Agent",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4a239b53c5c0.json"
+    },
     {
       "id": "opl_7c0cd4a51d1d",
       "slug": "vue-app-taste",
@@ -1139,15 +1148,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6dca1c00c89c.json"
-    },
-    {
-      "id": "opl_b65067587389",
-      "slug": "untitled-b65067",
-      "title": "Недвижимость",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b65067587389.json"
     }
   ]
 }

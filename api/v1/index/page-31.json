@@ -1,12 +1,42 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 31,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_d541ad3979bd",
+      "slug": "research-and-learn-to-become-top-in-your-field-of-knowledge",
+      "title": "research and learn to become top in your field of knowledge",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "focusArea",
+          "default": null
+        },
+        {
+          "name": "resourceLink",
+          "default": null
+        },
+        {
+          "name": "sub_topic",
+          "default": null
+        },
+        {
+          "name": "title",
+          "default": null
+        },
+        {
+          "name": "topic",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d541ad3979bd.json"
+    },
     {
       "id": "opl_6a6d5b1ad354",
       "slug": "research-and-presentation-on-energy-forms",
@@ -1113,15 +1143,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_81130f500c63.json"
-    },
-    {
-      "id": "opl_db18dda97381",
-      "slug": "scientific-abstract-and-brochure-builder-with-reference-verification",
-      "title": "Scientific Abstract and Brochure Builder with Reference Verification",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_db18dda97381.json"
     }
   ]
 }

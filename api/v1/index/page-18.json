@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 18,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
@@ -510,6 +510,56 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_36d1649c3a64.json"
+    },
+    {
+      "id": "opl_0ff0d02f260d",
+      "slug": "holiday-dinner-cooking-timeline-builder-yaml",
+      "title": "Holiday Dinner Cooking Timeline Builder (YAML)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "dietary",
+          "default": "one vegetarian, one guest avoids gluten"
+        },
+        {
+          "name": "experience",
+          "default": "comfortable with weeknight cooking, first time roasting a whole turkey"
+        },
+        {
+          "name": "guests",
+          "default": "10 adults and 3 children"
+        },
+        {
+          "name": "helpers",
+          "default": "my partner from 14:00, a teenager who can peel and set the table"
+        },
+        {
+          "name": "kitchen",
+          "default": "one standard oven, four burners, a microwave, a slow cooker, normal fridge space"
+        },
+        {
+          "name": "menu",
+          "default": "roast turkey about 6 kg, stuffing baked in a dish, gravy, roast potatoes, glazed carrots, green beans, cranberry sauce, bread rolls, pumpkin pie, apple crumble"
+        },
+        {
+          "name": "occasion",
+          "default": "a family holiday dinner"
+        },
+        {
+          "name": "prep_days",
+          "default": "two evenings before the dinner"
+        },
+        {
+          "name": "serving_time",
+          "default": "18:00"
+        },
+        {
+          "name": "turkey",
+          "default": "frozen, bought 5 days before the dinner"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0ff0d02f260d.json"
     },
     {
       "id": "opl_d7f057e0ddf0",
@@ -1317,15 +1367,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_de711f96cdcf.json"
-    },
-    {
-      "id": "opl_4ab182d94434",
-      "slug": "humanize-writing-code-and-images-without-the-ai-tells",
-      "title": "Humanize: writing, code and images without the AI tells",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ab182d94434.json"
     }
   ]
 }

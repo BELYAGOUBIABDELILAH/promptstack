@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 22,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_1bb926d85f38",
+      "slug": "linkedin-experience-optimization-prompt",
+      "title": "LinkedIn: Experience optimization prompt",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "industry",
+          "default": null
+        },
+        {
+          "name": "job_title",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1bb926d85f38.json"
+    },
     {
       "id": "opl_4d0a439fcd79",
       "slug": "linkedin-recommendation-request-message-prompt",
@@ -1090,15 +1108,6 @@
       "folder": "health-wellness",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d0be14533a2f.json"
-    },
-    {
-      "id": "opl_11184cd8a973",
-      "slug": "making-ppt",
-      "title": "making ppt",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_11184cd8a973.json"
     }
   ]
 }

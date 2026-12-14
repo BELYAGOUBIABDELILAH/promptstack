@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 28,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_360489b713a7",
+      "slug": "playing-card-sorcerer-portrait",
+      "title": "Playing Card Sorcerer Portrait",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "specificcard",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_360489b713a7.json"
+    },
     {
       "id": "opl_d393a211cb87",
       "slug": "playwright-e2e-taste",
@@ -1405,24 +1419,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2576d8b52517.json"
-    },
-    {
-      "id": "opl_7397334d1d01",
-      "slug": "project-breakdown",
-      "title": "Project Breakdown",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "critical",
-          "default": null
-        },
-        {
-          "name": "describe_project",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7397334d1d01.json"
     }
   ]
 }

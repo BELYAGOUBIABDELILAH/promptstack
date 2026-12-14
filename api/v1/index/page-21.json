@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 21,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_20d2c9ab447d",
+      "slug": "json-schema-editor-for-ai",
+      "title": "JSON Schema Editor For AI",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_20d2c9ab447d.json"
+    },
     {
       "id": "opl_21d073c3a8ae",
       "slug": "json-schema-to-markdown-table",
@@ -1334,24 +1343,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ba4d66da5799.json"
-    },
-    {
-      "id": "opl_1bb926d85f38",
-      "slug": "linkedin-experience-optimization-prompt",
-      "title": "LinkedIn: Experience optimization prompt",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "industry",
-          "default": null
-        },
-        {
-          "name": "job_title",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1bb926d85f38.json"
     }
   ]
 }

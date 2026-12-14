@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 27,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_649563b73533",
+      "slug": "personal-learning-guide",
+      "title": "Personal Learning Guide",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_649563b73533.json"
+    },
     {
       "id": "opl_2b850d0dc0f1",
       "slug": "personal-shopper",
@@ -1150,20 +1159,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2f0051c37d32.json"
-    },
-    {
-      "id": "opl_360489b713a7",
-      "slug": "playing-card-sorcerer-portrait",
-      "title": "Playing Card Sorcerer Portrait",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "specificcard",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_360489b713a7.json"
     }
   ]
 }

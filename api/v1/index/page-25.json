@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 25,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_ce705d50236d",
+      "slug": "natural-language-to-json",
+      "title": "Natural Language To JSON",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ce705d50236d.json"
+    },
     {
       "id": "opl_fbe7790d4e52",
       "slug": "natural-language-to-sql",
@@ -1114,15 +1123,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_525a1c05822a.json"
-    },
-    {
-      "id": "opl_6fd6d31a1f5e",
-      "slug": "open-source-contributor-guidelines",
-      "title": "Open Source Contributor Guidelines",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6fd6d31a1f5e.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 26,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_6fd6d31a1f5e",
+      "slug": "open-source-contributor-guidelines",
+      "title": "Open Source Contributor Guidelines",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6fd6d31a1f5e.json"
+    },
     {
       "id": "opl_a88473759247",
       "slug": "open-source-llm-guide",
@@ -1077,15 +1086,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2cc8f966f5a7.json"
-    },
-    {
-      "id": "opl_649563b73533",
-      "slug": "personal-learning-guide",
-      "title": "Personal Learning Guide",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_649563b73533.json"
     }
   ]
 }

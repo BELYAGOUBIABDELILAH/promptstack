@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 30,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_f4f61d0abf68",
+      "slug": "quiz",
+      "title": "Quiz",
+      "category": "Games & Fun",
+      "folder": "games-fun",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f4f61d0abf68.json"
+    },
     {
       "id": "opl_788ce3359555",
       "slug": "quizflix-app-development",
@@ -1137,36 +1146,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fbd9141852b7.json"
-    },
-    {
-      "id": "opl_d541ad3979bd",
-      "slug": "research-and-learn-to-become-top-in-your-field-of-knowledge",
-      "title": "research and learn to become top in your field of knowledge",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "focusArea",
-          "default": null
-        },
-        {
-          "name": "resourceLink",
-          "default": null
-        },
-        {
-          "name": "sub_topic",
-          "default": null
-        },
-        {
-          "name": "title",
-          "default": null
-        },
-        {
-          "name": "topic",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d541ad3979bd.json"
     }
   ]
 }

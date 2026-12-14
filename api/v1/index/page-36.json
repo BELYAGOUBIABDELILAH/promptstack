@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 36,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_818098498fbc",
+      "slug": "task-creator",
+      "title": "Task Creator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_818098498fbc.json"
+    },
     {
       "id": "opl_d42c3c5a1328",
       "slug": "task-manager-setup",
@@ -967,20 +976,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4fe0c6111bfd.json"
-    },
-    {
-      "id": "opl_34ccaf201035",
-      "slug": "theme-based-art-style-fusion-meta-prompt",
-      "title": "Theme based Art Style Fusion Meta-Prompt",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "theme",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_34ccaf201035.json"
     }
   ]
 }

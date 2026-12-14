@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 19,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_4ab182d94434",
+      "slug": "humanize-writing-code-and-images-without-the-ai-tells",
+      "title": "Humanize: writing, code and images without the AI tells",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ab182d94434.json"
+    },
     {
       "id": "opl_a842ec877751",
       "slug": "humblebrag-drafter",
@@ -1207,15 +1216,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_40d2efc944e0.json"
-    },
-    {
-      "id": "opl_b3ced1bba22b",
-      "slug": "interactive-place-review-generator",
-      "title": "Interactive Place Review Generator",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b3ced1bba22b.json"
     }
   ]
 }

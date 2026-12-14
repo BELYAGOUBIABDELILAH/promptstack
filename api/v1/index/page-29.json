@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 29,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_7397334d1d01",
+      "slug": "project-breakdown",
+      "title": "Project Breakdown",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "critical",
+          "default": null
+        },
+        {
+          "name": "describe_project",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7397334d1d01.json"
+    },
     {
       "id": "opl_25852e884e42",
       "slug": "project-builder",
@@ -1145,15 +1163,6 @@
       "folder": "food-recipes",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cec13c4693b1.json"
-    },
-    {
-      "id": "opl_f4f61d0abf68",
-      "slug": "quiz",
-      "title": "Quiz",
-      "category": "Games & Fun",
-      "folder": "games-fun",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f4f61d0abf68.json"
     }
   ]
 }

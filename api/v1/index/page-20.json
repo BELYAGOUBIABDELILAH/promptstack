@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 20,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_b3ced1bba22b",
+      "slug": "interactive-place-review-generator",
+      "title": "Interactive Place Review Generator",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b3ced1bba22b.json"
+    },
     {
       "id": "opl_33183651c769",
       "slug": "interactive-quiz",
@@ -1060,15 +1069,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ae2293fa6f0a.json"
-    },
-    {
-      "id": "opl_20d2c9ab447d",
-      "slug": "json-schema-editor-for-ai",
-      "title": "JSON Schema Editor For AI",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_20d2c9ab447d.json"
     }
   ]
 }

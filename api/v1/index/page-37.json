@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 37,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_34ccaf201035",
+      "slug": "theme-based-art-style-fusion-meta-prompt",
+      "title": "Theme based Art Style Fusion Meta-Prompt",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "theme",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_34ccaf201035.json"
+    },
     {
       "id": "opl_debeaa903eca",
       "slug": "through-the-glass-one-eye-in-focus",
@@ -1162,15 +1176,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_65aca7113a6b.json"
-    },
-    {
-      "id": "opl_03e984fb1cbb",
-      "slug": "ultra-realistic-ankara-street-photo-with-surreal-element",
-      "title": "Ultra-Realistic Ankara Street Photo with Surreal Element",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_03e984fb1cbb.json"
     }
   ]
 }

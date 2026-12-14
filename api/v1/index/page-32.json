@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T05:21:09.872Z",
+  "last_updated": "2026-12-14T06:21:23.482Z",
   "page": 32,
   "per_page": 100,
-  "total": 3910,
+  "total": 3911,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_db18dda97381",
+      "slug": "scientific-abstract-and-brochure-builder-with-reference-verification",
+      "title": "Scientific Abstract and Brochure Builder with Reference Verification",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_db18dda97381.json"
+    },
     {
       "id": "opl_2b2168b9482e",
       "slug": "scientific-calculator",
@@ -1289,15 +1298,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_57c05723732e.json"
-    },
-    {
-      "id": "opl_84dcfb2ca90f",
-      "slug": "shields-io-badge-generator",
-      "title": "Shields.io Badge Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_84dcfb2ca90f.json"
     }
   ]
 }
