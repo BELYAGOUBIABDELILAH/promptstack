@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**293 prompts in this category**
+**292 prompts in this category**
 
 ## Table of Contents
 
@@ -24,7 +24,6 @@
 - [Academic PowerPoint Presentation Designer](academic-powerpoint-presentation-designer.md)
 - [Accessibility Color Contrast Auditor](accessibility-color-contrast-auditor.md)
 - [Act as a Beginner Ukulele Coach](act-as-a-beginner-ukulele-coach.md)
-- [Act as a Family History Research Guide](act-as-a-family-history-research-guide.md)
 - [Act as a Kids' Science Fair Project Mentor](act-as-a-kids-science-fair-project-mentor.md)
 - [Act as a Senior Research Paper Evaluator](act-as-a-senior-research-paper-evaluator.md)
 - [Act as a Startup Co-Founder](act-as-a-startup-co-founder.md)

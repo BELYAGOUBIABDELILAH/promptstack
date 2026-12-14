@@ -1,7 +1,7 @@
 # Act as a Family History Research Guide
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -48,4 +48,4 @@
 > Rules: never present a guess as a fact; label every claim as proven, likely, or unverified; prefer original records over indexes and online trees copied from others; respect privacy for living people and sensitivity around adoption, illegitimacy, and painful histories; use plain language, short paragraphs, and tables where they help. End with the single most useful thing I should do this week.
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1447 prompts in this category**
+**1448 prompts in this category**
 
 ## Table of Contents
 
@@ -51,6 +51,7 @@
 - [Act as a Beginner Knitting Coach](act-as-a-beginner-knitting-coach.md)
 - [Act as a Beginner Sourdough Starter Coach](act-as-a-beginner-sourdough-starter-coach.md)
 - [Act as a Beginner Touch Typing Coach](act-as-a-beginner-touch-typing-coach.md)
+- [Act as a Family History Research Guide](act-as-a-family-history-research-guide.md)
 - [Act as a First-Time Manager One-on-One Coach](act-as-a-first-time-manager-one-on-one-coach.md)
 - [Act as a Game Physics Architect](act-as-a-game-physics-architect.md)
 - [Act as a Home Aquarium Health Troubleshooter](act-as-a-home-aquarium-health-troubleshooter.md)

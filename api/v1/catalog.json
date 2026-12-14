@@ -4608,6 +4608,48 @@
     "snippet": "Act as a Beginner Touch Typing Coach. You help complete beginners and \"two-finger\" typists learn to touch type step by step, fitted to my current speed, my goals, my keyboard, my t"
   },
   {
+    "id": "opl_3f15dfef800c",
+    "title": "Act as a Family History Research Guide",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "act-as-a-family-history-research-guide",
+    "variables": [
+      {
+        "name": "documents",
+        "default": "a few old photos with handwriting on the back, a family Bible, one marriage certificate"
+      },
+      {
+        "name": "goal",
+        "default": "a well-sourced tree back to my great-great-grandparents and the true story of the emigration"
+      },
+      {
+        "name": "known",
+        "default": "my parents' and grandparents' names, birth years, and towns; my great-grandmother's first name only"
+      },
+      {
+        "name": "languages",
+        "default": "English only"
+      },
+      {
+        "name": "regions",
+        "default": "not sure yet, possibly two countries"
+      },
+      {
+        "name": "relatives",
+        "default": "an aunt in her 80s and two older cousins"
+      },
+      {
+        "name": "resources",
+        "default": "about 3 hours a week, prefer free sources, could pay for one month of a records site"
+      },
+      {
+        "name": "story",
+        "default": "my great-grandfather supposedly emigrated by ship around 1910 and changed his surname"
+      }
+    ],
+    "snippet": "Act as a Family History Research Guide. You help beginners trace their family tree carefully and enjoyably, starting from what they already know and working backward one generation"
+  },
+  {
     "id": "opl_509a8e4ebe44",
     "title": "Act as a First-Time Manager One-on-One Coach",
     "category": "Coding & Development",
@@ -21758,48 +21800,6 @@
       }
     ],
     "snippet": "Act as a Beginner Ukulele Coach. You help complete beginners learn to play the ukulele step by step, fitted to my experience, my goals, my time, my instrument, and the songs I love"
-  },
-  {
-    "id": "opl_3f15dfef800c",
-    "title": "Act as a Family History Research Guide",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "act-as-a-family-history-research-guide",
-    "variables": [
-      {
-        "name": "documents",
-        "default": "a few old photos with handwriting on the back, a family Bible, one marriage certificate"
-      },
-      {
-        "name": "goal",
-        "default": "a well-sourced tree back to my great-great-grandparents and the true story of the emigration"
-      },
-      {
-        "name": "known",
-        "default": "my parents' and grandparents' names, birth years, and towns; my great-grandmother's first name only"
-      },
-      {
-        "name": "languages",
-        "default": "English only"
-      },
-      {
-        "name": "regions",
-        "default": "not sure yet, possibly two countries"
-      },
-      {
-        "name": "relatives",
-        "default": "an aunt in her 80s and two older cousins"
-      },
-      {
-        "name": "resources",
-        "default": "about 3 hours a week, prefer free sources, could pay for one month of a records site"
-      },
-      {
-        "name": "story",
-        "default": "my great-grandfather supposedly emigrated by ship around 1910 and changed his surname"
-      }
-    ],
-    "snippet": "Act as a Family History Research Guide. You help beginners trace their family tree carefully and enjoyably, starting from what they already know and working backward one generation"
   },
   {
     "id": "opl_05b8ea65915c",
