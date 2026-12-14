@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**291 prompts in this category**
+**292 prompts in this category**
 
 ## Table of Contents
 
@@ -139,6 +139,7 @@
 - [hr Manager interview planning](hr-manager-interview-planning.md)
 - [Hyperrealistic Food Photo Creator](hyperrealistic-food-photo-creator.md)
 - [Hyperrealistic Food Video Creator](hyperrealistic-food-video-creator.md)
+- [Icelandic Black Sand Beach Church Scene Concept Brief Builder](icelandic-black-sand-beach-church-scene-concept-brief-builde.md)
 - [Identity-Locked Image Transformation Prompt](identity-locked-image-transformation-prompt.md)
 - [IELTS preparation plan for STEM students](ielts-preparation-plan-for-stem-students.md)
 - [Illustrator Style Describer Weavy](illustrator-style-describer-weavy.md)
