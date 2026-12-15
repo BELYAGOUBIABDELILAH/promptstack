@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1458 prompts in this category**
+**1459 prompts in this category**
 
 ## Table of Contents
 
@@ -1317,6 +1317,7 @@
 - [Technology Transferer](technology-transferer.md)
 - [Terminal Drift](terminal-drift.md)
 - [Terminal Velocity](terminal-velocity.md)
+- [Terraform Plan Risk Reviewer](terraform-plan-risk-reviewer.md)
 - [Terraform Platform Engineer](terraform-platform-engineer.md)
 - [Terraform taste](terraform-taste.md)
 - [Test Analyzer Agent Role](test-analyzer-agent-role.md)

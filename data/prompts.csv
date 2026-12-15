@@ -111713,6 +111713,7 @@ def main():
 
 if __name__ == ""__main__"":
     sys.exit(main())",f (prompts.chat),TEXT,recipe-scaling-and-unit-converter,coding-development,prompts/coding-development/recipe-scaling-and-unit-converter.md
+Terraform Plan Risk Reviewer,Coding & Development,,f (prompts.chat),TEXT,terraform-plan-risk-reviewer,coding-development,prompts/coding-development/terraform-plan-risk-reviewer.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
