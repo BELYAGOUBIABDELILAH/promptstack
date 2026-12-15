@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1460 prompts in this category**
+**1461 prompts in this category**
 
 ## Table of Contents
 
@@ -1429,6 +1429,7 @@
 - [Voice Cloning Assistant](voice-cloning-assistant.md)
 - [VPC Subnet CIDR Planner](vpc-subnet-cidr-planner.md)
 - [VSCode CodeTour Expert Agent](vscode-codetour-expert-agent.md)
+- [Vue App taste](vue-app-taste.md)
 - [Vulnerability Auditor Agent Role](vulnerability-auditor-agent-role.md)
 - [watchlist](watchlist.md)
 - [Weather Dashboard](weather-dashboard.md)

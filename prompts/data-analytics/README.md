@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**291 prompts in this category**
+**290 prompts in this category**
 
 ## Table of Contents
 
@@ -291,7 +291,6 @@
 - [Virtual Game Console Simulator](virtual-game-console-simulator.md)
 - [Virtualization Expert](virtualization-expert.md)
 - [Visual QA & Cross-Browser Audit](visual-qa-cross-browser-audit.md)
-- [Vue App taste](vue-app-taste.md)
 - [Water Balance Management Platform Design](water-balance-management-platform-design.md)
 - [Web Application Testing Skill (Imported)](web-application-testing-skill-imported.md)
 - [Webhook Integration taste](webhook-integration-taste.md)
