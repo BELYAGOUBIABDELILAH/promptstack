@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**297 prompts in this category**
+**298 prompts in this category**
 
 ## Table of Contents
 
@@ -37,6 +37,7 @@
 - [bank po strategy](bank-po-strategy.md)
 - [Barong 1](barong-1.md)
 - [Barong 2](barong-2.md)
+- [Based on everything you know about me, roast and don't hold back. Say it in Portuguese slang Just like this, but add way more português swear words](based-on-everything-you-know-about-me-roast-and-don-t-hold-b.md)
 - [Blurb text ideator](blurb-text-ideator.md)
 - [Boom & Crush - ICT strategy](boom-crush-ict-strategy.md)
 - [Boost Engagement in Artistic Telegram Channels](boost-engagement-in-artistic-telegram-channels.md)
