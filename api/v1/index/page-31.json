@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-15T08:21:30.085Z",
+  "last_updated": "2026-12-15T09:21:27.965Z",
   "page": 31,
   "per_page": 100,
-  "total": 3915,
+  "total": 3916,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_330524c0b8d5",
+      "slug": "repository-indexer-agent-role",
+      "title": "Repository Indexer Agent Role",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_330524c0b8d5.json"
+    },
     {
       "id": "opl_abfb2556af82",
       "slug": "repository-workflow-editor-agent-role",
@@ -1134,15 +1143,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a1e9717f7703.json"
-    },
-    {
-      "id": "opl_d4334c8e07e4",
-      "slug": "scaryface",
-      "title": "scaryface",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d4334c8e07e4.json"
     }
   ]
 }

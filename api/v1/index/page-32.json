@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-15T08:21:30.085Z",
+  "last_updated": "2026-12-15T09:21:27.965Z",
   "page": 32,
   "per_page": 100,
-  "total": 3915,
+  "total": 3916,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_d4334c8e07e4",
+      "slug": "scaryface",
+      "title": "scaryface",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d4334c8e07e4.json"
+    },
     {
       "id": "opl_e0c11649bc92",
       "slug": "school-life-mentor",
@@ -1275,15 +1284,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_700ba0bab2ac.json"
-    },
-    {
-      "id": "opl_992db106490f",
-      "slug": "shakespearean-text-generator-light",
-      "title": "Shakespearean Text Generator (Light)",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_992db106490f.json"
     }
   ]
 }

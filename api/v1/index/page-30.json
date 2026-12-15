@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-15T08:21:30.085Z",
+  "last_updated": "2026-12-15T09:21:27.965Z",
   "page": 30,
   "per_page": 100,
-  "total": 3915,
+  "total": 3916,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
@@ -618,6 +618,15 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_24d2a9c45e32.json"
     },
     {
+      "id": "opl_fd4dee951e72",
+      "slug": "recipe-scaling-and-unit-converter",
+      "title": "Recipe Scaling and Unit Converter",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fd4dee951e72.json"
+    },
+    {
       "id": "opl_e6bec92474a8",
       "slug": "recognize-sponsors",
       "title": "Recognize Sponsors",
@@ -1137,15 +1146,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a6963011296d.json"
-    },
-    {
-      "id": "opl_330524c0b8d5",
-      "slug": "repository-indexer-agent-role",
-      "title": "Repository Indexer Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_330524c0b8d5.json"
     }
   ]
 }

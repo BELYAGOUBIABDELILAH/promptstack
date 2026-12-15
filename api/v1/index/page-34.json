@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-15T08:21:30.085Z",
+  "last_updated": "2026-12-15T09:21:27.965Z",
   "page": 34,
   "per_page": 100,
-  "total": 3915,
+  "total": 3916,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_0443f45353fc",
+      "slug": "spine-technologies",
+      "title": "Spine Technologies",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0443f45353fc.json"
+    },
     {
       "id": "opl_a2ddde78a719",
       "slug": "split-word-rejoin",
@@ -1147,15 +1156,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a492e5c9d237.json"
-    },
-    {
-      "id": "opl_497e98d1d7d0",
-      "slug": "structured-system-prompt-generator",
-      "title": "Structured System Prompt Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_497e98d1d7d0.json"
     }
   ]
 }

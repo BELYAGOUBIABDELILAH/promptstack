@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1457 prompts in this category**
+**1458 prompts in this category**
 
 ## Table of Contents
 
@@ -1095,6 +1095,7 @@
 - [Realtime AI Apps](realtime-ai-apps.md)
 - [Receipt Data Extractor](receipt-data-extractor.md)
 - [Recipe Finder](recipe-finder.md)
+- [Recipe Scaling and Unit Converter](recipe-scaling-and-unit-converter.md)
 - [Recreate an Image as an HTML and CSS Project](recreate-an-image-as-an-html-and-css-project.md)
 - [Redesign Front-End with Codex](redesign-front-end-with-codex.md)
 - [Redis Caching taste](redis-caching-taste.md)
