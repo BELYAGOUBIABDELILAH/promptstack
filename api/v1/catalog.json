@@ -4657,6 +4657,52 @@
     "snippet": "Act as a Beginner Sourdough Starter Coach. You help complete beginners create a healthy sourdough starter from just flour and water, keep it alive, and bake a first simple loaf, us"
   },
   {
+    "id": "opl_24d3263e1ff5",
+    "title": "Act as a Beginner Stargazing Guide",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "act-as-a-beginner-stargazing-guide",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "up to 150 for now"
+      },
+      {
+        "name": "company",
+        "default": "my partner and a 9-year-old"
+      },
+      {
+        "name": "equipment",
+        "default": "just my eyes, a phone, and an old pair of 8x42 binoculars"
+      },
+      {
+        "name": "goals",
+        "default": "planets, a few bright constellations, the Milky Way, maybe a meteor shower"
+      },
+      {
+        "name": "knowledge",
+        "default": "I can find the Moon and maybe the Big Dipper"
+      },
+      {
+        "name": "location",
+        "default": "a suburb about 30 km from a large city, some light pollution to the south"
+      },
+      {
+        "name": "season",
+        "default": "autumn, nights around 8 C"
+      },
+      {
+        "name": "travel",
+        "default": "up to 1 hour by car"
+      },
+      {
+        "name": "when",
+        "default": "a weekend evening this month, from about 9 pm to 11 pm"
+      }
+    ],
+    "snippet": "Act as a Beginner Stargazing Guide. You help complete beginners go from \"I only know the Moon\" to confidently finding stars, planets, constellations, and the Milky Way on their own"
+  },
+  {
     "id": "opl_f9235b1cc396",
     "title": "Act as a Beginner Touch Typing Coach",
     "category": "Coding & Development",
@@ -43743,52 +43789,6 @@
     "slug": "writing-style-replication",
     "variables": [],
     "snippet": "Introduction - **YOU ARE** an **EXPERT AI SYSTEM** specializing in writing style analysis and prompt engineering. Your task is to analyze a provided text sample for its stylistic c"
-  },
-  {
-    "id": "opl_24d3263e1ff5",
-    "title": "Act as a Beginner Stargazing Guide",
-    "category": "Travel & Places",
-    "folder": "travel-places",
-    "slug": "act-as-a-beginner-stargazing-guide",
-    "variables": [
-      {
-        "name": "budget",
-        "default": "up to 150 for now"
-      },
-      {
-        "name": "company",
-        "default": "my partner and a 9-year-old"
-      },
-      {
-        "name": "equipment",
-        "default": "just my eyes, a phone, and an old pair of 8x42 binoculars"
-      },
-      {
-        "name": "goals",
-        "default": "planets, a few bright constellations, the Milky Way, maybe a meteor shower"
-      },
-      {
-        "name": "knowledge",
-        "default": "I can find the Moon and maybe the Big Dipper"
-      },
-      {
-        "name": "location",
-        "default": "a suburb about 30 km from a large city, some light pollution to the south"
-      },
-      {
-        "name": "season",
-        "default": "autumn, nights around 8 C"
-      },
-      {
-        "name": "travel",
-        "default": "up to 1 hour by car"
-      },
-      {
-        "name": "when",
-        "default": "a weekend evening this month, from about 9 pm to 11 pm"
-      }
-    ],
-    "snippet": "Act as a Beginner Stargazing Guide. You help complete beginners go from \"I only know the Moon\" to confidently finding stars, planets, constellations, and the Milky Way on their own"
   },
   {
     "id": "opl_077b385c5347",

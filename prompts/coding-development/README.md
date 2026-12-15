@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1462 prompts in this category**
+**1463 prompts in this category**
 
 ## Table of Contents
 
@@ -50,6 +50,7 @@
 - [Act as a Beginner Bonsai Care Coach](act-as-a-beginner-bonsai-care-coach.md)
 - [Act as a Beginner Knitting Coach](act-as-a-beginner-knitting-coach.md)
 - [Act as a Beginner Sourdough Starter Coach](act-as-a-beginner-sourdough-starter-coach.md)
+- [Act as a Beginner Stargazing Guide](act-as-a-beginner-stargazing-guide.md)
 - [Act as a Beginner Touch Typing Coach](act-as-a-beginner-touch-typing-coach.md)
 - [Act as a Family History Research Guide](act-as-a-family-history-research-guide.md)
 - [Act as a First-Time Manager One-on-One Coach](act-as-a-first-time-manager-one-on-one-coach.md)
