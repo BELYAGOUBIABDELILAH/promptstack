@@ -2,13 +2,14 @@
 
 [← Back to main index](../../README.md)
 
-**242 prompts in this category**
+**243 prompts in this category**
 
 ## Table of Contents
 
 - [🤖 SafeKids Video Analyzer](safekids-video-analyzer.md)
 - [🧠 FORMAL VERIFICATION MODE](formal-verification-mode.md)
 - [1940s village life](1940s-village-life.md)
+- [3D Animated Family Short: Toddler Meets Newborn Sibling (Vertical Video)](3d-animated-family-short-toddler-meets-newborn-sibling-verti.md)
 - [3D Cartoon Animation: Baby Bunny Adventure](3d-cartoon-animation-baby-bunny-adventure.md)
 - [90s Editorial Power Dressing Portrait](90s-editorial-power-dressing-portrait.md)
 - [Act as a Home Espresso Dialing-In Coach](act-as-a-home-espresso-dialing-in-coach.md)
