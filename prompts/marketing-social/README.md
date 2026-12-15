@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**298 prompts in this category**
+**299 prompts in this category**
 
 ## Table of Contents
 
@@ -193,6 +193,7 @@
 - [Online Job Search Assistant](online-job-search-assistant.md)
 - [operating system exam preparation](operating-system-exam-preparation.md)
 - [Optimize Blog Post for SEO](optimize-blog-post-for-seo.md)
+- [Origami Paper Cranes Flying Over a Folded-Paper Pagoda at Sunset](origami-paper-cranes-flying-over-a-folded-paper-pagoda-at-su.md)
 - [Paint](paint.md)
 - [Performing a Popular Song at a Concert](performing-a-popular-song-at-a-concert.md)
 - [person behaviour](person-behaviour.md)
