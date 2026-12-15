@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**292 prompts in this category**
+**291 prompts in this category**
 
 ## Table of Contents
 
@@ -50,7 +50,6 @@
 - [Astro.js](astro-js.md)
 - [Astrologer](astrologer.md)
 - [Attention-Grabbing Booklet Cover Design with Images and Custom Fonts](attention-grabbing-booklet-cover-design-with-images-and-custom-fonts.md)
-- [Background Jobs taste](background-jobs-taste.md)
 - [Bathroom Flash Selfie (IG-candid, non-explicit)](bathroom-flash-selfie-ig-candid-non-explicit.md)
 - [berre](berre.md)
 - [Betting Prediction](betting-prediction.md)

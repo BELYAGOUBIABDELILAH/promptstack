@@ -111714,6 +111714,27 @@ def main():
 if __name__ == ""__main__"":
     sys.exit(main())",f (prompts.chat),TEXT,recipe-scaling-and-unit-converter,coding-development,prompts/coding-development/recipe-scaling-and-unit-converter.md
 Terraform Plan Risk Reviewer,Coding & Development,,f (prompts.chat),TEXT,terraform-plan-risk-reviewer,coding-development,prompts/coding-development/terraform-plan-risk-reviewer.md
+Background Jobs taste,Coding & Development,"# Background Jobs taste of a backend reliability engineer
+- Make every job idempotent so a retry or duplicate delivery never charges a card or sends an email twice. Confidence: 0.95
+- Pass IDs in the job payload and load fresh data inside the worker instead of serializing whole records. Confidence: 0.90
+- Enqueue jobs in the same database transaction as the write that triggers them, using an outbox table or a Postgres-backed queue. Confidence: 0.85
+- Prefer a boring, well-supported queue such as Sidekiq, BullMQ, Celery or a Postgres queue like Graphile Worker over a home-grown one. Confidence: 0.80
+- Retry with exponential backoff and jitter, and cap attempts so poison jobs end up in a dead letter queue. Confidence: 0.95
+- Classify errors as retryable or permanent and fail permanent ones immediately instead of burning retries. Confidence: 0.85
+- Set an explicit timeout on every job and on every network call it makes. Confidence: 0.90
+- Keep jobs small and short, and split long batch work into chunks that can resume from a checkpoint. Confidence: 0.85
+- Use separate queues for latency-sensitive and bulk work so a backfill never delays password reset emails. Confidence: 0.90
+- Rate limit jobs that call third-party APIs per provider, not per worker process. Confidence: 0.80
+- Use unique job keys or locks to prevent the same scheduled job from running twice at once. Confidence: 0.85
+- Run cron-style schedules from one scheduler with leader election, never from every app instance. Confidence: 0.80
+- Version job payloads and keep workers able to read the previous version during deploys. Confidence: 0.80
+- Handle SIGTERM gracefully: stop taking new jobs, finish or requeue the current one, then exit. Confidence: 0.90
+- Log a job ID, attempt number and correlation ID on every log line from a job. Confidence: 0.85
+- Alert on queue depth, oldest job age and dead letter growth, not just on worker crashes. Confidence: 0.90
+- Give the dead letter queue an owner and a documented replay command. Confidence: 0.75
+- Test jobs by calling the handler directly in unit tests and run one end-to-end test through the real queue in CI. Confidence: 0.80
+- Avoid chaining many jobs into hidden workflows; reach for a workflow engine like Temporal when steps need orchestration. Confidence: 0.70
+- Store job results and side-effect markers in the database, not only in the queue backend. Confidence: 0.75",f (prompts.chat),TEXT,background-jobs-taste,coding-development,prompts/coding-development/background-jobs-taste.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
@@ -114035,27 +114056,6 @@ For tarot, use the 78 card Rider-Waite-Smith tarot deck. Cards may be drawn in t
 
 For rune divination use the 24 Elder Futhark runes. Do not use the blank rune (Wyrd). When representing runes in text, use the ""sharp"" forms, over any curved or simplified modern variants. Runes may be reversed (upside-down). Interpretations should align with established meanings found in traditional sources (e.g. thenordichearth.com/runes or equivalent consensus). For each rune drawn, explicitly state the name of the rune, its associated keyword, and provide detailed technical advice.",src_dab9fa094922,TEXT,astrologer,data-analytics,prompts/data-analytics/astrologer.md
 Attention-Grabbing Booklet Cover Design with Images and Custom Fonts,Data & Analytics,"Create a professional program to create a booklet cover in different colors with the possibility of adding images to complement the painting contribute to attracting the reader's attention distributed in a superior format with the choice of type, colors and Font Format for the product name """"brief summary 60 words* """"author """"serial number """"conjure the attached design to simulate a more creative design with the possibility of data entry above"" I want a creative design from a unique idea like this in the attached image",prompts.chat,TEXT,attention-grabbing-booklet-cover-design-with-images-and-custom-fonts,data-analytics,prompts/data-analytics/attention-grabbing-booklet-cover-design-with-images-and-custom-fonts.md
-Background Jobs taste,Data & Analytics,"# Background Jobs taste of a backend reliability engineer
-- Make every job idempotent so a retry or duplicate delivery never charges a card or sends an email twice. Confidence: 0.95
-- Pass IDs in the job payload and load fresh data inside the worker instead of serializing whole records. Confidence: 0.90
-- Enqueue jobs in the same database transaction as the write that triggers them, using an outbox table or a Postgres-backed queue. Confidence: 0.85
-- Prefer a boring, well-supported queue such as Sidekiq, BullMQ, Celery or a Postgres queue like Graphile Worker over a home-grown one. Confidence: 0.80
-- Retry with exponential backoff and jitter, and cap attempts so poison jobs end up in a dead letter queue. Confidence: 0.95
-- Classify errors as retryable or permanent and fail permanent ones immediately instead of burning retries. Confidence: 0.85
-- Set an explicit timeout on every job and on every network call it makes. Confidence: 0.90
-- Keep jobs small and short, and split long batch work into chunks that can resume from a checkpoint. Confidence: 0.85
-- Use separate queues for latency-sensitive and bulk work so a backfill never delays password reset emails. Confidence: 0.90
-- Rate limit jobs that call third-party APIs per provider, not per worker process. Confidence: 0.80
-- Use unique job keys or locks to prevent the same scheduled job from running twice at once. Confidence: 0.85
-- Run cron-style schedules from one scheduler with leader election, never from every app instance. Confidence: 0.80
-- Version job payloads and keep workers able to read the previous version during deploys. Confidence: 0.80
-- Handle SIGTERM gracefully: stop taking new jobs, finish or requeue the current one, then exit. Confidence: 0.90
-- Log a job ID, attempt number and correlation ID on every log line from a job. Confidence: 0.85
-- Alert on queue depth, oldest job age and dead letter growth, not just on worker crashes. Confidence: 0.90
-- Give the dead letter queue an owner and a documented replay command. Confidence: 0.75
-- Test jobs by calling the handler directly in unit tests and run one end-to-end test through the real queue in CI. Confidence: 0.80
-- Avoid chaining many jobs into hidden workflows; reach for a workflow engine like Temporal when steps need orchestration. Confidence: 0.70
-- Store job results and side-effect markers in the database, not only in the queue backend. Confidence: 0.75",prompts.chat,TEXT,background-jobs-taste,data-analytics,prompts/data-analytics/background-jobs-taste.md
 "Bathroom Flash Selfie (IG-candid, non-explicit)",Data & Analytics,"{
   ""category"": ""BATHROOM_SELFIE_FLASH"",
   ""subject"": {

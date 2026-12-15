@@ -1,7 +1,7 @@
 # Background Jobs taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -28,4 +28,4 @@
 > - Store job results and side-effect markers in the database, not only in the queue backend. Confidence: 0.75
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

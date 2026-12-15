@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1459 prompts in this category**
+**1460 prompts in this category**
 
 ## Table of Contents
 
@@ -185,6 +185,7 @@
 - [AWS Cloud Expert](aws-cloud-expert.md)
 - [Backend Architect](backend-architect.md)
 - [Backend Architect Agent Role](backend-architect-agent-role.md)
+- [Background Jobs taste](background-jobs-taste.md)
 - [Backup & Restore Agent Role](backup-restore-agent-role.md)
 - [Backup Assistant](backup-assistant.md)
 - [Backup Retention Policy Planner](backup-retention-policy-planner.md)
