@@ -1,8 +1,8 @@
 {
   "folder": "ai-automation",
   "name": "AI & Automation",
-  "last_updated": "2026-12-15T12:21:09.172Z",
-  "total": 237,
+  "last_updated": "2026-12-15T14:21:06.864Z",
+  "total": 238,
   "prompts": [
     {
       "id": "opl_a0ea04a6dfe4",
@@ -3940,6 +3940,22 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9079757b46c6.json"
+    },
+    {
+      "id": "opl_ae1ad3aa7934",
+      "slug": "spotify-vibe",
+      "title": "Spotify Vibe",
+      "prompt": "---\nname: spotify-vibe\ndescription: For Spotify Vibe \n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...\n\u001fFILE:README.md gf\u001e\n\n\u001fFILE:README.md golden brown background",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "provenance_status": "needs-review",
+      "lifecycle_status": "draft",
+      "source_ids": [
+        "src_2740b7f91c64"
+      ],
+      "revision": 1,
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ae1ad3aa7934.json"
     },
     {
       "id": "opl_c1d40503b536",

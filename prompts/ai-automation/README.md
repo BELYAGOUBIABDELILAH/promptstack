@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**240 prompts in this category**
+**241 prompts in this category**
 
 ## Table of Contents
 
@@ -202,6 +202,7 @@
 - [Smart Project Timeline Builder](smart-project-timeline-builder.md)
 - [Social Media Post Analyzer](social-media-post-analyzer.md)
 - [Solo Indie Steam Game Feasibility Planner](solo-indie-steam-game-feasibility-planner.md)
+- [Spotify Vibe](spotify-vibe.md)
 - [Stained Glass Window of a Fox Under a Harvest Moon](stained-glass-window-of-a-fox-under-a-harvest-moon.md)
 - [Stained Glass Window of a Great Horned Owl Under a Full Moon](stained-glass-window-of-a-great-horned-owl-under-a-full-moon.md)
 - [Steam Locomotive Crossing a Stone Viaduct over an Autumn River Valley](steam-locomotive-crossing-a-stone-viaduct-over-an-autumn-riv.md)

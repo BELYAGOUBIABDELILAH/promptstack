@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**160 prompts in this category**
+**159 prompts in this category**
 
 ## Table of Contents
 
@@ -142,7 +142,6 @@
 - [Socratic Method](socratic-method-22d161.md)
 - [Speech-Language Pathologist (SLP)](speech-language-pathologist-slp.md)
 - [Spongebob's Magic Conch Shell](spongebob-s-magic-conch-shell.md)
-- [Spotify Vibe](spotify-vibe.md)
 - [Stand-up Comedian](stand-up-comedian.md)
 - [Step 4a: Implementation Plan](step-4a-implementation-plan.md)
 - [Step 6: Publication](step-6-publication.md)

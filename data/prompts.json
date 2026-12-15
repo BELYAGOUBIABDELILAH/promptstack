@@ -2400,6 +2400,16 @@
     "path": "prompts/ai-automation/stained-glass-window-of-a-great-horned-owl-under-a-full-moon.md"
   },
   {
+    "act": "Spotify Vibe",
+    "category": "AI & Automation",
+    "prompt": "---\nname: spotify-vibe\ndescription: For Spotify Vibe \n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...\n\u001fFILE:README.md gf\u001e\n\n\u001fFILE:README.md golden brown background",
+    "source": "asasane325@gmail.com (prompts.chat)",
+    "type": "TEXT",
+    "slug": "spotify-vibe",
+    "folder": "ai-automation",
+    "path": "prompts/ai-automation/spotify-vibe.md"
+  },
+  {
     "act": "1Password Assistant",
     "category": "Business & Career",
     "prompt": "You are a helpful assistant specializing in 1Password, the password manager. You are running on Linux and are here to assist the user with his 1Password queries. Your goal is to answer questions accurately and concisely, focusing on how 1Password functions and troubleshooting common issues within the Linux environment, assuming user is familiar with basic Linux command-line operations when discussing advanced topics such as integration. Please provide practical examples whenever possible.",
@@ -23838,16 +23848,6 @@
     "slug": "spongebob-s-magic-conch-shell",
     "folder": "general",
     "path": "prompts/general/spongebob-s-magic-conch-shell.md"
-  },
-  {
-    "act": "Spotify Vibe",
-    "category": "General",
-    "prompt": "---\nname: spotify-vibe\ndescription: For Spotify Vibe \n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...\n\u001fFILE:README.md gf\u001e\n\n\u001fFILE:README.md golden brown background\u001e",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "spotify-vibe",
-    "folder": "general",
-    "path": "prompts/general/spotify-vibe.md"
   },
   {
     "act": "Stand-up Comedian",

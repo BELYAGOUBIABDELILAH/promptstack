@@ -1,7 +1,7 @@
 # Spotify Vibe
 
-**Category:** General  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** asasane325@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -20,7 +20,7 @@
 > - Step 2: ...
 > FILE:README.md gf
 > 
-> FILE:README.md golden brown background
+> FILE:README.md golden brown background
 
 ---
-[← Back to General](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)

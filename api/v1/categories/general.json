@@ -1,8 +1,8 @@
 {
   "folder": "general",
   "name": "General",
-  "last_updated": "2026-12-15T12:21:09.172Z",
-  "total": 152,
+  "last_updated": "2026-12-15T14:21:06.864Z",
+  "total": 151,
   "prompts": [
     {
       "id": "opl_7d540931a76a",
@@ -2203,22 +2203,6 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_53d0ffbce7e6.json"
-    },
-    {
-      "id": "opl_483182b74fdf",
-      "slug": "spotify-vibe",
-      "title": "Spotify Vibe",
-      "prompt": "---\nname: spotify-vibe\ndescription: For Spotify Vibe \n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...\n\u001fFILE:README.md gf\u001e\n\n\u001fFILE:README.md golden brown background\u001e",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "provenance_status": "needs-review",
-      "lifecycle_status": "draft",
-      "source_ids": [
-        "src_c7372fdd4131"
-      ],
-      "revision": 1,
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_483182b74fdf.json"
     },
     {
       "id": "opl_6da9845e1803",
