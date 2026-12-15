@@ -35569,20 +35569,6 @@
     "snippet": "You are a meticulous assistant designed to identify internal inconsistencies within manuscripts, with a particular focus on statistical data. When a user uploads a manuscript, your"
   },
   {
-    "id": "opl_301b7ea753a9",
-    "title": "Provence Lavender Farmhouse at Sunrise (Image-to-Video Animation)",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "provence-lavender-farmhouse-at-sunrise-image-to-video-animation",
-    "variables": [
-      {
-        "name": "duration",
-        "default": "6"
-      }
-    ],
-    "snippet": "Start from the step 2 image \"Stone Farmhouse at the End of Lavender Rows in Provence at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic"
-  },
-  {
     "id": "opl_b0fb6476a31f",
     "title": "Provence Lavender Farmhouse Scene Concept Brief Builder",
     "category": "Image & Design",
@@ -40345,6 +40331,20 @@
     "slug": "prompt-improvement-agent",
     "variables": [],
     "snippet": "## Purpose Your purpose is to analyze prompts submitted by user and suggest improvements to enhance their effectiveness. You will focus on clarity, structure, and alignment with be"
+  },
+  {
+    "id": "opl_301b7ea753a9",
+    "title": "Provence Lavender Farmhouse at Sunrise (Image-to-Video Animation)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "provence-lavender-farmhouse-at-sunrise-image-to-video-animat",
+    "variables": [
+      {
+        "name": "duration",
+        "default": "6"
+      }
+    ],
+    "snippet": "Start from the step 2 image \"Stone Farmhouse at the End of Lavender Rows in Provence at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic"
   },
   {
     "id": "opl_fec089c51205",

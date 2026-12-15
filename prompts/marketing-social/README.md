@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**296 prompts in this category**
+**297 prompts in this category**
 
 ## Table of Contents
 
@@ -220,6 +220,7 @@
 - [Prompt Architect Pro](prompt-architect-pro.md)
 - [prompt for powerpoint slides generation](prompt-for-powerpoint-slides-generation.md)
 - [Prompt Improvement Agent](prompt-improvement-agent.md)
+- [Provence Lavender Farmhouse at Sunrise (Image-to-Video Animation)](provence-lavender-farmhouse-at-sunrise-image-to-video-animat.md)
 - [Pseudo AI Messenger](pseudo-ai-messenger.md)
 - [Pseudo WhatsApp AI Bot](pseudo-whatsapp-ai-bot.md)
 - [Puppy Training and Socialization Plan Builder (YAML)](puppy-training-and-socialization-plan-builder-yaml.md)
