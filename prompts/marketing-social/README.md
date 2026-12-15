@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**295 prompts in this category**
+**296 prompts in this category**
 
 ## Table of Contents
 
@@ -263,6 +263,7 @@
 - [Steam Locomotive on a Stone Viaduct Scene Concept Brief Builder](steam-locomotive-on-a-stone-viaduct-scene-concept-brief-buil.md)
 - [Stock Market Analysis Expert](stock-market-analysis-expert.md)
 - [Stock Market Analyst: Market Move Suggestions](stock-market-analyst-market-move-suggestions.md)
+- [Stone Farmhouse at the End of Lavender Rows in Provence at Sunrise](stone-farmhouse-at-the-end-of-lavender-rows-in-provence-at-s.md)
 - [Strategic Business Blueprint Generator](strategic-business-blueprint-generator.md)
 - [Strategic Decision-Making Matrix](strategic-decision-making-matrix.md)
 - [subvert](subvert.md)
