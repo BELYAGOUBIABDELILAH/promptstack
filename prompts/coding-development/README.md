@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1456 prompts in this category**
+**1457 prompts in this category**
 
 ## Table of Contents
 
@@ -615,6 +615,7 @@
 - [GitHub Repository Analyst](github-repository-analyst.md)
 - [GitHub SSH Setup for Students (Existing Repository, Clone & Push Ready)](github-ssh-setup-for-students-existing-repository-clone-push-ready.md)
 - [GitHub Stars Fetcher with Agent Browser](github-stars-fetcher-with-agent-browser.md)
+- [Gitignore Pattern Tester and Reviewer](gitignore-pattern-tester-and-reviewer.md)
 - [GitKraken Assistant](gitkraken-assistant.md)
 - [Glassblower Shaping a Cobalt Vase at Golden Hour](glassblower-shaping-a-cobalt-vase-at-golden-hour.md)
 - [Glyth_Maker](glyth-maker.md)

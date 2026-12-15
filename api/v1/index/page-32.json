@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-15T07:21:16.398Z",
+  "last_updated": "2026-12-15T08:21:30.085Z",
   "page": 32,
   "per_page": 100,
-  "total": 3914,
+  "total": 3915,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_e0c11649bc92",
+      "slug": "school-life-mentor",
+      "title": "School Life Mentor",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e0c11649bc92.json"
+    },
     {
       "id": "opl_7095b14b6ffb",
       "slug": "school-managment-erp",
@@ -1275,15 +1284,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_992db106490f.json"
-    },
-    {
-      "id": "opl_32e34ee04912",
-      "slug": "sheet-metal-fabrication-marketing-video",
-      "title": "Sheet Metal Fabrication Marketing Video",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_32e34ee04912.json"
     }
   ]
 }

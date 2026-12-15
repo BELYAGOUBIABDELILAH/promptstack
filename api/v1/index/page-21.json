@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-15T07:21:16.398Z",
+  "last_updated": "2026-12-15T08:21:30.085Z",
   "page": 21,
   "per_page": 100,
-  "total": 3914,
+  "total": 3915,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_5a2938845d3c",
+      "slug": "journalist",
+      "title": "Journalist",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5a2938845d3c.json"
+    },
     {
       "id": "opl_ae2293fa6f0a",
       "slug": "json-assistance",
@@ -1321,15 +1330,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ac1e6354b03d.json"
-    },
-    {
-      "id": "opl_ef7a6282e92f",
-      "slug": "linkedin-summary-crafting-prompt",
-      "title": "LinkedIn Summary Crafting Prompt",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ef7a6282e92f.json"
     }
   ]
 }

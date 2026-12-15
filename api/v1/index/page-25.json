@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-15T07:21:16.398Z",
+  "last_updated": "2026-12-15T08:21:30.085Z",
   "page": 25,
   "per_page": 100,
-  "total": 3914,
+  "total": 3915,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_c9ad3dea2c81",
+      "slug": "natural-language-schema-definition-neo4j",
+      "title": "Natural Language Schema Definition Neo4j",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c9ad3dea2c81.json"
+    },
     {
       "id": "opl_5f209dff50bc",
       "slug": "natural-language-to-csv",
@@ -1123,15 +1132,6 @@
       "folder": "documentation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2e3c768c710b.json"
-    },
-    {
-      "id": "opl_99e27c2dfd68",
-      "slug": "open-access-data-finder",
-      "title": "Open Access Data Finder",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_99e27c2dfd68.json"
     }
   ]
 }

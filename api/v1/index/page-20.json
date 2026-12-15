@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-15T07:21:16.398Z",
+  "last_updated": "2026-12-15T08:21:30.085Z",
   "page": 20,
   "per_page": 100,
-  "total": 3914,
+  "total": 3915,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_e07427ccb02c",
+      "slug": "interactive-educational-learning-app-designer",
+      "title": "Interactive Educational Learning App Designer",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e07427ccb02c.json"
+    },
     {
       "id": "opl_40d2efc944e0",
       "slug": "interactive-love-message-html-page",
@@ -1060,15 +1069,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ee9ba0d5461.json"
-    },
-    {
-      "id": "opl_5a2938845d3c",
-      "slug": "journalist",
-      "title": "Journalist",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5a2938845d3c.json"
     }
   ]
 }

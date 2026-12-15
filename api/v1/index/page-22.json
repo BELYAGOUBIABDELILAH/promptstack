@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-15T07:21:16.398Z",
+  "last_updated": "2026-12-15T08:21:30.085Z",
   "page": 22,
   "per_page": 100,
-  "total": 3914,
+  "total": 3915,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_ef7a6282e92f",
+      "slug": "linkedin-summary-crafting-prompt",
+      "title": "LinkedIn Summary Crafting Prompt",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ef7a6282e92f.json"
+    },
     {
       "id": "opl_ba4d66da5799",
       "slug": "linkedin-about-summary-draft-prompt",
@@ -1112,15 +1121,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fecd014a3328.json"
-    },
-    {
-      "id": "opl_6aa4bb8aa52e",
-      "slug": "making-a-lab-report-for-adavanced-aerodynamics-course",
-      "title": "making a lab report for adavanced aerodynamics course",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6aa4bb8aa52e.json"
     }
   ]
 }

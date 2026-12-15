@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-15T07:21:16.398Z",
+  "last_updated": "2026-12-15T08:21:30.085Z",
   "page": 29,
   "per_page": 100,
-  "total": 3914,
+  "total": 3915,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_d6c83b8d2aba",
+      "slug": "profile-pic-rebuild",
+      "title": "Profile pic rebuild",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d6c83b8d2aba.json"
+    },
     {
       "id": "opl_1052a137a821",
       "slug": "programmable-keyboards",
@@ -1154,15 +1163,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d879b1a14149.json"
-    },
-    {
-      "id": "opl_f39e91c69536",
-      "slug": "quiet-luxury-autumn-editorial-portrait",
-      "title": "Quiet Luxury Autumn Editorial Portrait",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f39e91c69536.json"
     }
   ]
 }

@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-15T07:21:16.398Z",
+  "last_updated": "2026-12-15T08:21:30.085Z",
   "page": 19,
   "per_page": 100,
-  "total": 3914,
+  "total": 3915,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_a4f793c62790",
+      "slug": "human-like-creative-writing-challenge",
+      "title": "Human-Like Creative Writing Challenge",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "genre",
+          "default": "fantasy"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a4f793c62790.json"
+    },
     {
       "id": "opl_de711f96cdcf",
       "slug": "humanize-ai-text",
@@ -1207,15 +1221,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a8e0e8a12c89.json"
-    },
-    {
-      "id": "opl_e07427ccb02c",
-      "slug": "interactive-educational-learning-app-designer",
-      "title": "Interactive Educational Learning App Designer",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e07427ccb02c.json"
     }
   ]
 }
