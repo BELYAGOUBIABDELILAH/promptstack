@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**241 prompts in this category**
+**242 prompts in this category**
 
 ## Table of Contents
 
@@ -114,6 +114,7 @@
 - [Golden Hour Backlit Profile Portrait](golden-hour-backlit-profile-portrait.md)
 - [Google Sheets Wizard](google-sheets-wizard.md)
 - [GRAPHICS](graphics.md)
+- [Halloween Cat Squad Dance Party (Vertical Video)](halloween-cat-squad-dance-party-vertical-video.md)
 - [Hand-Embroidered Hoop Art of a Wildflower Beekeeping Meadow](hand-embroidered-hoop-art-of-a-wildflower-beekeeping-meadow.md)
 - [Home Inspection Report Repair and Negotiation Plan (JSON)](home-inspection-report-repair-and-negotiation-plan-json.md)
 - [How To AI This?](how-to-ai-this.md)
