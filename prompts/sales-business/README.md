@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**30 prompts in this category**
+**29 prompts in this category**
 
 ## Table of Contents
 
@@ -33,6 +33,5 @@
 - [Similar Software Finder](similar-software-finder.md)
 - [Spec Requirements Document Generator](spec-requirements-document-generator.md)
 - [Spec Sheet Retrieval](spec-sheet-retrieval.md)
-- [Stained Glass Window of a Great Horned Owl Under a Full Moon](stained-glass-window-of-a-great-horned-owl-under-a-full-moon.md)
 - [The Fighter](the-fighter.md)
 - [Vineyard Tasting Pavilion Terrace at Sunset (Downhill Vine Row View)](vineyard-tasting-pavilion-terrace-at-sunset-downhill-vine-row-view.md)
