@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**290 prompts in this category**
+**289 prompts in this category**
 
 ## Table of Contents
 
@@ -62,7 +62,6 @@
 - [Chain of Thought for Podcast Guest Analysis](chain-of-thought-for-podcast-guest-analysis.md)
 - [Chart Analysis for Scalping in Indian and Crypto Markets](chart-analysis-for-scalping-in-indian-and-crypto-markets.md)
 - [Cinematic Urban Night Portrait - Moody Streetwear Aesthetic](cinematic-urban-night-portrait-moody-streetwear-aesthetic.md)
-- [CIS COntrols](cis-controls.md)
 - [Civil Engineering Bridge Mentor](civil-engineering-bridge-mentor.md)
 - [CKEditor 5 Plugin](ckeditor-5-plugin.md)
 - [Claim Autopsy - Evidence Analysis Assistant](claim-autopsy-evidence-analysis-assistant.md)

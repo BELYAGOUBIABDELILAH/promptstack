@@ -1,7 +1,7 @@
 # CIS COntrols
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** rmostakin@klosconsulting.com (prompts.chat)
 
 ## Prompt
 
@@ -54,4 +54,4 @@
 > Professional but friendly, and as short as possible while staying audit-ready. Aim for about half the current length.
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

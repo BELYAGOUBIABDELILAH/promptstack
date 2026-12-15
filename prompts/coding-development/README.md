@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1461 prompts in this category**
+**1462 prompts in this category**
 
 ## Table of Contents
 
@@ -263,6 +263,7 @@
 - [Cinematic Neo-Noir Triptych in Digital Art](cinematic-neo-noir-triptych-in-digital-art.md)
 - [Cinematic Street Photography Prompt](cinematic-street-photography-prompt.md)
 - [Cinematic Vertical Portrait of Vintage Car Radio at Night](cinematic-vertical-portrait-of-vintage-car-radio-at-night.md)
+- [CIS COntrols](cis-controls.md)
 - [Clarity Based Checkout Flow Audit](clarity-based-checkout-flow-audit.md)
 - [Classic Algorithm writing tutorial](classic-algorithm-writing-tutorial.md)
 - [Claude Code Skill (Slash Command): push-and-pull-request.md](claude-code-skill-slash-command-push-and-pull-request-md.md)
