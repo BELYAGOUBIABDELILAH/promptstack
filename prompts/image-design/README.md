@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**752 prompts in this category**
+**751 prompts in this category**
 
 ## Table of Contents
 
@@ -513,7 +513,6 @@
 - [Photoreal Atlantic Puffin Colony on a Sea Cliff at Golden Hour](photoreal-atlantic-puffin-colony-on-a-sea-cliff-at-golden-hour.md)
 - [Photoreal Bull Moose Wading in a Misty Mountain Lake at Autumn Sunrise](photoreal-bull-moose-wading-in-a-misty-mountain-lake-at-autumn-sunrise.md)
 - [Photoreal Carved Jack-o'-Lanterns on Old Farmhouse Porch Steps on Halloween Night](photoreal-carved-jack-o-lanterns-on-old-farmhouse-porch-steps-on-halloween-night.md)
-- [Photoreal Highland Cow in a Misty Scottish Glen at Sunrise](photoreal-highland-cow-in-a-misty-scottish-glen-at-sunrise.md)
 - [Photoreal Humpback Whale Breaching off a Rocky Coast at Golden Hour](photoreal-humpback-whale-breaching-off-a-rocky-coast-at-golden-hour.md)
 - [Photoreal Macro of Frost Crystals on a Red Maple Leaf at Sunrise](photoreal-macro-of-frost-crystals-on-a-red-maple-leaf-at-sunrise.md)
 - [Photoreal Mandarin Duck Pair on a Still Autumn Pond at First Light](photoreal-mandarin-duck-pair-on-a-still-autumn-pond-at-first-light.md)

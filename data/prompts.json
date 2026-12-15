@@ -17620,6 +17620,16 @@
     "path": "prompts/coding-development/ukiyo-e-woodblock-print-of-a-river-ferry-crossing-in-autumn-.md"
   },
   {
+    "act": "Photoreal Highland Cow in a Misty Scottish Glen at Sunrise",
+    "category": "Coding & Development",
+    "prompt": "A photoreal wildlife photograph of a shaggy ginger Highland cow standing in tall golden grass in a misty Scottish glen at sunrise, in a wide landscape 16:9 frame. The cow stands in the left half of the frame facing the camera, its long rust-orange and copper coat thick and wavy, with tiny dew drops caught in the hair. A heavy fringe of hair hangs over its eyes, its broad pink-brown nose and muzzle are sharp and detailed, and a pair of long, pale, upswept horns curve outward and up from its head. A cloud of warm breath and mist drifts to the right of its head in the cold morning air. In the foreground, tall dry golden grass and dewy seed heads are softly out of focus. Soft golden backlight from a low sun in the upper right makes the edges of the coat glow and fills the glen with warm haze. In the background, blurred rolling hills in muted brown, mauve, and purple tones fade into the mist, with patches of pink heather and a pale silver loch in the right middle distance. Shallow depth of field, 200mm telephoto compression, natural colors, calm, quiet mood. No people, no fences, no text, no watermark.",
+    "source": "f (prompts.chat)",
+    "type": "TEXT",
+    "slug": "photoreal-highland-cow-in-a-misty-scottish-glen-at-sunrise",
+    "folder": "coding-development",
+    "path": "prompts/coding-development/photoreal-highland-cow-in-a-misty-scottish-glen-at-sunrise.md"
+  },
+  {
     "act": ".NET Web API taste",
     "category": "Data & Analytics",
     "prompt": "# .NET Web API taste of a pragmatic C# backend engineer\n- Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90\n- Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75\n- Organize code by feature folders such as Orders or Billing instead of global Controllers, Services and Repositories folders. Confidence: 0.80\n- Bind settings to strongly typed options classes with the options pattern and validate them at startup with ValidateOnStart. Confidence: 0.90\n- Keep secrets out of appsettings.json and read them from user secrets locally and a vault or environment variables in production. Confidence: 0.95\n- Register dependencies with the built-in container and keep lifetimes explicit, never injecting a scoped service into a singleton. Confidence: 0.90\n- Accept a CancellationToken in every async endpoint and pass it all the way down to database and HTTP calls. Confidence: 0.90\n- Never block on async code with .Result or .Wait(), and use async all the way through the call stack. Confidence: 0.95\n- Use EF Core with AsNoTracking for read-only queries and project straight to DTOs with Select instead of loading full entities. Confidence: 0.85\n- Manage schema changes with EF Core migrations checked into the repo and applied by a separate deploy step, not at app startup. Confidence: 0.80\n- Keep request and response DTOs separate from EF entities so the database schema never leaks into the public API. Confidence: 0.90\n- Validate input with FluentValidation or data annotations and return RFC 7807 problem details for every error. Confidence: 0.85\n- Handle unexpected exceptions in one global exception handler instead of try/catch blocks in every endpoint. Confidence: 0.85\n- Create outgoing HTTP clients through IHttpClientFactory with typed clients and resilience policies for retries and timeouts. Confidence: 0.90\n- Log with structured message templates through ILogger, never with string interpolation inside log calls. Confidence: 0.85\n- Export traces, metrics and logs with OpenTelemetry and expose separate liveness and readiness health check endpoints. Confidence: 0.80\n- Publish an OpenAPI document from the code and generate typed clients from it instead of hand-writing them. Confidence: 0.75\n- Use JWT bearer authentication with policy-based authorization rather than role string checks scattered through handlers. Confidence: 0.85\n- Write integration tests with WebApplicationFactory against a real database in Testcontainers, not an in-memory provider. Confidence: 0.85\n- Keep unit tests fast with xUnit and test behavior through public APIs instead of mocking every internal class. Confidence: 0.75\n- Build small container images with the official SDK and runtime images and run the app as a non-root user. Confidence: 0.85\n- Pin package versions centrally with Directory.Packages.props so every project in the solution uses the same versions. Confidence: 0.80",
@@ -29528,16 +29538,6 @@
     "slug": "photoreal-carved-jack-o-lanterns-on-old-farmhouse-porch-steps-on-halloween-night",
     "folder": "image-design",
     "path": "prompts/image-design/photoreal-carved-jack-o-lanterns-on-old-farmhouse-porch-steps-on-halloween-night.md"
-  },
-  {
-    "act": "Photoreal Highland Cow in a Misty Scottish Glen at Sunrise",
-    "category": "Image & Design",
-    "prompt": "A photoreal wildlife photograph of a shaggy ginger Highland cow standing in tall golden grass in a misty Scottish glen at sunrise, in a wide landscape 16:9 frame. The cow stands in the left half of the frame facing the camera, its long rust-orange and copper coat thick and wavy, with tiny dew drops caught in the hair. A heavy fringe of hair hangs over its eyes, its broad pink-brown nose and muzzle are sharp and detailed, and a pair of long, pale, upswept horns curve outward and up from its head. A cloud of warm breath and mist drifts to the right of its head in the cold morning air. In the foreground, tall dry golden grass and dewy seed heads are softly out of focus. Soft golden backlight from a low sun in the upper right makes the edges of the coat glow and fills the glen with warm haze. In the background, blurred rolling hills in muted brown, mauve, and purple tones fade into the mist, with patches of pink heather and a pale silver loch in the right middle distance. Shallow depth of field, 200mm telephoto compression, natural colors, calm, quiet mood. No people, no fences, no text, no watermark.",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "photoreal-highland-cow-in-a-misty-scottish-glen-at-sunrise",
-    "folder": "image-design",
-    "path": "prompts/image-design/photoreal-highland-cow-in-a-misty-scottish-glen-at-sunrise.md"
   },
   {
     "act": "Photoreal Humpback Whale Breaching off a Rocky Coast at Golden Hour",
