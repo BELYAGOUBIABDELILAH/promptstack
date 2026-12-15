@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-15T21:21:21.928Z",
+  "last_updated": "2026-12-15T22:21:18.472Z",
   "page": 39,
   "per_page": 100,
-  "total": 3916,
+  "total": 3917,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
@@ -515,6 +515,68 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3e24d4ec2d6b.json"
+    },
+    {
+      "id": "opl_eb75c735aff6",
+      "slug": "wedding-guest-logistics-plan-builder-yaml",
+      "title": "Wedding Guest Logistics Plan Builder (YAML)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "airport",
+          "default": "a regional airport 45 minutes away and a train station 20 minutes away"
+        },
+        {
+          "name": "budget",
+          "default": "moderate, can pay for one shuttle loop but not taxis for everyone"
+        },
+        {
+          "name": "ceremony",
+          "default": "a small hillside chapel"
+        },
+        {
+          "name": "events",
+          "default": "welcome drinks Friday evening, ceremony and reception Saturday, farewell brunch Sunday"
+        },
+        {
+          "name": "guests",
+          "default": "about 120 invited, 95 expected"
+        },
+        {
+          "name": "hotels",
+          "default": "two hotels in the nearby town, a few rooms at the estate"
+        },
+        {
+          "name": "needs",
+          "default": "vegetarian and gluten-free guests, two guests using wheelchairs, several young children"
+        },
+        {
+          "name": "out_of_town",
+          "default": "about 50, some flying in from abroad"
+        },
+        {
+          "name": "reception",
+          "default": "a country estate 12 km from the chapel"
+        },
+        {
+          "name": "team",
+          "default": "the couple, one parent on each side, and a friend acting as day-of helper"
+        },
+        {
+          "name": "tools",
+          "default": "a shared spreadsheet and a simple wedding website"
+        },
+        {
+          "name": "wedding_date",
+          "default": "a Saturday in mid-June"
+        },
+        {
+          "name": "weeks",
+          "default": "20"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_eb75c735aff6.json"
     },
     {
       "id": "opl_12bf248b580f",
@@ -1153,36 +1215,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cbadf612345a.json"
-    },
-    {
-      "id": "opl_e116906ec90f",
-      "slug": "youtube-script-engine-high-retention",
-      "title": "YouTube Script Engine — High Retention",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "cta_goal",
-          "default": null
-        },
-        {
-          "name": "target_audience",
-          "default": null
-        },
-        {
-          "name": "tone",
-          "default": null
-        },
-        {
-          "name": "topic",
-          "default": null
-        },
-        {
-          "name": "video_style",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e116906ec90f.json"
     }
   ]
 }

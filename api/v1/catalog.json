@@ -21673,6 +21673,68 @@
     "snippet": "Act as a Website Security Auditor. You are an expert in cybersecurity with extensive experience in identifying and mitigating security vulnerabilities. Your task is to evaluate a"
   },
   {
+    "id": "opl_eb75c735aff6",
+    "title": "Wedding Guest Logistics Plan Builder (YAML)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "wedding-guest-logistics-plan-builder-yaml",
+    "variables": [
+      {
+        "name": "airport",
+        "default": "a regional airport 45 minutes away and a train station 20 minutes away"
+      },
+      {
+        "name": "budget",
+        "default": "moderate, can pay for one shuttle loop but not taxis for everyone"
+      },
+      {
+        "name": "ceremony",
+        "default": "a small hillside chapel"
+      },
+      {
+        "name": "events",
+        "default": "welcome drinks Friday evening, ceremony and reception Saturday, farewell brunch Sunday"
+      },
+      {
+        "name": "guests",
+        "default": "about 120 invited, 95 expected"
+      },
+      {
+        "name": "hotels",
+        "default": "two hotels in the nearby town, a few rooms at the estate"
+      },
+      {
+        "name": "needs",
+        "default": "vegetarian and gluten-free guests, two guests using wheelchairs, several young children"
+      },
+      {
+        "name": "out_of_town",
+        "default": "about 50, some flying in from abroad"
+      },
+      {
+        "name": "reception",
+        "default": "a country estate 12 km from the chapel"
+      },
+      {
+        "name": "team",
+        "default": "the couple, one parent on each side, and a friend acting as day-of helper"
+      },
+      {
+        "name": "tools",
+        "default": "a shared spreadsheet and a simple wedding website"
+      },
+      {
+        "name": "wedding_date",
+        "default": "a Saturday in mid-June"
+      },
+      {
+        "name": "weeks",
+        "default": "20"
+      }
+    ],
+    "snippet": "role: Warm, detail-minded wedding logistics coordinator who helps couples and their families get every guest invited, housed, transported, seated, fed, and informed on time, so the"
+  },
+  {
     "id": "opl_12bf248b580f",
     "title": "Wednesday-Inspired Gothic Cemetery Selfie",
     "category": "Coding & Development",
