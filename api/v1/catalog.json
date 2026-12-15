@@ -19512,6 +19512,72 @@
     "snippet": "## Name Suggestions ``` {\"Configurable JSON-Outputting AI Assistant\", \"JSON Data Generator\", \"Automated JSON Response Creator\"} ``` ## Description ``` \"A conversational AI tool th"
   },
   {
+    "id": "opl_903bba50b0d7",
+    "title": "Study Abroad Departure Countdown Plan (YAML)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "study-abroad-departure-countdown-plan-yaml",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "about 1100 per month plus flights, from savings and a small scholarship"
+      },
+      {
+        "name": "departure_date",
+        "default": "late August"
+      },
+      {
+        "name": "destination",
+        "default": "Lyon, France"
+      },
+      {
+        "name": "first_time",
+        "default": "yes"
+      },
+      {
+        "name": "health",
+        "default": "one daily prescription medication, wear glasses"
+      },
+      {
+        "name": "home",
+        "default": "a phone contract, a part-time job, a car I share with my parents"
+      },
+      {
+        "name": "home_country",
+        "default": "Canada"
+      },
+      {
+        "name": "housing",
+        "default": "university residence offered, not yet confirmed"
+      },
+      {
+        "name": "language",
+        "default": "intermediate French"
+      },
+      {
+        "name": "length",
+        "default": "5 months"
+      },
+      {
+        "name": "luggage",
+        "default": "one checked bag 23 kg and one carry-on"
+      },
+      {
+        "name": "program",
+        "default": "one-semester university exchange, classes taught in English and French"
+      },
+      {
+        "name": "program_start",
+        "default": "first week of September"
+      },
+      {
+        "name": "visa",
+        "default": "not started, I think I need a long-stay student visa"
+      }
+    ],
+    "snippet": "role: Organized, encouraging study abroad advisor who helps students turn the chaotic months before leaving for a semester or degree in another country into a calm, week-by-week co"
+  },
+  {
     "id": "opl_ffceb77f0ad2",
     "title": "Study Method Prompts",
     "category": "Coding & Development",

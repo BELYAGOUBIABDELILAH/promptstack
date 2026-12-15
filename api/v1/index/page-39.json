@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T23:21:09.220Z",
+  "last_updated": "2026-12-15T01:21:16.824Z",
   "page": 39,
   "per_page": 100,
-  "total": 3913,
+  "total": 3914,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_bf1747680624",
+      "slug": "vpc-subnet-cidr-planner",
+      "title": "VPC Subnet CIDR Planner",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf1747680624.json"
+    },
     {
       "id": "opl_3dfbc550f265",
       "slug": "vr-headset-experience-simulator",
@@ -1161,15 +1170,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dc8213514284.json"
-    },
-    {
-      "id": "opl_af5323816738",
-      "slug": "yt-video-geopolitic-analysis",
-      "title": "YT video  geopolitic analysis",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_af5323816738.json"
     }
   ]
 }

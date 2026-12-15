@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-14T23:21:09.220Z",
+  "last_updated": "2026-12-15T01:21:16.824Z",
   "page": 36,
   "per_page": 100,
-  "total": 3913,
+  "total": 3914,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_e878ed0ead56",
+      "slug": "take-my-stuff-please",
+      "title": "Take My Stuff, Please",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e878ed0ead56.json"
+    },
     {
       "id": "opl_dd2da298d5c6",
       "slug": "takeaway",
@@ -967,15 +976,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fafeb3aea5b0.json"
-    },
-    {
-      "id": "opl_06fd8e8af52b",
-      "slug": "the-ultimate-typescript-code-review",
-      "title": "The Ultimate TypeScript Code Review",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_06fd8e8af52b.json"
     }
   ]
 }

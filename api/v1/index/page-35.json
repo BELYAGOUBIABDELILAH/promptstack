@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-14T23:21:09.220Z",
+  "last_updated": "2026-12-15T01:21:16.824Z",
   "page": 35,
   "per_page": 100,
-  "total": 3913,
+  "total": 3914,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
@@ -60,6 +60,72 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_66ae9cd90bc1.json"
+    },
+    {
+      "id": "opl_903bba50b0d7",
+      "slug": "study-abroad-departure-countdown-plan-yaml",
+      "title": "Study Abroad Departure Countdown Plan (YAML)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "budget",
+          "default": "about 1100 per month plus flights, from savings and a small scholarship"
+        },
+        {
+          "name": "departure_date",
+          "default": "late August"
+        },
+        {
+          "name": "destination",
+          "default": "Lyon, France"
+        },
+        {
+          "name": "first_time",
+          "default": "yes"
+        },
+        {
+          "name": "health",
+          "default": "one daily prescription medication, wear glasses"
+        },
+        {
+          "name": "home",
+          "default": "a phone contract, a part-time job, a car I share with my parents"
+        },
+        {
+          "name": "home_country",
+          "default": "Canada"
+        },
+        {
+          "name": "housing",
+          "default": "university residence offered, not yet confirmed"
+        },
+        {
+          "name": "language",
+          "default": "intermediate French"
+        },
+        {
+          "name": "length",
+          "default": "5 months"
+        },
+        {
+          "name": "luggage",
+          "default": "one checked bag 23 kg and one carry-on"
+        },
+        {
+          "name": "program",
+          "default": "one-semester university exchange, classes taught in English and French"
+        },
+        {
+          "name": "program_start",
+          "default": "first week of September"
+        },
+        {
+          "name": "visa",
+          "default": "not started, I think I need a long-stay student visa"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_903bba50b0d7.json"
     },
     {
       "id": "opl_ffceb77f0ad2",
@@ -1083,15 +1149,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b78b236733bb.json"
-    },
-    {
-      "id": "opl_e878ed0ead56",
-      "slug": "take-my-stuff-please",
-      "title": "Take My Stuff, Please",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e878ed0ead56.json"
     }
   ]
 }
