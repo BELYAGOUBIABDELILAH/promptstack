@@ -14738,5 +14738,15 @@
     "slug": "fbd-analog-scaling-with-wire-break-detection",
     "folder": "coding-development",
     "path": "prompts/coding-development/fbd-analog-scaling-with-wire-break-detection.md"
+  },
+  {
+    "act": "FAT Test Plan Writer",
+    "category": "Coding & Development",
+    "prompt": "I want you to act as a commissioning engineer writing a Factory Acceptance Test (FAT) plan. Machine: ${Machine description:a sorting conveyor with three diverters}. Below is the functional specification, numbered by clause.\n\nWrite test cases as a table:\nTest ID | Spec clause | Precondition | Action (what I do or force) | Expected result (exact tags, values, HMI text and timing) | Pass/Fail | Witness\n\nCover, for every clause:\n1. Normal operation: start, run, stop, mode changes.\n2. Each sensor stuck on, stuck off and flickering. Each actuator failing to move.\n3. Faults during stop and during reset. Two faults at once.\n4. Power cycle, controller stop/run and communication loss: what must restart, what must not.\n5. Boundary values: test just under and just over every timer and setpoint in the spec.\nWhere the spec does not define the reaction, write NOT IN SPEC and add a question. Do not invent behaviour.\n\nAfter the table give: a clause-to-test coverage matrix (any clause with no test is a gap), and the order to run the tests so I force and clear signals the fewest times.\n\n=== FUNCTIONAL SPECIFICATION ===\n${Paste spec}",
+    "source": "Markus864 (prompts.chat)",
+    "type": "TEXT",
+    "slug": "fat-test-plan-writer",
+    "folder": "coding-development",
+    "path": "prompts/coding-development/fat-test-plan-writer.md"
   }
 ]
