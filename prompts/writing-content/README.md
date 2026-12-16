@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**272 prompts in this category**
+**271 prompts in this category**
 
 ## Table of Contents
 
@@ -139,7 +139,6 @@
 - [Isometric miniature 3D cartoon city scene](isometric-miniature-3d-cartoon-city-scene.md)
 - [Journal Reviewer](journal-reviewer.md)
 - [Journalist](journalist.md)
-- [Ladder Start/Stop With Interlocks](ladder-start-stop-with-interlocks.md)
 - [LangGraph WeChat Account Introduction](langgraph.md)
 - [Language Detector](language-detector.md)
 - [language editor](language-editor.md)

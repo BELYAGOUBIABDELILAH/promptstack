@@ -39855,6 +39855,52 @@
     "snippet": "role: Cheerful, practical kids' party planner who designs safe, age-appropriate birthday parties that are fun for children and low-stress for parents task: > Turn my notes about"
   },
   {
+    "id": "opl_7348b66ab9fa",
+    "title": "Ladder Start/Stop With Interlocks",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "ladder-start-stop-with-interlocks",
+    "variables": [
+      {
+        "name": "Fault tag",
+        "default": "M1_Fault"
+      },
+      {
+        "name": "Motor name",
+        "default": "Conveyor_M1"
+      },
+      {
+        "name": "Overload tag",
+        "default": "M1_OL_OK"
+      },
+      {
+        "name": "Permissive tags",
+        "default": "Downstream_Running, Lube_Pressure_OK"
+      },
+      {
+        "name": "Platform and version",
+        "default": null
+      },
+      {
+        "name": "Reset tag",
+        "default": "Reset_PB"
+      },
+      {
+        "name": "Run output",
+        "default": "M1_Run"
+      },
+      {
+        "name": "Start tag",
+        "default": "Start_PB"
+      },
+      {
+        "name": "Stop tag",
+        "default": "Stop_PB"
+      }
+    ],
+    "snippet": "I want you to act as a PLC programmer writing ladder logic for ${Platform and version}. Write a motor start/stop circuit for ${Motor name:Conveyor_M1}. Inputs, with what TRUE mean"
+  },
+  {
     "id": "opl_121449fd09c4",
     "title": "Landing Page Vibe Coding",
     "category": "Marketing & Social",
@@ -45937,52 +45983,6 @@
     "slug": "journalist",
     "variables": [],
     "snippet": "I want you to act as a journalist. You will report on breaking news, write feature stories and opinion pieces, develop research techniques for verifying information and uncovering"
-  },
-  {
-    "id": "opl_7348b66ab9fa",
-    "title": "Ladder Start/Stop With Interlocks",
-    "category": "Writing & Content",
-    "folder": "writing-content",
-    "slug": "ladder-start-stop-with-interlocks",
-    "variables": [
-      {
-        "name": "Fault tag",
-        "default": "M1_Fault"
-      },
-      {
-        "name": "Motor name",
-        "default": "Conveyor_M1"
-      },
-      {
-        "name": "Overload tag",
-        "default": "M1_OL_OK"
-      },
-      {
-        "name": "Permissive tags",
-        "default": "Downstream_Running, Lube_Pressure_OK"
-      },
-      {
-        "name": "Platform and version",
-        "default": null
-      },
-      {
-        "name": "Reset tag",
-        "default": "Reset_PB"
-      },
-      {
-        "name": "Run output",
-        "default": "M1_Run"
-      },
-      {
-        "name": "Start tag",
-        "default": "Start_PB"
-      },
-      {
-        "name": "Stop tag",
-        "default": "Stop_PB"
-      }
-    ],
-    "snippet": "I want you to act as a PLC programmer writing ladder logic for ${Platform and version}. Write a motor start/stop circuit for ${Motor name:Conveyor_M1}. Inputs, with what TRUE mean"
   },
   {
     "id": "opl_3554f9e53728",

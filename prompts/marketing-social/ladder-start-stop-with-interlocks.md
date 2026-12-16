@@ -1,7 +1,7 @@
 # Ladder Start/Stop With Interlocks
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** Markus864 (prompts.chat)
 
 ## Prompt
 
@@ -27,4 +27,4 @@
 > Include Start and Stop pressed together, Stop while running, overload trip and Reset while still tripped, and a permissive dropping and returning.
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)

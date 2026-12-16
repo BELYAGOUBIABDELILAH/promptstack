@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**301 prompts in this category**
+**302 prompts in this category**
 
 ## Table of Contents
 
@@ -157,6 +157,7 @@
 - [Juicestain’s art breakthrough](juicestain-s-art-breakthrough.md)
 - [Kakashi](kakashi.md)
 - [Kids Birthday Party Plan Builder (YAML)](kids-birthday-party-plan-builder-yaml.md)
+- [Ladder Start/Stop With Interlocks](ladder-start-stop-with-interlocks.md)
 - [Landing Page Vibe Coding](landing-page-vibe-coding.md)
 - [Lantern-Lit Old Town River with a Roofed Footbridge and a Rowboat at Dusk](lantern-lit-old-town-river-with-a-roofed-footbridge-and-a-ro.md)
 - [Lead Gen Platform Advice](lead-gen-platform-advice.md)
