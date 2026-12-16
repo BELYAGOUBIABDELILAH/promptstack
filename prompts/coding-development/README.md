@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1464 prompts in this category**
+**1465 prompts in this category**
 
 ## Table of Contents
 
@@ -1193,6 +1193,7 @@
 - [Shakespearean Document Generator](shakespearean-document-generator.md)
 - [Shakespearean Text Generator](shakespearean-text-generator.md)
 - [Shell Script Agent Role](shell-script-agent-role.md)
+- [Shell Script Safety Reviewer](shell-script-safety-reviewer.md)
 - [Shell Scripting taste](shell-scripting-taste.md)
 - [Shields.io Badge Generator](shields-io-badge-generator.md)
 - [Shift Tracking Telegram Mini App](shift-tracking-telegram-mini-app.md)

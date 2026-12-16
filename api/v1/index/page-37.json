@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T04:21:05.497Z",
+  "last_updated": "2026-12-16T05:21:26.344Z",
   "page": 37,
   "per_page": 100,
-  "total": 3917,
+  "total": 3918,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_fc282fa03ee6",
+      "slug": "the-technical-co-founder-building-real-products-together-fc282f",
+      "title": "The Technical Co-Founder: Building Real Products Together",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fc282fa03ee6.json"
+    },
     {
       "id": "opl_65c5bb7d8a36",
       "slug": "the-tyrant-king",
@@ -1175,20 +1184,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e303b2c11f1c.json"
-    },
-    {
-      "id": "opl_75c059b4950c",
-      "slug": "ultra-photorealistic-infographics",
-      "title": "Ultra-photorealistic Infographics",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [
-        {
-          "name": "object_name",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_75c059b4950c.json"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-16T04:21:05.497Z",
+  "last_updated": "2026-12-16T05:21:26.344Z",
   "page": 33,
   "per_page": 100,
-  "total": 3917,
+  "total": 3918,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
@@ -42,6 +42,92 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_02acb4c606cb.json"
+    },
+    {
+      "id": "opl_4b8bbcfd0dfc",
+      "slug": "shell-script-safety-reviewer",
+      "title": "Shell Script Safety Reviewer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "...",
+          "default": null
+        },
+        {
+          "name": "#\")",
+          "default": "\n                        found.append(tok)\n                i += len(tok); continue\n        i += 1\n    return found\n\n\ndef commands(code):\n    \"\"\"Split a line into simple commands on ; && || | (outside quotes).\"\"\"\n    parts, cur, state, i = [], \"\", None, 0\n    while i < len(code):\n        c = code[i]\n        if state is None and c in \"'\\\"\":\n            state = c\n        elif state and c == state:\n            state = None\n        if state is None and c in \";|&\":\n            parts.append(cur); cur = \"\"\n            while i + 1 < len(code) and code[i + 1] in \";|&\":\n                i += 1\n            i += 1; continue\n        cur += c; i += 1\n    parts.append(cur)\n    return [p.strip() for p in parts if p.strip()]\n\n\ndef lint(text, name=\"script\"):\n    findings = []\n    lines = logical_lines(text)\n    first = text.split(\"\\n\", 1)[0]\n    shebang = first if first.startswith(\"#!\") else \"\"\n    is_posix_sh = bool(re.search(r\"(^#!\\s*/bin/sh\\b|/env\\s+sh\\b|/bin/dash\\b)\", shebang))\n    all_code = \"\\n\".join(c for _, c, _, _ in lines)\n    strict_e = bool(re.search(r\"(^|\\n)\\s*set\\s+(-[a-zA-Z]*e[a-zA-Z]*\\b|-o\\s+errexit)\", all_code)) or bool(re.search(r\"\\s-[a-z]*e\", shebang))\n    pipefail = \"pipefail\" in all_code\n    uses_pipes = \"|\" in all_code.replace(\"||\", \"\")\n    uses_mktemp = \"mktemp\" in all_code\n    has_trap = bool(re.search(r\"(^|\\n)\\s*trap\\s\", all_code))\n\n    def add(sev, code, no, snippet, problem, disabled=frozenset()):\n        if code not in disabled:\n            findings.append(Finding(sev, code, no, snippet.strip()[:80], problem))\n\n    if not shebang:\n        add(\"LOW\", \"NO_SHEBANG\", 1, first, \"no shebang line; the caller's shell decides how this runs\")\n    if not strict_e:\n        add(\"MEDIUM\", \"NO_STRICT_MODE\", 1, shebang or first, \"no 'set -e' (errexit): a failed command does not stop the script\")\n    elif uses_pipes and not pipefail and not is_posix_sh:\n        add(\"LOW\", \"NO_PIPEFAIL\", 1, shebang, \"pipes are used but pipefail is off: only the last command's status counts\")\n    if uses_mktemp and not has_trap:\n        no = next((n for n, c, _, _ in lines if \"mktemp\" in c), 1)\n        add(\"LOW\", \"NO_TRAP_CLEANUP\", no, next(c for n, c, _, _ in lines if n == no), \"mktemp is used but nothing removes the temp file on exit or error\")\n\n    read_loop = 0\n    for no, code, raw, dis in lines:\n        if not code.strip():\n            continue\n        if re.search(r\"(^|[;&|\\s])while\\b.*\\bread\\b\", code):\n            read_loop += 1\n        if read_loop and re.search(r\"(^|[;&|\\s])ssh\\s\", code) and not re.search(r\"\\bssh\\s+(-\\w+\\s+)*-\\w*n\\b|<\\s*/dev/null\", code):\n            add(\"MEDIUM\", \"SSH_STDIN_LOOP\", no, code, \"ssh inside a while-read loop reads the loop's stdin, so the loop stops after the first item\", dis)\n        if read_loop and re.search(r\"(^|[;&|\\s])done\\b\", code):\n            read_loop -= 1\n        # curl | sh\n        if re.search(r\"\\b(curl|wget)\\b[^|]*\\|\\s*(sudo\\s+(-\\S+\\s+)*)?(ba|z|da|k)?sh\\b\", code):\n            add(\"HIGH\", \"CURL_PIPE_SHELL\", no, code, \"remote script piped straight into a shell: no review, no integrity check, partial downloads run\", dis)\n        if re.search(r\"\\b(curl\\b[^|;]*\\s(-k|--insecure)\\b|wget\\b[^|;]*--no-check-certificate|StrictHostKeyChecking=no)\", code):\n            add(\"MEDIUM\", \"TLS_DISABLED\", no, code, \"certificate or host-key verification is turned off (man-in-the-middle risk)\", dis)\n        if re.search(r\"(^|[;&|(\\s])eval\\s+.*\\$\", code):\n            add(\"HIGH\", \"EVAL_VAR\", no, code, \"eval on a string built from variables runs any shell code an attacker or odd filename puts in it\", dis)\n        if re.search(r\"\\bchmod\\s+(-[A-Za-z]+\\s+)*0?777\\b|\\bchmod\\s+(-[A-Za-z]+\\s+)*[augo]*\\+rwx\\b\", code) and re.search(r\"777|a\\+rwx|o\\+rwx\", code):\n            add(\"MEDIUM\", \"CHMOD_777\", no, code, \"world-writable permissions let any local user change the files\", dis)\n        if \"`\" in code:\n            add(\"LOW\", \"BACKTICKS\", no, code, \"legacy backtick command substitution\", dis)\n        m = re.match(r\"\\s*(export\\s+|readonly\\s+|local\\s+|declare\\s+(-\\w+\\s+)*)?(\" + SECRET_NAME.pattern + r\")=(['\\\"]?)([^$'\\\"\\s][^'\\\"\\s]{3,"
+        },
+        {
+          "name": "#arr",
+          "default": null
+        },
+        {
+          "name": "#arr[@]",
+          "default": null
+        },
+        {
+          "name": "1",
+          "default": "-"
+        },
+        {
+          "name": "API_TOKEN",
+          "default": "?"
+        },
+        {
+          "name": "args[@]",
+          "default": null
+        },
+        {
+          "name": "arr[@]",
+          "default": null
+        },
+        {
+          "name": "BASH_SOURCE[0]",
+          "default": null
+        },
+        {
+          "name": "BUILD_DIR",
+          "default": "?"
+        },
+        {
+          "name": "cmd[@]",
+          "default": null
+        },
+        {
+          "name": "count",
+          "default": null
+        },
+        {
+          "name": "DIR",
+          "default": "?DIR is empty"
+        },
+        {
+          "name": "host",
+          "default": null
+        },
+        {
+          "name": "RELEASE",
+          "default": null
+        },
+        {
+          "name": "SLACK_TOKEN",
+          "default": "?set SLACK_TOKEN in the environment"
+        },
+        {
+          "name": "TOKEN",
+          "default": "?"
+        },
+        {
+          "name": "VAR",
+          "default": "?VAR is empty"
+        },
+        {
+          "name": "WEB_ROOT",
+          "default": "?WEB_ROOT is empty"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4b8bbcfd0dfc.json"
     },
     {
       "id": "opl_57c05723732e",
@@ -1124,15 +1210,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_46b6b34e1374.json"
-    },
-    {
-      "id": "opl_cd61d3b9bd8d",
-      "slug": "spending-commentary-summarizer",
-      "title": "Spending Commentary Summarizer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd61d3b9bd8d.json"
     }
   ]
 }

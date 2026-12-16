@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T04:21:05.497Z",
+  "last_updated": "2026-12-16T05:21:26.344Z",
   "page": 35,
   "per_page": 100,
-  "total": 3917,
+  "total": 3918,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_a492e5c9d237",
+      "slug": "structured-prompt-editor",
+      "title": "Structured Prompt Editor",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a492e5c9d237.json"
+    },
     {
       "id": "opl_497e98d1d7d0",
       "slug": "structured-system-prompt-generator",
@@ -1118,32 +1127,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d6745f4c5b69.json"
-    },
-    {
-      "id": "opl_2f96428122b8",
-      "slug": "tabs",
-      "title": "tabs",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "tab_x",
-          "default": null
-        },
-        {
-          "name": "tab_y",
-          "default": null
-        },
-        {
-          "name": "tab_z",
-          "default": null
-        },
-        {
-          "name": "which_tab_to_buy_from_and_why",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2f96428122b8.json"
     }
   ]
 }

@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-16T04:21:05.497Z",
+  "last_updated": "2026-12-16T05:21:26.344Z",
   "page": 38,
   "per_page": 100,
-  "total": 3917,
+  "total": 3918,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_75c059b4950c",
+      "slug": "ultra-photorealistic-infographics",
+      "title": "Ultra-photorealistic Infographics",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [
+        {
+          "name": "object_name",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_75c059b4950c.json"
+    },
     {
       "id": "opl_8d2691bf68e8",
       "slug": "ultra-photorealistic-romantic-cinematic-scene-in-the-rain",
@@ -1236,15 +1250,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7e8d5f77c300.json"
-    },
-    {
-      "id": "opl_5ebcec1b748e",
-      "slug": "vlsi-asic-design-verification-engineer",
-      "title": "VLSI asic design verification engineer",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ebcec1b748e.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T04:21:05.497Z",
+  "last_updated": "2026-12-16T05:21:26.344Z",
   "page": 34,
   "per_page": 100,
-  "total": 3917,
+  "total": 3918,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_cd61d3b9bd8d",
+      "slug": "spending-commentary-summarizer",
+      "title": "Spending Commentary Summarizer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd61d3b9bd8d.json"
+    },
     {
       "id": "opl_0443f45353fc",
       "slug": "spine-technologies",
@@ -1147,15 +1156,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_77e7ba155c4d.json"
-    },
-    {
-      "id": "opl_a492e5c9d237",
-      "slug": "structured-prompt-editor",
-      "title": "Structured Prompt Editor",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a492e5c9d237.json"
     }
   ]
 }
