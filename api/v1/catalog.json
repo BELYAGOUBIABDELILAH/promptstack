@@ -1155,6 +1155,48 @@
     "snippet": "A woman in her late 20s sits on the floor beside a spinning record player, bathed in magenta and teal light. She wears a silky slip dress and her bare legs are curled. The lighting"
   },
   {
+    "id": "opl_5ff2a9b97bdd",
+    "title": "Dutch Windmill Canal Scene Concept Brief Builder",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "dutch-windmill-canal-scene-concept-brief-builder",
+    "variables": [
+      {
+        "name": "banks",
+        "default": "grass and reeds on both sides, a narrow dirt path along a grassy dike on the opposite bank"
+      },
+      {
+        "name": "canal",
+        "default": "a long straight canal with still, mirror-like water receding to a vanishing point"
+      },
+      {
+        "name": "foreground",
+        "default": "a small dark wooden rowboat moored at the water's edge"
+      },
+      {
+        "name": "landscape",
+        "default": "flat green meadows with low mist and a distant line of trees"
+      },
+      {
+        "name": "mood",
+        "default": "peaceful, quiet, timeless, fresh"
+      },
+      {
+        "name": "style",
+        "default": "photoreal landscape photography, natural colors"
+      },
+      {
+        "name": "time",
+        "default": "sunrise, soft pink, lilac, and gold sky with a warm glow near the horizon"
+      },
+      {
+        "name": "windmills",
+        "default": "five round tapered brick windmills with dark caps and wooden lattice sails, standing in a row along one bank"
+      }
+    ],
+    "snippet": "Act as a cinematic landscape designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of traditional brick windmills standing along a straight, c"
+  },
+  {
     "id": "opl_c5338c34f12c",
     "title": "Editing improving texts",
     "category": "AI & Automation",
@@ -32344,48 +32386,6 @@
       }
     ],
     "snippet": "Start from the step 2 image \"Five Brick Windmills Along a Misty Dutch Canal at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. Ke"
-  },
-  {
-    "id": "opl_5ff2a9b97bdd",
-    "title": "Dutch Windmill Canal Scene Concept Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "dutch-windmill-canal-scene-concept-brief-builder",
-    "variables": [
-      {
-        "name": "banks",
-        "default": "grass and reeds on both sides, a narrow dirt path along a grassy dike on the opposite bank"
-      },
-      {
-        "name": "canal",
-        "default": "a long straight canal with still, mirror-like water receding to a vanishing point"
-      },
-      {
-        "name": "foreground",
-        "default": "a small dark wooden rowboat moored at the water's edge"
-      },
-      {
-        "name": "landscape",
-        "default": "flat green meadows with low mist and a distant line of trees"
-      },
-      {
-        "name": "mood",
-        "default": "peaceful, quiet, timeless, fresh"
-      },
-      {
-        "name": "style",
-        "default": "photoreal landscape photography, natural colors"
-      },
-      {
-        "name": "time",
-        "default": "sunrise, soft pink, lilac, and gold sky with a warm glow near the horizon"
-      },
-      {
-        "name": "windmills",
-        "default": "five round tapered brick windmills with dark caps and wooden lattice sails, standing in a row along one bank"
-      }
-    ],
-    "snippet": "Act as a cinematic landscape designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of traditional brick windmills standing along a straight, c"
   },
   {
     "id": "opl_722eabe7516d",
