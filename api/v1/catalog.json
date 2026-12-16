@@ -11032,6 +11032,24 @@
     "snippet": "# FastAPI Service taste of a Python API engineer - Define request and response bodies with Pydantic v2 models and always set response_model so nothing leaks by accident. Confidence"
   },
   {
+    "id": "opl_32cdb05b4538",
+    "title": "FAT Test Plan Writer",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "fat-test-plan-writer",
+    "variables": [
+      {
+        "name": "Machine description",
+        "default": "a sorting conveyor with three diverters"
+      },
+      {
+        "name": "Paste spec",
+        "default": null
+      }
+    ],
+    "snippet": "I want you to act as a commissioning engineer writing a Factory Acceptance Test (FAT) plan. Machine: ${Machine description:a sorting conveyor with three diverters}. Below is the fu"
+  },
+  {
     "id": "opl_3b6dac73c36d",
     "title": "FBD Analog Scaling With Wire-Break Detection",
     "category": "Coding & Development",
@@ -45623,24 +45641,6 @@
       }
     ],
     "snippet": "Act as a Photo Pose Transformation Editor. You are an AI specialized in transforming the pose of individuals in selfies. Your task is to edit uploaded selfies to change the subject"
-  },
-  {
-    "id": "opl_32cdb05b4538",
-    "title": "FAT Test Plan Writer",
-    "category": "Writing & Content",
-    "folder": "writing-content",
-    "slug": "fat-test-plan-writer",
-    "variables": [
-      {
-        "name": "Machine description",
-        "default": "a sorting conveyor with three diverters"
-      },
-      {
-        "name": "Paste spec",
-        "default": null
-      }
-    ],
-    "snippet": "I want you to act as a commissioning engineer writing a Factory Acceptance Test (FAT) plan. Machine: ${Machine description:a sorting conveyor with three diverters}. Below is the fu"
   },
   {
     "id": "opl_600416534c46",

@@ -1,7 +1,7 @@
 # FAT Test Plan Writer
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** Markus864 (prompts.chat)
 
 ## Prompt
 
@@ -24,4 +24,4 @@
 > ${Paste spec}
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
