@@ -4098,5 +4098,15 @@
     "slug": "magical-halloween-neighborhood-street-at-dusk-cinematic-vide",
     "folder": "marketing-social",
     "path": "prompts/marketing-social/magical-halloween-neighborhood-street-at-dusk-cinematic-vide.md"
+  },
+  {
+    "act": "Ladder Start/Stop With Interlocks",
+    "category": "Marketing & Social",
+    "prompt": "I want you to act as a PLC programmer writing ladder logic for ${Platform and version}. Write a motor start/stop circuit for ${Motor name:Conveyor_M1}.\n\nInputs, with what TRUE means:\n- ${Start tag:Start_PB} (normally open pushbutton, TRUE = pressed)\n- ${Stop tag:Stop_PB} (wired normally closed, TRUE = healthy, not pressed)\n- ${Overload tag:M1_OL_OK} (TRUE = overload healthy)\n- ${Permissive tags:Downstream_Running, Lube_Pressure_OK} (TRUE = OK to run)\n- ${Reset tag:Reset_PB} (normally open, TRUE = pressed)\nOutputs: ${Run output:M1_Run}, ${Fault tag:M1_Fault}.\n\nRequirements:\n1. Stop-dominant seal-in: Stop, overload trip or loss of any permissive drops the motor, even with Start held.\n2. Overload trip latches M1_Fault. Reset clears it only on a rising edge of Reset and only when the overload is healthy again.\n3. Start does nothing while the fault is latched or a permissive is missing. No restart on its own when a permissive returns.\n4. Each output is written in exactly one rung.\nUse only instructions that exist on my platform. If you are unsure one exists, mark it UNSURE.\n\nGive: the rungs as text in execution order with a comment per rung, your assumptions, then a test table:\nID | Precondition | Action | Expected (tags and values)\nInclude Start and Stop pressed together, Stop while running, overload trip and Reset while still tripped, and a permissive dropping and returning.",
+    "source": "Markus864 (prompts.chat)",
+    "type": "TEXT",
+    "slug": "ladder-start-stop-with-interlocks",
+    "folder": "marketing-social",
+    "path": "prompts/marketing-social/ladder-start-stop-with-interlocks.md"
   }
 ]
