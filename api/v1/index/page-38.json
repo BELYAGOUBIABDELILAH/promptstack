@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T12:21:25.983Z",
+  "last_updated": "2026-12-16T13:21:27.941Z",
   "page": 38,
   "per_page": 100,
-  "total": 3920,
+  "total": 3921,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_f9562d64f874",
+      "slug": "ultra-high-resolution-4k-enhancement",
+      "title": "Ultra-high-resolution 4K enhancement",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f9562d64f874.json"
+    },
     {
       "id": "opl_c3134ffd47ac",
       "slug": "ultra-high-resolution-portrait-restoration",
@@ -1241,15 +1250,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e50ac46895c6.json"
-    },
-    {
-      "id": "opl_f2ce3148272e",
-      "slug": "visual-qa-cross-browser-audit",
-      "title": "Visual QA & Cross-Browser Audit",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f2ce3148272e.json"
     }
   ]
 }

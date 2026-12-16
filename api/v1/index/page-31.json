@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-16T12:21:25.983Z",
+  "last_updated": "2026-12-16T13:21:27.941Z",
   "page": 31,
   "per_page": 100,
-  "total": 3920,
+  "total": 3921,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
@@ -1007,6 +1007,76 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_22953585b577.json"
     },
     {
+      "id": "opl_71462658f4ed",
+      "slug": "salary-negotiation-prep-sheet-builder-json",
+      "title": "Salary Negotiation Prep Sheet Builder (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "achievements",
+          "default": "built the churn dashboard used by sales leadership, automated the monthly reporting that took 3 days, trained two new analysts"
+        },
+        {
+          "name": "company",
+          "default": "a mid-size software company, about 400 people"
+        },
+        {
+          "name": "constraints",
+          "default": "annual review cycle in March, my manager said budgets are tight this year"
+        },
+        {
+          "name": "conversation_type",
+          "default": "raise review with my current manager"
+        },
+        {
+          "name": "currency",
+          "default": "EUR"
+        },
+        {
+          "name": "current_pay",
+          "default": "42000 base, no bonus"
+        },
+        {
+          "name": "hope",
+          "default": "about 50000"
+        },
+        {
+          "name": "location",
+          "default": "Lisbon, hybrid 3 days in the office"
+        },
+        {
+          "name": "market_data",
+          "default": "a friend in a similar role earns more, nothing else yet"
+        },
+        {
+          "name": "meeting",
+          "default": "in 3 weeks, 30 minutes, video call"
+        },
+        {
+          "name": "options",
+          "default": "no other offer, but recruiters contact me sometimes"
+        },
+        {
+          "name": "role",
+          "default": "senior data analyst"
+        },
+        {
+          "name": "scope",
+          "default": "now own the pricing analytics area that a departed senior used to cover"
+        },
+        {
+          "name": "style",
+          "default": "I get nervous and tend to accept the first answer"
+        },
+        {
+          "name": "tenure",
+          "default": "2 years and 4 months"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_71462658f4ed.json"
+    },
+    {
       "id": "opl_b0a963873333",
       "slug": "salary-research-sidekick",
       "title": "Salary Research Sidekick",
@@ -1163,15 +1233,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a7bf06b3f487.json"
-    },
-    {
-      "id": "opl_e234d26fa7fe",
-      "slug": "scam-detection-conversation-helper",
-      "title": "Scam Detection Conversation Helper",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e234d26fa7fe.json"
     }
   ]
 }

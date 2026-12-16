@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-16T12:21:25.983Z",
+  "last_updated": "2026-12-16T13:21:27.941Z",
   "page": 36,
   "per_page": 100,
-  "total": 3920,
+  "total": 3921,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_b1b1626f141d",
+      "slug": "system-prompt-the-infinite-role-generator",
+      "title": "SYSTEM PROMPT: THE INFINITE ROLE GENERATOR",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "insert_your_question_or_problem_here",
+          "default": null
+        },
+        {
+          "name": "role",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b1b1626f141d.json"
+    },
     {
       "id": "opl_52dd35e52d04",
       "slug": "table-in-pdf-to-csv-conversion",
@@ -985,15 +1003,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c30d347133ee.json"
-    },
-    {
-      "id": "opl_a3270af8d7e3",
-      "slug": "the-solar-priestess-of-amun",
-      "title": "The Solar Priestess of Amun",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a3270af8d7e3.json"
     }
   ]
 }

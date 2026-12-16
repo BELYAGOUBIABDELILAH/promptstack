@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T12:21:25.983Z",
+  "last_updated": "2026-12-16T13:21:27.941Z",
   "page": 34,
   "per_page": 100,
-  "total": 3920,
+  "total": 3921,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_41275487f643",
+      "slug": "speech-language-pathologist-slp",
+      "title": "Speech-Language Pathologist (SLP)",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_41275487f643.json"
+    },
     {
       "id": "opl_1928e376b3ac",
       "slug": "speech100",
@@ -1126,36 +1135,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd7ea4ae8431.json"
-    },
-    {
-      "id": "opl_cb166b2bd179",
-      "slug": "structured-and-effective-learning-prompt",
-      "title": "Structured and Effective Learning Prompt",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [
-        {
-          "name": "current_level",
-          "default": null
-        },
-        {
-          "name": "goal",
-          "default": null
-        },
-        {
-          "name": "learning_style",
-          "default": null
-        },
-        {
-          "name": "subject",
-          "default": null
-        },
-        {
-          "name": "time_available",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cb166b2bd179.json"
     }
   ]
 }
