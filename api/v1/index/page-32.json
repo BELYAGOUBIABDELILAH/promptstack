@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T06:21:21.267Z",
+  "last_updated": "2026-12-16T07:21:25.387Z",
   "page": 32,
   "per_page": 100,
-  "total": 3919,
+  "total": 3920,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_930b5f5c9989",
+      "slug": "scam-detection-conversation-helper-930b5f",
+      "title": "Scam Detection Conversation Helper",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_930b5f5c9989.json"
+    },
     {
       "id": "opl_a1e9717f7703",
       "slug": "scan-email-thread-for-action-requests",
@@ -1275,15 +1284,6 @@
       "folder": "games-fun",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5504ce787665.json"
-    },
-    {
-      "id": "opl_34285800c9d5",
-      "slug": "shakespearean-text-generator",
-      "title": "Shakespearean Text Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_34285800c9d5.json"
     }
   ]
 }

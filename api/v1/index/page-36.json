@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-16T06:21:21.267Z",
+  "last_updated": "2026-12-16T07:21:25.387Z",
   "page": 36,
   "per_page": 100,
-  "total": 3919,
+  "total": 3920,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_52dd35e52d04",
+      "slug": "table-in-pdf-to-csv-conversion",
+      "title": "Table in PDF to CSV conversion",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "insert_model_name",
+          "default": null
+        },
+        {
+          "name": "unclear",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_52dd35e52d04.json"
+    },
     {
       "id": "opl_d6745f4c5b69",
       "slug": "table-with-various-items",
@@ -976,15 +994,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a3270af8d7e3.json"
-    },
-    {
-      "id": "opl_4d5dc9d04e5e",
-      "slug": "the-summer-detour-15-second-nostalgic-anime-countryside-short-16-9-video",
-      "title": "The Summer Detour: 15-Second Nostalgic Anime Countryside Short (16:9 Video)",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4d5dc9d04e5e.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T06:21:21.267Z",
+  "last_updated": "2026-12-16T07:21:25.387Z",
   "page": 25,
   "per_page": 100,
-  "total": 3919,
+  "total": 3920,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_853c4a0bda43",
+      "slug": "native-english-editor",
+      "title": "Native English Editor",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_853c4a0bda43.json"
+    },
     {
       "id": "opl_cd8627a3b9fe",
       "slug": "natural-language-schema-definition-mongodb",
@@ -1123,15 +1132,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7c7cedce8a67.json"
-    },
-    {
-      "id": "opl_75bda0f0f057",
-      "slug": "only-bad-movie-recs",
-      "title": "Only Bad Movie Recs",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_75bda0f0f057.json"
     }
   ]
 }

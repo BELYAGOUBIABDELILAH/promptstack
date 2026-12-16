@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1466 prompts in this category**
+**1467 prompts in this category**
 
 ## Table of Contents
 
@@ -841,6 +841,7 @@
 - [Mbbs](mbbs.md)
 - [MCP Resource Locator](mcp-resource-locator.md)
 - [MCP Server Finder](mcp-server-finder.md)
+- [Meal Prep Storage and Use-By Planner](meal-prep-storage-and-use-by-planner.md)
 - [Medical Appointment Notes Prepper](medical-appointment-notes-prepper.md)
 - [Medical Device Expert Guidance](medical-device-expert-guidance.md)
 - [Medieval Illuminated Manuscript Page of a Beekeeper Tending Straw Skeps](medieval-illuminated-manuscript-page-of-a-beekeeper-tending-straw-skeps.md)
