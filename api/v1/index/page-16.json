@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 16,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_b2425e4f63bb",
+      "slug": "flight-tracker-desktop-application",
+      "title": "Flight Tracker Desktop Application",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b2425e4f63bb.json"
+    },
     {
       "id": "opl_0852cc08ab7e",
       "slug": "flipbook-photo-animation-video-concept",
@@ -1156,15 +1165,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0f3086767d97.json"
-    },
-    {
-      "id": "opl_43086193920c",
-      "slug": "git-workflow-expert-agent-role",
-      "title": "Git Workflow Expert Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_43086193920c.json"
     }
   ]
 }

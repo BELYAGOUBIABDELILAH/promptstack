@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 20,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_a8e0e8a12c89",
+      "slug": "intent-recognition-planner-agent",
+      "title": "Intent Recognition Planner Agent",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a8e0e8a12c89.json"
+    },
     {
       "id": "opl_e07427ccb02c",
       "slug": "interactive-educational-learning-app-designer",
@@ -1060,15 +1069,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ba4df7682fd.json"
-    },
-    {
-      "id": "opl_5ee9ba0d5461",
-      "slug": "journal-reviewer",
-      "title": "Journal Reviewer",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ee9ba0d5461.json"
     }
   ]
 }

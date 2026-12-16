@@ -8942,6 +8942,15 @@
     "snippet": "--- name: csv-data-quality-profiler description: Profiles CSV and spreadsheet exports before they are trusted for analysis, imports, or dashboards - infers column types, measures m"
   },
   {
+    "id": "opl_6747be1dfda2",
+    "title": "CSV Diff and Reconciliation Checker",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "csv-diff-and-reconciliation-checker",
+    "variables": [],
+    "snippet": "--- name: csv-diff-and-reconciliation-checker description: Compares two CSV exports of the same records (old vs new, billing vs ledger, source vs warehouse) by key after normalizin"
+  },
+  {
     "id": "opl_ec4946224b33",
     "title": "CSV Sample Row Document",
     "category": "Coding & Development",

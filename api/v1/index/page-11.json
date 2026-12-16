@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 11,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
@@ -345,6 +345,15 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0c624be27b4.json"
+    },
+    {
+      "id": "opl_6747be1dfda2",
+      "slug": "csv-diff-and-reconciliation-checker",
+      "title": "CSV Diff and Reconciliation Checker",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6747be1dfda2.json"
     },
     {
       "id": "opl_ec4946224b33",
@@ -1315,15 +1324,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b672597afefa.json"
-    },
-    {
-      "id": "opl_37844f5775bf",
-      "slug": "data-source-scout",
-      "title": "Data Source Scout",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_37844f5775bf.json"
     }
   ]
 }

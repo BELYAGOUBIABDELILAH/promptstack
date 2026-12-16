@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 21,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_5ee9ba0d5461",
+      "slug": "journal-reviewer",
+      "title": "Journal Reviewer",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ee9ba0d5461.json"
+    },
     {
       "id": "opl_5a2938845d3c",
       "slug": "journalist",
@@ -1312,24 +1321,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e3419a4a171f.json"
-    },
-    {
-      "id": "opl_ac1e6354b03d",
-      "slug": "linkedin-profile-enhancing",
-      "title": "Linkedin profile enhancing",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [
-        {
-          "name": "industry",
-          "default": "data engineering"
-        },
-        {
-          "name": "job_title",
-          "default": "data engineer"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ac1e6354b03d.json"
     }
   ]
 }

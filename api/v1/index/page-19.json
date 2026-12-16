@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 19,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_0ab25d077bb5",
+      "slug": "human-in-the-loop",
+      "title": "Human In The Loop",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0ab25d077bb5.json"
+    },
     {
       "id": "opl_a4f793c62790",
       "slug": "human-like-creative-writing-challenge",
@@ -1212,15 +1221,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d590af1d1b62.json"
-    },
-    {
-      "id": "opl_a8e0e8a12c89",
-      "slug": "intent-recognition-planner-agent",
-      "title": "Intent Recognition Planner Agent",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a8e0e8a12c89.json"
     }
   ]
 }

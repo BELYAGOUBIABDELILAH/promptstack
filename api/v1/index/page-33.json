@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 33,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_700ba0bab2ac",
+      "slug": "shakespearean-text-generator-full",
+      "title": "Shakespearean Text Generator (Full)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_700ba0bab2ac.json"
+    },
     {
       "id": "opl_992db106490f",
       "slug": "shakespearean-text-generator-light",
@@ -1201,15 +1210,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1928e376b3ac.json"
-    },
-    {
-      "id": "opl_46b6b34e1374",
-      "slug": "spending-analyst",
-      "title": "Spending Analyst",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_46b6b34e1374.json"
     }
   ]
 }

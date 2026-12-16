@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 24,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_4344c6213a50",
+      "slug": "migrate-from-legacy-framework",
+      "title": "Migrate from Legacy Framework",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4344c6213a50.json"
+    },
     {
       "id": "opl_bba3ea245df1",
       "slug": "military-action-montage-vertical-short",
@@ -1075,15 +1084,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_853c4a0bda43.json"
-    },
-    {
-      "id": "opl_cd8627a3b9fe",
-      "slug": "natural-language-schema-definition-mongodb",
-      "title": "Natural Language Schema Definition - MongoDB",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd8627a3b9fe.json"
     }
   ]
 }

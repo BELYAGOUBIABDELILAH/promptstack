@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 25,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_cd8627a3b9fe",
+      "slug": "natural-language-schema-definition-mongodb",
+      "title": "Natural Language Schema Definition - MongoDB",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd8627a3b9fe.json"
+    },
     {
       "id": "opl_c9ad3dea2c81",
       "slug": "natural-language-schema-definition-neo4j",
@@ -1123,15 +1132,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_75bda0f0f057.json"
-    },
-    {
-      "id": "opl_2e3c768c710b",
-      "slug": "only-obscure-product-recs",
-      "title": "Only Obscure Product Recs",
-      "category": "Documentation",
-      "folder": "documentation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2e3c768c710b.json"
     }
   ]
 }

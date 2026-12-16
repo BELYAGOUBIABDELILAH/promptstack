@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 26,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_2e3c768c710b",
+      "slug": "only-obscure-product-recs",
+      "title": "Only Obscure Product Recs",
+      "category": "Documentation",
+      "folder": "documentation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2e3c768c710b.json"
+    },
     {
       "id": "opl_99e27c2dfd68",
       "slug": "open-access-data-finder",
@@ -1068,15 +1077,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_05283eb734f5.json"
-    },
-    {
-      "id": "opl_86840e89939c",
-      "slug": "personal-form-builder-app-design",
-      "title": "Personal Form Builder App Design",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_86840e89939c.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 35,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_77e7ba155c4d",
+      "slug": "structured-job-application-cleanup",
+      "title": "Structured Job Application Cleanup",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_77e7ba155c4d.json"
+    },
     {
       "id": "opl_a492e5c9d237",
       "slug": "structured-prompt-editor",
@@ -1118,15 +1127,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_52dd35e52d04.json"
-    },
-    {
-      "id": "opl_d6745f4c5b69",
-      "slug": "table-with-various-items",
-      "title": "Table with Various Items",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d6745f4c5b69.json"
     }
   ]
 }

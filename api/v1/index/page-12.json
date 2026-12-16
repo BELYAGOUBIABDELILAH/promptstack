@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 12,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prompts": [
+    {
+      "id": "opl_37844f5775bf",
+      "slug": "data-source-scout",
+      "title": "Data Source Scout",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_37844f5775bf.json"
+    },
     {
       "id": "opl_eabde3c2a7db",
       "slug": "data-tag-generator",
@@ -1235,15 +1244,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0e2db1087d59.json"
-    },
-    {
-      "id": "opl_25f9bc9bee3d",
-      "slug": "devops-projects",
-      "title": "Devops projects",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_25f9bc9bee3d.json"
     }
   ]
 }

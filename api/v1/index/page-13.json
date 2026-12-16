@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-16T05:21:26.344Z",
+  "last_updated": "2026-12-16T06:21:21.267Z",
   "page": 13,
   "per_page": 100,
-  "total": 3918,
+  "total": 3919,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prompts": [
+    {
+      "id": "opl_25f9bc9bee3d",
+      "slug": "devops-projects",
+      "title": "Devops projects",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_25f9bc9bee3d.json"
+    },
     {
       "id": "opl_5d903630a005",
       "slug": "diabetes-treatment-advisor",
@@ -1172,15 +1181,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_722eabe7516d.json"
-    },
-    {
-      "id": "opl_4fa58c66cabe",
-      "slug": "e-commerce-website-4fa58c",
-      "title": "E COMMERCE WEBSITE",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4fa58c66cabe.json"
     }
   ]
 }
