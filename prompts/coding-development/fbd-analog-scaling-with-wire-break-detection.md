@@ -1,7 +1,7 @@
 # FBD Analog Scaling With Wire-Break Detection
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** Markus864 (prompts.chat)
 
 ## Prompt
 
@@ -20,4 +20,4 @@
 > Raw value written | Duration | Expected engineering value | Quality | Alarm_Bad | Value_Hold
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

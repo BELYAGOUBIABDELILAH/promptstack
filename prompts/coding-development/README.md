@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1470 prompts in this category**
+**1471 prompts in this category**
 
 ## Table of Contents
 
@@ -546,6 +546,7 @@
 - [Family Meeting Planner](family-meeting-planner.md)
 - [Fancy Title Generator](fancy-title-generator.md)
 - [FastAPI Service taste](fastapi-service-taste.md)
+- [FBD Analog Scaling With Wire-Break Detection](fbd-analog-scaling-with-wire-break-detection.md)
 - [Feature Flag Rollout Plan Builder (YAML)](feature-flag-rollout-plan-builder-yaml.md)
 - [Feature Flag Rollout taste](feature-flag-rollout-taste.md)
 - [Feedback Synthesizer](feedback-synthesizer.md)

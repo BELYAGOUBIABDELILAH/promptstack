@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**271 prompts in this category**
+**270 prompts in this category**
 
 ## Table of Contents
 
@@ -109,7 +109,6 @@
 - [Farmers Market (colorful produce, candid)](farmers-market-colorful-produce-candid.md)
 - [Fashion Photo Pose & Setting Transformation Editor](fashion-photo-pose-setting-transformation-editor.md)
 - [FAT Test Plan Writer](fat-test-plan-writer.md)
-- [FBD Analog Scaling With Wire-Break Detection](fbd-analog-scaling-with-wire-break-detection.md)
 - [FDTD Simulations of Nanoparticles](fdtd-simulations-of-nanoparticles.md)
 - [File System Indexer CLI](file-system-indexer-cli.md)
 - [Financial Analyst](financial-analyst.md)

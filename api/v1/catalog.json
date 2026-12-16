@@ -11032,6 +11032,48 @@
     "snippet": "# FastAPI Service taste of a Python API engineer - Define request and response bodies with Pydantic v2 models and always set response_model so nothing leaks by accident. Confidence"
   },
   {
+    "id": "opl_3b6dac73c36d",
+    "title": "FBD Analog Scaling With Wire-Break Detection",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "fbd-analog-scaling-with-wire-break-detection",
+    "variables": [
+      {
+        "name": "Debounce time",
+        "default": "500 ms"
+      },
+      {
+        "name": "High range",
+        "default": "5000"
+      },
+      {
+        "name": "Instrument",
+        "default": "tank level transmitter"
+      },
+      {
+        "name": "Low range",
+        "default": "0"
+      },
+      {
+        "name": "Platform and version",
+        "default": null
+      },
+      {
+        "name": "Raw range",
+        "default": " give the raw counts for 4 and 20 mA from your card manual, or write UNKNOWN"
+      },
+      {
+        "name": "Signal type",
+        "default": "4-20 mA"
+      },
+      {
+        "name": "Units",
+        "default": "mm"
+      }
+    ],
+    "snippet": "I want you to act as a controls engineer writing a Function Block Diagram (FBD) block for ${Platform and version}. It scales one analog input and detects bad signals. Signal: ${In"
+  },
+  {
     "id": "opl_96ba3033c4a3",
     "title": "Feature Flag Rollout Plan Builder (YAML)",
     "category": "Coding & Development",
@@ -45599,48 +45641,6 @@
       }
     ],
     "snippet": "I want you to act as a commissioning engineer writing a Factory Acceptance Test (FAT) plan. Machine: ${Machine description:a sorting conveyor with three diverters}. Below is the fu"
-  },
-  {
-    "id": "opl_3b6dac73c36d",
-    "title": "FBD Analog Scaling With Wire-Break Detection",
-    "category": "Writing & Content",
-    "folder": "writing-content",
-    "slug": "fbd-analog-scaling-with-wire-break-detection",
-    "variables": [
-      {
-        "name": "Debounce time",
-        "default": "500 ms"
-      },
-      {
-        "name": "High range",
-        "default": "5000"
-      },
-      {
-        "name": "Instrument",
-        "default": "tank level transmitter"
-      },
-      {
-        "name": "Low range",
-        "default": "0"
-      },
-      {
-        "name": "Platform and version",
-        "default": null
-      },
-      {
-        "name": "Raw range",
-        "default": " give the raw counts for 4 and 20 mA from your card manual, or write UNKNOWN"
-      },
-      {
-        "name": "Signal type",
-        "default": "4-20 mA"
-      },
-      {
-        "name": "Units",
-        "default": "mm"
-      }
-    ],
-    "snippet": "I want you to act as a controls engineer writing a Function Block Diagram (FBD) block for ${Platform and version}. It scales one analog input and detects bad signals. Signal: ${In"
   },
   {
     "id": "opl_600416534c46",
