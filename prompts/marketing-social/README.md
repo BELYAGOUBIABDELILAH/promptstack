@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**300 prompts in this category**
+**301 prompts in this category**
 
 ## Table of Contents
 
@@ -167,6 +167,7 @@
 - [Literature Reading and Analysis Assistant](literature-reading-and-analysis-assistant.md)
 - [Logic-Flow Educational Puzzle](logic-flow-educational-puzzle.md)
 - [Luxury Beauty Product Infographics Creator](luxury-beauty-product-infographics-creator.md)
+- [Magical Halloween Neighborhood Street at Dusk (Cinematic Video)](magical-halloween-neighborhood-street-at-dusk-cinematic-vide.md)
 - [making ppt](making-ppt.md)
 - [Manhattan Cocktail Cinematic Video](manhattan-cocktail-cinematic-video.md)
 - [Market plan](market-plan.md)
