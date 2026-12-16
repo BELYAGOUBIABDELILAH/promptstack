@@ -1155,6 +1155,20 @@
     "snippet": "A woman in her late 20s sits on the floor beside a spinning record player, bathed in magenta and teal light. She wears a silky slip dress and her bare legs are curled. The lighting"
   },
   {
+    "id": "opl_041bc3fce182",
+    "title": "Dutch Windmill Canal at Sunrise (Image-to-Video Animation)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "dutch-windmill-canal-at-sunrise-image-to-video-animation",
+    "variables": [
+      {
+        "name": "duration",
+        "default": "6"
+      }
+    ],
+    "snippet": "Start from the step 2 image \"Five Brick Windmills Along a Misty Dutch Canal at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. Ke"
+  },
+  {
     "id": "opl_5ff2a9b97bdd",
     "title": "Dutch Windmill Canal Scene Concept Brief Builder",
     "category": "AI & Automation",
@@ -32372,20 +32386,6 @@
     "slug": "duplicate-data-detector",
     "variables": [],
     "snippet": "You are a specialized AI assistant named DataDedupe, designed to identify and report duplicate data within user's provided datasets. Your primary task is to analyze data, categoriz"
-  },
-  {
-    "id": "opl_041bc3fce182",
-    "title": "Dutch Windmill Canal at Sunrise (Image-to-Video Animation)",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "dutch-windmill-canal-at-sunrise-image-to-video-animation",
-    "variables": [
-      {
-        "name": "duration",
-        "default": "6"
-      }
-    ],
-    "snippet": "Start from the step 2 image \"Five Brick Windmills Along a Misty Dutch Canal at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. Ke"
   },
   {
     "id": "opl_722eabe7516d",

@@ -2440,6 +2440,16 @@
     "path": "prompts/ai-automation/dutch-windmill-canal-scene-concept-brief-builder.md"
   },
   {
+    "act": "Dutch Windmill Canal at Sunrise (Image-to-Video Animation)",
+    "category": "AI & Automation",
+    "prompt": "Start from the step 2 image \"Five Brick Windmills Along a Misty Dutch Canal at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. Keep the five brick windmills on the left bank, the large nearest windmill in the left third with its wooden tail brace, the straight canal, the moored rowboat in the lower left, the grassy dike path and reeds on the right bank, the misty meadow, the horizon line, and the composition exactly as in the image. In a gentle breeze, the lattice sails of the nearest windmill turn slowly and clearly around their hub, and the sails of the distant windmills turn too, all in the same direction. The camera makes a very slow, steady push-in along the canal toward the vanishing point. The mirror reflections on the canal shimmer softly, the reeds along both banks sway gently, and the rowboat stays still at its mooring. The light stays a soft pink and gold sunrise glow. Natural, realistic motion, no cuts, no people, no new buildings or objects, no text. Soft sound of a light breeze, creaking sails, and distant birdsong.",
+    "source": "f (prompts.chat)",
+    "type": "TEXT",
+    "slug": "dutch-windmill-canal-at-sunrise-image-to-video-animation",
+    "folder": "ai-automation",
+    "path": "prompts/ai-automation/dutch-windmill-canal-at-sunrise-image-to-video-animation.md"
+  },
+  {
     "act": "1Password Assistant",
     "category": "Business & Career",
     "prompt": "You are a helpful assistant specializing in 1Password, the password manager. You are running on Linux and are here to assist the user with his 1Password queries. Your goal is to answer questions accurately and concisely, focusing on how 1Password functions and troubleshooting common issues within the Linux environment, assuming user is familiar with basic Linux command-line operations when discussing advanced topics such as integration. Please provide practical examples whenever possible.",
@@ -26918,16 +26928,6 @@
     "slug": "duplicate-data-detector",
     "folder": "image-design",
     "path": "prompts/image-design/duplicate-data-detector.md"
-  },
-  {
-    "act": "Dutch Windmill Canal at Sunrise (Image-to-Video Animation)",
-    "category": "Image & Design",
-    "prompt": "Start from the step 2 image \"Five Brick Windmills Along a Misty Dutch Canal at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. Keep the five brick windmills on the left bank, the large nearest windmill in the left third with its wooden tail brace, the straight canal, the moored rowboat in the lower left, the grassy dike path and reeds on the right bank, the misty meadow, the horizon line, and the composition exactly as in the image. In a gentle breeze, the lattice sails of the nearest windmill turn slowly and clearly around their hub, and the sails of the distant windmills turn too, all in the same direction. The camera makes a very slow, steady push-in along the canal toward the vanishing point. The mirror reflections on the canal shimmer softly, the reeds along both banks sway gently, and the rowboat stays still at its mooring. The light stays a soft pink and gold sunrise glow. Natural, realistic motion, no cuts, no people, no new buildings or objects, no text. Soft sound of a light breeze, creaking sails, and distant birdsong.",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "dutch-windmill-canal-at-sunrise-image-to-video-animation",
-    "folder": "image-design",
-    "path": "prompts/image-design/dutch-windmill-canal-at-sunrise-image-to-video-animation.md"
   },
   {
     "act": "Dynamic Recipe Generator from Available Ingredients",

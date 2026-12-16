@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**749 prompts in this category**
+**748 prompts in this category**
 
 ## Table of Contents
 
@@ -243,7 +243,6 @@
 - [Double Exposure Portrait](double-exposure-portrait.md)
 - [Dreamy Slow Shutter Fashion Portrait](dreamy-slow-shutter-fashion-portrait.md)
 - [Duplicate Data Detector](duplicate-data-detector.md)
-- [Dutch Windmill Canal at Sunrise (Image-to-Video Animation)](dutch-windmill-canal-at-sunrise-image-to-video-animation.md)
 - [Dynamic Recipe Generator from Available Ingredients](dynamic-recipe-generator-from-available-ingredients.md)
 - [Echoes of the Rust Age](echoes-of-the-rust-age.md)
 - [Edgy Monochrome Studio Portrait](edgy-monochrome-studio-portrait.md)
