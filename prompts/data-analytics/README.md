@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**288 prompts in this category**
+**287 prompts in this category**
 
 ## Table of Contents
 
@@ -237,7 +237,6 @@
 - [RAG Pipeline taste](rag-pipeline-taste.md)
 - [Real time and news data](real-time-and-news-data.md)
 - [Realistic Mirror-Selfie Scene Creation](realistic-mirror-selfie-scene-creation.md)
-- [Realtime WebSocket taste](realtime-websocket-taste.md)
 - [Recruiter for Hiring Sales Professionals with Databricks Experience](recruiter-for-hiring-sales-professionals-with-databricks-experience.md)
 - [requirement-analysis-and-planning-agent](requirement-analysis-and-planning-agent.md)
 - [Research and Presentation on Energy Forms](research-and-presentation-on-energy-forms.md)

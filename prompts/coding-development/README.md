@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1468 prompts in this category**
+**1469 prompts in this category**
 
 ## Table of Contents
 
@@ -1098,6 +1098,7 @@
 - [Realistic İmage JSON Prompt](realistic-i-mage-json-prompt.md)
 - [Realistic Photo of a Turkish Woman in a Street Setting](realistic-photo-of-a-turkish-woman-in-a-street-setting.md)
 - [Realtime AI Apps](realtime-ai-apps.md)
+- [Realtime WebSocket taste](realtime-websocket-taste.md)
 - [Receipt Data Extractor](receipt-data-extractor.md)
 - [Recipe Finder](recipe-finder.md)
 - [Recipe Scaling and Unit Converter](recipe-scaling-and-unit-converter.md)

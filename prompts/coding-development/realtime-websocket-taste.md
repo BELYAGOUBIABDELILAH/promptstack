@@ -1,7 +1,7 @@
 # Realtime WebSocket taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -28,4 +28,4 @@
 > - Load test with realistic connection counts using k6 or Artillery before launch. Confidence: 0.80
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
