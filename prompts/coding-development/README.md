@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1467 prompts in this category**
+**1468 prompts in this category**
 
 ## Table of Contents
 
@@ -1187,6 +1187,7 @@
 - [Serene Evening Rowboat Scene in Illustrative Realism](serene-evening-rowboat-scene-in-illustrative-realism.md)
 - [Serene Moonlit Street Illustration](serene-moonlit-street-illustration.md)
 - [Serene Yoga & Mindfulness Lifestyle Photography](serene-yoga-mindfulness-lifestyle-photography.md)
+- [Serverless Functions taste](serverless-functions-taste.md)
 - [Session Continuity Engine](session-continuity-engine.md)
 - [Set Up W&B and Run Pod During Training](set-up-w-b-and-run-pod-during-training.md)
 - [Setting Up a New iOS App in Xcode](setting-up-a-new-ios-app-in-xcode.md)

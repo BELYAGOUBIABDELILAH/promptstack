@@ -1,7 +1,7 @@
 # Serverless Functions taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -29,4 +29,4 @@
 > - Choose containers or long-running services for steady high-throughput workloads where serverless costs more. Confidence: 0.75
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

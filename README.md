@@ -4,7 +4,7 @@
 
 **A collection of reusable AI prompts organized by category, with a free static JSON API.**
 
-[![Prompts](https://img.shields.io/badge/prompts-3%2C919-orange?style=flat-square)](#browse-by-category)
+[![Prompts](https://img.shields.io/badge/prompts-3%2C920-orange?style=flat-square)](#browse-by-category)
 [![Categories](https://img.shields.io/badge/categories-19-blue?style=flat-square)](#browse-by-category)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
@@ -47,10 +47,10 @@ Promptstack organizes prompts into 19 task-focused categories:
 
 | Category | Prompts | Focus |
 |---|:---:|---|
-| [Coding & Development](prompts/coding-development) | 1,467 | Code generation, debugging, refactoring, and testing |
+| [Coding & Development](prompts/coding-development) | 1,468 | Code generation, debugging, refactoring, and testing |
 | [Image & Design](prompts/image-design) | 748 | Image generation, composition, and visual styling |
 | [Marketing & Social](prompts/marketing-social) | 300 | Campaign copy, social posts, and audience research |
-| [Data & Analytics](prompts/data-analytics) | 289 | Data extraction, SQL queries, and metrics evaluation |
+| [Data & Analytics](prompts/data-analytics) | 288 | Data extraction, SQL queries, and metrics evaluation |
 | [Writing & Content](prompts/writing-content) | 272 | Editing, copywriting, storytelling, and translation |
 | [AI & Automation](prompts/ai-automation) | 245 | Agent prompts, workflow scripts, and system setup |
 | [General](prompts/general) | 159 | Everyday productivity, brainstorming, and utilities |

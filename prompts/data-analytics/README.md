@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**289 prompts in this category**
+**288 prompts in this category**
 
 ## Table of Contents
 
@@ -255,7 +255,6 @@
 - [Seaside walker](seaside-walker.md)
 - [Semantic Intent Analysis for Report Generation](semantic-intent-analysis-for-report-generation.md)
 - [SEO diagnosis](seo-diagnosis.md)
-- [Serverless Functions taste](serverless-functions-taste.md)
 - [Sexycity](sexycity.md)
 - [Shower Glass Silhouette](shower-glass-silhouette.md)
 - [simmerdeep](simmerdeep.md)
