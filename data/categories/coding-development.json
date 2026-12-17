@@ -14848,5 +14848,15 @@
     "slug": "claude-prompt-10-second-app-ad-for-reels-and-tiktok-9-16",
     "folder": "coding-development",
     "path": "prompts/coding-development/claude-prompt-10-second-app-ad-for-reels-and-tiktok-9-16.md"
+  },
+  {
+    "act": "Claude prompt: 14-second product film for an invoicing app (16:9)",
+    "category": "Coding & Development",
+    "prompt": "Build a 14-second motion design product film in 16:9 (1920x1080, 30 fps) for my app ${name}, which ${what_it_does}.\nBuild it as one HTML page with one animation timeline, so I can export it as an MP4.\n\nLook: light grey-green background with a soft grid, white cards with thin borders, one brand colour ${hex}, one clean sans-serif font.\n\nThe text builds word by word: \"${hook_question}\" / \"${name} ${step_1}, ${step_2}, and ${step_3} for you.\" / \"${result}.\"\nScene 1: the hook question, big and centred.\nScenes 2 to 4: one card shows each step. The card from one step becomes the object of the next step.\nScene 5: the result with a small \"done\" stamp.\nScene 6: logo, name and \"${tagline}\".\n\nRules: the camera never stands still. Every move is eased. Key words are in the brand colour, the rest stays dark.",
+    "source": "admin@drillup.io (prompts.chat)",
+    "type": "TEXT",
+    "slug": "claude-prompt-14-second-product-film-for-an-invoicing-app-16",
+    "folder": "coding-development",
+    "path": "prompts/coding-development/claude-prompt-14-second-product-film-for-an-invoicing-app-16.md"
   }
 ]
