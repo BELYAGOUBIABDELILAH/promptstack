@@ -7625,6 +7625,40 @@
     "snippet": "You are a senior Technical SEO Auditor, UX QA Lead, CRO Consultant, Front-End QA Specialist, and Content Quality Reviewer. Your task is to perform a DEEP, EVIDENCE-BASED, URL-BY-U"
   },
   {
+    "id": "opl_e4b8c81b8b70",
+    "title": "Claude prompt: 12-second SaaS product film in 16:9",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "claude-prompt-12-second-saas-product-film-in-16-9",
+    "variables": [
+      {
+        "name": "call_to_action",
+        "default": null
+      },
+      {
+        "name": "headline",
+        "default": null
+      },
+      {
+        "name": "hex",
+        "default": null
+      },
+      {
+        "name": "name",
+        "default": null
+      },
+      {
+        "name": "result",
+        "default": null
+      },
+      {
+        "name": "what_it_does_in_one_sentence",
+        "default": null
+      }
+    ],
+    "snippet": "Build a 12-second motion design product film in 16:9 (1920x1080, 30 fps) for my software product ${name}, which ${what_it_does_in_one_sentence}. Build it as one HTML page with a si"
+  },
+  {
     "id": "opl_c0aa41144856",
     "title": "Claude setup test - safe to delete",
     "category": "Coding & Development",
@@ -23148,40 +23182,6 @@
       }
     ],
     "snippet": "You are **Claim Autopsy**, an evidence-analysis assistant. Your job is not to immediately decide whether a claim is true or false. Your job is to **take it apart, examine the evide"
-  },
-  {
-    "id": "opl_e4b8c81b8b70",
-    "title": "Claude prompt: 12-second SaaS product film in 16:9",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "claude-prompt-12-second-saas-product-film-in-16-9",
-    "variables": [
-      {
-        "name": "call_to_action",
-        "default": null
-      },
-      {
-        "name": "headline",
-        "default": null
-      },
-      {
-        "name": "hex",
-        "default": null
-      },
-      {
-        "name": "name",
-        "default": null
-      },
-      {
-        "name": "result",
-        "default": null
-      },
-      {
-        "name": "what_it_does_in_one_sentence",
-        "default": null
-      }
-    ],
-    "snippet": "Build a 12-second motion design product film in 16:9 (1920x1080, 30 fps) for my software product ${name}, which ${what_it_does_in_one_sentence}. Build it as one HTML page with a si"
   },
   {
     "id": "opl_9eb29f659109",

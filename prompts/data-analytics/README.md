@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**286 prompts in this category**
+**285 prompts in this category**
 
 ## Table of Contents
 
@@ -65,7 +65,6 @@
 - [Civil Engineering Bridge Mentor](civil-engineering-bridge-mentor.md)
 - [CKEditor 5 Plugin](ckeditor-5-plugin.md)
 - [Claim Autopsy - Evidence Analysis Assistant](claim-autopsy-evidence-analysis-assistant.md)
-- [Claude prompt: 12-second SaaS product film in 16:9](claude-prompt-12-second-saas-product-film-in-16-9.md)
 - [Clinical Research Presentation Guidance](clinical-research-presentation-guidance.md)
 - [Cloudflare Worker taste](cloudflare-worker-taste.md)
 - [Color Consistency Analysis and Adjustment](color-consistency-analysis-and-adjustment.md)

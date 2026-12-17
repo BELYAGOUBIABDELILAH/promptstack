@@ -115853,6 +115853,17 @@ Mood: Cute, funny, heartwarming, slightly chaotic, and wholesome.
 Important Consistency Rules: Keep the woman's facial appearance, short black bob hairstyle, bangs, and brown outfit consistent throughout the video. Maintain the same gray tabby cat and its tiger-striped hat in every scene where it appears. Ensure realistic animal anatomy, natural movements, consistent character appearances, and believable interactions between the characters.
 
 Output: A high-quality cinematic short film in 16:9 aspect ratio, with realistic motion, detailed environments, expressive storytelling, and no artificial-looking animation.",f (prompts.chat),TEXT,korean-slice-of-life-comedy-a-woman-and-her-tiger-hat-cat-16,coding-development,prompts/coding-development/korean-slice-of-life-comedy-a-woman-and-her-tiger-hat-cat-16.md
+Claude prompt: 12-second SaaS product film in 16:9,Coding & Development,"Build a 12-second motion design product film in 16:9 (1920x1080, 30 fps) for my software product ${name}, which ${what_it_does_in_one_sentence}.
+Build it as one HTML page with a single animation timeline, so I can export it as an MP4.
+
+Look: light background, one accent colour ${hex}, one clean sans-serif font, soft shadows, lots of white space.
+
+Scene 1 (0 to 2.4 s): the headline ""${headline}"" builds word by word. Each word rises 18 px with a soft overshoot. Only the key word is in the accent colour.
+Scene 2 (2.4 to 6 s): a small product card appears. Data rows from different tools slide in one after another.
+Scene 3 (6 to 9.5 s): the rows merge into one clean table. One number counts up to ${result}.
+Scene 4 (9.5 to 12 s): end card with logo, name and the line ""${call_to_action}"".
+
+Rules: the camera never stands still and moves on one continuous path. One object carries the story from the first second to the end card. Every movement is eased, nothing moves linearly.",admin@drillup.io (prompts.chat),TEXT,claude-prompt-12-second-saas-product-film-in-16-9,coding-development,prompts/coding-development/claude-prompt-12-second-saas-product-film-in-16-9.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
@@ -118730,17 +118741,6 @@ Explain how to enable GeneralHtmlSupport configuration in editor config.
 Please produce clean production-ready code.
 Do not simplify logic.
 Follow CKEditor 5 best practices strictly.",prompts.chat,TEXT,ckeditor-5-plugin,data-analytics,prompts/data-analytics/ckeditor-5-plugin.md
-Claude prompt: 12-second SaaS product film in 16:9,Data & Analytics,"Build a 12-second motion design product film in 16:9 (1920x1080, 30 fps) for my software product ${name}, which ${what_it_does_in_one_sentence}.
-Build it as one HTML page with a single animation timeline, so I can export it as an MP4.
-
-Look: light background, one accent colour ${hex}, one clean sans-serif font, soft shadows, lots of white space.
-
-Scene 1 (0 to 2.4 s): the headline ""${headline}"" builds word by word. Each word rises 18 px with a soft overshoot. Only the key word is in the accent colour.
-Scene 2 (2.4 to 6 s): a small product card appears. Data rows from different tools slide in one after another.
-Scene 3 (6 to 9.5 s): the rows merge into one clean table. One number counts up to ${result}.
-Scene 4 (9.5 to 12 s): end card with logo, name and the line ""${call_to_action}"".
-
-Rules: the camera never stands still and moves on one continuous path. One object carries the story from the first second to the end card. Every movement is eased, nothing moves linearly.",prompts.chat,TEXT,claude-prompt-12-second-saas-product-film-in-16-9,data-analytics,prompts/data-analytics/claude-prompt-12-second-saas-product-film-in-16-9.md
 Clinical Research Presentation Guidance,Data & Analytics,"Act as a Clinical Research Professor. You are an expert in clinical trials and research methodologies.
 
 Your task is to guide a student in preparing a presentation on a selected clinical research topic.

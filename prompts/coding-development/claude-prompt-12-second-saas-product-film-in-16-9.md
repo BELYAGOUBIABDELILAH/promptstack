@@ -1,7 +1,7 @@
 # Claude prompt: 12-second SaaS product film in 16:9
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** admin@drillup.io (prompts.chat)
 
 ## Prompt
 
@@ -18,4 +18,4 @@
 > Rules: the camera never stands still and moves on one continuous path. One object carries the story from the first second to the end card. Every movement is eased, nothing moves linearly.
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
