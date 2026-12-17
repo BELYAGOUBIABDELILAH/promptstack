@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-17T11:21:24.159Z",
+  "last_updated": "2026-12-17T12:21:11.795Z",
   "page": 34,
   "per_page": 100,
-  "total": 3921,
+  "total": 3922,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_a1c4846da097",
+      "slug": "speech-to-text-stt-expert",
+      "title": "Speech To Text (STT) Expert",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a1c4846da097.json"
+    },
     {
       "id": "opl_41275487f643",
       "slug": "speech-language-pathologist-slp",
@@ -1126,15 +1135,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_541ea0e691c5.json"
-    },
-    {
-      "id": "opl_cd7ea4ae8431",
-      "slug": "structural-fusion-the-thriller-parable",
-      "title": "Structural Fusion: The Thriller-Parable",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd7ea4ae8431.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-17T11:21:24.159Z",
+  "last_updated": "2026-12-17T12:21:11.795Z",
   "page": 30,
   "per_page": 100,
-  "total": 3921,
+  "total": 3922,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_298fe192c92e",
+      "slug": "question-quality-lab-game",
+      "title": "Question Quality Lab Game",
+      "category": "Health & Wellness",
+      "folder": "health-wellness",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_298fe192c92e.json"
+    },
     {
       "id": "opl_ed7ecf6b765e",
       "slug": "quiet-glow",
@@ -1108,15 +1117,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c599c0249f60.json"
-    },
-    {
-      "id": "opl_bcc2951c7d8b",
-      "slug": "rephraser-with-obfuscation",
-      "title": "Rephraser with Obfuscation",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bcc2951c7d8b.json"
     }
   ]
 }

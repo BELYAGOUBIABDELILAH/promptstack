@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-17T11:21:24.159Z",
+  "last_updated": "2026-12-17T12:21:11.795Z",
   "page": 33,
   "per_page": 100,
-  "total": 3921,
+  "total": 3922,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_a429eb23eef0",
+      "slug": "shakespearean-email-writer",
+      "title": "Shakespearean Email Writer",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a429eb23eef0.json"
+    },
     {
       "id": "opl_5504ce787665",
       "slug": "shakespearean-text-converter",
@@ -1201,15 +1210,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9705c216f73d.json"
-    },
-    {
-      "id": "opl_a1c4846da097",
-      "slug": "speech-to-text-stt-expert",
-      "title": "Speech To Text (STT) Expert",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a1c4846da097.json"
     }
   ]
 }

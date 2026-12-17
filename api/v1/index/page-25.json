@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-17T11:21:24.159Z",
+  "last_updated": "2026-12-17T12:21:11.795Z",
   "page": 25,
   "per_page": 100,
-  "total": 3921,
+  "total": 3922,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_808ead823329",
+      "slug": "national-safety-week",
+      "title": "National safety week",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_808ead823329.json"
+    },
     {
       "id": "opl_853c4a0bda43",
       "slug": "native-english-editor",
@@ -1123,15 +1132,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f11a0cac54cf.json"
-    },
-    {
-      "id": "opl_7c7cedce8a67",
-      "slug": "online-review-text-generator",
-      "title": "Online Review Text Generator",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7c7cedce8a67.json"
     }
   ]
 }

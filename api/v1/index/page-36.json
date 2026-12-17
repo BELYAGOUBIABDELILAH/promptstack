@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-17T11:21:24.159Z",
+  "last_updated": "2026-12-17T12:21:11.795Z",
   "page": 36,
   "per_page": 100,
-  "total": 3921,
+  "total": 3922,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_f7b43c3e074f",
+      "slug": "system-prompt-writing-guide",
+      "title": "System Prompt Writing Guide",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f7b43c3e074f.json"
+    },
     {
       "id": "opl_b1b1626f141d",
       "slug": "system-prompt-the-infinite-role-generator",
@@ -994,15 +1003,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5095712849e1.json"
-    },
-    {
-      "id": "opl_c30d347133ee",
-      "slug": "the-silent-standoff",
-      "title": "The Silent Standoff",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c30d347133ee.json"
     }
   ]
 }
