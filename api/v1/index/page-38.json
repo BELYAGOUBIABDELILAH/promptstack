@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-17T13:21:31.318Z",
+  "last_updated": "2026-12-17T14:21:22.865Z",
   "page": 38,
   "per_page": 100,
-  "total": 3922,
+  "total": 3923,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_2e5b1edb0206",
+      "slug": "ultra-realistic-cinematic-portrait",
+      "title": "Ultra Realistic Cinematic Portrait",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2e5b1edb0206.json"
+    },
     {
       "id": "opl_b28c6a4fc379",
       "slug": "ultra-detailed-vintage-photo-restoration-and-colorization",
@@ -1241,15 +1250,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c589d167be7b.json"
-    },
-    {
-      "id": "opl_b12f61799c88",
-      "slug": "vision-to-json",
-      "title": "Vision-to-json",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b12f61799c88.json"
     }
   ]
 }

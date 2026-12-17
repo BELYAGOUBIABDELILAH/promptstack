@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-17T13:21:31.318Z",
+  "last_updated": "2026-12-17T14:21:22.865Z",
   "page": 39,
   "per_page": 100,
-  "total": 3922,
+  "total": 3923,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_b12f61799c88",
+      "slug": "vision-to-json",
+      "title": "Vision-to-json",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b12f61799c88.json"
+    },
     {
       "id": "opl_e50ac46895c6",
       "slug": "visual-media-analysis-expert-agent-role",
@@ -1206,15 +1215,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf45e3b25b5b.json"
-    },
-    {
-      "id": "opl_929cc45a0122",
-      "slug": "yks-ydt-vocabulary-acquisition-guide",
-      "title": "YKS-YDT Vocabulary Acquisition Guide",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_929cc45a0122.json"
     }
   ]
 }

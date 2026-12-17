@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-17T13:21:31.318Z",
+  "last_updated": "2026-12-17T14:21:22.865Z",
   "page": 37,
   "per_page": 100,
-  "total": 3922,
+  "total": 3923,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
@@ -239,6 +239,15 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f1e90823beca.json"
+    },
+    {
+      "id": "opl_fc04625592ec",
+      "slug": "time-zone-meeting-slot-finder",
+      "title": "Time Zone Meeting Slot Finder",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fc04625592ec.json"
     },
     {
       "id": "opl_d739f25311aa",
@@ -1175,15 +1184,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_66432abaf290.json"
-    },
-    {
-      "id": "opl_2e5b1edb0206",
-      "slug": "ultra-realistic-cinematic-portrait",
-      "title": "Ultra Realistic Cinematic Portrait",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2e5b1edb0206.json"
     }
   ]
 }
