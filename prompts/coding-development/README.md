@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1475 prompts in this category**
+**1476 prompts in this category**
 
 ## Table of Contents
 
@@ -191,6 +191,7 @@
 - [Backup Assistant](backup-assistant.md)
 - [Backup Retention Policy Planner](backup-retention-policy-planner.md)
 - [Ball Puppet](ball-puppet.md)
+- [Bamboo Forest Fireflies at Dusk (Image-to-Video Animation)](bamboo-forest-fireflies-at-dusk-image-to-video-animation.md)
 - [Banking System App Development with CRUD Operations](banking-system-app-development-with-crud-operations.md)
 - [Banner Slogan and Subtext Generator](banner-slogan-and-subtext-generator.md)
 - [Base64 Promt](base64-promt.md)

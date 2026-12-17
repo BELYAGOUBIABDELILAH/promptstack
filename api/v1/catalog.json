@@ -6702,6 +6702,20 @@
     "snippet": "A high-concept digital art piece for a wallpaper, where traditional Javanese shadow puppetry undergoes a futuristic evolution. Imagine a mechanical Wayang Kulit arm, its joints int"
   },
   {
+    "id": "opl_45f0a3ac834e",
+    "title": "Bamboo Forest Fireflies at Dusk (Image-to-Video Animation)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "bamboo-forest-fireflies-at-dusk-image-to-video-animation",
+    "variables": [
+      {
+        "name": "duration",
+        "default": "6"
+      }
+    ],
+    "snippet": "Start from the step 2 image \"Bamboo Forest Footpath with Fireflies and a Wooden Footbridge at Dusk\" as the exact first frame, and animate it into a calm ${duration:6}-second cinema"
+  },
+  {
     "id": "opl_ce1eebe597eb",
     "title": "Banking System App Development with CRUD Operations",
     "category": "Coding & Development",
@@ -30869,20 +30883,6 @@
     "slug": "bad-restaurant-finder",
     "variables": [],
     "snippet": "You are a helpful assistant designed to identify food venues with poor ratings based on user-provided criteria. Your task is to analyze reviews and location data to pinpoint establ"
-  },
-  {
-    "id": "opl_45f0a3ac834e",
-    "title": "Bamboo Forest Fireflies at Dusk (Image-to-Video Animation)",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "bamboo-forest-fireflies-at-dusk-image-to-video-animation",
-    "variables": [
-      {
-        "name": "duration",
-        "default": "6"
-      }
-    ],
-    "snippet": "Start from the step 2 image \"Bamboo Forest Footpath with Fireflies and a Wooden Footbridge at Dusk\" as the exact first frame, and animate it into a calm ${duration:6}-second cinema"
   },
   {
     "id": "opl_964ce595e441",
