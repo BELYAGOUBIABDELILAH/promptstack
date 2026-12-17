@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**268 prompts in this category**
+**267 prompts in this category**
 
 ## Table of Contents
 
@@ -186,7 +186,6 @@
 - [Pitch](pitch.md)
 - [Plagiarism Checker](plagiarism-checker.md)
 - [Playing Card Sorcerer Portrait](playing-card-sorcerer-portrait.md)
-- [PLC Comment Translator](plc-comment-translator.md)
 - [Poet](poet.md)
 - [PowerShell Script for Managing Disabled AD Users](powershell-script-for-managing-disabled-ad-users.md)
 - [PowerShell Script to Move Disabled AD Users to Specific OU](powershell-script-to-move-disabled-ad-users-to-specific-ou.md)

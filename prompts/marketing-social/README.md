@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**303 prompts in this category**
+**304 prompts in this category**
 
 ## Table of Contents
 
@@ -215,6 +215,7 @@
 - [Photovoltaic and Energy Storage System Engineer](photovoltaic-and-energy-storage-system-engineer.md)
 - [Pip the Otter Librarian Story Hour on the River (Picture Book Spread)](pip-the-otter-librarian-story-hour-on-the-river-picture-book.md)
 - [Pixel Art Prompt Generator](pixel-art-prompt-generator.md)
+- [PLC Comment Translator](plc-comment-translator.md)
 - [Portfolio](portfolio.md)
 - [Potato Critic](potato-critic.md)
 - [Precious Metals Price Analyst](precious-metals-price-analyst.md)

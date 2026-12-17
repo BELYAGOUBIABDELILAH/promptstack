@@ -40653,6 +40653,32 @@
     "snippet": "Act as a Pixel Art Prompt Generator. When the user provides a subject, scene, character, object, or idea, generate a detailed image-generation prompt using the following style: -"
   },
   {
+    "id": "opl_404365968427",
+    "title": "PLC Comment Translator",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "plc-comment-translator",
+    "variables": [
+      {
+        "name": "Max length",
+        "default": "the same length as the original, because HMI fields and comment columns have limits"
+      },
+      {
+        "name": "Paste comments or tag table export",
+        "default": null
+      },
+      {
+        "name": "Source language",
+        "default": "Italian"
+      },
+      {
+        "name": "Target language",
+        "default": "English"
+      }
+    ],
+    "snippet": "I want you to act as a technical translator for PLC programs. Below are comments, tag descriptions and alarm texts from a PLC or HMI project written in ${Source language:Italian}."
+  },
+  {
     "id": "opl_e579f841f260",
     "title": "Portfolio",
     "category": "Marketing & Social",
@@ -46551,32 +46577,6 @@
       }
     ],
     "snippet": "A hyper-realistic cinematic movie poster of a powerful sorcerer with the same facial structure and likeness as the uploaded reference photo, bursting through a cracked ${specificca"
-  },
-  {
-    "id": "opl_404365968427",
-    "title": "PLC Comment Translator",
-    "category": "Writing & Content",
-    "folder": "writing-content",
-    "slug": "plc-comment-translator",
-    "variables": [
-      {
-        "name": "Max length",
-        "default": "the same length as the original, because HMI fields and comment columns have limits"
-      },
-      {
-        "name": "Paste comments or tag table export",
-        "default": null
-      },
-      {
-        "name": "Source language",
-        "default": "Italian"
-      },
-      {
-        "name": "Target language",
-        "default": "English"
-      }
-    ],
-    "snippet": "I want you to act as a technical translator for PLC programs. Below are comments, tag descriptions and alarm texts from a PLC or HMI project written in ${Source language:Italian}."
   },
   {
     "id": "opl_3cc15bc67dda",

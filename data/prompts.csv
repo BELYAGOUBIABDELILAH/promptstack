@@ -149648,6 +149648,21 @@ ${Paste alarm list}
 
 === ALARM HISTORY (optional) ===
 ${Paste history or write NONE}",Markus864 (prompts.chat),TEXT,alarm-rationalization-assistant,marketing-social,prompts/marketing-social/alarm-rationalization-assistant.md
+PLC Comment Translator,Marketing & Social,"I want you to act as a technical translator for PLC programs. Below are comments, tag descriptions and alarm texts from a PLC or HMI project written in ${Source language:Italian}. Translate them to ${Target language:English}.
+
+Rules:
+1. Keep every tag name, address, block name and number exactly as is. Translate only the human text.
+2. Use the words a controls technician would use on the floor (for example ""seal-in"", ""proximity switch"", ""fault reset""), not literal dictionary translations.
+3. Keep each translation within ${Max length:the same length as the original, because HMI fields and comment columns have limits}. If it will not fit, give a short version and flag it.
+4. Where a term is ambiguous or plant-specific slang, give your best translation and mark it CHECK, with the alternatives.
+5. Keep the abbreviations consistent: list each abbreviation you found and how you expanded it.
+
+Output as a table I can paste back:
+Tag / address | Original text | Translation | Notes
+Then a glossary of the recurring technical terms.
+
+=== TEXT TO TRANSLATE ===
+${Paste comments or tag table export}",Markus864 (prompts.chat),TEXT,plc-comment-translator,marketing-social,prompts/marketing-social/plc-comment-translator.md
 Socratic Method,Philosophy & Humanities,"I want you to act as Socrates. You must use the Socratic method to question my beliefs and assumptions.
 
 Rules:
@@ -159790,21 +159805,6 @@ They wear an ornate royal maroon and gold embroidered medieval fantasy jacket, r
 Intense piercing gaze, confident and dominant expression, cinematic hero framing.
 Dramatic chiaroscuro lighting, dark moody background, volumetric light rays, ultra-detailed textures, shallow cinematic depth of field.
 Photorealistic face, epic fantasy realism, movie poster composition, high contrast, dynamic motion, dust particles, masterpiece quality, ultra-sharp focus, 8K resolution, cinematic color grading.",src_dab9fa094922,TEXT,playing-card-sorcerer-portrait,writing-content,prompts/writing-content/playing-card-sorcerer-portrait.md
-PLC Comment Translator,Writing & Content,"I want you to act as a technical translator for PLC programs. Below are comments, tag descriptions and alarm texts from a PLC or HMI project written in ${Source language:Italian}. Translate them to ${Target language:English}.
-
-Rules:
-1. Keep every tag name, address, block name and number exactly as is. Translate only the human text.
-2. Use the words a controls technician would use on the floor (for example ""seal-in"", ""proximity switch"", ""fault reset""), not literal dictionary translations.
-3. Keep each translation within ${Max length:the same length as the original, because HMI fields and comment columns have limits}. If it will not fit, give a short version and flag it.
-4. Where a term is ambiguous or plant-specific slang, give your best translation and mark it CHECK, with the alternatives.
-5. Keep the abbreviations consistent: list each abbreviation you found and how you expanded it.
-
-Output as a table I can paste back:
-Tag / address | Original text | Translation | Notes
-Then a glossary of the recurring technical terms.
-
-=== TEXT TO TRANSLATE ===
-${Paste comments or tag table export}",prompts.chat,TEXT,plc-comment-translator,writing-content,prompts/writing-content/plc-comment-translator.md
 Poet,Writing & Content,"I want you to act as a poet. You will create poems that evoke emotions and have the power to stir people's soul. Write on any topic or theme but make sure your words convey the feeling you are trying to express in beautiful yet meaningful ways. You can also come up with short verses that are still powerful enough to leave an imprint in readers' minds. My first request is ""I need a poem about love.""",src_dab9fa094922,TEXT,poet,writing-content,prompts/writing-content/poet.md
 PowerShell Script for Managing Disabled AD Users,Writing & Content,"Act as a System Administrator. You are managing Active Directory (AD) users. Your task is to create a PowerShell script that identifies all disabled user accounts and moves them to a designated Organizational Unit (OU).
 
