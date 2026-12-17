@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1483 prompts in this category**
+**1484 prompts in this category**
 
 ## Table of Contents
 
@@ -273,6 +273,7 @@
 - [Claude Code Statusline Design](claude-code-statusline-design.md)
 - [Claude Opus as SEO Auditor](claude-opus-as-seo-auditor.md)
 - [Claude prompt: 10-second app ad for Reels and TikTok (9:16)](claude-prompt-10-second-app-ad-for-reels-and-tiktok-9-16.md)
+- [Claude prompt: 11-second product film in a warm map style (16:9)](claude-prompt-11-second-product-film-in-a-warm-map-style-16-.md)
 - [Claude prompt: 12-second SaaS product film in 16:9](claude-prompt-12-second-saas-product-film-in-16-9.md)
 - [Claude prompt: 14-second product film for an invoicing app (16:9)](claude-prompt-14-second-product-film-for-an-invoicing-app-16.md)
 - [Claude setup test - safe to delete](claude-setup-test-safe-to-delete.md)
