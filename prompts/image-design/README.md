@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**748 prompts in this category**
+**747 prompts in this category**
 
 ## Table of Contents
 
@@ -521,7 +521,6 @@
 - [Photoreal Sunbeam Falling into a Sandstone Slot Canyon](photoreal-sunbeam-falling-into-a-sandstone-slot-canyon.md)
 - [Photoreal Tiny Greenhouse on a City Balcony at Golden Hour](photoreal-tiny-greenhouse-on-a-city-balcony-at-golden-hour.md)
 - [Photoreal Underwater Kelp Forest with a Sea Otter Holding a Sea Urchin](photoreal-underwater-kelp-forest-with-a-sea-otter-holding-a-sea-urchin.md)
-- [Photoreal Village Blacksmith Forging a Glowing Blade](photoreal-village-blacksmith-forging-a-glowing-blade.md)
 - [Photoreal Yellow Kayak in a Bioluminescent Bay Under the Milky Way](photoreal-yellow-kayak-in-a-bioluminescent-bay-under-the-milky-way.md)
 - [Photorealistic Alpine Village](photorealistic-alpine-village.md)
 - [Photorealistic Bratz Vinyl Doll](photorealistic-bratz-vinyl-doll.md)

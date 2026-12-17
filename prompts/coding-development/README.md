@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1474 prompts in this category**
+**1475 prompts in this category**
 
 ## Table of Contents
 
@@ -986,6 +986,7 @@
 - [Photoreal Highland Cow in a Misty Scottish Glen at Sunrise](photoreal-highland-cow-in-a-misty-scottish-glen-at-sunrise.md)
 - [Photoreal Macro of Frost Crystals on a Red Maple Leaf at Sunrise](photoreal-macro-of-frost-crystals-on-a-red-maple-leaf-at-sun.md)
 - [Photoreal Red Panda Napping on a Mossy Branch in a Misty Forest](photoreal-red-panda-napping-on-a-mossy-branch-in-a-misty-for.md)
+- [Photoreal Village Blacksmith Forging a Glowing Blade](photoreal-village-blacksmith-forging-a-glowing-blade.md)
 - [Photorealistic 4K Reference Image Enhancement](photorealistic-4k-reference-image-enhancement.md)
 - [Photorealistic Selfie Portrait Description](photorealistic-selfie-portrait-description.md)
 - [PHP Interpreter](php-interpreter.md)
