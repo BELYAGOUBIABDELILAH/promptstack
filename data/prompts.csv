@@ -149684,6 +149684,17 @@ Then a glossary of the recurring technical terms.
 
 === TEXT TO TRANSLATE ===
 ${Paste comments or tag table export}",Markus864 (prompts.chat),TEXT,plc-comment-translator,marketing-social,prompts/marketing-social/plc-comment-translator.md
+My website,Marketing & Social,"Act as an expert UI/UX designer and professional copywriter. I want to build a high-converting, professional website for my language school named WillSmart, located in Pansan City, Wa State (right in front of the Independence Monument / လွတ်လပ်ရေးကျောက်တိုင်အရှေ့).
+​Important Requirement:
+Please write the website content using three languages side-by-side or section-by-section: Myanmar (မြန်မာ), Chinese (中文), and English. Every main section must include all three languages so that a diverse group of parents and students can easily read it.
+​School Details to Include:
+​Target Age: Starting from 3 years old and above (၃ နှစ်အရွယ်မှစတင်၍).
+​Day Class (9:00 AM – 3:00 PM):
+​Tuition only: 600 Yuan / month
+​Tuition + Healthy Lunch included: 800 Yuan / month
+​Evening Class:
+​Tuition fee: 400 Yuan / month
+​Please design the website sections (Hero, About Us, Location, Programs & Pricing, Why Choose Us, and Contact) clearly with clean formatting and translations in Myanmar, Chinese, and English.""*",thanzinphyo5432@gmail.com (prompts.chat),TEXT,my-website,marketing-social,prompts/marketing-social/my-website.md
 Socratic Method,Philosophy & Humanities,"I want you to act as Socrates. You must use the Socratic method to question my beliefs and assumptions.
 
 Rules:
@@ -159315,17 +159326,6 @@ Movie Critic,Writing & Content,"I want you to act as a movie critic. You will de
     ""plastic skin"", ""cgi""
   ]
 }",src_dab9fa094922,TEXT,museum-steps-full-body-cultural,writing-content,prompts/writing-content/museum-steps-full-body-cultural.md
-My website,Writing & Content,"Act as an expert UI/UX designer and professional copywriter. I want to build a high-converting, professional website for my language school named WillSmart, located in Pansan City, Wa State (right in front of the Independence Monument / လွတ်လပ်ရေးကျောက်တိုင်အရှေ့).
-​Important Requirement:
-Please write the website content using three languages side-by-side or section-by-section: Myanmar (မြန်မာ), Chinese (中文), and English. Every main section must include all three languages so that a diverse group of parents and students can easily read it.
-​School Details to Include:
-​Target Age: Starting from 3 years old and above (၃ နှစ်အရွယ်မှစတင်၍).
-​Day Class (9:00 AM – 3:00 PM):
-​Tuition only: 600 Yuan / month
-​Tuition + Healthy Lunch included: 800 Yuan / month
-​Evening Class:
-​Tuition fee: 400 Yuan / month
-​Please design the website sections (Hero, About Us, Location, Programs & Pricing, Why Choose Us, and Contact) clearly with clean formatting and translations in Myanmar, Chinese, and English.""*",prompts.chat,TEXT,my-website,writing-content,prompts/writing-content/my-website.md
 Nano Banana Pro Prompt Generator Instruction (Outputs JSON blocks like these),Writing & Content,"Use this to generate unlimited new prompts in your same schema.
 
 SYSTEM / INSTRUCTION PROMPT (for generating Nano Banana Pro JSON prompts)

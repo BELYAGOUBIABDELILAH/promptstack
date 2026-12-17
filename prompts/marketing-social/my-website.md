@@ -1,7 +1,7 @@
 # My website
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** thanzinphyo5432@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -18,4 +18,4 @@
 > ​Please design the website sections (Hero, About Us, Location, Programs & Pricing, Why Choose Us, and Contact) clearly with clean formatting and translations in Myanmar, Chinese, and English."*
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)

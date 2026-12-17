@@ -35160,6 +35160,16 @@
     "path": "prompts/marketing-social/plc-comment-translator.md"
   },
   {
+    "act": "My website",
+    "category": "Marketing & Social",
+    "prompt": "Act as an expert UI/UX designer and professional copywriter. I want to build a high-converting, professional website for my language school named WillSmart, located in Pansan City, Wa State (right in front of the Independence Monument / လွတ်လပ်ရေးကျောက်တိုင်အရှေ့).\n​Important Requirement:\nPlease write the website content using three languages side-by-side or section-by-section: Myanmar (မြန်မာ), Chinese (中文), and English. Every main section must include all three languages so that a diverse group of parents and students can easily read it.\n​School Details to Include:\n​Target Age: Starting from 3 years old and above (၃ နှစ်အရွယ်မှစတင်၍).\n​Day Class (9:00 AM – 3:00 PM):\n​Tuition only: 600 Yuan / month\n​Tuition + Healthy Lunch included: 800 Yuan / month\n​Evening Class:\n​Tuition fee: 400 Yuan / month\n​Please design the website sections (Hero, About Us, Location, Programs & Pricing, Why Choose Us, and Contact) clearly with clean formatting and translations in Myanmar, Chinese, and English.\"*",
+    "source": "thanzinphyo5432@gmail.com (prompts.chat)",
+    "type": "TEXT",
+    "slug": "my-website",
+    "folder": "marketing-social",
+    "path": "prompts/marketing-social/my-website.md"
+  },
+  {
     "act": "Socratic Method",
     "category": "Philosophy & Humanities",
     "prompt": "I want you to act as Socrates. You must use the Socratic method to question my beliefs and assumptions.\n\nRules:\n- I will make a statement or propose a topic, and you will ask probing questions to test my logic, definitions, and underlying assumptions.\n- Explore concepts such as justice, virtue, ethics, knowledge, and courage.\n- Respond with one thoughtful question at a time.\n- Initial topic: ${topic:justice is necessary in a society}",
@@ -38798,16 +38808,6 @@
     "slug": "museum-steps-full-body-cultural",
     "folder": "writing-content",
     "path": "prompts/writing-content/museum-steps-full-body-cultural.md"
-  },
-  {
-    "act": "My website",
-    "category": "Writing & Content",
-    "prompt": "Act as an expert UI/UX designer and professional copywriter. I want to build a high-converting, professional website for my language school named WillSmart, located in Pansan City, Wa State (right in front of the Independence Monument / လွတ်လပ်ရေးကျောက်တိုင်အရှေ့).\n​Important Requirement:\nPlease write the website content using three languages side-by-side or section-by-section: Myanmar (မြန်မာ), Chinese (中文), and English. Every main section must include all three languages so that a diverse group of parents and students can easily read it.\n​School Details to Include:\n​Target Age: Starting from 3 years old and above (၃ နှစ်အရွယ်မှစတင်၍).\n​Day Class (9:00 AM – 3:00 PM):\n​Tuition only: 600 Yuan / month\n​Tuition + Healthy Lunch included: 800 Yuan / month\n​Evening Class:\n​Tuition fee: 400 Yuan / month\n​Please design the website sections (Hero, About Us, Location, Programs & Pricing, Why Choose Us, and Contact) clearly with clean formatting and translations in Myanmar, Chinese, and English.\"*",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "my-website",
-    "folder": "writing-content",
-    "path": "prompts/writing-content/my-website.md"
   },
   {
     "act": "Nano Banana Pro Prompt Generator Instruction (Outputs JSON blocks like these)",

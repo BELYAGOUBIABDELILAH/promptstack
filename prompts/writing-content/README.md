@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**267 prompts in this category**
+**266 prompts in this category**
 
 ## Table of Contents
 
@@ -162,7 +162,6 @@
 - [Moody Cinematic Portrait Photography](moody-cinematic-portrait-photography.md)
 - [Movie Critic](movie-critic.md)
 - [Museum Steps (full-body, cultural)](museum-steps-full-body-cultural.md)
-- [My website](my-website.md)
 - [Nano Banana Pro Prompt Generator Instruction (Outputs JSON blocks like these)](nano-banana-pro-prompt-generator-instruction-outputs-json-bl.md)
 - [Narrative Point of View Transformer](narrative-point-of-view-transformer.md)
 - [National safety week](national-safety-week.md)
