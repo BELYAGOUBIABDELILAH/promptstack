@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**29 prompts in this category**
+**28 prompts in this category**
 
 ## Table of Contents
 
@@ -15,7 +15,6 @@
 - [Birthday Message Generator – 3 Styles](birthday-message-generator-3-styles.md)
 - [Cloud STT Guide](cloud-stt-guide.md)
 - [Cloud TTS Advisor](cloud-tts-advisor.md)
-- [Commissioning Checklist Builder](commissioning-checklist-builder.md)
 - [Dictated email formatter](dictated-email-formatter.md)
 - [Draft Personalized Outreach Post-Sale](draft-personalized-outreach-post-sale.md)
 - [Identify High Churn Risk Customers](identify-high-churn-risk-customers.md)

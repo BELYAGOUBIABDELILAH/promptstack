@@ -1,7 +1,7 @@
 # Commissioning Checklist Builder
 
-**Category:** Sales & Business  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** Markus864 (prompts.chat)
 
 ## Prompt
 
@@ -28,4 +28,4 @@
 > ${Paste description}
 
 ---
-[← Back to Sales & Business](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

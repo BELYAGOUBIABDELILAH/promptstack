@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1472 prompts in this category**
+**1473 prompts in this category**
 
 ## Table of Contents
 
@@ -310,6 +310,7 @@
 - [Cold Start Safe Architecture](cold-start-safe-architecture.md)
 - [College-Level Integrative Project Proposal Draft](college-level-integrative-project-proposal-draft.md)
 - [Come Up With a Business Idea](come-up-with-a-business-idea.md)
+- [Commissioning Checklist Builder](commissioning-checklist-builder.md)
 - [Commit Message Generator](commit-message-generator.md)
 - [Commit Message Preparation](commit-message-preparation.md)
 - [Company Culture Decoder](company-culture-decoder.md)

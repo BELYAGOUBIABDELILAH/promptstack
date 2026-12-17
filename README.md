@@ -47,7 +47,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 
 | Category | Prompts | Focus |
 |---|:---:|---|
-| [Coding & Development](prompts/coding-development) | 1,472 | Code generation, debugging, refactoring, and testing |
+| [Coding & Development](prompts/coding-development) | 1,473 | Code generation, debugging, refactoring, and testing |
 | [Image & Design](prompts/image-design) | 748 | Image generation, composition, and visual styling |
 | [Marketing & Social](prompts/marketing-social) | 304 | Campaign copy, social posts, and audience research |
 | [Data & Analytics](prompts/data-analytics) | 287 | Data extraction, SQL queries, and metrics evaluation |
@@ -61,7 +61,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 | [Research & Analysis](prompts/research-analysis) | 46 | Literature review, synthesis, and comparative analysis |
 | [Health & Wellness](prompts/health-wellness) | 39 | Fitness planning, nutrition ideas, and habit tracking |
 | [Games & Fun](prompts/games-fun) | 29 | Interactive games, roleplay, and trivia |
-| [Sales & Business](prompts/sales-business) | 29 | Outreach emails, pitch decks, and discovery questions |
+| [Sales & Business](prompts/sales-business) | 28 | Outreach emails, pitch decks, and discovery questions |
 | [Product & Strategy](prompts/product-strategy) | 27 | Feature specs, roadmaps, and competitive analysis |
 | [Travel & Places](prompts/travel-places) | 10 | Itineraries, city guides, and travel planning |
 | [Food & Recipes](prompts/food-recipes) | 7 | Recipe generation, meal ideas, and cooking advice |
