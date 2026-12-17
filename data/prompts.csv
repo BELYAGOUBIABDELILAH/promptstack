@@ -115186,6 +115186,7 @@ def main(argv=None):
 
 if __name__ == ""__main__"":
     sys.exit(main())",f (prompts.chat),TEXT,markdown-link-checker,coding-development,prompts/coding-development/markdown-link-checker.md
+SQL Schema Design Reviewer,Coding & Development,,f (prompts.chat),TEXT,sql-schema-design-reviewer,coding-development,prompts/coding-development/sql-schema-design-reviewer.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75

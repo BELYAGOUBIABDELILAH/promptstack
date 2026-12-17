@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1477 prompts in this category**
+**1478 prompts in this category**
 
 ## Table of Contents
 
@@ -1249,6 +1249,7 @@
 - [SQL Query Explainer for Non-Engineers](sql-query-explainer-for-non-engineers.md)
 - [SQL Query Generator from Natural Language](sql-query-generator-from-natural-language.md)
 - [SQL Query Performance Reviewer](sql-query-performance-reviewer.md)
+- [SQL Schema Design Reviewer](sql-schema-design-reviewer.md)
 - [SQL Terminal](sql-terminal.md)
 - [SQL To Natural Language](sql-to-natural-language.md)
 - [Squid Game - Red Light, Green Light Challenge](squid-game-red-light-green-light-challenge.md)
