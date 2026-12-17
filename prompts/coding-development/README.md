@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1482 prompts in this category**
+**1483 prompts in this category**
 
 ## Table of Contents
 
@@ -274,6 +274,7 @@
 - [Claude Opus as SEO Auditor](claude-opus-as-seo-auditor.md)
 - [Claude prompt: 10-second app ad for Reels and TikTok (9:16)](claude-prompt-10-second-app-ad-for-reels-and-tiktok-9-16.md)
 - [Claude prompt: 12-second SaaS product film in 16:9](claude-prompt-12-second-saas-product-film-in-16-9.md)
+- [Claude prompt: 14-second product film for an invoicing app (16:9)](claude-prompt-14-second-product-film-for-an-invoicing-app-16.md)
 - [Claude setup test - safe to delete](claude-setup-test-safe-to-delete.md)
 - [Claude Web Page Redesign Planning Prompt](claude-web-page-redesign-planning-prompt.md)
 - [claude-md-master](claude-md-master.md)
