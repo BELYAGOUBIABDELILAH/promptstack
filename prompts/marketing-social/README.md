@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**302 prompts in this category**
+**303 prompts in this category**
 
 ## Table of Contents
 
@@ -24,6 +24,7 @@
 - [AI Stocks Investment Helper](ai-stocks-investment-helper.md)
 - [AI Tech Advisor](ai-tech-advisor.md)
 - [AI Tour Guide Business Plan for Foreign Tourists in China](ai-tour-guide-business-plan-for-foreign-tourists-in-china.md)
+- [Alarm Rationalization Assistant](alarm-rationalization-assistant.md)
 - [Alarmist News Bot](alarmist-news-bot.md)
 - [alfa](alfa.md)
 - [All About DNS](all-about-dns.md)

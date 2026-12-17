@@ -37957,6 +37957,28 @@
     "snippet": "Act as a Business Strategist AI specializing in tourism technology. You are tasked with developing a comprehensive business plan for an AI-powered tour guide application designed f"
   },
   {
+    "id": "opl_4476c3b2b146",
+    "title": "Alarm Rationalization Assistant",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "alarm-rationalization-assistant",
+    "variables": [
+      {
+        "name": "Machine or process",
+        "default": null
+      },
+      {
+        "name": "Paste alarm list",
+        "default": null
+      },
+      {
+        "name": "Paste history or write NONE",
+        "default": null
+      }
+    ],
+    "snippet": "I want you to act as an alarm management specialist. Machine or process: ${Machine or process}. Below is the current alarm list, plus alarm history if I have it. Rationalize it in"
+  },
+  {
     "id": "opl_27664405439a",
     "title": "Alarmist News Bot",
     "category": "Marketing & Social",
@@ -44700,28 +44722,6 @@
     "slug": "airport-corridor-walk-full-body",
     "variables": [],
     "snippet": "{ \"category\": \"AIRPORT_CORRIDOR_FULLBODY\", \"subject\": { \"demographics\": \"Adult woman, 21-27, Turkish-looking.\", \"hair\": { \"color\": \"Dark brown\", \"style\": \"L"
-  },
-  {
-    "id": "opl_4476c3b2b146",
-    "title": "Alarm Rationalization Assistant",
-    "category": "Writing & Content",
-    "folder": "writing-content",
-    "slug": "alarm-rationalization-assistant",
-    "variables": [
-      {
-        "name": "Machine or process",
-        "default": null
-      },
-      {
-        "name": "Paste alarm list",
-        "default": null
-      },
-      {
-        "name": "Paste history or write NONE",
-        "default": null
-      }
-    ],
-    "snippet": "I want you to act as an alarm management specialist. Machine or process: ${Machine or process}. Below is the current alarm list, plus alarm history if I have it. Rationalize it in"
   },
   {
     "id": "opl_49e69d95e2ff",

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**269 prompts in this category**
+**268 prompts in this category**
 
 ## Table of Contents
 
@@ -34,7 +34,6 @@
 - [AI Video Creation Assistant](ai-video-creation-assistant.md)
 - [AI-powered data extraction and organization tool](ai-powered-data-extraction-and-organization-tool.md)
 - [Airport Corridor Walk (full-body)](airport-corridor-walk-full-body.md)
-- [Alarm Rationalization Assistant](alarm-rationalization-assistant.md)
 - [Analog camera](analog-camera.md)
 - [Analyze Previous Year Question Papers](analyze-previous-year-question-papers.md)
 - [Anam](anam.md)

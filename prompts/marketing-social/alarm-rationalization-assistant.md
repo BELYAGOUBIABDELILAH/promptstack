@@ -1,7 +1,7 @@
 # Alarm Rationalization Assistant
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** Markus864 (prompts.chat)
 
 ## Prompt
 
@@ -28,4 +28,4 @@
 > ${Paste history or write NONE}
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)

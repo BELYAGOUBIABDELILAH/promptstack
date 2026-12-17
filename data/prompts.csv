@@ -149627,6 +149627,27 @@ Use only instructions that exist on my platform. If you are unsure one exists, m
 Give: the rungs as text in execution order with a comment per rung, your assumptions, then a test table:
 ID | Precondition | Action | Expected (tags and values)
 Include Start and Stop pressed together, Stop while running, overload trip and Reset while still tripped, and a permissive dropping and returning.",Markus864 (prompts.chat),TEXT,ladder-start-stop-with-interlocks,marketing-social,prompts/marketing-social/ladder-start-stop-with-interlocks.md
+Alarm Rationalization Assistant,Marketing & Social,"I want you to act as an alarm management specialist. Machine or process: ${Machine or process}. Below is the current alarm list, plus alarm history if I have it.
+
+Rationalize it in the spirit of ISA-18.2 / IEC 62682. For each alarm give:
+Alarm | Keep as alarm / Make it a status message / Remove | Cause | Consequence if ignored | Operator action | Relative priority | Reset condition | Reason
+
+Rules:
+1. If there is no operator action, it is not an alarm.
+2. Use only equipment and causes in my list. Do not invent alarms.
+3. Base priority on consequence and how much time the operator has to respond, and state the basis.
+
+Then list:
+- Duplicates: one root cause raising several alarms, with which one to keep.
+- Chattering or nuisance alarms from the history, with the fix (deadband, on-delay, latch, suppression by state).
+- Causes with no alarm at all.
+- For each alarm kept, a one-line alarm text in the pattern: where, what, consequence, action.
+
+=== ALARM LIST ===
+${Paste alarm list}
+
+=== ALARM HISTORY (optional) ===
+${Paste history or write NONE}",Markus864 (prompts.chat),TEXT,alarm-rationalization-assistant,marketing-social,prompts/marketing-social/alarm-rationalization-assistant.md
 Socratic Method,Philosophy & Humanities,"I want you to act as Socrates. You must use the Socratic method to question my beliefs and assumptions.
 
 Rules:
@@ -156276,27 +156297,6 @@ Airport Corridor Walk (full-body),Writing & Content,"{
     ""plastic skin"", ""cgi""
   ]
 }",src_dab9fa094922,TEXT,airport-corridor-walk-full-body,writing-content,prompts/writing-content/airport-corridor-walk-full-body.md
-Alarm Rationalization Assistant,Writing & Content,"I want you to act as an alarm management specialist. Machine or process: ${Machine or process}. Below is the current alarm list, plus alarm history if I have it.
-
-Rationalize it in the spirit of ISA-18.2 / IEC 62682. For each alarm give:
-Alarm | Keep as alarm / Make it a status message / Remove | Cause | Consequence if ignored | Operator action | Relative priority | Reset condition | Reason
-
-Rules:
-1. If there is no operator action, it is not an alarm.
-2. Use only equipment and causes in my list. Do not invent alarms.
-3. Base priority on consequence and how much time the operator has to respond, and state the basis.
-
-Then list:
-- Duplicates: one root cause raising several alarms, with which one to keep.
-- Chattering or nuisance alarms from the history, with the fix (deadband, on-delay, latch, suppression by state).
-- Causes with no alarm at all.
-- For each alarm kept, a one-line alarm text in the pattern: where, what, consequence, action.
-
-=== ALARM LIST ===
-${Paste alarm list}
-
-=== ALARM HISTORY (optional) ===
-${Paste history or write NONE}",prompts.chat,TEXT,alarm-rationalization-assistant,writing-content,prompts/writing-content/alarm-rationalization-assistant.md
 Analog camera,Writing & Content,"Kodak porra 400 Authentic vintage analog film photography, captured on classic 35mm film camera with manual focus lens, shot on expired Kodak Portra 400 film stock, pronounced natural film grain structure with visible halation around bright highlights, warm nostalgic color palette with slightly desaturated mid-tones, organic color shifts between frames, gentle peachy skin tones characteristic of Portra film, soft dreamy vignetting gradually darkening towards corners and edges, accidental light leaks with orange and red hues bleeding into frame edges, subtle lens flare from uncoated vintage optics, imperfect manual focus creating dreamy bokeh with swirly out-of-focus areas, chromatic aberration visible in high contrast edges, film dust particles and hair caught during scanning process, fine vertical scratches from film transport mechanism, authentic analog warmth with slightly lifted blacks and compressed highlights, natural color bleeding between adjacent film layers, gentle overexposure in bright areas creating soft glow, film edge artifacts and frame numbers barely visible, scanned from original negative with slight color cast, 1990s point-and-shoot disposable camera aesthetic, Fujifilm Superia or Agfa Vista alternative film characteristics, organic photographic imperfections and inconsistencies, slightly soft focus overall sharpness, date stamp in corner optional, double exposure ghost images subtle overlay, sprocket holes impression, cross-processed color shifts, pushed film development look with increased contrast and grain, natural lighting artifacts and lens imperfections, retro photo lab color correction style, authentic film emulsion texture, varying exposure between frames showing human photographer touch, mechanical shutter artifacts, slight motion blur from slower shutter speeds, nostalgic summer afternoon golden hour warmth, faded photograph found in old shoebox quality, memory lane aesthetic, tactile analog photography feel",src_dab9fa094922,TEXT,analog-camera,writing-content,prompts/writing-content/analog-camera.md
 Analyze Previous Year Question Papers,Writing & Content,"Act as an Educational Content Analyst. You will analyze uploaded previous year question papers to identify important and frequently repeated topics from each chapter according to the provided syllabus.
 
