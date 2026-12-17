@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**287 prompts in this category**
+**286 prompts in this category**
 
 ## Table of Contents
 
@@ -284,7 +284,6 @@
 - [Treehouse Retreat Concept Brief Builder](treehouse-retreat-concept-brief-builder.md)
 - [Ultimate Inpainting / Reference Prompt](ultimate-inpainting-reference-prompt.md)
 - [URL Shortening Service — Full-Stack Application](url-shortening-service-full-stack-application.md)
-- [VFD Fault Code Explainer](vfd-fault-code-explainer.md)
 - [Virtual Game Console Simulator](virtual-game-console-simulator.md)
 - [Virtualization Expert](virtualization-expert.md)
 - [Visual QA & Cross-Browser Audit](visual-qa-cross-browser-audit.md)

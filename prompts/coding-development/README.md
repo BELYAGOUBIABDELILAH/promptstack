@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1473 prompts in this category**
+**1474 prompts in this category**
 
 ## Table of Contents
 
@@ -1425,6 +1425,7 @@
 - [Vacuum Arc Modeling under Transverse Magnetic Fields](vacuum-arc-modeling-under-transverse-magnetic-fields.md)
 - [Valorant Agent Style](valorant-agent-style.md)
 - [Version Review](version-review.md)
+- [VFD Fault Code Explainer](vfd-fault-code-explainer.md)
 - [Vibe Coding Master](vibe-coding-master.md)
 - [Vibe Coding with Commands and Skills](vibe-coding-with-commands-and-skills.md)
 - [Vibe Coding with Modern Designs and SEO](vibe-coding-with-modern-designs-and-seo.md)

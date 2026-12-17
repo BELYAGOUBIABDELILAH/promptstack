@@ -21689,6 +21689,36 @@
     "snippet": "There has been mulitple changes, improvements and new features since the last version tag 1.0.3. I want you to performa a full-scale review. Go through every file that has been c"
   },
   {
+    "id": "opl_b339d6db9a11",
+    "title": "VFD Fault Code Explainer",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "vfd-fault-code-explainer",
+    "variables": [
+      {
+        "name": "Drive make, model and firmware if known",
+        "default": null
+      },
+      {
+        "name": "Driven load",
+        "default": "conveyor"
+      },
+      {
+        "name": "Fault code and text",
+        "default": null
+      },
+      {
+        "name": "Motor nameplate",
+        "default": " kW or HP, volts, FLA, rpm"
+      },
+      {
+        "name": "When it trips",
+        "default": "on start, at full speed, on stop, random"
+      }
+    ],
+    "snippet": "I want you to act as an experienced drives technician. A variable frequency drive tripped. Drive: ${Drive make, model and firmware if known}. Fault code and text on the keypad: ${F"
+  },
+  {
     "id": "opl_585e5e97120d",
     "title": "Vibe Coding Master",
     "category": "Coding & Development",
@@ -25498,36 +25528,6 @@
     "slug": "url-shortening-service-full-stack-application",
     "variables": [],
     "snippet": "## 🚀 URL Shortening Service — Full-Stack Application ### 📋 Project Overview Build a production-ready, full-stack URL shortening service with a modern, accessible frontend and a"
-  },
-  {
-    "id": "opl_b339d6db9a11",
-    "title": "VFD Fault Code Explainer",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "vfd-fault-code-explainer",
-    "variables": [
-      {
-        "name": "Drive make, model and firmware if known",
-        "default": null
-      },
-      {
-        "name": "Driven load",
-        "default": "conveyor"
-      },
-      {
-        "name": "Fault code and text",
-        "default": null
-      },
-      {
-        "name": "Motor nameplate",
-        "default": " kW or HP, volts, FLA, rpm"
-      },
-      {
-        "name": "When it trips",
-        "default": "on start, at full speed, on stop, random"
-      }
-    ],
-    "snippet": "I want you to act as an experienced drives technician. A variable frequency drive tripped. Drive: ${Drive make, model and firmware if known}. Fault code and text on the keypad: ${F"
   },
   {
     "id": "opl_ba985b5bbb94",

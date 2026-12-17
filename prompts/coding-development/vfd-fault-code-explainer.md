@@ -1,7 +1,7 @@
 # VFD Fault Code Explainer
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** Markus864 (prompts.chat)
 
 ## Prompt
 
@@ -16,4 +16,4 @@
 > Give the checks as a table: Step | Check | How | Reading that points to a cause.
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
