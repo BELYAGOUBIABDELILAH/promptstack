@@ -7625,6 +7625,36 @@
     "snippet": "You are a senior Technical SEO Auditor, UX QA Lead, CRO Consultant, Front-End QA Specialist, and Content Quality Reviewer. Your task is to perform a DEEP, EVIDENCE-BASED, URL-BY-U"
   },
   {
+    "id": "opl_1b61cbe18472",
+    "title": "Claude prompt: 10-second app ad for Reels and TikTok (9:16)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "claude-prompt-10-second-app-ad-for-reels-and-tiktok-9-16",
+    "variables": [
+      {
+        "name": "app_name",
+        "default": null
+      },
+      {
+        "name": "call_to_action",
+        "default": null
+      },
+      {
+        "name": "hex",
+        "default": null
+      },
+      {
+        "name": "result",
+        "default": null
+      },
+      {
+        "name": "what_it_does_in_one_sentence",
+        "default": null
+      }
+    ],
+    "snippet": "Build a 10-second vertical motion design ad (1080x1920, 30 fps) for my app ${app_name}, which ${what_it_does_in_one_sentence}. Build it as one HTML page with a single animation tim"
+  },
+  {
     "id": "opl_e4b8c81b8b70",
     "title": "Claude prompt: 12-second SaaS product film in 16:9",
     "category": "Coding & Development",
@@ -31644,36 +31674,6 @@
     "slug": "class-prep",
     "variables": [],
     "snippet": "I want a prompt that can help be prepare my understanding and get comfortable with the learning input before class starting."
-  },
-  {
-    "id": "opl_1b61cbe18472",
-    "title": "Claude prompt: 10-second app ad for Reels and TikTok (9:16)",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "claude-prompt-10-second-app-ad-for-reels-and-tiktok-9-16",
-    "variables": [
-      {
-        "name": "app_name",
-        "default": null
-      },
-      {
-        "name": "call_to_action",
-        "default": null
-      },
-      {
-        "name": "hex",
-        "default": null
-      },
-      {
-        "name": "result",
-        "default": null
-      },
-      {
-        "name": "what_it_does_in_one_sentence",
-        "default": null
-      }
-    ],
-    "snippet": "Build a 10-second vertical motion design ad (1080x1920, 30 fps) for my app ${app_name}, which ${what_it_does_in_one_sentence}. Build it as one HTML page with a single animation tim"
   },
   {
     "id": "opl_47794d0884b5",

@@ -1,7 +1,7 @@
 # Claude prompt: 10-second app ad for Reels and TikTok (9:16)
 
-**Category:** Image & Design  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** admin@drillup.io (prompts.chat)
 
 ## Prompt
 
@@ -18,4 +18,4 @@
 > Rules: keep all text inside the safe area (no text in the top 250 px or bottom 350 px). The camera keeps moving gently. One object carries the story from start to end.
 
 ---
-[← Back to Image & Design](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

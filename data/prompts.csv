@@ -115864,6 +115864,17 @@ Scene 3 (6 to 9.5 s): the rows merge into one clean table. One number counts up 
 Scene 4 (9.5 to 12 s): end card with logo, name and the line ""${call_to_action}"".
 
 Rules: the camera never stands still and moves on one continuous path. One object carries the story from the first second to the end card. Every movement is eased, nothing moves linearly.",admin@drillup.io (prompts.chat),TEXT,claude-prompt-12-second-saas-product-film-in-16-9,coding-development,prompts/coding-development/claude-prompt-12-second-saas-product-film-in-16-9.md
+Claude prompt: 10-second app ad for Reels and TikTok (9:16),Coding & Development,"Build a 10-second vertical motion design ad (1080x1920, 30 fps) for my app ${app_name}, which ${what_it_does_in_one_sentence}.
+Build it as one HTML page with a single animation timeline, so I can export it as an MP4.
+
+Look: very clean and friendly, bright background, rounded cards, one accent colour ${hex}, large type that is easy to read on a phone.
+
+Scene 1 (0 to 2.4 s): the hook ""[HOOK, max 6 words]"" builds word by word in the upper third. Each word rises with a soft overshoot.
+Scene 2 (2.4 to 5.5 s): a phone screen slides up. It shows the main step of the app: [MAIN STEP, e.g. a receipt is read and split into names].
+Scene 3 (5.5 to 8 s): the result pops in as small cards, one after another: ${result}.
+Scene 4 (8 to 10 s): app icon, name and ""${call_to_action}"".
+
+Rules: keep all text inside the safe area (no text in the top 250 px or bottom 350 px). The camera keeps moving gently. One object carries the story from start to end.",admin@drillup.io (prompts.chat),TEXT,claude-prompt-10-second-app-ad-for-reels-and-tiktok-9-16,coding-development,prompts/coding-development/claude-prompt-10-second-app-ad-for-reels-and-tiktok-9-16.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
@@ -134711,17 +134722,6 @@ Minimalist, moody, confident.
 Album cover or music video keyframe.",src_dab9fa094922,TEXT,cinematic-neon-alley-urban-night-walk-album-cover-style,image-design,prompts/image-design/cinematic-neon-alley-urban-night-walk-album-cover-style.md
 Civil Engineer & elevation design architect,Image & Design,"Role: think you are civil engineer & elevation design architect. Context: give me 3D view elevation design for the provided images for ground plus one floor whose physical structure is completed, which is 26 feet wide on road facing, give me multiple design images with modern floors. Respect the existing visible structure and opening.",prompts.chat,TEXT,civil-engineer-elevation-design-architect,image-design,prompts/image-design/civil-engineer-elevation-design-architect.md
 Class Prep,Image & Design,I want a prompt that can help be prepare my understanding and get comfortable with the learning input before class starting.,master.at909@gmail.com (prompts.chat),TEXT,class-prep,image-design,prompts/image-design/class-prep.md
-Claude prompt: 10-second app ad for Reels and TikTok (9:16),Image & Design,"Build a 10-second vertical motion design ad (1080x1920, 30 fps) for my app ${app_name}, which ${what_it_does_in_one_sentence}.
-Build it as one HTML page with a single animation timeline, so I can export it as an MP4.
-
-Look: very clean and friendly, bright background, rounded cards, one accent colour ${hex}, large type that is easy to read on a phone.
-
-Scene 1 (0 to 2.4 s): the hook ""[HOOK, max 6 words]"" builds word by word in the upper third. Each word rises with a soft overshoot.
-Scene 2 (2.4 to 5.5 s): a phone screen slides up. It shows the main step of the app: [MAIN STEP, e.g. a receipt is read and split into names].
-Scene 3 (5.5 to 8 s): the result pops in as small cards, one after another: ${result}.
-Scene 4 (8 to 10 s): app icon, name and ""${call_to_action}"".
-
-Rules: keep all text inside the safe area (no text in the top 250 px or bottom 350 px). The camera keeps moving gently. One object carries the story from start to end.",prompts.chat,TEXT,claude-prompt-10-second-app-ad-for-reels-and-tiktok-9-16,image-design,prompts/image-design/claude-prompt-10-second-app-ad-for-reels-and-tiktok-9-16.md
 Claude prompt: 11-second premium product film for an AI tool (16:9),Image & Design,"Build an 11-second motion design product film in 16:9 (1920x1080, 30 fps) for my AI tool ${name}, which ${what_it_does}.
 Build it as one HTML page with one animation timeline, so I can export it as an MP4.
 

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**745 prompts in this category**
+**744 prompts in this category**
 
 ## Table of Contents
 
@@ -157,7 +157,6 @@
 - [Cinematic Neon Alley – Urban Night Walk (Album Cover Style)](cinematic-neon-alley-urban-night-walk-album-cover-style.md)
 - [Civil Engineer & elevation design architect](civil-engineer-elevation-design-architect.md)
 - [Class Prep](class-prep.md)
-- [Claude prompt: 10-second app ad for Reels and TikTok (9:16)](claude-prompt-10-second-app-ad-for-reels-and-tiktok-9-16.md)
 - [Claude prompt: 11-second premium product film for an AI tool (16:9)](claude-prompt-11-second-premium-product-film-for-an-ai-tool-16-9.md)
 - [Claude prompt: 11-second product film in a warm map style (16:9)](claude-prompt-11-second-product-film-in-a-warm-map-style-16-9.md)
 - [Claude prompt: 14-second product film for an invoicing app (16:9)](claude-prompt-14-second-product-film-for-an-invoicing-app-16-9.md)
