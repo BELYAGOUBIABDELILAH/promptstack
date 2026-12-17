@@ -7655,6 +7655,36 @@
     "snippet": "Build a 10-second vertical motion design ad (1080x1920, 30 fps) for my app ${app_name}, which ${what_it_does_in_one_sentence}. Build it as one HTML page with a single animation tim"
   },
   {
+    "id": "opl_47794d0884b5",
+    "title": "Claude prompt: 11-second premium product film for an AI tool (16:9)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "claude-prompt-11-second-premium-product-film-for-an-ai-tool",
+    "variables": [
+      {
+        "name": "claim",
+        "default": null
+      },
+      {
+        "name": "name",
+        "default": null
+      },
+      {
+        "name": "problem",
+        "default": null
+      },
+      {
+        "name": "result",
+        "default": null
+      },
+      {
+        "name": "what_it_does",
+        "default": null
+      }
+    ],
+    "snippet": "Build an 11-second motion design product film in 16:9 (1920x1080, 30 fps) for my AI tool ${name}, which ${what_it_does}. Build it as one HTML page with one animation timeline, so I"
+  },
+  {
     "id": "opl_0751b4448f4d",
     "title": "Claude prompt: 11-second product film in a warm map style (16:9)",
     "category": "Coding & Development",
@@ -31758,36 +31788,6 @@
     "slug": "class-prep",
     "variables": [],
     "snippet": "I want a prompt that can help be prepare my understanding and get comfortable with the learning input before class starting."
-  },
-  {
-    "id": "opl_47794d0884b5",
-    "title": "Claude prompt: 11-second premium product film for an AI tool (16:9)",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "claude-prompt-11-second-premium-product-film-for-an-ai-tool-16-9",
-    "variables": [
-      {
-        "name": "claim",
-        "default": null
-      },
-      {
-        "name": "name",
-        "default": null
-      },
-      {
-        "name": "problem",
-        "default": null
-      },
-      {
-        "name": "result",
-        "default": null
-      },
-      {
-        "name": "what_it_does",
-        "default": null
-      }
-    ],
-    "snippet": "Build an 11-second motion design product film in 16:9 (1920x1080, 30 fps) for my AI tool ${name}, which ${what_it_does}. Build it as one HTML page with one animation timeline, so I"
   },
   {
     "id": "opl_b26093c1642c",
