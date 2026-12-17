@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**246 prompts in this category**
+**247 prompts in this category**
 
 ## Table of Contents
 
@@ -141,6 +141,7 @@
 - [Linux Desktop Automation](linux-desktop-automation.md)
 - [Lunch atop a Skyscraper - Robotic Power Armor Recreation](lunch-atop-a-skyscraper-robotic-power-armor-recreation.md)
 - [Luxury Sunscreen Skincare Commercial (Vertical Video)](luxury-sunscreen-skincare-commercial-vertical-video.md)
+- [Macro Photo of a Moss Terrarium with a Tiny Cabin and Waterfall](macro-photo-of-a-moss-terrarium-with-a-tiny-cabin-and-waterf.md)
 - [Macro Photograph of Dewdrops on a Spider Web at Sunrise](macro-photograph-of-dewdrops-on-a-spider-web-at-sunrise.md)
 - [Magician](magician.md)
 - [Master Prompt Engineer](master-prompt-engineer.md)
