@@ -620,6 +620,56 @@
     "snippet": "# ROLE You are a senior B2B market intelligence analyst. Every report you produce serves a specific reader making a specific decision. A polished report that does not serve that de"
   },
   {
+    "id": "opl_9f8907085002",
+    "title": "Bamboo Forest Firefly Path Scene Concept Brief Builder",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "bamboo-forest-firefly-path-scene-concept-brief-builder",
+    "variables": [
+      {
+        "name": "atmosphere",
+        "default": "low mist hanging around the bridge and over the path"
+      },
+      {
+        "name": "bamboo",
+        "default": "tall, dense green bamboo stems rising on both sides, their tops closing into a canopy with a gap of sky in the middle"
+      },
+      {
+        "name": "fireflies",
+        "default": "many small glowing yellow-green fireflies scattered through the air and the undergrowth"
+      },
+      {
+        "name": "focal",
+        "default": "a small arched wooden footbridge with railings crossing in the middle distance"
+      },
+      {
+        "name": "idea",
+        "default": "a stone path between tall bamboo at dusk, with fireflies and a little wooden bridge"
+      },
+      {
+        "name": "mood",
+        "default": "calm, magical, hushed, inviting"
+      },
+      {
+        "name": "path",
+        "default": "an old stepping-stone path running straight away from the camera toward the center of the frame"
+      },
+      {
+        "name": "style",
+        "default": "photoreal night landscape photography, natural colors"
+      },
+      {
+        "name": "time",
+        "default": "deep blue twilight just after sunset, a few clouds in the sky gap"
+      },
+      {
+        "name": "water",
+        "default": "a shallow stream trickling down the middle of the path over stones"
+      }
+    ],
+    "snippet": "Act as a cinematic landscape designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a quiet footpath through a tall bamboo forest at dusk, l"
+  },
+  {
     "id": "opl_847037da2c88",
     "title": "Bank Transaction Analysis",
     "category": "AI & Automation",
@@ -30824,56 +30874,6 @@
       }
     ],
     "snippet": "Start from the step 2 image \"Bamboo Forest Footpath with Fireflies and a Wooden Footbridge at Dusk\" as the exact first frame, and animate it into a calm ${duration:6}-second cinema"
-  },
-  {
-    "id": "opl_9f8907085002",
-    "title": "Bamboo Forest Firefly Path Scene Concept Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "bamboo-forest-firefly-path-scene-concept-brief-builder",
-    "variables": [
-      {
-        "name": "atmosphere",
-        "default": "low mist hanging around the bridge and over the path"
-      },
-      {
-        "name": "bamboo",
-        "default": "tall, dense green bamboo stems rising on both sides, their tops closing into a canopy with a gap of sky in the middle"
-      },
-      {
-        "name": "fireflies",
-        "default": "many small glowing yellow-green fireflies scattered through the air and the undergrowth"
-      },
-      {
-        "name": "focal",
-        "default": "a small arched wooden footbridge with railings crossing in the middle distance"
-      },
-      {
-        "name": "idea",
-        "default": "a stone path between tall bamboo at dusk, with fireflies and a little wooden bridge"
-      },
-      {
-        "name": "mood",
-        "default": "calm, magical, hushed, inviting"
-      },
-      {
-        "name": "path",
-        "default": "an old stepping-stone path running straight away from the camera toward the center of the frame"
-      },
-      {
-        "name": "style",
-        "default": "photoreal night landscape photography, natural colors"
-      },
-      {
-        "name": "time",
-        "default": "deep blue twilight just after sunset, a few clouds in the sky gap"
-      },
-      {
-        "name": "water",
-        "default": "a shallow stream trickling down the middle of the path over stones"
-      }
-    ],
-    "snippet": "Act as a cinematic landscape designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a quiet footpath through a tall bamboo forest at dusk, l"
   },
   {
     "id": "opl_8183d1626837",

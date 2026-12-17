@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**247 prompts in this category**
+**248 prompts in this category**
 
 ## Table of Contents
 
@@ -44,6 +44,7 @@
 - [Automate Repetitive Development Tasks](automate-repetitive-development-tasks.md)
 - [Autoresponse Spoofer](autoresponse-spoofer.md)
 - [B2B Market Research](b2b-market-research.md)
+- [Bamboo Forest Firefly Path Scene Concept Brief Builder](bamboo-forest-firefly-path-scene-concept-brief-builder.md)
 - [Bank Transaction Analysis](bank-transaction-analysis.md)
 - [Big 4 style report for retail traders - Enter the name and ticker of a U.S. publicly traded company.](big-4-style-report-for-retail-traders-enter-the-name-and-ticker-of-a-u-s-publicly-traded-company.md)
 - [bizcase](bizcase.md)
