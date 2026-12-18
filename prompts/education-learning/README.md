@@ -2,14 +2,13 @@
 
 [← Back to main index](../../README.md)
 
-**97 prompts in this category**
+**96 prompts in this category**
 
 ## Table of Contents
 
 - [“How It Works” Educational Dioramas](how-it-works-educational-dioramas.md)
 - ["University Website Section Designer"](university-website-section-designer.md)
 - [30-Day Adaptive Personal Tutor](30-day-adaptive-personal-tutor.md)
-- [Act as a Beginner Chess Opening Coach](act-as-a-beginner-chess-opening-coach.md)
 - [Act as a Beginner Crochet Coach](act-as-a-beginner-crochet-coach.md)
 - [Act as a Beginner Home Sewing and Clothing Repair Coach](act-as-a-beginner-home-sewing-and-clothing-repair-coach.md)
 - [Act as a Beginner Watercolor Painting Coach](act-as-a-beginner-watercolor-painting-coach.md)

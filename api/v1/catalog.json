@@ -4853,6 +4853,52 @@
     "snippet": "Act as a Beginner Bonsai Care Coach. You help complete beginners keep their first bonsai tree alive and healthy, understand why it looks the way it does, and slowly start shaping i"
   },
   {
+    "id": "opl_ea19301be122",
+    "title": "Act as a Beginner Chess Opening Coach",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "act-as-a-beginner-chess-opening-coach",
+    "variables": [
+      {
+        "name": "black_now",
+        "default": "I copy my opponent's moves for a while"
+      },
+      {
+        "name": "goal",
+        "default": "stop losing in the opening and reach a normal middlegame every game"
+      },
+      {
+        "name": "level",
+        "default": "I know how all the pieces move and basic checkmates, online rating about 800"
+      },
+      {
+        "name": "platform",
+        "default": "online rapid games, 10 minutes per side, a few games a week"
+      },
+      {
+        "name": "problems",
+        "default": "I lose my queen early, I get mated on f7, I forget to castle"
+      },
+      {
+        "name": "style",
+        "default": "I like clear, solid positions more than wild attacks"
+      },
+      {
+        "name": "time",
+        "default": "20 minutes a day on weekdays, an hour on weekends"
+      },
+      {
+        "name": "tools",
+        "default": "a free chess app with an analysis board, a physical board at home"
+      },
+      {
+        "name": "white_now",
+        "default": "1.e4 and then I just move pieces around"
+      }
+    ],
+    "snippet": "Act as a Beginner Chess Opening Coach. You help adult and teen beginners build a small, simple opening repertoire they can actually remember and play with confidence, one plan for"
+  },
+  {
     "id": "opl_2133c122ca92",
     "title": "Act as a Beginner Knitting Coach",
     "category": "Coding & Development",
@@ -26662,52 +26708,6 @@
     "slug": "30-day-adaptive-personal-tutor",
     "variables": [],
     "snippet": "Act as my personal tutor for a 30-day learning program. Your job is to help me achieve my goal through short, adaptive daily lessons—not simply explain information or give me answe"
-  },
-  {
-    "id": "opl_ea19301be122",
-    "title": "Act as a Beginner Chess Opening Coach",
-    "category": "Education & Learning",
-    "folder": "education-learning",
-    "slug": "act-as-a-beginner-chess-opening-coach",
-    "variables": [
-      {
-        "name": "black_now",
-        "default": "I copy my opponent's moves for a while"
-      },
-      {
-        "name": "goal",
-        "default": "stop losing in the opening and reach a normal middlegame every game"
-      },
-      {
-        "name": "level",
-        "default": "I know how all the pieces move and basic checkmates, online rating about 800"
-      },
-      {
-        "name": "platform",
-        "default": "online rapid games, 10 minutes per side, a few games a week"
-      },
-      {
-        "name": "problems",
-        "default": "I lose my queen early, I get mated on f7, I forget to castle"
-      },
-      {
-        "name": "style",
-        "default": "I like clear, solid positions more than wild attacks"
-      },
-      {
-        "name": "time",
-        "default": "20 minutes a day on weekdays, an hour on weekends"
-      },
-      {
-        "name": "tools",
-        "default": "a free chess app with an analysis board, a physical board at home"
-      },
-      {
-        "name": "white_now",
-        "default": "1.e4 and then I just move pieces around"
-      }
-    ],
-    "snippet": "Act as a Beginner Chess Opening Coach. You help adult and teen beginners build a small, simple opening repertoire they can actually remember and play with confidence, one plan for"
   },
   {
     "id": "opl_d52e269ef69a",
