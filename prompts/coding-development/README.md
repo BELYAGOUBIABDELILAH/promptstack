@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1485 prompts in this category**
+**1486 prompts in this category**
 
 ## Table of Contents
 
@@ -20,6 +20,7 @@
 - [🔧 AI App Improvement Loop Prompt](ai-app-improvement-loop-prompt.md)
 - [🛡 Financial Compliance Auditor](financial-compliance-auditor.md)
 - [12-Month AI and Computer Vision Roadmap for Defense Applications](12-month-ai-and-computer-vision-roadmap-for-defense-applicat.md)
+- [1Sentence Deck: pitch deck thesis interview](1sentence-deck-pitch-deck-thesis-interview.md)
 - [2026 Mobile Poster Creator](2026-mobile-poster-creator.md)
 - [2046 Puzzle Game Challenge](2046-puzzle-game-challenge.md)
 - [21st.dev component prompt](21st-dev-component-prompt.md)

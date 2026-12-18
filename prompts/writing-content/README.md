@@ -2,14 +2,13 @@
 
 [← Back to main index](../../README.md)
 
-**266 prompts in this category**
+**265 prompts in this category**
 
 ## Table of Contents
 
 - [“Blue Hour Bridge” (full-body, cinematic but still IG)](blue-hour-bridge-full-body-cinematic-but-still-ig.md)
 - ["YOU PROBABLY DON'T KNOW THIS" Game](you-probably-don-t-know-this-game.md)
 - [$500/Hour AI Consultant Prompt](500-hour-ai-consultant-prompt.md)
-- [1Sentence Deck: pitch deck thesis interview](1sentence-deck-pitch-deck-thesis-interview.md)
 - [30 tweet Project](30-tweet-project.md)
 - [3D Isometric Miniature City View with Weather](3d-isometric-miniature-city-view-with-weather.md)
 - [3x3 Grid Storyboarding from Photo](3x3-grid-storyboarding-from-photo.md)

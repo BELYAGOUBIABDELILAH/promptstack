@@ -1,7 +1,7 @@
 # 1Sentence Deck: pitch deck thesis interview
 
-**Category:** Writing & Content  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** vesper@deckstudio.co (prompts.chat)
 
 ## Prompt
 
@@ -13,4 +13,4 @@
 > Finish with the Repeat Test. Show me the cover first: the chosen thesis, stated as the biggest thing in the deck. Then the ordered headlines with where each lands. Then check: does reading only the headlines re-prove the cover? And what is the one sentence an investor repeats to their partner tomorrow? If it’s not the cover, tell me to rewrite, and say what’s competing with it.
 
 ---
-[← Back to Writing & Content](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
