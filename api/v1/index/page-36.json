@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T03:21:13.041Z",
+  "last_updated": "2026-12-18T06:21:29.843Z",
   "page": 36,
   "per_page": 100,
-  "total": 3924,
+  "total": 3925,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_28e9ba661f59",
+      "slug": "system-prompt-to-user-prompt",
+      "title": "System Prompt To User Prompt",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_28e9ba661f59.json"
+    },
     {
       "id": "opl_f44b5c9f981d",
       "slug": "system-prompt-updater",
@@ -994,15 +1003,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aec76621cd01.json"
-    },
-    {
-      "id": "opl_0378a6177664",
-      "slug": "the-rest-of-the-story",
-      "title": "The Rest of the Story",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0378a6177664.json"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1486 prompts in this category**
+**1487 prompts in this category**
 
 ## Table of Contents
 
@@ -1129,6 +1129,7 @@
 - [Relationship Summariser](relationship-summariser.md)
 - [remove current vnet](remove-current-vnet.md)
 - [Remove Dead Code](remove-dead-code.md)
+- [Rental Security Deposit Recovery Plan (JSON)](rental-security-deposit-recovery-plan-json.md)
 - [Repo To Blog Post](repo-to-blog-post.md)
 - [Repository Indexer Agent Role](repository-indexer-agent-role.md)
 - [Repository Workflow Editor Agent Role](repository-workflow-editor-agent-role.md)

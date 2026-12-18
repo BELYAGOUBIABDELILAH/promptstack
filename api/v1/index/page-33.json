@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T03:21:13.041Z",
+  "last_updated": "2026-12-18T06:21:29.843Z",
   "page": 33,
   "per_page": 100,
-  "total": 3924,
+  "total": 3925,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_bc07016e9f26",
+      "slug": "shadows-of-the-cold-war-the-1962-exchange",
+      "title": "Shadows of the Cold War: The 1962 Exchange",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc07016e9f26.json"
+    },
     {
       "id": "opl_49fa2c413bd1",
       "slug": "shakespearean-document-generator",
@@ -1201,15 +1210,6 @@
       "folder": "documentation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c23fc8b3e8af.json"
-    },
-    {
-      "id": "opl_7afbbdddd390",
-      "slug": "specialized-assistant-for-shanjunmei-dig-compile-time-di-lib",
-      "title": "Specialized Assistant for shanjunmei/dig Compile-Time DI Library",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7afbbdddd390.json"
     }
   ]
 }

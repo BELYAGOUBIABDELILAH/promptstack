@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-18T03:21:13.041Z",
+  "last_updated": "2026-12-18T06:21:29.843Z",
   "page": 40,
   "per_page": 100,
-  "total": 3924,
+  "total": 3925,
   "total_pages": 40,
   "next": null,
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prompts": [
+    {
+      "id": "opl_dfb8b9f04e6a",
+      "slug": "yapper-twitter-strategist-2026",
+      "title": "Yapper Twitter Strategist 2026",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "project_data",
+          "default": null
+        },
+        {
+          "name": "website_link",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dfb8b9f04e6a.json"
+    },
     {
       "id": "opl_bf45e3b25b5b",
       "slug": "yes-or-no-answer",

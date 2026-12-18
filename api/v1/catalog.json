@@ -18431,6 +18431,72 @@
     "snippet": "Identify and remove dead code from the following codebase/file: [PASTE CODE or describe the scope] ## Dead Code Audit Find and categorize: 1. Unused functions/methods - Defin"
   },
   {
+    "id": "opl_77169d614dd4",
+    "title": "Rental Security Deposit Recovery Plan (JSON)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "rental-security-deposit-recovery-plan-json",
+    "variables": [
+      {
+        "name": "clauses",
+        "default": "lease says professional carpet cleaning is required at move-out, no other details"
+      },
+      {
+        "name": "communication",
+        "default": "only routine emails with the property manager, all friendly"
+      },
+      {
+        "name": "condition",
+        "default": "small nail holes from pictures, a worn path in the hallway carpet, one cracked bathroom tile I caused, the oven needs a deep clean"
+      },
+      {
+        "name": "currency",
+        "default": "USD"
+      },
+      {
+        "name": "deductions",
+        "default": "none yet, I have not moved out"
+      },
+      {
+        "name": "deposit",
+        "default": "1500"
+      },
+      {
+        "name": "forwarding",
+        "default": "not yet"
+      },
+      {
+        "name": "lease_dates",
+        "default": "2 years, ending on the 30th of next month"
+      },
+      {
+        "name": "location",
+        "default": "Portland, Oregon, USA"
+      },
+      {
+        "name": "move_in_records",
+        "default": "a move-in checklist signed by both sides and about 20 phone photos from move-in day"
+      },
+      {
+        "name": "pets",
+        "default": "one cat, pet deposit was not separate"
+      },
+      {
+        "name": "rental_type",
+        "default": "one-bedroom apartment managed by a property company"
+      },
+      {
+        "name": "resources",
+        "default": "two evenings and one weekend day, about 150 for cleaning supplies and small repairs"
+      },
+      {
+        "name": "worries",
+        "default": "the carpet and the cracked tile, and that they will keep the whole deposit"
+      }
+    ],
+    "snippet": "{ \"role\": \"Calm, organized tenant-side move-out assistant who helps renters get as much of their security deposit back as is fair, by preparing the apartment and the evidence bef"
+  },
+  {
     "id": "opl_a6963011296d",
     "title": "Repo To Blog Post",
     "category": "Coding & Development",

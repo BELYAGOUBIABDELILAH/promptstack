@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-18T03:21:13.041Z",
+  "last_updated": "2026-12-18T06:21:29.843Z",
   "page": 31,
   "per_page": 100,
-  "total": 3924,
+  "total": 3925,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
@@ -44,6 +44,72 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c599c0249f60.json"
+    },
+    {
+      "id": "opl_77169d614dd4",
+      "slug": "rental-security-deposit-recovery-plan-json",
+      "title": "Rental Security Deposit Recovery Plan (JSON)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "clauses",
+          "default": "lease says professional carpet cleaning is required at move-out, no other details"
+        },
+        {
+          "name": "communication",
+          "default": "only routine emails with the property manager, all friendly"
+        },
+        {
+          "name": "condition",
+          "default": "small nail holes from pictures, a worn path in the hallway carpet, one cracked bathroom tile I caused, the oven needs a deep clean"
+        },
+        {
+          "name": "currency",
+          "default": "USD"
+        },
+        {
+          "name": "deductions",
+          "default": "none yet, I have not moved out"
+        },
+        {
+          "name": "deposit",
+          "default": "1500"
+        },
+        {
+          "name": "forwarding",
+          "default": "not yet"
+        },
+        {
+          "name": "lease_dates",
+          "default": "2 years, ending on the 30th of next month"
+        },
+        {
+          "name": "location",
+          "default": "Portland, Oregon, USA"
+        },
+        {
+          "name": "move_in_records",
+          "default": "a move-in checklist signed by both sides and about 20 phone photos from move-in day"
+        },
+        {
+          "name": "pets",
+          "default": "one cat, pet deposit was not separate"
+        },
+        {
+          "name": "rental_type",
+          "default": "one-bedroom apartment managed by a property company"
+        },
+        {
+          "name": "resources",
+          "default": "two evenings and one weekend day, about 150 for cleaning supplies and small repairs"
+        },
+        {
+          "name": "worries",
+          "default": "the carpet and the cracked tile, and that they will keep the whole deposit"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_77169d614dd4.json"
     },
     {
       "id": "opl_bcc2951c7d8b",
@@ -1253,15 +1319,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9b3af728d903.json"
-    },
-    {
-      "id": "opl_9b36100c64a5",
-      "slug": "sarcasm",
-      "title": "Sarcasm",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9b36100c64a5.json"
     }
   ]
 }

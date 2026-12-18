@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T03:21:13.041Z",
+  "last_updated": "2026-12-18T06:21:29.843Z",
   "page": 38,
   "per_page": 100,
-  "total": 3924,
+  "total": 3925,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_2cfb03bf5e3f",
+      "slug": "ultra-realistic-bedroom-selfie-description",
+      "title": "Ultra Realistic Bedroom Selfie Description",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2cfb03bf5e3f.json"
+    },
     {
       "id": "opl_66432abaf290",
       "slug": "ultra-realistic-candid-photo-of-a-turkish-woman-in-istanbul",
@@ -1232,24 +1241,6 @@
       "folder": "health-wellness",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cf524f2effa1.json"
-    },
-    {
-      "id": "opl_ba985b5bbb94",
-      "slug": "virtual-game-console-simulator",
-      "title": "Virtual Game Console Simulator",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "ConsoleModel",
-          "default": null
-        },
-        {
-          "name": "GraphicsQuality",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ba985b5bbb94.json"
     }
   ]
 }
