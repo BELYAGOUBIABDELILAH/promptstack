@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**250 prompts in this category**
+**251 prompts in this category**
 
 ## Table of Contents
 
@@ -151,6 +151,7 @@
 - [MDT WDS Windows Deployment Guide](mdt-wds-windows-deployment-guide.md)
 - [Meta Agent Builder for Letta Platform](meta-agent-builder-for-letta-platform.md)
 - [Meta-Prompt Engineer](meta-prompt-engineer.md)
+- [Mid-Century Travel Poster of a Norwegian Fjord with a Red Ferry](mid-century-travel-poster-of-a-norwegian-fjord-with-a-red-fe.md)
 - [Morning coffee](morning-coffee.md)
 - [Mothers day](mothers-day.md)
 - [Motivational Speaker](motivational-speaker.md)
