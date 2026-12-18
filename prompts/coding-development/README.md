@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1490 prompts in this category**
+**1491 prompts in this category**
 
 ## Table of Contents
 
@@ -1471,6 +1471,7 @@
 - [Web Typography](web-typography.md)
 - [WebAssembly Module taste](webassembly-module-taste.md)
 - [WebGL VFX & Fluid Interaction Specialist](webgl-vfx-fluid-interaction-specialist.md)
+- [Webhook Integration taste](webhook-integration-taste.md)
 - [Website Design System Builder](website-design-system-builder.md)
 - [Website Security Vulnerability Checker](website-security-vulnerability-checker.md)
 - [Wedding Guest Logistics Plan Builder (YAML)](wedding-guest-logistics-plan-builder-yaml.md)

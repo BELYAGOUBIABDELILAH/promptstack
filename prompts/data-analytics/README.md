@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**285 prompts in this category**
+**284 prompts in this category**
 
 ## Table of Contents
 
@@ -288,6 +288,5 @@
 - [Visual QA & Cross-Browser Audit](visual-qa-cross-browser-audit.md)
 - [Water Balance Management Platform Design](water-balance-management-platform-design.md)
 - [Web Application Testing Skill (Imported)](web-application-testing-skill-imported.md)
-- [Webhook Integration taste](webhook-integration-taste.md)
 - [Wikipedia Page](wikipedia-page.md)
 - [YouTube Channel Audit Expert](youtube-channel-audit-expert.md)
