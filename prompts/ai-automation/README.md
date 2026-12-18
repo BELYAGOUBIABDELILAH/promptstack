@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**252 prompts in this category**
+**253 prompts in this category**
 
 ## Table of Contents
 
@@ -217,6 +217,7 @@
 - [Stained Glass Window of a Fox Under a Harvest Moon](stained-glass-window-of-a-fox-under-a-harvest-moon.md)
 - [Stained Glass Window of a Great Horned Owl Under a Full Moon](stained-glass-window-of-a-great-horned-owl-under-a-full-moon.md)
 - [Steam Locomotive Crossing a Stone Viaduct over an Autumn River Valley](steam-locomotive-crossing-a-stone-viaduct-over-an-autumn-riv.md)
+- [Steaming Outdoor Hot Spring Beside a Snowy Mountain Inn at Blue Hour](steaming-outdoor-hot-spring-beside-a-snowy-mountain-inn-at-b.md)
 - [Step 2: Outline Creation](step-2-outline-creation.md)
 - [Stock Chart Reading and Trade Levels Skill](stock-chart-reading-and-trade-levels-skill.md)
 - [Streaming Platform for Traders Prompt Builder](streaming-platform-for-traders-prompt-builder.md)
