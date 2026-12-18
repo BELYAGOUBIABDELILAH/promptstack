@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1491 prompts in this category**
+**1492 prompts in this category**
 
 ## Table of Contents
 
@@ -1243,6 +1243,7 @@
 - [Software Implementor AI Agent for Data Entry and Testing](software-implementor-ai-agent-for-data-entry-and-testing.md)
 - [Software Quality Assurance Tester](software-quality-assurance-tester.md)
 - [Solr Search Engine](solr-search-engine.md)
+- [Some Silly Moves: Hand-Drawn Anime Phone-Cam Comedy of Two Friends (30s Video)](some-silly-moves-hand-drawn-anime-phone-cam-comedy-of-two-fr.md)
 - [SOP & Checklist Generator](sop-checklist-generator.md)
 - [SOP Documentation Generator](sop-documentation-generator.md)
 - [Sophisticated Car Interior Portrait](sophisticated-car-interior-portrait.md)
