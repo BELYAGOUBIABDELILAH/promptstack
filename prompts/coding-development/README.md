@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1492 prompts in this category**
+**1493 prompts in this category**
 
 ## Table of Contents
 
@@ -1406,6 +1406,7 @@
 - [Ultra Realistic Bedroom Selfie Description](ultra-realistic-bedroom-selfie-description.md)
 - [Ultra Realistic Candid Photo of a Turkish Woman in Istanbul Café](ultra-realistic-candid-photo-of-a-turkish-woman-in-istanbul.md)
 - [Ultra-Detailed Vintage Photo Restoration and Colorization](ultra-detailed-vintage-photo-restoration-and-colorization.md)
+- [Ultra-high-resolution 4K enhancement](ultra-high-resolution-4k-enhancement.md)
 - [Ultra-High-Resolution Portrait Restoration](ultra-high-resolution-portrait-restoration.md)
 - [Ultra-micro Functional Analyst Prompt](ultra-micro-functional-analyst-prompt.md)
 - [Ultra-Realistic 3D Character Avatar Creation](ultra-realistic-3d-character-avatar-creation.md)

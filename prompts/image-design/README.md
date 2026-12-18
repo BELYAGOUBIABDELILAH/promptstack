@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**743 prompts in this category**
+**742 prompts in this category**
 
 ## Table of Contents
 
@@ -714,7 +714,6 @@
 - [Turn Your Photo Into a Simpsons Scene](turn-your-photo-into-a-simpsons-scene.md)
 - [Typical 90's TEEN Boy](typical-90-s-teen-boy.md)
 - [Ultra Realistic Cinematic Portrait](ultra-realistic-cinematic-portrait.md)
-- [Ultra-high-resolution 4K enhancement](ultra-high-resolution-4k-enhancement.md)
 - [Ultra-Photorealistic Romantic Cinematic Scene in the Rain](ultra-photorealistic-romantic-cinematic-scene-in-the-rain.md)
 - [Ultra-Realistic Young Woman Portrait Generation](ultra-realistic-young-woman-portrait-generation.md)
 - [Universal System Design Prompt](universal-system-design-prompt.md)
