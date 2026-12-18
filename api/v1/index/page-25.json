@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T12:21:31.309Z",
+  "last_updated": "2026-12-18T13:21:33.131Z",
   "page": 25,
   "per_page": 100,
-  "total": 3925,
+  "total": 3926,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_96c02e7af37f",
+      "slug": "narrative-point-of-view-transformer",
+      "title": "Narrative Point of View Transformer",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_96c02e7af37f.json"
+    },
     {
       "id": "opl_e9f5cd550567",
       "slug": "national-architecture-dioramas",
@@ -1140,15 +1149,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c1242ef14e21.json"
-    },
-    {
-      "id": "opl_cbac6016162f",
-      "slug": "online-job-search-assistant",
-      "title": "Online Job Search Assistant",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cbac6016162f.json"
     }
   ]
 }

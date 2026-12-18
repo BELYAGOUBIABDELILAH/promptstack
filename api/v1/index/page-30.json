@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T12:21:31.309Z",
+  "last_updated": "2026-12-18T13:21:33.131Z",
   "page": 30,
   "per_page": 100,
-  "total": 3925,
+  "total": 3926,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_103d3e6d9b88",
+      "slug": "quantum-topology-matcher",
+      "title": "Quantum Topology Matcher (",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_103d3e6d9b88.json"
+    },
     {
       "id": "opl_882a19f67b15",
       "slug": "question-list-for-reaserch",
@@ -1063,40 +1072,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_84c0e4105ea5.json"
-    },
-    {
-      "id": "opl_e1518a6e4b58",
-      "slug": "rental-apartment-viewing-scorecard-and-comparison-json",
-      "title": "Rental Apartment Viewing Scorecard and Comparison (JSON)",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "budget",
-          "default": "city center or close by, max 1,400 per month including bills"
-        },
-        {
-          "name": "commute",
-          "default": "office near the central station, three days a week"
-        },
-        {
-          "name": "dealbreakers",
-          "default": "no pets allowed, visible mold, no washing machine space"
-        },
-        {
-          "name": "household",
-          "default": "two adults, one works from home, a small dog"
-        },
-        {
-          "name": "notes",
-          "default": "paste notes per apartment: address or nickname, rent, deposit, bills included, size, floor, lift, heating type, windows, noise, damp signs, appliances, landlord comments, photos you took"
-        },
-        {
-          "name": "priorities",
-          "default": "commute 25, natural light and quiet 20, total monthly cost 20, condition and damp 15, kitchen and storage 10, outdoor space 10"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e1518a6e4b58.json"
     }
   ]
 }

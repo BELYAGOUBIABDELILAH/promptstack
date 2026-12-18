@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T12:21:31.309Z",
+  "last_updated": "2026-12-18T13:21:33.131Z",
   "page": 27,
   "per_page": 100,
-  "total": 3925,
+  "total": 3926,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_a7cdbe57a64f",
+      "slug": "personal-calisthenics-coach",
+      "title": "Personal Calisthenics Coach",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a7cdbe57a64f.json"
+    },
     {
       "id": "opl_0135866ad428",
       "slug": "personal-chef",
@@ -1154,20 +1163,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e6dff90a630b.json"
-    },
-    {
-      "id": "opl_62fc72648120",
-      "slug": "planjedor-de-tarefas",
-      "title": "Planjedor de Tarefas",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "plans_path",
-          "default": "plans"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_62fc72648120.json"
     }
   ]
 }

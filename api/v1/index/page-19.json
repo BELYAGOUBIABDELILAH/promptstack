@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T12:21:31.309Z",
+  "last_updated": "2026-12-18T13:21:33.131Z",
   "page": 19,
   "per_page": 100,
-  "total": 3925,
+  "total": 3926,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_506c1ac97c3f",
+      "slug": "htwind-widget-creator",
+      "title": "HTWind-Widget-Creator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_506c1ac97c3f.json"
+    },
     {
       "id": "opl_aaed85e0bd0a",
       "slug": "human",
@@ -1212,15 +1221,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8ca678af8e71.json"
-    },
-    {
-      "id": "opl_2399e3aa34aa",
-      "slug": "integration-and-planning-roadmap-for-calculator-content",
-      "title": "Integration and Planning Roadmap for Calculator Content",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2399e3aa34aa.json"
     }
   ]
 }

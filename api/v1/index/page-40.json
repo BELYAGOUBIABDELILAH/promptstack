@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-18T12:21:31.309Z",
+  "last_updated": "2026-12-18T13:21:33.131Z",
   "page": 40,
   "per_page": 100,
-  "total": 3925,
+  "total": 3926,
   "total_pages": 40,
   "next": null,
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prompts": [
+    {
+      "id": "opl_4f9e2f36a3c9",
+      "slug": "yamuna-river-cleanup-plan-for-vrindavan",
+      "title": "Yamuna River Cleanup Plan for Vrindavan",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [
+        {
+          "name": "duration",
+          "default": "6 months"
+        },
+        {
+          "name": "startDate",
+          "default": "immediately"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4f9e2f36a3c9.json"
+    },
     {
       "id": "opl_dfb8b9f04e6a",
       "slug": "yapper-twitter-strategist-2026",

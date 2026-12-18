@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T12:21:31.309Z",
+  "last_updated": "2026-12-18T13:21:33.131Z",
   "page": 21,
   "per_page": 100,
-  "total": 3925,
+  "total": 3926,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_ee27a5f42243",
+      "slug": "jobs-api-guide",
+      "title": "Jobs API Guide",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ee27a5f42243.json"
+    },
     {
       "id": "opl_4ba4df7682fd",
       "slug": "joker-tech-humor-master",
@@ -1307,15 +1316,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_691e7df4fe53.json"
-    },
-    {
-      "id": "opl_f42749b57177",
-      "slug": "linkedin-json-canonical-markdown-profile-generator",
-      "title": "LinkedIn JSON → Canonical Markdown Profile Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f42749b57177.json"
     }
   ]
 }

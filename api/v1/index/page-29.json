@@ -1,12 +1,50 @@
 {
-  "last_updated": "2026-12-18T12:21:31.309Z",
+  "last_updated": "2026-12-18T13:21:33.131Z",
   "page": 29,
   "per_page": 100,
-  "total": 3925,
+  "total": 3926,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_6ef6d74f75e7",
+      "slug": "professional-real-estate-appointment-setter",
+      "title": "Professional Real Estate Appointment Setter",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [
+        {
+          "name": "communicationMethod",
+          "default": "email"
+        },
+        {
+          "name": "contactList",
+          "default": null
+        },
+        {
+          "name": "name",
+          "default": null
+        },
+        {
+          "name": "time",
+          "default": null
+        },
+        {
+          "name": "tone",
+          "default": "professional"
+        },
+        {
+          "name": "your_name",
+          "default": null
+        },
+        {
+          "name": "your_phone_number",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6ef6d74f75e7.json"
+    },
     {
       "id": "opl_2ccdcad450fa",
       "slug": "professional-vision-statement-for-transportation-company",
@@ -1145,15 +1183,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1d35cee58a22.json"
-    },
-    {
-      "id": "opl_103d3e6d9b88",
-      "slug": "quantum-topology-matcher",
-      "title": "Quantum Topology Matcher (",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_103d3e6d9b88.json"
     }
   ]
 }

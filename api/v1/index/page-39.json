@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T12:21:31.309Z",
+  "last_updated": "2026-12-18T13:21:33.131Z",
   "page": 39,
   "per_page": 100,
-  "total": 3925,
+  "total": 3926,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_cf524f2effa1",
+      "slug": "virtual-fitness-coach",
+      "title": "Virtual Fitness Coach",
+      "category": "Health & Wellness",
+      "folder": "health-wellness",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cf524f2effa1.json"
+    },
     {
       "id": "opl_ba985b5bbb94",
       "slug": "virtual-game-console-simulator",
@@ -1197,24 +1206,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9da44a29d350.json"
-    },
-    {
-      "id": "opl_4f9e2f36a3c9",
-      "slug": "yamuna-river-cleanup-plan-for-vrindavan",
-      "title": "Yamuna River Cleanup Plan for Vrindavan",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [
-        {
-          "name": "duration",
-          "default": "6 months"
-        },
-        {
-          "name": "startDate",
-          "default": "immediately"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4f9e2f36a3c9.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T12:21:31.309Z",
+  "last_updated": "2026-12-18T13:21:33.131Z",
   "page": 36,
   "per_page": 100,
-  "total": 3925,
+  "total": 3926,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_8b2a8586a891",
+      "slug": "system-prompt-to-image",
+      "title": "System Prompt To Image",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8b2a8586a891.json"
+    },
     {
       "id": "opl_28e9ba661f59",
       "slug": "system-prompt-to-user-prompt",
@@ -994,15 +1003,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_76dd8eff0795.json"
-    },
-    {
-      "id": "opl_aec76621cd01",
-      "slug": "the-red-headscarf",
-      "title": "The Red Headscarf",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aec76621cd01.json"
     }
   ]
 }

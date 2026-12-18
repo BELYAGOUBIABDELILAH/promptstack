@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-18T12:21:31.309Z",
+  "last_updated": "2026-12-18T13:21:33.131Z",
   "page": 28,
   "per_page": 100,
-  "total": 3925,
+  "total": 3926,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_62fc72648120",
+      "slug": "planjedor-de-tarefas",
+      "title": "Planjedor de Tarefas",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "plans_path",
+          "default": "plans"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_62fc72648120.json"
+    },
     {
       "id": "opl_34fb3ff3ba24",
       "slug": "planner-agent-for-epic-decomposition",
@@ -1381,44 +1395,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_439b3cbb4ff7.json"
-    },
-    {
-      "id": "opl_6ef6d74f75e7",
-      "slug": "professional-real-estate-appointment-setter",
-      "title": "Professional Real Estate Appointment Setter",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [
-        {
-          "name": "communicationMethod",
-          "default": "email"
-        },
-        {
-          "name": "contactList",
-          "default": null
-        },
-        {
-          "name": "name",
-          "default": null
-        },
-        {
-          "name": "time",
-          "default": null
-        },
-        {
-          "name": "tone",
-          "default": "professional"
-        },
-        {
-          "name": "your_name",
-          "default": null
-        },
-        {
-          "name": "your_phone_number",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6ef6d74f75e7.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T12:21:31.309Z",
+  "last_updated": "2026-12-18T13:21:33.131Z",
   "page": 22,
   "per_page": 100,
-  "total": 3925,
+  "total": 3926,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_f42749b57177",
+      "slug": "linkedin-json-canonical-markdown-profile-generator",
+      "title": "LinkedIn JSON → Canonical Markdown Profile Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f42749b57177.json"
+    },
     {
       "id": "opl_e3419a4a171f",
       "slug": "linkedin-post-create-prompt",
@@ -1117,24 +1126,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_529aa447df01.json"
-    },
-    {
-      "id": "opl_d202aa44153e",
-      "slug": "make-ui-ux-better-of-an-already-created-application",
-      "title": "Make UI/UX better of an already Created Application",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "INSERT_APP_TYPE",
-          "default": " e.g., SaaS dashboard / e-commerce / portfolio / social app"
-        },
-        {
-          "name": "INSERT_USER_TYPE",
-          "default": " e.g, non-technical consumers / enterprise professionals / mobile-first users"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d202aa44153e.json"
     }
   ]
 }
