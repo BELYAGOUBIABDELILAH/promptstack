@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**744 prompts in this category**
+**743 prompts in this category**
 
 ## Table of Contents
 
@@ -621,7 +621,6 @@
 - [Slap Game Challenge: Act as the Ultimate Slap Game Master](slap-game-challenge-act-as-the-ultimate-slap-game-master.md)
 - [Smart Home DIY Solutions](smart-home-diy-solutions.md)
 - [Snowy Mountain Onsen at Dusk (Image-to-Video Animation)](snowy-mountain-onsen-at-dusk-image-to-video-animation.md)
-- [Snowy Mountain Onsen at Dusk Scene Concept Brief Builder](snowy-mountain-onsen-at-dusk-scene-concept-brief-builder.md)
 - [SNW - Level 5 transporter accident](snw-level-5-transporter-accident.md)
 - [Social To Blog Post](social-to-blog-post.md)
 - [Social Website for Robnhood trenches](social-website-for-robnhood-trenches.md)

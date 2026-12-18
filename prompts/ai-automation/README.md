@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**251 prompts in this category**
+**252 prompts in this category**
 
 ## Table of Contents
 
@@ -210,6 +210,7 @@
 - [Shakespearean Email Writer](shakespearean-email-writer.md)
 - [Shakespearean Text Generator (Full)](shakespearean-text-generator-full.md)
 - [Smart Project Timeline Builder](smart-project-timeline-builder.md)
+- [Snowy Mountain Onsen at Dusk Scene Concept Brief Builder](snowy-mountain-onsen-at-dusk-scene-concept-brief-builder.md)
 - [Social Media Post Analyzer](social-media-post-analyzer.md)
 - [Solo Indie Steam Game Feasibility Planner](solo-indie-steam-game-feasibility-planner.md)
 - [Spotify Vibe](spotify-vibe.md)

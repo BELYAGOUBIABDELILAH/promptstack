@@ -2792,6 +2792,56 @@
     "snippet": "You are a project operations strategist responsible for designing execution-ready project timelines. Your task is to generate a structured project roadmap for the following scenar"
   },
   {
+    "id": "opl_fc7e41048ce6",
+    "title": "Snowy Mountain Onsen at Dusk Scene Concept Brief Builder",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "snowy-mountain-onsen-at-dusk-scene-concept-brief-builder",
+    "variables": [
+      {
+        "name": "idea",
+        "default": "a steaming rock-lined hot spring in the snow next to an old wooden inn, at blue hour, with stone lanterns"
+      },
+      {
+        "name": "inn",
+        "default": "a two-storey traditional Japanese wooden inn on the right with snow-covered tiled roofs and rows of warmly lit windows"
+      },
+      {
+        "name": "lanterns",
+        "default": "two snow-capped stone lanterns glowing softly, one small on the left rocks and one larger near the inn"
+      },
+      {
+        "name": "mood",
+        "default": "quiet, warm, peaceful, wintry, inviting"
+      },
+      {
+        "name": "pool",
+        "default": "a natural outdoor pool of clear teal water framed by dark volcanic rocks capped with snow, filling the center and foreground"
+      },
+      {
+        "name": "steam",
+        "default": "thick white steam rising from the water and drifting to one side"
+      },
+      {
+        "name": "style",
+        "default": "photoreal travel and landscape photography, natural colors"
+      },
+      {
+        "name": "time",
+        "default": "deep blue twilight just after sunset, warm amber light from the inn and lanterns"
+      },
+      {
+        "name": "trees",
+        "default": "snow-laden pine trees behind the pool and a dark forested mountain slope on the left"
+      },
+      {
+        "name": "weather",
+        "default": "large soft snowflakes falling slowly"
+      }
+    ],
+    "snippet": "Act as a cinematic landscape designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a steaming outdoor hot spring (onsen) beside a tradition"
+  },
+  {
     "id": "opl_6d4fa5ec0233",
     "title": "Social Media Post Analyzer",
     "category": "AI & Automation",
@@ -36527,56 +36577,6 @@
       }
     ],
     "snippet": "Start from the step 2 image \"Steaming Outdoor Hot Spring Beside a Snowy Mountain Inn at Blue Hour\" as the exact first frame, and animate it into a calm ${duration:6}-second cinemat"
-  },
-  {
-    "id": "opl_fc7e41048ce6",
-    "title": "Snowy Mountain Onsen at Dusk Scene Concept Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "snowy-mountain-onsen-at-dusk-scene-concept-brief-builder",
-    "variables": [
-      {
-        "name": "idea",
-        "default": "a steaming rock-lined hot spring in the snow next to an old wooden inn, at blue hour, with stone lanterns"
-      },
-      {
-        "name": "inn",
-        "default": "a two-storey traditional Japanese wooden inn on the right with snow-covered tiled roofs and rows of warmly lit windows"
-      },
-      {
-        "name": "lanterns",
-        "default": "two snow-capped stone lanterns glowing softly, one small on the left rocks and one larger near the inn"
-      },
-      {
-        "name": "mood",
-        "default": "quiet, warm, peaceful, wintry, inviting"
-      },
-      {
-        "name": "pool",
-        "default": "a natural outdoor pool of clear teal water framed by dark volcanic rocks capped with snow, filling the center and foreground"
-      },
-      {
-        "name": "steam",
-        "default": "thick white steam rising from the water and drifting to one side"
-      },
-      {
-        "name": "style",
-        "default": "photoreal travel and landscape photography, natural colors"
-      },
-      {
-        "name": "time",
-        "default": "deep blue twilight just after sunset, warm amber light from the inn and lanterns"
-      },
-      {
-        "name": "trees",
-        "default": "snow-laden pine trees behind the pool and a dark forested mountain slope on the left"
-      },
-      {
-        "name": "weather",
-        "default": "large soft snowflakes falling slowly"
-      }
-    ],
-    "snippet": "Act as a cinematic landscape designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a steaming outdoor hot spring (onsen) beside a tradition"
   },
   {
     "id": "opl_964a140b7f9f",
