@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**249 prompts in this category**
+**250 prompts in this category**
 
 ## Table of Contents
 
@@ -202,6 +202,7 @@
 - [Salary Negotiation Prep Sheet Builder (JSON)](salary-negotiation-prep-sheet-builder-json.md)
 - [sales and marketing strategy](sales-and-marketing-strategy.md)
 - [Sandstone Caravanserai with a Camel Caravan in the Desert at Dusk](sandstone-caravanserai-with-a-camel-caravan-in-the-desert-at.md)
+- [Scientific Abstract and Brochure Builder with Reference Verification](scientific-abstract-and-brochure-builder-with-reference-veri.md)
 - [SciSim Pro - Simulator for science (ASCII/Textual Art spatial diagrams support)](scisim-pro-simulator-for-science-ascii-textual-art-spatial-diagrams-support.md)
 - [script](script.md)
 - [Seductive Catwoman Leather Portrait](seductive-catwoman-leather-portrait.md)
