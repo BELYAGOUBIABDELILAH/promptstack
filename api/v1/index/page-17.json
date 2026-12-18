@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 17,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_a5926e0c5550",
+      "slug": "git-commit-message-quality-coach",
+      "title": "Git Commit Message Quality Coach",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a5926e0c5550.json"
+    },
     {
       "id": "opl_0f3086767d97",
       "slug": "git-repository-analysis-and-knowledge-base-construction",
@@ -1028,15 +1037,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_468f8bfce7b3.json"
-    },
-    {
-      "id": "opl_fa0f9d9f8c4f",
-      "slug": "hallucination-vulnerability-prompt-checker",
-      "title": "Hallucination Vulnerability Prompt Checker",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fa0f9d9f8c4f.json"
     }
   ]
 }

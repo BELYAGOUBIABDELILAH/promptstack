@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 23,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_529aa447df01",
+      "slug": "make-flowers-bloom-in-an-image",
+      "title": "Make Flowers Bloom in an Image",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "bloomIntensity",
+          "default": "medium"
+        },
+        {
+          "name": "colorEnhancement",
+          "default": "high"
+        },
+        {
+          "name": "image",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_529aa447df01.json"
+    },
     {
       "id": "opl_d202aa44153e",
       "slug": "make-ui-ux-better-of-an-already-created-application",
@@ -1149,15 +1171,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8aa99afaea8d.json"
-    },
-    {
-      "id": "opl_dda872e7f6a5",
-      "slug": "microphone-purchasing-advice",
-      "title": "Microphone Purchasing Advice",
-      "category": "Travel & Places",
-      "folder": "travel-places",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dda872e7f6a5.json"
     }
   ]
 }

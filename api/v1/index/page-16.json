@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 16,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_14b01d903903",
+      "slug": "flight-disruption-recovery-plan-json",
+      "title": "Flight Disruption Recovery Plan (JSON)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_14b01d903903.json"
+    },
     {
       "id": "opl_b2425e4f63bb",
       "slug": "flight-tracker-desktop-application",
@@ -1204,15 +1213,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_80297c9cc36c.json"
-    },
-    {
-      "id": "opl_a5926e0c5550",
-      "slug": "git-commit-message-quality-coach",
-      "title": "Git Commit Message Quality Coach",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a5926e0c5550.json"
     }
   ]
 }

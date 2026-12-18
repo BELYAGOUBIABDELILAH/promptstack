@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 38,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_66d4e7ee17a3",
+      "slug": "ultra-brief-one-sentence-answers",
+      "title": "Ultra Brief One-Sentence Answers",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_66d4e7ee17a3.json"
+    },
     {
       "id": "opl_ff225bb36f30",
       "slug": "ultra-photorealistic-rooftop-pool-portrait",
@@ -1232,15 +1241,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8c779d77acaf.json"
-    },
-    {
-      "id": "opl_bb6f4fedba3e",
-      "slug": "virtual-event-planner",
-      "title": "Virtual Event Planner",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bb6f4fedba3e.json"
     }
   ]
 }

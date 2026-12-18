@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 35,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_bb7df10c5182",
+      "slug": "streamlit-app-generator",
+      "title": "Streamlit App Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bb7df10c5182.json"
+    },
     {
       "id": "opl_38de52b85883",
       "slug": "street-art-punk-poster",
@@ -1134,15 +1143,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4822efb16b35.json"
-    },
-    {
-      "id": "opl_494a16e3c4c3",
-      "slug": "system-prompt-to-assistant-configuration",
-      "title": "System Prompt To Assistant Configuration",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_494a16e3c4c3.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 18,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_fa0f9d9f8c4f",
+      "slug": "hallucination-vulnerability-prompt-checker",
+      "title": "Hallucination Vulnerability Prompt Checker",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fa0f9d9f8c4f.json"
+    },
     {
       "id": "opl_9d26049bce21",
       "slug": "hand-made-site",
@@ -1398,15 +1407,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97da2db2ebd8.json"
-    },
-    {
-      "id": "opl_ed30a0f1509c",
-      "slug": "http-status-code-advisor",
-      "title": "HTTP Status Code Advisor",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ed30a0f1509c.json"
     }
   ]
 }

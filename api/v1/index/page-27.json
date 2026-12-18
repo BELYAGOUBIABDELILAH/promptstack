@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 27,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_1becdfe8dd49",
+      "slug": "personal-branding-ideator",
+      "title": "Personal Branding Ideator",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1becdfe8dd49.json"
+    },
     {
       "id": "opl_a7cdbe57a64f",
       "slug": "personal-calisthenics-coach",
@@ -1154,15 +1163,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_268362f1cf35.json"
-    },
-    {
-      "id": "opl_e6dff90a630b",
-      "slug": "plan-database-schema-changes",
-      "title": "Plan Database Schema Changes",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e6dff90a630b.json"
     }
   ]
 }

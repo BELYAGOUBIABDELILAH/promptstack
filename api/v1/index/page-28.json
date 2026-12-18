@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 28,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_e6dff90a630b",
+      "slug": "plan-database-schema-changes",
+      "title": "Plan Database Schema Changes",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e6dff90a630b.json"
+    },
     {
       "id": "opl_62fc72648120",
       "slug": "planjedor-de-tarefas",
@@ -1386,15 +1395,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_65b4aea74312.json"
-    },
-    {
-      "id": "opl_439b3cbb4ff7",
-      "slug": "professional-rates-researcher",
-      "title": "Professional Rates Researcher",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_439b3cbb4ff7.json"
     }
   ]
 }

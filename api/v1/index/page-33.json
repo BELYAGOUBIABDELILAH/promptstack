@@ -1,12 +1,70 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 33,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_a24124bf633c",
+      "slug": "shadcn-component-adapter-for-cursor",
+      "title": "shadcn Component Adapter for Cursor",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "color_theme",
+          "default": "zinc"
+        },
+        {
+          "name": "component_file_path",
+          "default": null
+        },
+        {
+          "name": "component_name",
+          "default": null
+        },
+        {
+          "name": "components_dir",
+          "default": "components/ui"
+        },
+        {
+          "name": "framework",
+          "default": "Next.js 14+ App Router"
+        },
+        {
+          "name": "hooks_dir",
+          "default": "hooks/"
+        },
+        {
+          "name": "install_command",
+          "default": "bunx --bun shadcn@latest add accordion"
+        },
+        {
+          "name": "provider_file",
+          "default": "app/layout.tsx"
+        },
+        {
+          "name": "reference_url",
+          "default": ""
+        },
+        {
+          "name": "responsive_breakpoints",
+          "default": "sm md lg"
+        },
+        {
+          "name": "shadcn_component_slug",
+          "default": null
+        },
+        {
+          "name": "tailwind_version",
+          "default": "3"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a24124bf633c.json"
+    },
     {
       "id": "opl_f979cd849797",
       "slug": "shadows-of-the-blue-note",
@@ -1201,15 +1259,6 @@
       "folder": "sales-business",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2034dd833392.json"
-    },
-    {
-      "id": "opl_19c8e3d9d1ee",
-      "slug": "spec-sheet-retrieval",
-      "title": "Spec Sheet Retrieval",
-      "category": "Sales & Business",
-      "folder": "sales-business",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_19c8e3d9d1ee.json"
     }
   ]
 }

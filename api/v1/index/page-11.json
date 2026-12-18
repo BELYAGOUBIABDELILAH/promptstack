@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 11,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prompts": [
+    {
+      "id": "opl_2a78353ba786",
+      "slug": "creative-story-ghostwriter",
+      "title": "Creative Story Ghostwriter",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2a78353ba786.json"
+    },
     {
       "id": "opl_5d8dabb04406",
       "slug": "creative-storytelling-guide",
@@ -1315,15 +1324,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_085242e9a58b.json"
-    },
-    {
-      "id": "opl_b672597afefa",
-      "slug": "data-scientist",
-      "title": "Data Scientist",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b672597afefa.json"
     }
   ]
 }

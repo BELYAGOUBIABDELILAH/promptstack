@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 13,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prompts": [
+    {
+      "id": "opl_0e2db1087d59",
+      "slug": "devops-engineer",
+      "title": "Devops Engineer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "Company Type",
+          "default": " Big Company"
+        },
+        {
+          "name": "Problem",
+          "default": " Creating an MVP quickly for an e-commerce web app"
+        },
+        {
+          "name": "Title",
+          "default": "Senior"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0e2db1087d59.json"
+    },
     {
       "id": "opl_25f9bc9bee3d",
       "slug": "devops-projects",
@@ -1167,20 +1189,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c387809e62df.json"
-    },
-    {
-      "id": "opl_722eabe7516d",
-      "slug": "dynamic-recipe-generator-from-available-ingredients",
-      "title": "Dynamic Recipe Generator from Available Ingredients",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "ingredients",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_722eabe7516d.json"
     }
   ]
 }

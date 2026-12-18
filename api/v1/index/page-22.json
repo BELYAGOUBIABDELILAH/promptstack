@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 22,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_691e7df4fe53",
+      "slug": "linkedin-ghostwriter",
+      "title": "LinkedIn Ghostwriter",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_691e7df4fe53.json"
+    },
     {
       "id": "opl_f42749b57177",
       "slug": "linkedin-json-canonical-markdown-profile-generator",
@@ -1104,28 +1113,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7f029d4cb708.json"
-    },
-    {
-      "id": "opl_529aa447df01",
-      "slug": "make-flowers-bloom-in-an-image",
-      "title": "Make Flowers Bloom in an Image",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "bloomIntensity",
-          "default": "medium"
-        },
-        {
-          "name": "colorEnhancement",
-          "default": "high"
-        },
-        {
-          "name": "image",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_529aa447df01.json"
     }
   ]
 }

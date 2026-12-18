@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 34,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_19c8e3d9d1ee",
+      "slug": "spec-sheet-retrieval",
+      "title": "Spec Sheet Retrieval",
+      "category": "Sales & Business",
+      "folder": "sales-business",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_19c8e3d9d1ee.json"
+    },
     {
       "id": "opl_c23fc8b3e8af",
       "slug": "spec-sheet-simplifier",
@@ -1113,15 +1122,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8d9a4a4b4f93.json"
-    },
-    {
-      "id": "opl_bb7df10c5182",
-      "slug": "streamlit-app-generator",
-      "title": "Streamlit App Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bb7df10c5182.json"
     }
   ]
 }

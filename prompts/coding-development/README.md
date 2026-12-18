@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1489 prompts in this category**
+**1490 prompts in this category**
 
 ## Table of Contents
 
@@ -320,6 +320,7 @@
 - [Commissioning Checklist Builder](commissioning-checklist-builder.md)
 - [Commit Message Generator](commit-message-generator.md)
 - [Commit Message Preparation](commit-message-preparation.md)
+- [Commute Cost Comparison Calculator](commute-cost-comparison-calculator.md)
 - [Company Culture Decoder](company-culture-decoder.md)
 - [Compare Alternative Implementations](compare-alternative-implementations.md)
 - [Competitive Programming Assistant](competitive-programming-assistant.md)

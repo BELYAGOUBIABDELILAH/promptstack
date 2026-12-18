@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 19,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_ed30a0f1509c",
+      "slug": "http-status-code-advisor",
+      "title": "HTTP Status Code Advisor",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ed30a0f1509c.json"
+    },
     {
       "id": "opl_506c1ac97c3f",
       "slug": "htwind-widget-creator",
@@ -1212,15 +1221,6 @@
       "folder": "business-career",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fd9b6ea823c4.json"
-    },
-    {
-      "id": "opl_8ca678af8e71",
-      "slug": "integrated-ai-system-with-shadow-deepseek-and-claude-models",
-      "title": "Integrated AI System with Shadow, Deepseek, and Claude Models",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8ca678af8e71.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 36,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_494a16e3c4c3",
+      "slug": "system-prompt-to-assistant-configuration",
+      "title": "System Prompt To Assistant Configuration",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_494a16e3c4c3.json"
+    },
     {
       "id": "opl_8b2a8586a891",
       "slug": "system-prompt-to-image",
@@ -994,15 +1003,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_890be12694b3.json"
-    },
-    {
-      "id": "opl_76dd8eff0795",
-      "slug": "the-quant-edge-engine",
-      "title": "The Quant Edge Engine",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_76dd8eff0795.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T13:21:33.131Z",
+  "last_updated": "2026-12-18T14:22:11.638Z",
   "page": 12,
   "per_page": 100,
-  "total": 3926,
+  "total": 3927,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prompts": [
+    {
+      "id": "opl_b672597afefa",
+      "slug": "data-scientist",
+      "title": "Data Scientist",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b672597afefa.json"
+    },
     {
       "id": "opl_37844f5775bf",
       "slug": "data-source-scout",
@@ -1222,28 +1231,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2efd7ea5f93b.json"
-    },
-    {
-      "id": "opl_0e2db1087d59",
-      "slug": "devops-engineer",
-      "title": "Devops Engineer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "Company Type",
-          "default": " Big Company"
-        },
-        {
-          "name": "Problem",
-          "default": " Creating an MVP quickly for an e-commerce web app"
-        },
-        {
-          "name": "Title",
-          "default": "Senior"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0e2db1087d59.json"
     }
   ]
 }
