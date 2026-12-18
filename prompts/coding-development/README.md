@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1487 prompts in this category**
+**1488 prompts in this category**
 
 ## Table of Contents
 
@@ -493,6 +493,7 @@
 - [Discover GitLab Features](discover-gitlab-features.md)
 - [Django Unit Test Generator for Viewsets](django-unit-test-generator-for-viewsets.md)
 - [Django Web App taste](django-web-app-taste.md)
+- [DNS Zone Record Linter](dns-zone-record-linter.md)
 - [Docker Compose Autogenerator](docker-compose-autogenerator.md)
 - [Docker Compose Debugger](docker-compose-debugger.md)
 - [Docker Compose taste](docker-compose-taste.md)

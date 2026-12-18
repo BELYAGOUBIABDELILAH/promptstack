@@ -116096,6 +116096,7 @@ Rental Security Deposit Recovery Plan (JSON),Coding & Development,"{
     ""disclaimers"": [""string""]
   }
 }",f (prompts.chat),TEXT,rental-security-deposit-recovery-plan-json,coding-development,prompts/coding-development/rental-security-deposit-recovery-plan-json.md
+DNS Zone Record Linter,Coding & Development,,f (prompts.chat),TEXT,dns-zone-record-linter,coding-development,prompts/coding-development/dns-zone-record-linter.md
 .NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
