@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-18T01:21:33.578Z",
+  "last_updated": "2026-12-18T02:21:15.338Z",
   "page": 25,
   "per_page": 100,
-  "total": 3923,
+  "total": 3924,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_e9f5cd550567",
+      "slug": "national-architecture-dioramas",
+      "title": "National Architecture Dioramas",
+      "category": "General",
+      "folder": "general",
+      "variables": [
+        {
+          "name": "background_color",
+          "default": null
+        },
+        {
+          "name": "country_name",
+          "default": null
+        },
+        {
+          "name": "famous_structure",
+          "default": null
+        },
+        {
+          "name": "structure_name",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e9f5cd550567.json"
+    },
     {
       "id": "opl_808ead823329",
       "slug": "national-safety-week",
@@ -1123,15 +1149,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cbac6016162f.json"
-    },
-    {
-      "id": "opl_f11a0cac54cf",
-      "slug": "online-library-admission-and-fee-rules-manager",
-      "title": "Online Library Admission and Fee Rules Manager",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f11a0cac54cf.json"
     }
   ]
 }

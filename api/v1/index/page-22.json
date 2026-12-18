@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-18T01:21:33.578Z",
+  "last_updated": "2026-12-18T02:21:15.338Z",
   "page": 22,
   "per_page": 100,
-  "total": 3923,
+  "total": 3924,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_e3419a4a171f",
+      "slug": "linkedin-post-create-prompt",
+      "title": "Linkedin Post Create Prompt",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "project",
+          "default": "Project 1"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e3419a4a171f.json"
+    },
     {
       "id": "opl_ac1e6354b03d",
       "slug": "linkedin-profile-enhancing",
@@ -1121,15 +1135,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d202aa44153e.json"
-    },
-    {
-      "id": "opl_8c02e8609e3b",
-      "slug": "makefile-taste",
-      "title": "Makefile taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8c02e8609e3b.json"
     }
   ]
 }

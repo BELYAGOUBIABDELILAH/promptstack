@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T01:21:33.578Z",
+  "last_updated": "2026-12-18T02:21:15.338Z",
   "page": 36,
   "per_page": 100,
-  "total": 3923,
+  "total": 3924,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_f44b5c9f981d",
+      "slug": "system-prompt-updater",
+      "title": "System Prompt Updater",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f44b5c9f981d.json"
+    },
     {
       "id": "opl_f7b43c3e074f",
       "slug": "system-prompt-writing-guide",
@@ -994,15 +1003,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0378a6177664.json"
-    },
-    {
-      "id": "opl_5095712849e1",
-      "slug": "the-room-that-forgot-gravity",
-      "title": "The Room That Forgot Gravity",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5095712849e1.json"
     }
   ]
 }

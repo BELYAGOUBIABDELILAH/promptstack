@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T01:21:33.578Z",
+  "last_updated": "2026-12-18T02:21:15.338Z",
   "page": 34,
   "per_page": 100,
-  "total": 3923,
+  "total": 3924,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_9705c216f73d",
+      "slug": "speech-and-logo-shape-design-template",
+      "title": "Speech and Logo Shape Design Template",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9705c216f73d.json"
+    },
     {
       "id": "opl_a1c4846da097",
       "slug": "speech-to-text-stt-expert",
@@ -1113,28 +1122,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e8b3b0437c7c.json"
-    },
-    {
-      "id": "opl_541ea0e691c5",
-      "slug": "stripe-payment-builder",
-      "title": "Stripe Payment Builder",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [
-        {
-          "name": "amount",
-          "default": "0.00"
-        },
-        {
-          "name": "frequency",
-          "default": null
-        },
-        {
-          "name": "paymentType",
-          "default": "One-time"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_541ea0e691c5.json"
     }
   ]
 }

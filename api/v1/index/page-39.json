@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T01:21:33.578Z",
+  "last_updated": "2026-12-18T02:21:15.338Z",
   "page": 39,
   "per_page": 100,
-  "total": 3923,
+  "total": 3924,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_c589d167be7b",
+      "slug": "virtualization-expert",
+      "title": "Virtualization Expert",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c589d167be7b.json"
+    },
     {
       "id": "opl_b12f61799c88",
       "slug": "vision-to-json",
@@ -1206,15 +1215,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dfb8b9f04e6a.json"
-    },
-    {
-      "id": "opl_bf45e3b25b5b",
-      "slug": "yes-or-no-answer",
-      "title": "Yes or No answer",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf45e3b25b5b.json"
     }
   ]
 }

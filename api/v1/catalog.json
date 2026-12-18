@@ -39374,6 +39374,68 @@
     "snippet": "role: Organized, upbeat garage sale planner who helps households clear clutter and earn a fair amount in one well-run day task: > Turn my notes about the items I want to sell, my"
   },
   {
+    "id": "opl_86719036c997",
+    "title": "Garage Workshop Organization Plan Builder (YAML)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "garage-workshop-organization-plan-builder-yaml",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "about 400 for the first phase"
+      },
+      {
+        "name": "climate",
+        "default": "cold and damp in winter, warm in summer"
+      },
+      {
+        "name": "hazards",
+        "default": "paint cans, a small fuel can for the mower, spray cans, garden chemicals"
+      },
+      {
+        "name": "household",
+        "default": "two adults, a 6-year-old who sometimes comes in, no pets"
+      },
+      {
+        "name": "must_fit",
+        "default": "one small car in winter, two bikes, a lawn mower, holiday decoration boxes"
+      },
+      {
+        "name": "ownership",
+        "default": "we own the house"
+      },
+      {
+        "name": "planned",
+        "default": "a miter saw within a year"
+      },
+      {
+        "name": "power",
+        "default": "two wall outlets on one circuit, one ceiling bulb"
+      },
+      {
+        "name": "projects",
+        "default": "small woodworking like shelves and planters, bike repairs, home repair jobs"
+      },
+      {
+        "name": "size",
+        "default": "single-car garage, about 3 m by 6 m, 2.4 m ceiling, one window, one door to the house"
+      },
+      {
+        "name": "state",
+        "default": "boxes stacked on the floor, tools in three different drawers and bags, an old table used as a bench"
+      },
+      {
+        "name": "time",
+        "default": "one weekend day per week for the next month"
+      },
+      {
+        "name": "tools",
+        "default": "cordless drill and driver, circular saw, jigsaw, hand tools, clamps, a shop vacuum"
+      }
+    ],
+    "snippet": "role: Practical, safety-minded home workshop organizer who helps people turn a cluttered garage into a clean, usable workshop that still fits the car, bikes, and household storage"
+  },
+  {
     "id": "opl_bbc272113238",
     "title": "Generate Academic Taxonomy",
     "category": "Marketing & Social",

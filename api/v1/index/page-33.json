@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T01:21:33.578Z",
+  "last_updated": "2026-12-18T02:21:15.338Z",
   "page": 33,
   "per_page": 100,
-  "total": 3923,
+  "total": 3924,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_49fa2c413bd1",
+      "slug": "shakespearean-document-generator",
+      "title": "Shakespearean Document Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_49fa2c413bd1.json"
+    },
     {
       "id": "opl_a429eb23eef0",
       "slug": "shakespearean-email-writer",
@@ -1201,15 +1210,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7afbbdddd390.json"
-    },
-    {
-      "id": "opl_9705c216f73d",
-      "slug": "speech-and-logo-shape-design-template",
-      "title": "Speech and Logo Shape Design Template",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9705c216f73d.json"
     }
   ]
 }

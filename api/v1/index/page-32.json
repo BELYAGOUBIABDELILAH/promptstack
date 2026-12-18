@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T01:21:33.578Z",
+  "last_updated": "2026-12-18T02:21:15.338Z",
   "page": 32,
   "per_page": 100,
-  "total": 3923,
+  "total": 3924,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_cb050bceccb9",
+      "slug": "sarcastic-ai-personality",
+      "title": "Sarcastic AI Personality",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cb050bceccb9.json"
+    },
     {
       "id": "opl_a7bf06b3f487",
       "slug": "satya-nadella-pobre",
@@ -1275,15 +1284,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc07016e9f26.json"
-    },
-    {
-      "id": "opl_49fa2c413bd1",
-      "slug": "shakespearean-document-generator",
-      "title": "Shakespearean Document Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_49fa2c413bd1.json"
     }
   ]
 }

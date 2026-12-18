@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-18T01:21:33.578Z",
+  "last_updated": "2026-12-18T02:21:15.338Z",
   "page": 17,
   "per_page": 100,
-  "total": 3923,
+  "total": 3924,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_0f3086767d97",
+      "slug": "git-repository-analysis-and-knowledge-base-construction",
+      "title": "Git Repository Analysis and Knowledge Base Construction",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "repositoryUrl",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0f3086767d97.json"
+    },
     {
       "id": "opl_43086193920c",
       "slug": "git-workflow-expert-agent-role",
@@ -1023,15 +1037,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fa0f9d9f8c4f.json"
-    },
-    {
-      "id": "opl_9d26049bce21",
-      "slug": "hand-made-site",
-      "title": "Hand made  site",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9d26049bce21.json"
     }
   ]
 }

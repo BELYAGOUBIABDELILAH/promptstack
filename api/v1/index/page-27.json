@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T01:21:33.578Z",
+  "last_updated": "2026-12-18T02:21:15.338Z",
   "page": 27,
   "per_page": 100,
-  "total": 3923,
+  "total": 3924,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_0135866ad428",
+      "slug": "personal-chef",
+      "title": "Personal Chef",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0135866ad428.json"
+    },
     {
       "id": "opl_462a202d3fb3",
       "slug": "personal-finance-apps-finder",
@@ -1159,15 +1168,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_62fc72648120.json"
-    },
-    {
-      "id": "opl_34fb3ff3ba24",
-      "slug": "planner-agent-for-epic-decomposition",
-      "title": "Planner Agent for Epic Decomposition",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_34fb3ff3ba24.json"
     }
   ]
 }

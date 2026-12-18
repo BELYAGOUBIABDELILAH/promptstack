@@ -1,12 +1,50 @@
 {
-  "last_updated": "2026-12-18T01:21:33.578Z",
+  "last_updated": "2026-12-18T02:21:15.338Z",
   "page": 31,
   "per_page": 100,
-  "total": 3923,
+  "total": 3924,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_c599c0249f60",
+      "slug": "rental-lease-clause-review-for-tenants-json",
+      "title": "Rental Lease Clause Review for Tenants (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "currency",
+          "default": "EUR"
+        },
+        {
+          "name": "lease",
+          "default": "Paste the full lease or the relevant sections here, including any house rules and addenda"
+        },
+        {
+          "name": "location",
+          "default": "Berlin, Germany"
+        },
+        {
+          "name": "move_in",
+          "default": "2026-11-01"
+        },
+        {
+          "name": "priorities",
+          "default": "being able to leave early, getting the deposit back, keeping the dog"
+        },
+        {
+          "name": "situation",
+          "default": "one adult with a small dog, works from home, may need to move for work within 18 months"
+        },
+        {
+          "name": "verbal",
+          "default": "landlord said the old dishwasher will be replaced before move-in"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c599c0249f60.json"
+    },
     {
       "id": "opl_bcc2951c7d8b",
       "slug": "rephraser-with-obfuscation",
@@ -1224,15 +1262,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9b36100c64a5.json"
-    },
-    {
-      "id": "opl_cb050bceccb9",
-      "slug": "sarcastic-ai-personality",
-      "title": "Sarcastic AI Personality",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cb050bceccb9.json"
     }
   ]
 }

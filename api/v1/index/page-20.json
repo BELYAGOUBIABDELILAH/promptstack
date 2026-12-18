@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T01:21:33.578Z",
+  "last_updated": "2026-12-18T02:21:15.338Z",
   "page": 20,
   "per_page": 100,
-  "total": 3923,
+  "total": 3924,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_d590af1d1b62",
+      "slug": "integrity-compliance-officer-audit-protocol",
+      "title": "Integrity & Compliance Officer Audit Protocol",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d590af1d1b62.json"
+    },
     {
       "id": "opl_a8e0e8a12c89",
       "slug": "intent-recognition-planner-agent",
@@ -1060,15 +1069,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ee27a5f42243.json"
-    },
-    {
-      "id": "opl_4ba4df7682fd",
-      "slug": "joker-tech-humor-master",
-      "title": "Joker: Tech Humor Master",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4ba4df7682fd.json"
     }
   ]
 }
