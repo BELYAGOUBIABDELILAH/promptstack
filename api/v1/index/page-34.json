@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-18T21:21:28.268Z",
+  "last_updated": "2026-12-18T22:21:23.728Z",
   "page": 34,
   "per_page": 100,
-  "total": 3928,
+  "total": 3929,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_543d8a0ff40f",
+      "slug": "spec-interview",
+      "title": "Spec Interview",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "specmd",
+          "default": "spec.md"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_543d8a0ff40f.json"
+    },
     {
       "id": "opl_2034dd833392",
       "slug": "spec-requirements-document-generator",
@@ -1113,15 +1127,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8c84c481de67.json"
-    },
-    {
-      "id": "opl_3ac441aafbcd",
-      "slug": "streaming-platform-for-traders-prompt-builder",
-      "title": "Streaming Platform for Traders Prompt Builder",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3ac441aafbcd.json"
     }
   ]
 }

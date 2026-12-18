@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-18T21:21:28.268Z",
+  "last_updated": "2026-12-18T22:21:23.728Z",
   "page": 32,
   "per_page": 100,
-  "total": 3928,
+  "total": 3929,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_c0fd0f9a2ee0",
+      "slug": "santorini-caldera-blue-dome-village-at-golden-hour-image-to-video-animation",
+      "title": "Santorini Caldera Blue-Dome Village at Golden Hour (Image-to-Video Animation)",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "duration",
+          "default": "6"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0fd0f9a2ee0.json"
+    },
     {
       "id": "opl_8c9d4f7d1149",
       "slug": "santorini-summer-editorial-portrait",
@@ -1239,15 +1253,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ae8e9aab7202.json"
-    },
-    {
-      "id": "opl_b281d80df95d",
-      "slug": "sexycity",
-      "title": "Sexycity",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b281d80df95d.json"
     }
   ]
 }

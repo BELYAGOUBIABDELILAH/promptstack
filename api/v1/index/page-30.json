@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T21:21:28.268Z",
+  "last_updated": "2026-12-18T22:21:23.728Z",
   "page": 30,
   "per_page": 100,
-  "total": 3928,
+  "total": 3929,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_4bd7e617e524",
+      "slug": "quality-engineering-agent-role",
+      "title": "Quality Engineering Agent Role",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4bd7e617e524.json"
+    },
     {
       "id": "opl_07519eebf7ca",
       "slug": "quant",
@@ -1068,15 +1077,6 @@
       "folder": "business-career",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1b35dc65296b.json"
-    },
-    {
-      "id": "opl_2cf7651e47d9",
-      "slug": "remove-current-vnet",
-      "title": "remove current vnet",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2cf7651e47d9.json"
     }
   ]
 }

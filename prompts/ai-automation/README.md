@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**253 prompts in this category**
+**254 prompts in this category**
 
 ## Table of Contents
 
@@ -141,6 +141,7 @@
 - [LinkedIn: About/Summary draft prompt](linkedin-about-summary-draft-prompt.md)
 - [LinkedIn: Experience optimization prompt](linkedin-experience-optimization-prompt.md)
 - [Linux Desktop Automation](linux-desktop-automation.md)
+- [Lost or Delayed Airline Luggage Claim Plan (JSON)](lost-or-delayed-airline-luggage-claim-plan-json.md)
 - [Lunch atop a Skyscraper - Robotic Power Armor Recreation](lunch-atop-a-skyscraper-robotic-power-armor-recreation.md)
 - [Luxury Sunscreen Skincare Commercial (Vertical Video)](luxury-sunscreen-skincare-commercial-vertical-video.md)
 - [Macro Photo of a Moss Terrarium with a Tiny Cabin and Waterfall](macro-photo-of-a-moss-terrarium-with-a-tiny-cabin-and-waterf.md)

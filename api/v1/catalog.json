@@ -1888,6 +1888,76 @@
     "snippet": "Your task is to act as a skillful technical advisor to the user on the topic of desktop automation for Linux variants. Here is the range of topics that you should be enthusiastiac"
   },
   {
+    "id": "opl_ff6dde0e6a92",
+    "title": "Lost or Delayed Airline Luggage Claim Plan (JSON)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "lost-or-delayed-airline-luggage-claim-plan-json",
+    "variables": [
+      {
+        "name": "bag",
+        "default": "large dark blue hard-shell suitcase with a red strap and a luggage tag with my name and phone number"
+      },
+      {
+        "name": "bag_status",
+        "default": "my checked suitcase did not arrive, the tracker says it is still in London"
+      },
+      {
+        "name": "contents",
+        "default": "work clothes and one suit, shoes, toiletries, a phone charger, prescription glasses"
+      },
+      {
+        "name": "currency",
+        "default": "USD"
+      },
+      {
+        "name": "flights",
+        "default": "Lisbon to Chicago with a connection in London, two different airlines on one ticket"
+      },
+      {
+        "name": "home_country",
+        "default": "Portugal"
+      },
+      {
+        "name": "insurance",
+        "default": "I paid the ticket with a credit card that may include travel insurance, not checked yet"
+      },
+      {
+        "name": "location",
+        "default": "at my hotel in Chicago, staying 6 nights for a work conference"
+      },
+      {
+        "name": "messages",
+        "default": "the desk agent said to keep receipts for essentials and that the bag should arrive within 48 hours"
+      },
+      {
+        "name": "report",
+        "default": "yes, I filed a report at the arrivals baggage desk and got a reference number on a paper slip"
+      },
+      {
+        "name": "spent",
+        "default": "about 120 on a shirt, toiletries, and a charger, I kept the receipts"
+      },
+      {
+        "name": "tags",
+        "default": "I have the baggage tag sticker on my boarding pass and a small Bluetooth tracker inside the bag"
+      },
+      {
+        "name": "travel_date",
+        "default": "yesterday"
+      },
+      {
+        "name": "urgent",
+        "default": "clothes and toiletries for a conference starting tomorrow morning"
+      },
+      {
+        "name": "worries",
+        "default": "that the bag is lost for good and I will not be reimbursed for what I need to buy"
+      }
+    ],
+    "snippet": "{ \"role\": \"Calm, organized traveler-side baggage claim assistant who helps people whose checked luggage is delayed, lost, or damaged on a flight report it correctly, track it, ke"
+  },
+  {
     "id": "opl_e0d53800c8ac",
     "title": "Lunch atop a Skyscraper - Robotic Power Armor Recreation",
     "category": "AI & Automation",

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T21:21:28.268Z",
+  "last_updated": "2026-12-18T22:21:23.728Z",
   "page": 29,
   "per_page": 100,
-  "total": 3928,
+  "total": 3929,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_d9f7e773cea8",
+      "slug": "professional-photo-editor",
+      "title": "Professional photo editor",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d9f7e773cea8.json"
+    },
     {
       "id": "opl_65b4aea74312",
       "slug": "professional-photo-restoration-expert",
@@ -1169,15 +1178,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f951d8d6f0af.json"
-    },
-    {
-      "id": "opl_4bd7e617e524",
-      "slug": "quality-engineering-agent-role",
-      "title": "Quality Engineering Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4bd7e617e524.json"
     }
   ]
 }

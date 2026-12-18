@@ -1,12 +1,42 @@
 {
-  "last_updated": "2026-12-18T21:21:28.268Z",
+  "last_updated": "2026-12-18T22:21:23.728Z",
   "page": 38,
   "per_page": 100,
-  "total": 3928,
+  "total": 3929,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_127df6b61ca5",
+      "slug": "ultimate-stake-us-dice-strategy-builder-all-risk-levels-bankrolls",
+      "title": "Ultimate Stake.us Dice Strategy Builder — All Risk Levels & Bankrolls",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "bankroll",
+          "default": "$50 SC"
+        },
+        {
+          "name": "num_strategies",
+          "default": "5"
+        },
+        {
+          "name": "profit_goal",
+          "default": "10% of bankroll"
+        },
+        {
+          "name": "risk_level",
+          "default": "Medium"
+        },
+        {
+          "name": "stop_loss",
+          "default": "25% of bankroll"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_127df6b61ca5.json"
+    },
     {
       "id": "opl_b13571c9c446",
       "slug": "ultimate-stake-us-dice-wagering-strategy-builder-rollover-playthrough-completion",
@@ -1257,15 +1287,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a132dd1d874c.json"
-    },
-    {
-      "id": "opl_1f85160fefdc",
-      "slug": "viral-youtube-shorts-prompt-optimizer",
-      "title": "Viral YouTube Shorts Prompt Optimizer",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1f85160fefdc.json"
     }
   ]
 }

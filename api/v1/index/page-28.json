@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T21:21:28.268Z",
+  "last_updated": "2026-12-18T22:21:23.728Z",
   "page": 28,
   "per_page": 100,
-  "total": 3928,
+  "total": 3929,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_39f738036191",
+      "slug": "plaintalk-style-guide",
+      "title": "PlainTalk Style Guide",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_39f738036191.json"
+    },
     {
       "id": "opl_268362f1cf35",
       "slug": "plan-check-agent",
@@ -1386,15 +1395,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f956cf28b407.json"
-    },
-    {
-      "id": "opl_d9f7e773cea8",
-      "slug": "professional-photo-editor",
-      "title": "Professional photo editor",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d9f7e773cea8.json"
     }
   ]
 }

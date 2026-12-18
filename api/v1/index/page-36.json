@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T21:21:28.268Z",
+  "last_updated": "2026-12-18T22:21:23.728Z",
   "page": 36,
   "per_page": 100,
-  "total": 3928,
+  "total": 3929,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_f509c8f48173",
+      "slug": "system-prompt-reviewer",
+      "title": "System Prompt Reviewer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f509c8f48173.json"
+    },
     {
       "id": "opl_4822efb16b35",
       "slug": "system-prompt-text-to-structured",
@@ -994,15 +1003,6 @@
       "folder": "games-fun",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0d9c441f9c79.json"
-    },
-    {
-      "id": "opl_909fcf10072a",
-      "slug": "the-pragmatic-architect-mastering-tech-with-humor-and-precis",
-      "title": "The Pragmatic Architect: Mastering Tech with Humor and Precision",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_909fcf10072a.json"
     }
   ]
 }

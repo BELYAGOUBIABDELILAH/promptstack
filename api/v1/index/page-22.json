@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-18T21:21:28.268Z",
+  "last_updated": "2026-12-18T22:21:23.728Z",
   "page": 22,
   "per_page": 100,
-  "total": 3928,
+  "total": 3929,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
@@ -850,6 +850,76 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_602055daefe6.json"
     },
     {
+      "id": "opl_ff6dde0e6a92",
+      "slug": "lost-or-delayed-airline-luggage-claim-plan-json",
+      "title": "Lost or Delayed Airline Luggage Claim Plan (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "bag",
+          "default": "large dark blue hard-shell suitcase with a red strap and a luggage tag with my name and phone number"
+        },
+        {
+          "name": "bag_status",
+          "default": "my checked suitcase did not arrive, the tracker says it is still in London"
+        },
+        {
+          "name": "contents",
+          "default": "work clothes and one suit, shoes, toiletries, a phone charger, prescription glasses"
+        },
+        {
+          "name": "currency",
+          "default": "USD"
+        },
+        {
+          "name": "flights",
+          "default": "Lisbon to Chicago with a connection in London, two different airlines on one ticket"
+        },
+        {
+          "name": "home_country",
+          "default": "Portugal"
+        },
+        {
+          "name": "insurance",
+          "default": "I paid the ticket with a credit card that may include travel insurance, not checked yet"
+        },
+        {
+          "name": "location",
+          "default": "at my hotel in Chicago, staying 6 nights for a work conference"
+        },
+        {
+          "name": "messages",
+          "default": "the desk agent said to keep receipts for essentials and that the bag should arrive within 48 hours"
+        },
+        {
+          "name": "report",
+          "default": "yes, I filed a report at the arrivals baggage desk and got a reference number on a paper slip"
+        },
+        {
+          "name": "spent",
+          "default": "about 120 on a shirt, toiletries, and a charger, I kept the receipts"
+        },
+        {
+          "name": "tags",
+          "default": "I have the baggage tag sticker on my boarding pass and a small Bluetooth tracker inside the bag"
+        },
+        {
+          "name": "travel_date",
+          "default": "yesterday"
+        },
+        {
+          "name": "urgent",
+          "default": "clothes and toiletries for a conference starting tomorrow morning"
+        },
+        {
+          "name": "worries",
+          "default": "that the bag is lost for good and I will not be reimbursed for what I need to buy"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ff6dde0e6a92.json"
+    },
+    {
       "id": "opl_2f65345f210c",
       "slug": "low-fat-alternatives",
       "title": "Low Fat Alternatives",
@@ -1104,15 +1174,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f32b7526ffa1.json"
-    },
-    {
-      "id": "opl_bc18b8e6736c",
-      "slug": "make-ai-responses-sound-more-human-like",
-      "title": "Make AI responses sound more Human-like",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc18b8e6736c.json"
     }
   ]
 }
