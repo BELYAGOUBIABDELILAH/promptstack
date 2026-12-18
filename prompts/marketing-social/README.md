@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**306 prompts in this category**
+**307 prompts in this category**
 
 ## Table of Contents
 
@@ -210,6 +210,7 @@
 - [Photo emhanced](photo-emhanced.md)
 - [Photo shoot for branding](photo-shoot-for-branding.md)
 - [Photoreal Atlantic Puffin Colony on a Sea Cliff at Golden Hour](photoreal-atlantic-puffin-colony-on-a-sea-cliff-at-golden-ho.md)
+- [Photoreal Snow Leopard on a Himalayan Ridge Above the Clouds at Dawn](photoreal-snow-leopard-on-a-himalayan-ridge-above-the-clouds.md)
 - [Photoreal Underwater Kelp Forest with a Sea Otter Holding a Sea Urchin](photoreal-underwater-kelp-forest-with-a-sea-otter-holding-a-.md)
 - [Photoreal Yellow Kayak in a Bioluminescent Bay Under the Milky Way](photoreal-yellow-kayak-in-a-bioluminescent-bay-under-the-mil.md)
 - [Photorealistic Image Prompt for Fashion and Environment](photorealistic-image-prompt-for-fashion-and-environment.md)
