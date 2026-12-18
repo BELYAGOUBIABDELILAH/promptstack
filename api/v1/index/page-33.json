@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 33,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_ff51ef39935d",
+      "slug": "shabbat-times-fetcher",
+      "title": "Shabbat Times Fetcher",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ff51ef39935d.json"
+    },
     {
       "id": "opl_a24124bf633c",
       "slug": "shadcn-component-adapter-for-cursor",
@@ -1250,15 +1259,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_543d8a0ff40f.json"
-    },
-    {
-      "id": "opl_2034dd833392",
-      "slug": "spec-requirements-document-generator",
-      "title": "Spec Requirements Document Generator",
-      "category": "Sales & Business",
-      "folder": "sales-business",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2034dd833392.json"
     }
   ]
 }

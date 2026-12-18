@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 29,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_65b4aea74312",
+      "slug": "professional-photo-restoration-expert",
+      "title": "Professional photo restoration expert",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_65b4aea74312.json"
+    },
     {
       "id": "opl_439b3cbb4ff7",
       "slug": "professional-rates-researcher",
@@ -1169,20 +1178,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4bd7e617e524.json"
-    },
-    {
-      "id": "opl_07519eebf7ca",
-      "slug": "quant",
-      "title": "Quant",
-      "category": "Research & Analysis",
-      "folder": "research-analysis",
-      "variables": [
-        {
-          "name": "insert_current_date",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_07519eebf7ca.json"
     }
   ]
 }

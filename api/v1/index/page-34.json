@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 34,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_2034dd833392",
+      "slug": "spec-requirements-document-generator",
+      "title": "Spec Requirements Document Generator",
+      "category": "Sales & Business",
+      "folder": "sales-business",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2034dd833392.json"
+    },
     {
       "id": "opl_19c8e3d9d1ee",
       "slug": "spec-sheet-retrieval",
@@ -1113,15 +1122,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3ac441aafbcd.json"
-    },
-    {
-      "id": "opl_8d9a4a4b4f93",
-      "slug": "streamline-my-tech-stack",
-      "title": "Streamline My Tech Stack",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8d9a4a4b4f93.json"
     }
   ]
 }

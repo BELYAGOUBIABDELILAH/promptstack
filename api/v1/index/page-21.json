@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 21,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_57f19e7582c1",
+      "slug": "job-search-agent",
+      "title": "Job search agent",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_57f19e7582c1.json"
+    },
     {
       "id": "opl_e41bd6370d66",
       "slug": "job-search-context-development-tool",
@@ -1307,15 +1316,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aeae99af61c8.json"
-    },
-    {
-      "id": "opl_0b6feb539026",
-      "slug": "linkedin-comments",
-      "title": "LinkedIn comments",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0b6feb539026.json"
     }
   ]
 }

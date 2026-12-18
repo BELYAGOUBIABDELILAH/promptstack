@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 20,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_fd9b6ea823c4",
+      "slug": "integrate-with-enterprise-sso",
+      "title": "Integrate with Enterprise SSO",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fd9b6ea823c4.json"
+    },
     {
       "id": "opl_8ca678af8e71",
       "slug": "integrated-ai-system-with-shadow-deepseek-and-claude-models",
@@ -1060,15 +1069,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_76c64aaa7129.json"
-    },
-    {
-      "id": "opl_57f19e7582c1",
-      "slug": "job-search-agent",
-      "title": "Job search agent",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_57f19e7582c1.json"
     }
   ]
 }

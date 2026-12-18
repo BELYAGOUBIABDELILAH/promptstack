@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 30,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_07519eebf7ca",
+      "slug": "quant",
+      "title": "Quant",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [
+        {
+          "name": "insert_current_date",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_07519eebf7ca.json"
+    },
     {
       "id": "opl_1d35cee58a22",
       "slug": "quantitative-factor-research-engineer",
@@ -1063,15 +1077,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2cf7651e47d9.json"
-    },
-    {
-      "id": "opl_4b4ad848e15c",
-      "slug": "remove-dead-code",
-      "title": "Remove Dead Code",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4b4ad848e15c.json"
     }
   ]
 }

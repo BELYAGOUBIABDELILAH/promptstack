@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 31,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_4b4ad848e15c",
+      "slug": "remove-dead-code",
+      "title": "Remove Dead Code",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4b4ad848e15c.json"
+    },
     {
       "id": "opl_84c0e4105ea5",
       "slug": "removing-visual-noise-in-the-neural-network-s-response",
@@ -1322,15 +1331,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0fd0f9a2ee0.json"
-    },
-    {
-      "id": "opl_8c9d4f7d1149",
-      "slug": "santorini-summer-editorial-portrait",
-      "title": "Santorini Summer Editorial Portrait",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8c9d4f7d1149.json"
     }
   ]
 }

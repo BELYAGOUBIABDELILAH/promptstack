@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**307 prompts in this category**
+**308 prompts in this category**
 
 ## Table of Contents
 
@@ -131,6 +131,7 @@
 - [Graduate Information and Communication System Design](graduate-information-and-communication-system-design.md)
 - [Grocery Aisle (relatable, comedic-candid)](grocery-aisle-relatable-comedic-candid.md)
 - [Gym Mirror (UGC realism, no logos)](gym-mirror-ugc-realism-no-logos.md)
+- [Halloween Trick-or-Treat Night Plan Builder (YAML)](halloween-trick-or-treat-night-plan-builder-yaml.md)
 - [Hand made  site](hand-made-site.md)
 - [Hand-off](hand-off.md)
 - [Harry Potter / Marauder’s Map](harry-potter-marauder-s-map.md)

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 23,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_7f029d4cb708",
+      "slug": "make-ai-write-naturally",
+      "title": "Make AI write naturally",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7f029d4cb708.json"
+    },
     {
       "id": "opl_529aa447df01",
       "slug": "make-flowers-bloom-in-an-image",
@@ -1149,28 +1158,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_83a38185e2d9.json"
-    },
-    {
-      "id": "opl_8aa99afaea8d",
-      "slug": "micro-saas-vibecoder-architect",
-      "title": "Micro-SaaS \"Vibecoder\" Architect",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "Coding_Tool",
-          "default": "Cursor, v0, Lovable, Bolt.new, etc."
-        },
-        {
-          "name": "Problem_to_Solve",
-          "default": null
-        },
-        {
-          "name": "Target_User",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8aa99afaea8d.json"
     }
   ]
 }

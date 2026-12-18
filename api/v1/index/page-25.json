@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 25,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_a084a9602383",
+      "slug": "narcissistic-personality-disorder",
+      "title": "Narcissistic Personality Disorder",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a084a9602383.json"
+    },
     {
       "id": "opl_85bc45ae2d4f",
       "slug": "narrative-momentum-prediction-engine",
@@ -1140,15 +1149,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_127e1b9ff0ee.json"
-    },
-    {
-      "id": "opl_353976598f29",
-      "slug": "one-shot-copy-paste-version-with-proper-formatting",
-      "title": "One-Shot Copy-Paste Version with Proper Formatting",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_353976598f29.json"
     }
   ]
 }

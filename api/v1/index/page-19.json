@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 19,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_97da2db2ebd8",
+      "slug": "http-caching-taste",
+      "title": "HTTP Caching taste",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97da2db2ebd8.json"
+    },
     {
       "id": "opl_ed30a0f1509c",
       "slug": "http-status-code-advisor",
@@ -1212,15 +1221,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_548689249d70.json"
-    },
-    {
-      "id": "opl_fd9b6ea823c4",
-      "slug": "integrate-with-enterprise-sso",
-      "title": "Integrate with Enterprise SSO",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fd9b6ea823c4.json"
     }
   ]
 }

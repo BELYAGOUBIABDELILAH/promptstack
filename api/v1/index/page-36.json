@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 36,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_4822efb16b35",
+      "slug": "system-prompt-text-to-structured",
+      "title": "System Prompt Text To Structured",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4822efb16b35.json"
+    },
     {
       "id": "opl_494a16e3c4c3",
       "slug": "system-prompt-to-assistant-configuration",
@@ -994,15 +1003,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_909fcf10072a.json"
-    },
-    {
-      "id": "opl_890be12694b3",
-      "slug": "the-prd-mastermind",
-      "title": "The PRD Mastermind",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_890be12694b3.json"
     }
   ]
 }

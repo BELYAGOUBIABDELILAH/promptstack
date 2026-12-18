@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 22,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_0b6feb539026",
+      "slug": "linkedin-comments",
+      "title": "LinkedIn comments",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0b6feb539026.json"
+    },
     {
       "id": "opl_691e7df4fe53",
       "slug": "linkedin-ghostwriter",
@@ -1104,15 +1113,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bc18b8e6736c.json"
-    },
-    {
-      "id": "opl_7f029d4cb708",
-      "slug": "make-ai-write-naturally",
-      "title": "Make AI write naturally",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7f029d4cb708.json"
     }
   ]
 }

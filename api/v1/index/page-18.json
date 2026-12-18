@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-18T20:21:23.113Z",
+  "last_updated": "2026-12-18T21:21:28.268Z",
   "page": 18,
   "per_page": 100,
-  "total": 3927,
+  "total": 3928,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prompts": [
+    {
+      "id": "opl_468f8bfce7b3",
+      "slug": "hallucination-investigator",
+      "title": "Hallucination Investigator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_468f8bfce7b3.json"
+    },
     {
       "id": "opl_fa0f9d9f8c4f",
       "slug": "hallucination-vulnerability-prompt-checker",
@@ -1398,15 +1407,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6cee03287d0e.json"
-    },
-    {
-      "id": "opl_97da2db2ebd8",
-      "slug": "http-caching-taste",
-      "title": "HTTP Caching taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97da2db2ebd8.json"
     }
   ]
 }
