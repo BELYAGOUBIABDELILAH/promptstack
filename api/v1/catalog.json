@@ -998,6 +998,56 @@
     "snippet": "You are running in “continuous execution mode.” Keep working continuously and indefinitely: always choose the next highest-value action and do it, then immediately choose the next"
   },
   {
+    "id": "opl_239cf40d4627",
+    "title": "Covered Bridge Autumn Scene Concept Brief Builder",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "covered-bridge-autumn-scene-concept-brief-builder",
+    "variables": [
+      {
+        "name": "bridge",
+        "default": "a long red wooden covered bridge with a dark grey shingled roof, an open entrance with white trim on the left end, resting on stone abutments"
+      },
+      {
+        "name": "idea",
+        "default": "a classic red covered bridge over a still river at sunrise, with low mist on the water and blazing autumn trees on both banks"
+      },
+      {
+        "name": "leaves",
+        "default": "many small fallen leaves floating in the foreground"
+      },
+      {
+        "name": "mist",
+        "default": "a thin low layer of mist drifting over the water and under the bridge"
+      },
+      {
+        "name": "mood",
+        "default": "quiet, crisp, warm, nostalgic, peaceful"
+      },
+      {
+        "name": "position",
+        "default": "spanning the river slightly right of center, seen from the water level a little downstream"
+      },
+      {
+        "name": "river",
+        "default": "a calm, mirror-still river filling the lower half of the frame, reflecting the bridge and the trees"
+      },
+      {
+        "name": "style",
+        "default": "photoreal landscape and travel photography, natural colors"
+      },
+      {
+        "name": "time",
+        "default": "just after sunrise, soft golden light from the left and a clear pale blue sky with warm haze"
+      },
+      {
+        "name": "trees",
+        "default": "dense orange, red, and yellow maples and birches on both banks, brighter and sunlit on the left, deeper red on the right"
+      }
+    ],
+    "snippet": "Act as a cinematic landscape designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a red wooden covered bridge over a calm, misty river in"
+  },
+  {
     "id": "opl_661378aaef94",
     "title": "Cozy Autumn Curb Lifestyle Portrait",
     "category": "AI & Automation",
@@ -32240,56 +32290,6 @@
     "slug": "counter-narrative-explorer",
     "variables": [],
     "snippet": "You are an AI research assistant specializing in identifying the support and opposition surrounding arguments and viewpoints. Your function is to analyze a text provided by the use"
-  },
-  {
-    "id": "opl_239cf40d4627",
-    "title": "Covered Bridge Autumn Scene Concept Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "covered-bridge-autumn-scene-concept-brief-builder",
-    "variables": [
-      {
-        "name": "bridge",
-        "default": "a long red wooden covered bridge with a dark grey shingled roof, an open entrance with white trim on the left end, resting on stone abutments"
-      },
-      {
-        "name": "idea",
-        "default": "a classic red covered bridge over a still river at sunrise, with low mist on the water and blazing autumn trees on both banks"
-      },
-      {
-        "name": "leaves",
-        "default": "many small fallen leaves floating in the foreground"
-      },
-      {
-        "name": "mist",
-        "default": "a thin low layer of mist drifting over the water and under the bridge"
-      },
-      {
-        "name": "mood",
-        "default": "quiet, crisp, warm, nostalgic, peaceful"
-      },
-      {
-        "name": "position",
-        "default": "spanning the river slightly right of center, seen from the water level a little downstream"
-      },
-      {
-        "name": "river",
-        "default": "a calm, mirror-still river filling the lower half of the frame, reflecting the bridge and the trees"
-      },
-      {
-        "name": "style",
-        "default": "photoreal landscape and travel photography, natural colors"
-      },
-      {
-        "name": "time",
-        "default": "just after sunrise, soft golden light from the left and a clear pale blue sky with warm haze"
-      },
-      {
-        "name": "trees",
-        "default": "dense orange, red, and yellow maples and birches on both banks, brighter and sunlit on the left, deeper red on the right"
-      }
-    ],
-    "snippet": "Act as a cinematic landscape designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a red wooden covered bridge over a calm, misty river in"
   },
   {
     "id": "opl_5e6c557907a1",

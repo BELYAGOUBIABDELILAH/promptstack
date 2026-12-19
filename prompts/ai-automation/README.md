@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**256 prompts in this category**
+**257 prompts in this category**
 
 ## Table of Contents
 
@@ -70,6 +70,7 @@
 - [Comprehensive Guide to Gas-Fired Pool Heaters with Visuals](comprehensive-guide-to-gas-fired-pool-heaters-with-visuals.md)
 - [Conservatory Concept Design Brief Builder](conservatory-concept-design-brief-builder.md)
 - [Continuous Execution Mode AI](continuous-execution-mode-ai.md)
+- [Covered Bridge Autumn Scene Concept Brief Builder](covered-bridge-autumn-scene-concept-brief-builder.md)
 - [Cozy Autumn Curb Lifestyle Portrait](cozy-autumn-curb-lifestyle-portrait.md)
 - [Cozy Autumn Park Profile](cozy-autumn-park-profile.md)
 - [Cozy Autumn Pumpkin Patch Portrait](cozy-autumn-pumpkin-patch-portrait.md)
