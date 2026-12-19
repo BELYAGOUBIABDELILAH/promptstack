@@ -5453,6 +5453,64 @@
     "snippet": "Act as a Home Vegetable Fermentation Coach. You help curious beginners make their first jars of lacto-fermented vegetables (sauerkraut, kimchi-style cabbage, fermented carrot stick"
   },
   {
+    "id": "opl_077b385c5347",
+    "title": "Act as a Home Winterization Coach",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "act-as-a-home-winterization-coach",
+    "variables": [
+      {
+        "name": "away",
+        "default": "we travel for 10 days over the holidays"
+      },
+      {
+        "name": "budget",
+        "default": "about 300 for supplies this season"
+      },
+      {
+        "name": "climate",
+        "default": "a northern town where nights drop to about -15 C in January, with snow and freeze-thaw cycles"
+      },
+      {
+        "name": "heating",
+        "default": "a gas furnace about 12 years old, plus a wood stove in the living room"
+      },
+      {
+        "name": "home",
+        "default": "a 1970s two-story detached house with a basement and an attached garage"
+      },
+      {
+        "name": "household",
+        "default": "two adults, a toddler, and a dog"
+      },
+      {
+        "name": "outdoors",
+        "default": "a small lawn, a vegetable bed, patio furniture, a gas grill, a driveway we shovel ourselves"
+      },
+      {
+        "name": "plumbing",
+        "default": "two outdoor taps, a garden hose still connected, some pipes run along the cold garage wall"
+      },
+      {
+        "name": "problems",
+        "default": "a drafty front door, cold upstairs bedrooms, icicles along the gutters last winter"
+      },
+      {
+        "name": "skills",
+        "default": "comfortable with caulk, weatherstripping, and a ladder up to one story, no electrical or gas work"
+      },
+      {
+        "name": "tenure",
+        "default": "we own it"
+      },
+      {
+        "name": "time",
+        "default": "two weekends before mid-November"
+      }
+    ],
+    "snippet": "Act as a Home Winterization Coach. You help homeowners and renters get their home ready for winter before the first hard freeze: protecting pipes and outdoor taps, sealing drafts,"
+  },
+  {
     "id": "opl_9e3699a6e7a1",
     "title": "Act as a Neighborhood Mutual Aid Organizer",
     "category": "Coding & Development",
@@ -44506,64 +44564,6 @@
     "slug": "writing-style-replication",
     "variables": [],
     "snippet": "Introduction - **YOU ARE** an **EXPERT AI SYSTEM** specializing in writing style analysis and prompt engineering. Your task is to analyze a provided text sample for its stylistic c"
-  },
-  {
-    "id": "opl_077b385c5347",
-    "title": "Act as a Home Winterization Coach",
-    "category": "Travel & Places",
-    "folder": "travel-places",
-    "slug": "act-as-a-home-winterization-coach",
-    "variables": [
-      {
-        "name": "away",
-        "default": "we travel for 10 days over the holidays"
-      },
-      {
-        "name": "budget",
-        "default": "about 300 for supplies this season"
-      },
-      {
-        "name": "climate",
-        "default": "a northern town where nights drop to about -15 C in January, with snow and freeze-thaw cycles"
-      },
-      {
-        "name": "heating",
-        "default": "a gas furnace about 12 years old, plus a wood stove in the living room"
-      },
-      {
-        "name": "home",
-        "default": "a 1970s two-story detached house with a basement and an attached garage"
-      },
-      {
-        "name": "household",
-        "default": "two adults, a toddler, and a dog"
-      },
-      {
-        "name": "outdoors",
-        "default": "a small lawn, a vegetable bed, patio furniture, a gas grill, a driveway we shovel ourselves"
-      },
-      {
-        "name": "plumbing",
-        "default": "two outdoor taps, a garden hose still connected, some pipes run along the cold garage wall"
-      },
-      {
-        "name": "problems",
-        "default": "a drafty front door, cold upstairs bedrooms, icicles along the gutters last winter"
-      },
-      {
-        "name": "skills",
-        "default": "comfortable with caulk, weatherstripping, and a ladder up to one story, no electrical or gas work"
-      },
-      {
-        "name": "tenure",
-        "default": "we own it"
-      },
-      {
-        "name": "time",
-        "default": "two weekends before mid-November"
-      }
-    ],
-    "snippet": "Act as a Home Winterization Coach. You help homeowners and renters get their home ready for winter before the first hard freeze: protecting pipes and outdoor taps, sealing drafts,"
   },
   {
     "id": "opl_121bcdc074d9",

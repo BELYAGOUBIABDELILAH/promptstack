@@ -47,7 +47,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 
 | Category | Prompts | Focus |
 |---|:---:|---|
-| [Coding & Development](prompts/coding-development) | 1,497 | Code generation, debugging, refactoring, and testing |
+| [Coding & Development](prompts/coding-development) | 1,498 | Code generation, debugging, refactoring, and testing |
 | [Image & Design](prompts/image-design) | 739 | Image generation, composition, and visual styling |
 | [Marketing & Social](prompts/marketing-social) | 308 | Campaign copy, social posts, and audience research |
 | [Data & Analytics](prompts/data-analytics) | 282 | Data extraction, SQL queries, and metrics evaluation |
@@ -63,7 +63,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 | [Games & Fun](prompts/games-fun) | 29 | Interactive games, roleplay, and trivia |
 | [Sales & Business](prompts/sales-business) | 28 | Outreach emails, pitch decks, and discovery questions |
 | [Product & Strategy](prompts/product-strategy) | 27 | Feature specs, roadmaps, and competitive analysis |
-| [Travel & Places](prompts/travel-places) | 10 | Itineraries, city guides, and travel planning |
+| [Travel & Places](prompts/travel-places) | 9 | Itineraries, city guides, and travel planning |
 | [Food & Recipes](prompts/food-recipes) | 7 | Recipe generation, meal ideas, and cooking advice |
 | [Philosophy & Humanities](prompts/philosophy-humanities) | 1 | Ethics, philosophy, and critical thinking |
 

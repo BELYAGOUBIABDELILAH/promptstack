@@ -1,7 +1,7 @@
 # Act as a Home Winterization Coach
 
-**Category:** Travel & Places  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -50,4 +50,4 @@
 > Rules: tie every task to my climate, home, and skills; put damage and safety prevention before comfort; never tell me to work on gas lines, wiring, or the roof edge myself, climb ladders on ice, or use a flame to thaw pipes; give costs as ranges and say to check local prices; do not invent local codes, rebates, or insurance rules, and tell me to confirm them with official sources; plain language, short paragraphs, and tables where they help. End with the five things I should do this weekend, in order.
 
 ---
-[← Back to Travel & Places](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
