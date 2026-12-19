@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**263 prompts in this category**
+**264 prompts in this category**
 
 ## Table of Contents
 
@@ -97,6 +97,7 @@
 - [Dutch Windmill Canal at Sunrise (Image-to-Video Animation)](dutch-windmill-canal-at-sunrise-image-to-video-animation.md)
 - [Dutch Windmill Canal Scene Concept Brief Builder](dutch-windmill-canal-scene-concept-brief-builder.md)
 - [Editing improving texts](editing-improving-texts.md)
+- [Education](education.md)
 - [Eerie Broken Doll Portrait](eerie-broken-doll-portrait.md)
 - [Elocutionist](elocutionist.md)
 - [EMAIL SEQUENCE WITH STORYTELLING](email-sequence-with-storytelling.md)

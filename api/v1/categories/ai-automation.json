@@ -1,8 +1,8 @@
 {
   "folder": "ai-automation",
   "name": "AI & Automation",
-  "last_updated": "2026-12-19T16:21:31.076Z",
-  "total": 260,
+  "last_updated": "2026-12-19T17:21:43.461Z",
+  "total": 261,
   "prompts": [
     {
       "id": "opl_a0ea04a6dfe4",
@@ -1959,6 +1959,22 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c5338c34f12c.json"
+    },
+    {
+      "id": "opl_d83e0abe2fed",
+      "slug": "education",
+      "title": "Education",
+      "prompt": "---\nname: education\ndescription: To be extremely clear and efficient , i need bulletproof thinking \n---\n\n# Education \n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "provenance_status": "needs-review",
+      "lifecycle_status": "draft",
+      "source_ids": [
+        "src_53f5506dbe32"
+      ],
+      "revision": 1,
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d83e0abe2fed.json"
     },
     {
       "id": "opl_df4e6990c4b4",

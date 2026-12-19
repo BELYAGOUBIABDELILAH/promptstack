@@ -1,7 +1,7 @@
 # Education
 
-**Category:** Education & Learning  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** rabiubilyaminubako (prompts.chat)
 
 ## Prompt
 
@@ -20,4 +20,4 @@
 > - Step 2: ...
 
 ---
-[← Back to Education & Learning](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)
