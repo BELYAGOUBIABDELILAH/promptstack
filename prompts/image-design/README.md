@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**739 prompts in this category**
+**738 prompts in this category**
 
 ## Table of Contents
 
@@ -287,7 +287,6 @@
 - [Floating Cedar Teahouse on a Misty Mountain Lake (Morning Approach)](floating-cedar-teahouse-on-a-misty-mountain-lake-morning-approach.md)
 - [Floating City Island - Photoreal 4K Poster](floating-city-island-photoreal-4k-poster.md)
 - [Floating Market at Sunrise (Image-to-Video Animation)](floating-market-at-sunrise-image-to-video-animation.md)
-- [Floating Market at Sunrise Scene Concept Brief Builder](floating-market-at-sunrise-scene-concept-brief-builder.md)
 - [Floating Market Boats Laden with Tropical Fruit on a Misty Canal at Sunrise](floating-market-boats-laden-with-tropical-fruit-on-a-misty-canal-at-sunrise.md)
 - [Floating Teahouse Concept Design Brief Builder](floating-teahouse-concept-design-brief-builder.md)
 - [Florist](florist.md)

@@ -12079,6 +12079,56 @@
     "snippet": "${The fox}If you don't have photos yet, I can create a 10-second educational-style video concept showing a sequence of still photographs rapidly flipping through a stack, gradually"
   },
   {
+    "id": "opl_a2501e5cd2e5",
+    "title": "Floating Market at Sunrise Scene Concept Brief Builder",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "floating-market-at-sunrise-scene-concept-brief-builder",
+    "variables": [
+      {
+        "name": "boats",
+        "default": "five long, narrow wooden boats, each with one vendor, three in the foreground and two smaller ones further back, plus one tiny boat far away in the mist"
+      },
+      {
+        "name": "canal",
+        "default": "a calm brown-green canal running straight away from the camera into the distance"
+      },
+      {
+        "name": "cargo",
+        "default": "bananas, pineapples, green mangoes, limes, pomelos, coconuts, and pink dragon fruit piled high"
+      },
+      {
+        "name": "idea",
+        "default": "a quiet floating market at sunrise, with women vendors in conical straw hats paddling wooden boats full of fruit along a misty tropical canal"
+      },
+      {
+        "name": "left_bank",
+        "default": "a weathered wooden stilt house with a rusty corrugated tin roof and a balcony full of potted plants"
+      },
+      {
+        "name": "mood",
+        "default": "peaceful, warm, lively but unhurried, timeless"
+      },
+      {
+        "name": "style",
+        "default": "photoreal travel and documentary photography, natural colors"
+      },
+      {
+        "name": "time",
+        "default": "just after sunrise, soft golden backlight from the top right, warm haze"
+      },
+      {
+        "name": "trees",
+        "default": "tall coconut palms and dense tropical greenery on both banks, fading into the mist"
+      },
+      {
+        "name": "vendors",
+        "default": "women in conical straw hats and long-sleeve patterned shirts, holding wooden paddles"
+      }
+    ],
+    "snippet": "Act as a cinematic travel scene designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a floating market at sunrise: long wooden boats piled"
+  },
+  {
     "id": "opl_b7639cd2b0e2",
     "title": "Flutter App taste",
     "category": "Coding & Development",
@@ -33709,56 +33759,6 @@
       }
     ],
     "snippet": "Start from the step 2 image \"Floating Market Boats Laden with Tropical Fruit on a Misty Canal at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second"
-  },
-  {
-    "id": "opl_a2501e5cd2e5",
-    "title": "Floating Market at Sunrise Scene Concept Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "floating-market-at-sunrise-scene-concept-brief-builder",
-    "variables": [
-      {
-        "name": "boats",
-        "default": "five long, narrow wooden boats, each with one vendor, three in the foreground and two smaller ones further back, plus one tiny boat far away in the mist"
-      },
-      {
-        "name": "canal",
-        "default": "a calm brown-green canal running straight away from the camera into the distance"
-      },
-      {
-        "name": "cargo",
-        "default": "bananas, pineapples, green mangoes, limes, pomelos, coconuts, and pink dragon fruit piled high"
-      },
-      {
-        "name": "idea",
-        "default": "a quiet floating market at sunrise, with women vendors in conical straw hats paddling wooden boats full of fruit along a misty tropical canal"
-      },
-      {
-        "name": "left_bank",
-        "default": "a weathered wooden stilt house with a rusty corrugated tin roof and a balcony full of potted plants"
-      },
-      {
-        "name": "mood",
-        "default": "peaceful, warm, lively but unhurried, timeless"
-      },
-      {
-        "name": "style",
-        "default": "photoreal travel and documentary photography, natural colors"
-      },
-      {
-        "name": "time",
-        "default": "just after sunrise, soft golden backlight from the top right, warm haze"
-      },
-      {
-        "name": "trees",
-        "default": "tall coconut palms and dense tropical greenery on both banks, fading into the mist"
-      },
-      {
-        "name": "vendors",
-        "default": "women in conical straw hats and long-sleeve patterned shirts, holding wooden paddles"
-      }
-    ],
-    "snippet": "Act as a cinematic travel scene designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a floating market at sunrise: long wooden boats piled"
   },
   {
     "id": "opl_a6db18888704",

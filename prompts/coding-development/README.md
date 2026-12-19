@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1499 prompts in this category**
+**1500 prompts in this category**
 
 ## Table of Contents
 
@@ -580,6 +580,7 @@
 - [Flight Disruption Recovery Plan (JSON)](flight-disruption-recovery-plan-json.md)
 - [Flight Tracker Desktop Application](flight-tracker-desktop-application.md)
 - [Flipbook Photo Animation Video Concept](flipbook-photo-animation-video-concept.md)
+- [Floating Market at Sunrise Scene Concept Brief Builder](floating-market-at-sunrise-scene-concept-brief-builder.md)
 - [Flutter App taste](flutter-app-taste.md)
 - [Fonts And Accessibility](fonts-and-accessibility.md)
 - [Food Scout](food-scout.md)
