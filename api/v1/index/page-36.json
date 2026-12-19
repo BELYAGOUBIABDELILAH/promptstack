@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T10:21:40.199Z",
+  "last_updated": "2026-12-19T11:21:39.001Z",
   "page": 36,
   "per_page": 100,
-  "total": 3930,
+  "total": 3931,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_9e0f0890e366",
+      "slug": "system-prompt-parameter-calculator",
+      "title": "System Prompt Parameter Calculator",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9e0f0890e366.json"
+    },
     {
       "id": "opl_fd6b0bb459ff",
       "slug": "system-prompt-remixer",
@@ -994,15 +1003,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bb45908fd6ee.json"
-    },
-    {
-      "id": "opl_ec998a24493b",
-      "slug": "the-paradoxical-soundscape-ancient-acoustic-mysteries-video-exploration",
-      "title": "The Paradoxical Soundscape: Ancient Acoustic Mysteries Video Exploration",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ec998a24493b.json"
     }
   ]
 }

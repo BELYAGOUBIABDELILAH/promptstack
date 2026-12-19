@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-19T10:21:40.199Z",
+  "last_updated": "2026-12-19T11:21:39.001Z",
   "page": 18,
   "per_page": 100,
-  "total": 3930,
+  "total": 3931,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
@@ -211,6 +211,68 @@
       "folder": "health-wellness",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b4165b440a5d.json"
+    },
+    {
+      "id": "opl_0b63c391a92f",
+      "slug": "health-insurance-open-enrollment-plan-comparison-json",
+      "title": "Health Insurance Open Enrollment Plan Comparison (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "accounts",
+          "default": "no HSA yet, I used a flexible spending account two years ago"
+        },
+        {
+          "name": "budget",
+          "default": "we can afford up to 4000 a year in premiums plus care, and have about 3000 in savings for emergencies"
+        },
+        {
+          "name": "care",
+          "default": "about 6 doctor visits, 2 specialist visits for my partner's asthma, child checkups, one planned minor outpatient procedure for me"
+        },
+        {
+          "name": "current",
+          "default": "we are on Plan A now and like our doctors"
+        },
+        {
+          "name": "doctors",
+          "default": "our family doctor, a pediatrician, my partner's lung specialist"
+        },
+        {
+          "name": "other",
+          "default": "my partner's employer also offers coverage, details not checked yet"
+        },
+        {
+          "name": "people",
+          "default": "me, my partner, and our 4-year-old"
+        },
+        {
+          "name": "plans",
+          "default": "Plan A: PPO, 180 per month, 1000 deductible, 20% coinsurance, 5000 out-of-pocket max. Plan B: high-deductible plan with HSA, 70 per month, 3200 deductible, 10% coinsurance, 6500 out-of-pocket max, employer adds 750 to the HSA"
+        },
+        {
+          "name": "prescriptions",
+          "default": "one asthma inhaler monthly, one generic daily pill for me"
+        },
+        {
+          "name": "region",
+          "default": "United States"
+        },
+        {
+          "name": "risk",
+          "default": "we prefer predictable costs over the lowest premium"
+        },
+        {
+          "name": "window",
+          "default": "open enrollment closes in about three weeks"
+        },
+        {
+          "name": "worries",
+          "default": "choosing the cheaper plan and then getting a big bill"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0b63c391a92f.json"
     },
     {
       "id": "opl_5c4a2b100170",
@@ -1398,15 +1460,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c1496125634c.json"
-    },
-    {
-      "id": "opl_6cee03287d0e",
-      "slug": "http-cache-header-reviewer",
-      "title": "HTTP Cache Header Reviewer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6cee03287d0e.json"
     }
   ]
 }

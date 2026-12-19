@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T10:21:40.199Z",
+  "last_updated": "2026-12-19T11:21:39.001Z",
   "page": 38,
   "per_page": 100,
-  "total": 3930,
+  "total": 3931,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_2a80714ac3cb",
+      "slug": "ultimate-inpainting-reference-prompt",
+      "title": "Ultimate Inpainting / Reference Prompt",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2a80714ac3cb.json"
+    },
     {
       "id": "opl_ffb4f5d51ebf",
       "slug": "ultimate-seedance-2-0-prompt-engineering",
@@ -1248,36 +1257,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5d16ad8fc029.json"
-    },
-    {
-      "id": "opl_53b13812d2f0",
-      "slug": "viral-tiktok-gl-hwein-recipe-in-five-languages",
-      "title": "Viral TikTok Glühwein Recipe in Five Languages",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "de",
-          "default": null
-        },
-        {
-          "name": "en",
-          "default": null
-        },
-        {
-          "name": "es",
-          "default": null
-        },
-        {
-          "name": "fr",
-          "default": null
-        },
-        {
-          "name": "it",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_53b13812d2f0.json"
     }
   ]
 }

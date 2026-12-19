@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T10:21:40.199Z",
+  "last_updated": "2026-12-19T11:21:39.001Z",
   "page": 19,
   "per_page": 100,
-  "total": 3930,
+  "total": 3931,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_6cee03287d0e",
+      "slug": "http-cache-header-reviewer",
+      "title": "HTTP Cache Header Reviewer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6cee03287d0e.json"
+    },
     {
       "id": "opl_97da2db2ebd8",
       "slug": "http-caching-taste",
@@ -1167,60 +1176,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_07ae135f958f.json"
-    },
-    {
-      "id": "opl_548689249d70",
-      "slug": "insurance-claim-document-checklist-builder-json",
-      "title": "Insurance Claim Document Checklist Builder (JSON)",
-      "category": "Health & Wellness",
-      "folder": "health-wellness",
-      "variables": [
-        {
-          "name": "claim_type",
-          "default": "home"
-        },
-        {
-          "name": "concerns",
-          "default": "that the old hose counts as wear and tear, and that I already threw away the swollen skirting boards"
-        },
-        {
-          "name": "currency",
-          "default": "EUR"
-        },
-        {
-          "name": "date_of_loss",
-          "default": "2026-11-03"
-        },
-        {
-          "name": "estimated_loss",
-          "default": "about 6500 EUR for floor and cabinets, neighbor estimate unknown"
-        },
-        {
-          "name": "have",
-          "default": "photos taken the same evening, the plumber's invoice for the emergency repair, the broken hose kept in a bag"
-        },
-        {
-          "name": "people",
-          "default": "downstairs neighbor (tenant) and their landlord; our own landlord is not involved because we own the flat"
-        },
-        {
-          "name": "policy",
-          "default": "contents and buildings policy with a 250 EUR excess, I think it covers sudden water damage, not sure about the neighbor's damage"
-        },
-        {
-          "name": "region",
-          "default": "Netherlands"
-        },
-        {
-          "name": "reported",
-          "default": "called the insurer hotline on 4 November, got claim reference HC-123456, no adjuster visit yet"
-        },
-        {
-          "name": "what_happened",
-          "default": "a washing machine hose burst on 3 November while we were out; water soaked the kitchen floor, the lower cabinets, and leaked into the downstairs neighbor's ceiling"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_548689249d70.json"
     }
   ]
 }

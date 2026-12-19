@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T10:21:40.199Z",
+  "last_updated": "2026-12-19T11:21:39.001Z",
   "page": 28,
   "per_page": 100,
-  "total": 3930,
+  "total": 3931,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_4656768fe78d",
+      "slug": "plain-english-security-concept-explainer",
+      "title": "Plain-English Security Concept Explainer",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4656768fe78d.json"
+    },
     {
       "id": "opl_39f738036191",
       "slug": "plaintalk-style-guide",
@@ -1373,28 +1382,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_524e2f608c11.json"
-    },
-    {
-      "id": "opl_f956cf28b407",
-      "slug": "professional-networking-language-for-career-fairs",
-      "title": "Professional Networking Language for Career Fairs",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [
-        {
-          "name": "industry",
-          "default": null
-        },
-        {
-          "name": "questions",
-          "default": null
-        },
-        {
-          "name": "skills",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f956cf28b407.json"
     }
   ]
 }

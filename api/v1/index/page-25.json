@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T10:21:40.199Z",
+  "last_updated": "2026-12-19T11:21:39.001Z",
   "page": 25,
   "per_page": 100,
-  "total": 3930,
+  "total": 3931,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_dc08e8e310f1",
+      "slug": "nanobanana-try-clothing",
+      "title": "nanobanana try clothing",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dc08e8e310f1.json"
+    },
     {
       "id": "opl_40edc16be67f",
       "slug": "narcissistic-emotional-abuse-gaslighting-identifier",
@@ -1135,20 +1144,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f92d547605fb.json"
-    },
-    {
-      "id": "opl_fa2fc0723ba8",
-      "slug": "one-click-design-mockup-creator",
-      "title": "One-Click Design Mockup Creator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "category",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fa2fc0723ba8.json"
     }
   ]
 }

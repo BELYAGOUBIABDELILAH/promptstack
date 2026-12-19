@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**261 prompts in this category**
+**262 prompts in this category**
 
 ## Table of Contents
 
@@ -122,6 +122,7 @@
 - [GRAPHICS](graphics.md)
 - [Halloween Cat Squad Dance Party (Vertical Video)](halloween-cat-squad-dance-party-vertical-video.md)
 - [Hand-Embroidered Hoop Art of a Wildflower Beekeeping Meadow](hand-embroidered-hoop-art-of-a-wildflower-beekeeping-meadow.md)
+- [Health Insurance Open Enrollment Plan Comparison (JSON)](health-insurance-open-enrollment-plan-comparison-json.md)
 - [Home Inspection Report Repair and Negotiation Plan (JSON)](home-inspection-report-repair-and-negotiation-plan-json.md)
 - [How To AI This?](how-to-ai-this.md)
 - [Human-Like Creative Writing Challenge](human-like-creative-writing-challenge.md)

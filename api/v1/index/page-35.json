@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-19T10:21:40.199Z",
+  "last_updated": "2026-12-19T11:21:39.001Z",
   "page": 35,
   "per_page": 100,
-  "total": 3930,
+  "total": 3931,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_28ff4ab5df1e",
+      "slug": "strategy-consultant-28ff4a",
+      "title": "Strategy Consultant",
+      "category": "Research & Analysis",
+      "folder": "research-analysis",
+      "variables": [
+        {
+          "name": "industry",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_28ff4ab5df1e.json"
+    },
     {
       "id": "opl_8c84c481de67",
       "slug": "streaks-mobile-app-development-prompt",
@@ -1147,15 +1161,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f12c40bd0cf1.json"
-    },
-    {
-      "id": "opl_9e0f0890e366",
-      "slug": "system-prompt-parameter-calculator",
-      "title": "System Prompt Parameter Calculator",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9e0f0890e366.json"
     }
   ]
 }

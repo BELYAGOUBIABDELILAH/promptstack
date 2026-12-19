@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T10:21:40.199Z",
+  "last_updated": "2026-12-19T11:21:39.001Z",
   "page": 21,
   "per_page": 100,
-  "total": 3930,
+  "total": 3931,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_76c64aaa7129",
+      "slug": "job-posting-snapshot-preservation-engine",
+      "title": "Job Posting Snapshot & Preservation Engine",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_76c64aaa7129.json"
+    },
     {
       "id": "opl_57f19e7582c1",
       "slug": "job-search-agent",
@@ -1286,36 +1295,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_77036f272f47.json"
-    },
-    {
-      "id": "opl_aeae99af61c8",
-      "slug": "linkedin-about-section-writer-3-professional-styles",
-      "title": "LinkedIn \"About\" Section Writer — 3 Professional Styles",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "achievements",
-          "default": "Metrics, projects, or things you are proud of"
-        },
-        {
-          "name": "experience",
-          "default": "Years of experience and key focus areas"
-        },
-        {
-          "name": "goal",
-          "default": "e.g., attract international recruiters, find remote work"
-        },
-        {
-          "name": "role",
-          "default": "Your current job title"
-        },
-        {
-          "name": "skills",
-          "default": "Languages, tools, frameworks"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aeae99af61c8.json"
     }
   ]
 }

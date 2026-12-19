@@ -1,12 +1,42 @@
 {
-  "last_updated": "2026-12-19T10:21:40.199Z",
+  "last_updated": "2026-12-19T11:21:39.001Z",
   "page": 39,
   "per_page": 100,
-  "total": 3930,
+  "total": 3931,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_53b13812d2f0",
+      "slug": "viral-tiktok-gl-hwein-recipe-in-five-languages",
+      "title": "Viral TikTok Glühwein Recipe in Five Languages",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "de",
+          "default": null
+        },
+        {
+          "name": "en",
+          "default": null
+        },
+        {
+          "name": "es",
+          "default": null
+        },
+        {
+          "name": "fr",
+          "default": null
+        },
+        {
+          "name": "it",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_53b13812d2f0.json"
+    },
     {
       "id": "opl_a132dd1d874c",
       "slug": "viral-video-analyzer-for-tiktok-and-xiaohongshu",
@@ -1193,15 +1223,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a1cce478a1c7.json"
-    },
-    {
-      "id": "opl_24e5d2894a53",
-      "slug": "xcode-mcp-for-pi-agent",
-      "title": "xcode-mcp (for pi agent)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_24e5d2894a53.json"
     }
   ]
 }

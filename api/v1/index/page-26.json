@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-19T10:21:40.199Z",
+  "last_updated": "2026-12-19T11:21:39.001Z",
   "page": 26,
   "per_page": 100,
-  "total": 3930,
+  "total": 3931,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_fa2fc0723ba8",
+      "slug": "one-click-design-mockup-creator",
+      "title": "One-Click Design Mockup Creator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "category",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fa2fc0723ba8.json"
+    },
     {
       "id": "opl_127e1b9ff0ee",
       "slug": "one-man-construction-hyperlapse-building-a-data-center-from-bare-ground-locked-off-video",
@@ -1068,15 +1082,6 @@
       "folder": "documentation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c89eebb7ee14.json"
-    },
-    {
-      "id": "opl_437dc64450a5",
-      "slug": "personal-agenda-drafter",
-      "title": "Personal Agenda Drafter",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_437dc64450a5.json"
     }
   ]
 }

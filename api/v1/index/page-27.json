@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T10:21:40.199Z",
+  "last_updated": "2026-12-19T11:21:39.001Z",
   "page": 27,
   "per_page": 100,
-  "total": 3930,
+  "total": 3931,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_437dc64450a5",
+      "slug": "personal-agenda-drafter",
+      "title": "Personal Agenda Drafter",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_437dc64450a5.json"
+    },
     {
       "id": "opl_1a74aa37e8ac",
       "slug": "personal-assistant-for-zone-of-excellence-management",
@@ -1154,15 +1163,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f233ec2783d.json"
-    },
-    {
-      "id": "opl_4656768fe78d",
-      "slug": "plain-english-security-concept-explainer",
-      "title": "Plain-English Security Concept Explainer",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4656768fe78d.json"
     }
   ]
 }
