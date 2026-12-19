@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**259 prompts in this category**
+**260 prompts in this category**
 
 ## Table of Contents
 
@@ -129,6 +129,7 @@
 - [Idea Generation](idea-generation.md)
 - [Idea Validation and Scoring Market Research Prompt](idea-validation-and-scoring-market-research-prompt.md)
 - [Information Gathering Prompt](information-gathering-prompt.md)
+- [Ink-Burst Fox Spirit Transformation: Painted 2.5D Animation (15s Video)](ink-burst-fox-spirit-transformation-painted-2-5d-animation-1.md)
 - [Instagram UI Torn Paper Reveal](instagram-ui-torn-paper-reveal.md)
 - [Isometric Cutaway of a Cozy Potion Shop with a Sleeping Black Cat](isometric-cutaway-of-a-cozy-potion-shop-with-a-sleeping-blac.md)
 - [Japan](japan.md)
