@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T03:21:13.585Z",
+  "last_updated": "2026-12-19T04:21:14.381Z",
   "page": 38,
   "per_page": 100,
-  "total": 3929,
+  "total": 3930,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_ffb4f5d51ebf",
+      "slug": "ultimate-seedance-2-0-prompt-engineering",
+      "title": "Ultimate Seedance 2.0 Prompt Engineering",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ffb4f5d51ebf.json"
+    },
     {
       "id": "opl_127df6b61ca5",
       "slug": "ultimate-stake-us-dice-strategy-builder-all-risk-levels-bankrolls",
@@ -1269,24 +1278,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_53b13812d2f0.json"
-    },
-    {
-      "id": "opl_a132dd1d874c",
-      "slug": "viral-video-analyzer-for-tiktok-and-xiaohongshu",
-      "title": "Viral Video Analyzer for TikTok and Xiaohongshu",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "platform",
-          "default": "TikTok"
-        },
-        {
-          "name": "videoType",
-          "default": "all"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a132dd1d874c.json"
     }
   ]
 }

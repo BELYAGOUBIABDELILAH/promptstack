@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-19T03:21:13.585Z",
+  "last_updated": "2026-12-19T04:21:14.381Z",
   "page": 39,
   "per_page": 100,
-  "total": 3929,
+  "total": 3930,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_a132dd1d874c",
+      "slug": "viral-video-analyzer-for-tiktok-and-xiaohongshu",
+      "title": "Viral Video Analyzer for TikTok and Xiaohongshu",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "platform",
+          "default": "TikTok"
+        },
+        {
+          "name": "videoType",
+          "default": "all"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a132dd1d874c.json"
+    },
     {
       "id": "opl_1f85160fefdc",
       "slug": "viral-youtube-shorts-prompt-optimizer",
@@ -1184,28 +1202,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_24e5d2894a53.json"
-    },
-    {
-      "id": "opl_8b281dd5fa0d",
-      "slug": "xiaomi-company-self-service-management-system-frontend-devel",
-      "title": "Xiaomi Company Self-Service Management System Frontend Development",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "apiEndpoint",
-          "default": null
-        },
-        {
-          "name": "designFramework",
-          "default": "Bootstrap"
-        },
-        {
-          "name": "themeColor",
-          "default": "#FF6700"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8b281dd5fa0d.json"
     }
   ]
 }

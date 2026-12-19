@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1494 prompts in this category**
+**1495 prompts in this category**
 
 ## Table of Contents
 
@@ -1215,6 +1215,7 @@
 - [shadcn Component Adapter for Cursor](shadcn-component-adapter-for-cursor.md)
 - [Shakespearean Document Generator](shakespearean-document-generator.md)
 - [Shakespearean Text Generator](shakespearean-text-generator.md)
+- [Shared Expense Bill Splitter and Settle-Up Planner](shared-expense-bill-splitter-and-settle-up-planner.md)
 - [Shell Script Agent Role](shell-script-agent-role.md)
 - [Shell Script Safety Reviewer](shell-script-safety-reviewer.md)
 - [Shell Scripting taste](shell-scripting-taste.md)

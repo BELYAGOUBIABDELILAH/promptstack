@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T03:21:13.585Z",
+  "last_updated": "2026-12-19T04:21:14.381Z",
   "page": 34,
   "per_page": 100,
-  "total": 3929,
+  "total": 3930,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_0735f852139e",
+      "slug": "speaker-tone-analyser",
+      "title": "Speaker Tone Analyser",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0735f852139e.json"
+    },
     {
       "id": "opl_543d8a0ff40f",
       "slug": "spec-interview",
@@ -1105,28 +1114,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_28ff4ab5df1e.json"
-    },
-    {
-      "id": "opl_8c84c481de67",
-      "slug": "streaks-mobile-app-development-prompt",
-      "title": "Streaks Mobile App Development Prompt",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "appName",
-          "default": "Streaks"
-        },
-        {
-          "name": "featureList",
-          "default": null
-        },
-        {
-          "name": "platform",
-          "default": "iOS/Android"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8c84c481de67.json"
     }
   ]
 }
