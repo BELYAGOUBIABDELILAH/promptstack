@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**257 prompts in this category**
+**258 prompts in this category**
 
 ## Table of Contents
 
@@ -192,6 +192,7 @@
 - [Real-Time Screen Translation Assistant](real-time-screen-translation-assistant.md)
 - [Realistic Amateur Phone Photo with WhatsApp Chat](realistic-amateur-phone-photo-with-whatsapp-chat.md)
 - [Realistic Mirror-Selfie Image Prompt](realistic-mirror-selfie-image-prompt.md)
+- [Red Covered Bridge Over a Misty River in Peak Autumn Foliage](red-covered-bridge-over-a-misty-river-in-peak-autumn-foliage.md)
 - [Relationship Coach](relationship-coach.md)
 - [Rental Apartment Viewing Scorecard and Comparison (JSON)](rental-apartment-viewing-scorecard-and-comparison-json.md)
 - [Rental Lease Clause Review for Tenants (JSON)](rental-lease-clause-review-for-tenants-json.md)

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**741 prompts in this category**
+**740 prompts in this category**
 
 ## Table of Contents
 
@@ -586,7 +586,6 @@
 - [Red Alpine Cable Car at Winter Sunrise (Image-to-Video Animation)](red-alpine-cable-car-at-winter-sunrise-image-to-video-animation.md)
 - [Red Canoe at a Wooden Dock on a Misty Alpine Lake at Autumn Sunrise](red-canoe-at-a-wooden-dock-on-a-misty-alpine-lake-at-autumn-sunrise.md)
 - [Red Covered Bridge in Autumn Mist (Image-to-Video Animation)](red-covered-bridge-in-autumn-mist-image-to-video-animation.md)
-- [Red Covered Bridge Over a Misty River in Peak Autumn Foliage](red-covered-bridge-over-a-misty-river-in-peak-autumn-foliage.md)
 - [Red Dead Redemption 2 - Double Exposure Effect](red-dead-redemption-2-double-exposure-effect.md)
 - [Rephraser with Obfuscation](rephraser-with-obfuscation.md)
 - [Retro Teal Food Truck at a Riverside Night Market (Rear Right View)](retro-teal-food-truck-at-a-riverside-night-market-rear-right-view.md)
