@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T11:21:39.001Z",
+  "last_updated": "2026-12-19T12:21:30.616Z",
   "page": 25,
   "per_page": 100,
-  "total": 3931,
+  "total": 3932,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_a2e3faf6b462",
+      "slug": "nano-banana-pro-prompt-generator-instruction-outputs-json-bl",
+      "title": "Nano Banana Pro Prompt Generator Instruction (Outputs JSON blocks like these)",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a2e3faf6b462.json"
+    },
     {
       "id": "opl_dc08e8e310f1",
       "slug": "nanobanana-try-clothing",
@@ -1090,60 +1099,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6ae260dd8932.json"
-    },
-    {
-      "id": "opl_f92d547605fb",
-      "slug": "on-call-runbook-scaffold-generator-yaml",
-      "title": "On-Call Runbook Scaffold Generator (YAML)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "architecture",
-          "default": "stateless Node.js service on Kubernetes, 6 pods, PostgreSQL primary with one replica, Redis cache, calls an external payment provider"
-        },
-        {
-          "name": "comms",
-          "default": "#inc-checkout Slack channel, customer support lead, public status page"
-        },
-        {
-          "name": "contacts",
-          "default": "primary on-call (payments team), secondary on-call, payments team lead, database on-call from platform team, payment provider support line"
-        },
-        {
-          "name": "deploy",
-          "default": "Argo CD sync from main, roughly 10 deploys a week, feature flags in LaunchDarkly"
-        },
-        {
-          "name": "gaps",
-          "default": "no alert on certificate expiry yet, replica lag is not graphed"
-        },
-        {
-          "name": "incidents",
-          "default": "payment provider timeouts, database connection pool exhaustion, bad deploys, Redis eviction storms, certificate expiry"
-        },
-        {
-          "name": "purpose",
-          "default": "handles cart checkout and payment authorization for the web shop and mobile app"
-        },
-        {
-          "name": "service",
-          "default": "checkout-api"
-        },
-        {
-          "name": "slo",
-          "default": "about 40 requests per second at peak, 99.9 percent availability and p95 latency under 400 ms"
-        },
-        {
-          "name": "timezone",
-          "default": "Europe/Berlin, 24x7 on-call, weekly rotation"
-        },
-        {
-          "name": "tools",
-          "default": "Grafana dashboard 'Checkout Overview', Loki logs, PagerDuty, Argo CD for deploys, status page on Statuspage"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f92d547605fb.json"
     }
   ]
 }

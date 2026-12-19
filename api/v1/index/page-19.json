@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T11:21:39.001Z",
+  "last_updated": "2026-12-19T12:21:30.616Z",
   "page": 19,
   "per_page": 100,
-  "total": 3931,
+  "total": 3932,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_c1496125634c",
+      "slug": "http-benchmarking-tool-cli",
+      "title": "HTTP Benchmarking Tool CLI",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c1496125634c.json"
+    },
     {
       "id": "opl_6cee03287d0e",
       "slug": "http-cache-header-reviewer",
@@ -1167,15 +1176,6 @@
       "folder": "product-strategy",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6598a1c89459.json"
-    },
-    {
-      "id": "opl_07ae135f958f",
-      "slug": "instructor-in-a-school",
-      "title": "Instructor in a School",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_07ae135f958f.json"
     }
   ]
 }

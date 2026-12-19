@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T11:21:39.001Z",
+  "last_updated": "2026-12-19T12:21:30.616Z",
   "page": 20,
   "per_page": 100,
-  "total": 3931,
+  "total": 3932,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_07ae135f958f",
+      "slug": "instructor-in-a-school",
+      "title": "Instructor in a School",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_07ae135f958f.json"
+    },
     {
       "id": "opl_548689249d70",
       "slug": "insurance-claim-document-checklist-builder-json",
@@ -1105,15 +1114,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_292ae9d383ef.json"
-    },
-    {
-      "id": "opl_9b0e7af3e77b",
-      "slug": "job-post-decoder",
-      "title": "Job Post Decoder",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9b0e7af3e77b.json"
     }
   ]
 }

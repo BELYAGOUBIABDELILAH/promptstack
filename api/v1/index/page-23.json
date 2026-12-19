@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T11:21:39.001Z",
+  "last_updated": "2026-12-19T12:21:30.616Z",
   "page": 23,
   "per_page": 100,
-  "total": 3931,
+  "total": 3932,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_928127979184",
+      "slug": "magician",
+      "title": "Magician",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_928127979184.json"
+    },
     {
       "id": "opl_f32b7526ffa1",
       "slug": "maintenance-prompt-for-design-system",
@@ -1153,20 +1162,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_20531de07f76.json"
-    },
-    {
-      "id": "opl_e90842a7ac06",
-      "slug": "meta-prompt-engineer",
-      "title": "Meta-Prompt Engineer",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "goal",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e90842a7ac06.json"
     }
   ]
 }

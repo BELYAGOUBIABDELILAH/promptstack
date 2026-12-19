@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T11:21:39.001Z",
+  "last_updated": "2026-12-19T12:21:30.616Z",
   "page": 36,
   "per_page": 100,
-  "total": 3931,
+  "total": 3932,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_f12c40bd0cf1",
+      "slug": "system-prompt-network-developer",
+      "title": "System Prompt Network Developer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f12c40bd0cf1.json"
+    },
     {
       "id": "opl_9e0f0890e366",
       "slug": "system-prompt-parameter-calculator",
@@ -994,15 +1003,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7ecf558fa4b7.json"
-    },
-    {
-      "id": "opl_bb45908fd6ee",
-      "slug": "the-mystery-of-easter-island-who-built-the-giant-moai-statue",
-      "title": "The Mystery of Easter Island | Who Built the Giant Moai Statues? In the middle of the Pacific Ocean lies a tiny island filled with hundreds of giant stone statues.",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bb45908fd6ee.json"
     }
   ]
 }

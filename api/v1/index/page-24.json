@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-19T11:21:39.001Z",
+  "last_updated": "2026-12-19T12:21:30.616Z",
   "page": 24,
   "per_page": 100,
-  "total": 3931,
+  "total": 3932,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_e90842a7ac06",
+      "slug": "meta-prompt-engineer",
+      "title": "Meta-Prompt Engineer",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "goal",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e90842a7ac06.json"
+    },
     {
       "id": "opl_06546ae8e59b",
       "slug": "mezzotint-engraving-of-a-moonlit-wheat-field-at-harvest-time",
@@ -1071,15 +1085,6 @@
       "folder": "documentation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_92bd40007621.json"
-    },
-    {
-      "id": "opl_a2e3faf6b462",
-      "slug": "nano-banana-pro-prompt-generator-instruction-outputs-json-bl",
-      "title": "Nano Banana Pro Prompt Generator Instruction (Outputs JSON blocks like these)",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a2e3faf6b462.json"
     }
   ]
 }

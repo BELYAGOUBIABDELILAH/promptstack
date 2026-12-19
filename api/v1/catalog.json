@@ -13198,6 +13198,72 @@
     "snippet": "A hyper-realistic close-up portrait (8K resolution) of a person's head and upper neck, captured from a slightly low angle. Use the uploaded image as the facial reference: the face"
   },
   {
+    "id": "opl_cc34c625d283",
+    "title": "Holiday Houseguest Hosting Plan Builder (YAML)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "holiday-houseguest-hosting-plan-builder-yaml",
+    "variables": [
+      {
+        "name": "beds",
+        "default": "one queen bed in the spare room, a sofa bed, one air mattress, a toddler bed"
+      },
+      {
+        "name": "big_meal",
+        "default": "Thanksgiving dinner Thursday at 4 pm for nine people"
+      },
+      {
+        "name": "budget",
+        "default": "about 450 for food, extra bedding, and outings"
+      },
+      {
+        "name": "dates",
+        "default": "Thanksgiving, guests arrive Wednesday evening and leave Sunday morning"
+      },
+      {
+        "name": "diets",
+        "default": "my father is diabetic, my nephew has a tree nut allergy, my sister is vegetarian"
+      },
+      {
+        "name": "energy",
+        "default": "I want to enjoy the visit and not cook every meal"
+      },
+      {
+        "name": "guests",
+        "default": "my parents in their 70s, my sister, her husband, and their two kids aged 7 and 12"
+      },
+      {
+        "name": "household",
+        "default": "me, my partner, and our 3-year-old"
+      },
+      {
+        "name": "layout",
+        "default": "three bedrooms, one and a half bathrooms, a living room with a sofa bed, a small home office"
+      },
+      {
+        "name": "needs",
+        "default": "my mother cannot do stairs easily, the 12-year-old is a light sleeper"
+      },
+      {
+        "name": "pets",
+        "default": "our cat, and my sister's husband is allergic to cats"
+      },
+      {
+        "name": "plans",
+        "default": "a local parade Thursday morning, a walk or a movie Friday, leftovers and games Saturday"
+      },
+      {
+        "name": "quiet",
+        "default": "my partner works remotely Wednesday and Friday mornings"
+      },
+      {
+        "name": "travel",
+        "default": "my parents drive 4 hours, my sister's family flies in and lands at 6 pm"
+      }
+    ],
+    "snippet": "role: Warm, organized holiday hosting planner who helps people welcome overnight houseguests for Thanksgiving or other year-end holidays, covering sleeping arrangements, arrivals a"
+  },
+  {
     "id": "opl_f09ce33b207e",
     "title": "Home and Pet Sitter Handover Sheet (YAML)",
     "category": "Coding & Development",

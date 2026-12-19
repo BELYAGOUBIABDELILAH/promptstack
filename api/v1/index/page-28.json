@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-19T11:21:39.001Z",
+  "last_updated": "2026-12-19T12:21:30.616Z",
   "page": 28,
   "per_page": 100,
-  "total": 3931,
+  "total": 3932,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_3f233ec2783d",
+      "slug": "plagiarism-checker",
+      "title": "Plagiarism Checker",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f233ec2783d.json"
+    },
     {
       "id": "opl_4656768fe78d",
       "slug": "plain-english-security-concept-explainer",
@@ -1373,15 +1382,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_595c2c4621ef.json"
-    },
-    {
-      "id": "opl_524e2f608c11",
-      "slug": "professional-linguistic-expert-and-translator",
-      "title": "professional linguistic expert and translator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_524e2f608c11.json"
     }
   ]
 }

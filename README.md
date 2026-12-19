@@ -4,7 +4,7 @@
 
 **A collection of reusable AI prompts organized by category, with a free static JSON API.**
 
-[![Prompts](https://img.shields.io/badge/prompts-3%2C930-orange?style=flat-square)](#browse-by-category)
+[![Prompts](https://img.shields.io/badge/prompts-3%2C931-orange?style=flat-square)](#browse-by-category)
 [![Categories](https://img.shields.io/badge/categories-19-blue?style=flat-square)](#browse-by-category)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
@@ -47,7 +47,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 
 | Category | Prompts | Focus |
 |---|:---:|---|
-| [Coding & Development](prompts/coding-development) | 1,498 | Code generation, debugging, refactoring, and testing |
+| [Coding & Development](prompts/coding-development) | 1,499 | Code generation, debugging, refactoring, and testing |
 | [Image & Design](prompts/image-design) | 739 | Image generation, composition, and visual styling |
 | [Marketing & Social](prompts/marketing-social) | 308 | Campaign copy, social posts, and audience research |
 | [Data & Analytics](prompts/data-analytics) | 282 | Data extraction, SQL queries, and metrics evaluation |
