@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**255 prompts in this category**
+**256 prompts in this category**
 
 ## Table of Contents
 
@@ -129,6 +129,7 @@
 - [Idea Validation and Scoring Market Research Prompt](idea-validation-and-scoring-market-research-prompt.md)
 - [Information Gathering Prompt](information-gathering-prompt.md)
 - [Instagram UI Torn Paper Reveal](instagram-ui-torn-paper-reveal.md)
+- [Isometric Cutaway of a Cozy Potion Shop with a Sleeping Black Cat](isometric-cutaway-of-a-cozy-potion-shop-with-a-sleeping-blac.md)
 - [Japan](japan.md)
 - [Japanese Maki-e Gold Lacquer Panel of Moon-Viewing Rabbits in Pampas Grass](japanese-maki-e-gold-lacquer-panel-of-moon-viewing-rabbits-i.md)
 - [jessica](jessica.md)
