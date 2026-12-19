@@ -1,7 +1,7 @@
 # gRPC Service taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -31,4 +31,4 @@
 > - Document each service, method and field with comments in the proto file, since that is where readers look first. Confidence: 0.85
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

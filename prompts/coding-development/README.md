@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1503 prompts in this category**
+**1504 prompts in this category**
 
 ## Table of Contents
 
@@ -658,6 +658,7 @@
 - [Grid-Based Match-3 Chain Reaction Logic](grid-based-match-3-chain-reaction-logic.md)
 - [Grocery List Generator](grocery-list-generator.md)
 - [Group Trip Expense Splitter](group-trip-expense-splitter.md)
+- [gRPC Service taste](grpc-service-taste.md)
 - [Guía para Diseñar y Vender un Libro en Hotmart](gu-a-para-dise-ar-y-vender-un-libro-en-hotmart.md)
 - [Gyroscopic Maze Run](gyroscopic-maze-run.md)
 - [HA Scene and Automation Editor](ha-scene-and-automation-editor.md)
