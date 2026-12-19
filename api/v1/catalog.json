@@ -12097,6 +12097,20 @@
     "snippet": "${The fox}If you don't have photos yet, I can create a 10-second educational-style video concept showing a sequence of still photographs rapidly flipping through a stack, gradually"
   },
   {
+    "id": "opl_0059fa02a4c8",
+    "title": "Floating Market at Sunrise (Image-to-Video Animation)",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "floating-market-at-sunrise-image-to-video-animation",
+    "variables": [
+      {
+        "name": "duration",
+        "default": "6"
+      }
+    ],
+    "snippet": "Start from the step 2 image \"Floating Market Boats Laden with Tropical Fruit on a Misty Canal at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second"
+  },
+  {
     "id": "opl_a2501e5cd2e5",
     "title": "Floating Market at Sunrise Scene Concept Brief Builder",
     "category": "Coding & Development",
@@ -33754,20 +33768,6 @@
       }
     ],
     "snippet": "Design a \"floating miniature island\" shaped like the ${city:denizli} map/silhouette, gliding above white clouds. On the island, seamlessly blend ${city:denizli}’s most iconic landm"
-  },
-  {
-    "id": "opl_0059fa02a4c8",
-    "title": "Floating Market at Sunrise (Image-to-Video Animation)",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "floating-market-at-sunrise-image-to-video-animation",
-    "variables": [
-      {
-        "name": "duration",
-        "default": "6"
-      }
-    ],
-    "snippet": "Start from the step 2 image \"Floating Market Boats Laden with Tropical Fruit on a Misty Canal at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second"
   },
   {
     "id": "opl_eac7897eaf8a",
