@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1502 prompts in this category**
+**1503 prompts in this category**
 
 ## Table of Contents
 
@@ -1475,6 +1475,7 @@
 - [Web Accessibility taste](web-accessibility-taste.md)
 - [Web App for Task Management and Scheduling](web-app-for-task-management-and-scheduling.md)
 - [Web App Security Code Review (OWASP) - Public Test](web-app-security-code-review-owasp-public-test.md)
+- [WEB APP UI](web-app-ui.md)
 - [Web Application Testing Skill](web-application-testing-skill.md)
 - [Web Performance taste](web-performance-taste.md)
 - [WEB Product Architect](web-product-architect.md)

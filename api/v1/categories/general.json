@@ -1,8 +1,8 @@
 {
   "folder": "general",
   "name": "General",
-  "last_updated": "2026-12-19T19:21:37.613Z",
-  "total": 148,
+  "last_updated": "2026-12-19T20:21:28.052Z",
+  "total": 147,
   "prompts": [
     {
       "id": "opl_7d540931a76a",
@@ -2450,22 +2450,6 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_834ed4796632.json"
-    },
-    {
-      "id": "opl_51c204187c55",
-      "slug": "web-app-ui",
-      "title": "WEB APP UI",
-      "prompt": "# Taste\n- Package manager is npm (not pnpm or yarn). Confidence: 0.95\n- Use Next.js App Router with React Server Components by default; add `\"use client\"` only for interactive components. Confidence: 0.95",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "provenance_status": "needs-review",
-      "lifecycle_status": "draft",
-      "source_ids": [
-        "src_c7372fdd4131"
-      ],
-      "revision": 1,
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_51c204187c55.json"
     },
     {
       "id": "opl_4e7ade5b3056",

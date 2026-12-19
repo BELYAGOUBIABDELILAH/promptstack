@@ -1,7 +1,7 @@
 # WEB APP UI
 
-**Category:** General  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** fwriter71@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -10,4 +10,4 @@
 > - Use Next.js App Router with React Server Components by default; add `"use client"` only for interactive components. Confidence: 0.95
 
 ---
-[← Back to General](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

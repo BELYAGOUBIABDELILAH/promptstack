@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**159 prompts in this category**
+**158 prompts in this category**
 
 ## Table of Contents
 
@@ -162,6 +162,5 @@
 - [Ultra Brief One-Sentence Answers](ultra-brief-one-sentence-answers.md)
 - [Valentines Day Cocktail](valentines-day-cocktail.md)
 - [war](war.md)
-- [WEB APP UI](web-app-ui.md)
 - [What If a Stick Man Could Stop Time? Animated Short](what-if-a-stick-man-could-stop-time-animated-short.md)
 - [Yağlı boya tablona bak](ya-l-boya-tablona-bak.md)

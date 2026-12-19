@@ -1,8 +1,8 @@
 {
   "folder": "coding-development",
   "name": "Coding & Development",
-  "last_updated": "2026-12-19T19:21:37.613Z",
-  "total": 1496,
+  "last_updated": "2026-12-19T20:21:28.052Z",
+  "total": 1497,
   "prompts": [
     {
       "id": "opl_8fbf9edcd378",
@@ -28745,6 +28745,22 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_10d1b10cbfc0.json"
+    },
+    {
+      "id": "opl_51c204187c55",
+      "slug": "web-app-ui",
+      "title": "WEB APP UI",
+      "prompt": "# Taste\n- Package manager is npm (not pnpm or yarn). Confidence: 0.95\n- Use Next.js App Router with React Server Components by default; add `\"use client\"` only for interactive components. Confidence: 0.95",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "provenance_status": "needs-review",
+      "lifecycle_status": "draft",
+      "source_ids": [
+        "src_9341f2147d5b"
+      ],
+      "revision": 1,
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_51c204187c55.json"
     },
     {
       "id": "opl_034bd1451eea",
