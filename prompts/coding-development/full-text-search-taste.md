@@ -1,7 +1,7 @@
 # Full-Text Search taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -29,4 +29,4 @@
 > - Never expose the search engine directly to browsers, and always put it behind your own API with rate limits. Confidence: 0.95
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

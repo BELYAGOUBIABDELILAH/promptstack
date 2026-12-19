@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**283 prompts in this category**
+**282 prompts in this category**
 
 ## Table of Contents
 
@@ -127,7 +127,6 @@
 - [Fierce Medieval Queen on Iron Throne Portrait](fierce-medieval-queen-on-iron-throne-portrait.md)
 - [Film Critic](film-critic.md)
 - [Flaky Test Detector](flaky-test-detector.md)
-- [Full-Text Search taste](full-text-search-taste.md)
 - [Generate a infographic image](generate-a-infographic-image.md)
 - [Generate a Plan for Building the Best UI/UX](generate-a-plan-for-building-the-best-ui-ux.md)
 - [GG+2 SPORT ANALYSIS](gg-2-sport-analysis.md)

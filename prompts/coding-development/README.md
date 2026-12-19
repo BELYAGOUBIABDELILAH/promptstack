@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1496 prompts in this category**
+**1497 prompts in this category**
 
 ## Table of Contents
 
@@ -595,6 +595,7 @@
 - [Frontend Developer Agent Role](frontend-developer-agent-role.md)
 - [Frontend Developer Skill](frontend-developer-skill.md)
 - [Full-Stack Engineer for Airline Simulation Center App](full-stack-engineer-for-airline-simulation-center-app.md)
+- [Full-Text Search taste](full-text-search-taste.md)
 - [Fullstack Software Developer](fullstack-software-developer.md)
 - [Functional Analyst](functional-analyst.md)
 - [Galactic Smuggler](galactic-smuggler.md)
