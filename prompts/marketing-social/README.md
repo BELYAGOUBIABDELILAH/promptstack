@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**309 prompts in this category**
+**310 prompts in this category**
 
 ## Table of Contents
 
@@ -113,6 +113,7 @@
 - [Extract a Writing Outline from Scientific Content](extract-a-writing-outline-from-scientific-content.md)
 - [Feature coding template](feature-coding-template.md)
 - [Finding the company](finding-the-company.md)
+- [Fix Blotchy AI Faces: Skin & Hair Texture Transfer for Photoreal Character Sheets](fix-blotchy-ai-faces-skin-hair-texture-transfer-for-photorea.md)
 - [flaneur](flaneur.md)
 - [Floating Cedar Teahouse Deck at Lantern Dusk (Looking Out to the Lake)](floating-cedar-teahouse-deck-at-lantern-dusk-looking-out-to-.md)
 - [Floating Cedar Teahouse on a Misty Mountain Lake (Morning Approach)](floating-cedar-teahouse-on-a-misty-mountain-lake-morning-app.md)

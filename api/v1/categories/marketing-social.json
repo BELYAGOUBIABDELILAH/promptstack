@@ -1,8 +1,8 @@
 {
   "folder": "marketing-social",
   "name": "Marketing & Social",
-  "last_updated": "2026-12-19T15:21:20.763Z",
-  "total": 308,
+  "last_updated": "2026-12-19T16:21:31.076Z",
+  "total": 309,
   "prompts": [
     {
       "id": "opl_40dd44cf090d",
@@ -2221,6 +2221,23 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2a80693b9641.json"
+    },
+    {
+      "id": "opl_be9204fd1922",
+      "slug": "fix-blotchy-ai-faces-skin-hair-texture-transfer-for-photorea",
+      "title": "Fix Blotchy AI Faces: Skin & Hair Texture Transfer for Photoreal Character Sheets",
+      "prompt": "Inputs:\n- Image 1: your character sheet (the image to fix)\n- Image 2: a close-up skin texture reference\n- Image 3: a hair texture reference (light or dark, matching your character)\n\nKeep <<<image_1>>> exactly as it is: same person, same face shape and features, same expression, same hairstyle and hair shape, same hair color, same skin tone, same makeup, same wrinkles, freckles, moles, scars and facial hair, same clothing and accessories, same pose, composition, layout, background and framing.\n\nChange only the surface texture:\n- Skin: apply the micro-texture from <<<image_2>>> — fine natural skin lines, pores and soft realistic surface. Do not copy its color or its glossy shine.\n- Hair: apply the strand structure from <<<image_3>>> — fine individual strands, soft natural flyaways. Do not copy its color.\n\nBalance the contrast to a natural photographic level: if image 1 looks too harsh or blotchy, soften it; if it looks flat or washed out, add depth. Aim for a well-balanced realistic photo — rich but not crushed shadows, clean highlights, smooth even tonal transitions, natural shading with real volume. No retouching, no beautifying, no plastic look.",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "provenance_status": "needs-review",
+      "lifecycle_status": "draft",
+      "source_ids": [
+        "src_c7372fdd4131",
+        "src_ca7a7fd75e7b"
+      ],
+      "revision": 1,
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_be9204fd1922.json"
     },
     {
       "id": "opl_9a1e2b947055",
