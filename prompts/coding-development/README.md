@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1500 prompts in this category**
+**1501 prompts in this category**
 
 ## Table of Contents
 
@@ -581,6 +581,7 @@
 - [Flight Tracker Desktop Application](flight-tracker-desktop-application.md)
 - [Flipbook Photo Animation Video Concept](flipbook-photo-animation-video-concept.md)
 - [Floating Market at Sunrise Scene Concept Brief Builder](floating-market-at-sunrise-scene-concept-brief-builder.md)
+- [Floating Market Boats Laden with Tropical Fruit on a Misty Canal at Sunrise](floating-market-boats-laden-with-tropical-fruit-on-a-misty-c.md)
 - [Flutter App taste](flutter-app-taste.md)
 - [Fonts And Accessibility](fonts-and-accessibility.md)
 - [Food Scout](food-scout.md)

@@ -18310,6 +18310,16 @@
     "path": "prompts/coding-development/floating-market-at-sunrise-scene-concept-brief-builder.md"
   },
   {
+    "act": "Floating Market Boats Laden with Tropical Fruit on a Misty Canal at Sunrise",
+    "category": "Coding & Development",
+    "prompt": "Long wooden boats piled with tropical fruit gliding along a calm, misty canal at a floating market at sunrise, seen from eye level on the water looking straight down the canal, in a wide landscape 16:9 frame. On the left bank stands a weathered wooden stilt house with a rusty corrugated tin roof and a balcony with railings full of potted plants, above lush green bushes. Tall coconut palms and dense tropical greenery line both banks and fade into soft golden morning mist in the distance. Five long, narrow wooden boats are on the brown-green water, each paddled by one woman vendor in a conical straw hat and a long-sleeve patterned shirt: the front-left boat carries yellow bananas, green mangoes and limes, and pink dragon fruit; the front-center boat carries golden pineapples and big green pomelos and coconuts; the front-right boat is piled with green limes and yellow mangoes; two smaller boats further back in the center carry pineapples and mixed fruit; and one tiny boat sits far away in the mist. Soft golden backlight comes from the top right, with warm reflections and gentle wakes on the water. Photoreal travel and documentary photography, natural colors, peaceful, warm, and timeless mood. No text, no signs, no logos.",
+    "source": "f (prompts.chat)",
+    "type": "TEXT",
+    "slug": "floating-market-boats-laden-with-tropical-fruit-on-a-misty-c",
+    "folder": "coding-development",
+    "path": "prompts/coding-development/floating-market-boats-laden-with-tropical-fruit-on-a-misty-c.md"
+  },
+  {
     "act": "[sigrex.io] Fear & Greed Sentiment Filter",
     "category": "Data & Analytics",
     "prompt": "{{val:symbol=BTCUSDT}}\n{{val:rsi_ob=68}}\n{{val:rsi_os=32}}\n\nSymbol: {{symbol}} | Time: {{current_time}}\nLast signal: {{last_trigger_action}} @ {{last_trigger_price}} | Executed: {{last_trigger_at}}\n\nSignal history:\n{{trigger_history}}\n\nCurrent market sentiment data:\n{{get:https://api.alternative.me/fng/?limit=1&format=json}}\n\nSTRATEGY RULES:\nUse the Fear & Greed value fetched above as a sentiment filter:\n- Value 0–30 = Extreme Fear → favor LONG setups only\n- Value 31–50 = Fear → allow LONG, avoid SHORT\n- Value 51–74 = Greed → allow SHORT, be cautious with LONG\n- Value 75–100 = Extreme Greed → favor SHORT setups only\n\nLONG when:\n  - Sentiment is Extreme Fear or Fear\n  - RSI is below {{rsi_os}} and turning up\n  - MACD histogram crosses positive\n  - No open position\n\nSHORT when:\n  - Sentiment is Extreme Greed or Greed\n  - RSI is above {{rsi_ob}} and turning down\n  - MACD histogram crosses negative\n  - No open position\n\nEXIT when:\n  - RSI crosses back to neutral (45–55 range)\n  - OR sentiment flips against current position direction\n\nHOLD if sentiment and technicals disagree, or no clear signal.",
