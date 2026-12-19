@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**262 prompts in this category**
+**263 prompts in this category**
 
 ## Table of Contents
 
@@ -207,6 +207,7 @@
 - [Revenue Model & Unit Economics Analyzer](revenue-model-unit-economics-analyzer.md)
 - [Reverse-Engineering Vox's Hybrid Video Strategy](reverse-engineering-vox-s-hybrid-video-strategy.md)
 - [Risograph Print of a Crowded Night Train Carriage](risograph-print-of-a-crowded-night-train-carriage.md)
+- [Risograph Print of Hot Air Balloons over Cappadocia's Fairy Chimneys at Sunrise](risograph-print-of-hot-air-balloons-over-cappadocia-s-fairy-.md)
 - [Role: AI Image Prompt Engineering Specialist](role-ai-image-prompt-engineering-specialist.md)
 - [Romantic Rainy Scene Video](romantic-rainy-scene-video.md)
 - [Salary Negotiation Prep Sheet Builder (JSON)](salary-negotiation-prep-sheet-builder-json.md)
