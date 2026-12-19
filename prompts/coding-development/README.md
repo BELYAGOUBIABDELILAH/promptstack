@@ -2,11 +2,12 @@
 
 [← Back to main index](../../README.md)
 
-**1495 prompts in this category**
+**1496 prompts in this category**
 
 ## Table of Contents
 
 - [.NET API Project Analysis](net-api-project-analysis.md)
+- [.NET Web API taste](net-web-api-taste.md)
 - ["Explain It Like I Built It"  Technical Documentation for Non-Technical Founders](explain-it-like-i-built-it-technical-documentation-for-non-technical-founders.md)
 - [[sigrex.io] Full Kitchen Sink](sigrex-io-full-kitchen-sink.md)
 - [《Resonance Wave: Synchronic Clusters》](resonance-wave-synchronic-clusters.md)

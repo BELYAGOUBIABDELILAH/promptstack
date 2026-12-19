@@ -2,11 +2,10 @@
 
 [← Back to main index](../../README.md)
 
-**284 prompts in this category**
+**283 prompts in this category**
 
 ## Table of Contents
 
-- [.NET Web API taste](net-web-api-taste.md)
 - [[sigrex.io] Fear & Greed Sentiment Filter](sigrex-io-fear-greed-sentiment-filter.md)
 - [[sigrex.io] RSI + MACD Momentum](sigrex-io-rsi-macd-momentum.md)
 - [🧪 Sandbox Mode](sandbox-mode.md)

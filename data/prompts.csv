@@ -118553,7 +118553,7 @@ def main(argv=None):
 
 if __name__ == ""__main__"":
     sys.exit(main())",f (prompts.chat),TEXT,shared-expense-bill-splitter-and-settle-up-planner,coding-development,prompts/coding-development/shared-expense-bill-splitter-and-settle-up-planner.md
-.NET Web API taste,Data & Analytics,"# .NET Web API taste of a pragmatic C# backend engineer
+.NET Web API taste,Coding & Development,"# .NET Web API taste of a pragmatic C# backend engineer
 - Target the latest LTS release of .NET and turn on nullable reference types and warnings as errors in every project. Confidence: 0.90
 - Use minimal APIs with grouped route builders for small services, and controllers only when a large team already knows them well. Confidence: 0.75
 - Organize code by feature folders such as Orders or Billing instead of global Controllers, Services and Repositories folders. Confidence: 0.80
@@ -118575,7 +118575,7 @@ if __name__ == ""__main__"":
 - Write integration tests with WebApplicationFactory against a real database in Testcontainers, not an in-memory provider. Confidence: 0.85
 - Keep unit tests fast with xUnit and test behavior through public APIs instead of mocking every internal class. Confidence: 0.75
 - Build small container images with the official SDK and runtime images and run the app as a non-root user. Confidence: 0.85
-- Pin package versions centrally with Directory.Packages.props so every project in the solution uses the same versions. Confidence: 0.80",prompts.chat,TEXT,net-web-api-taste,data-analytics,prompts/data-analytics/net-web-api-taste.md
+- Pin package versions centrally with Directory.Packages.props so every project in the solution uses the same versions. Confidence: 0.80",f (prompts.chat),TEXT,net-web-api-taste,coding-development,prompts/coding-development/net-web-api-taste.md
 [sigrex.io] Fear & Greed Sentiment Filter,Data & Analytics,"{{val:symbol=BTCUSDT}}
 {{val:rsi_ob=68}}
 {{val:rsi_os=32}}
