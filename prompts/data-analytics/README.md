@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**281 prompts in this category**
+**280 prompts in this category**
 
 ## Table of Contents
 
@@ -209,7 +209,6 @@
 - [Personal "Operating Manual"](personal-operating-manual.md)
 - [Personal Insight Analyzer from Past Chats](personal-insight-analyzer-from-past-chats.md)
 - [Personality Analyst](personality-analyst.md)
-- [Phoenix App taste](phoenix-app-taste.md)
 - [Photo-to-Isometric: Reality Slice Generator](photo-to-isometric-reality-slice-generator.md)
 - [PID Tuning Coach From a Trend](pid-tuning-coach-from-a-trend.md)
 - [Pipeline Failure and Duration Comparison](pipeline-failure-and-duration-comparison.md)

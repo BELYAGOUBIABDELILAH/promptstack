@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1504 prompts in this category**
+**1505 prompts in this category**
 
 ## Table of Contents
 
@@ -1003,6 +1003,7 @@
 - [Personalized Technical Intelligence Briefing for Edge AI in Defense](personalized-technical-intelligence-briefing-for-edge-ai-in.md)
 - [Pharmacy chronic patient crm](pharmacy-chronic-patient-crm.md)
 - [Philosopher Worldview Breakdown Framework](philosopher-worldview-breakdown-framework.md)
+- [Phoenix App taste](phoenix-app-taste.md)
 - [Photography Trip Planning — Research-Backed Itinerary Builder](photography-trip-planning-research-backed-itinerary-builder.md)
 - [Photoreal Highland Cow in a Misty Scottish Glen at Sunrise](photoreal-highland-cow-in-a-misty-scottish-glen-at-sunrise.md)
 - [Photoreal Macro of Frost Crystals on a Red Maple Leaf at Sunrise](photoreal-macro-of-frost-crystals-on-a-red-maple-leaf-at-sun.md)
