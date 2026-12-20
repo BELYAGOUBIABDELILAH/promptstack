@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-20T20:21:31.007Z",
+  "last_updated": "2026-12-20T21:21:39.507Z",
   "page": 20,
   "per_page": 100,
-  "total": 3936,
+  "total": 3937,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_0b6007a03513",
+      "slug": "institutional-video-production-expert",
+      "title": "Institutional Video Production Expert",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "organizationName",
+          "default": null
+        },
+        {
+          "name": "videoLength",
+          "default": "5 minutes"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0b6007a03513.json"
+    },
     {
       "id": "opl_88f5f5fd7534",
       "slug": "instructional-model-advisor",
@@ -1083,15 +1101,6 @@
       "folder": "business-career",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9ffe55a7f4b9.json"
-    },
-    {
-      "id": "opl_f599aee59759",
-      "slug": "job-hunt-tooling-assistant",
-      "title": "Job Hunt Tooling Assistant",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f599aee59759.json"
     }
   ]
 }

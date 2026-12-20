@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T20:21:31.007Z",
+  "last_updated": "2026-12-20T21:21:39.507Z",
   "page": 30,
   "per_page": 100,
-  "total": 3936,
+  "total": 3937,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_9842a6d90eb0",
+      "slug": "python-script-generator",
+      "title": "Python Script Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9842a6d90eb0.json"
+    },
     {
       "id": "opl_ced85f1028dd",
       "slug": "python-security-vulnerability-auditor-owasp-mapped-production-hardened",
@@ -1068,15 +1077,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0d2963efc37.json"
-    },
-    {
-      "id": "opl_b5cf11502bec",
-      "slug": "reimagined-logo-for-google",
-      "title": "Reimagined Logo for Google",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b5cf11502bec.json"
     }
   ]
 }

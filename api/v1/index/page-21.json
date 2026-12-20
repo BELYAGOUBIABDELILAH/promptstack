@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T20:21:31.007Z",
+  "last_updated": "2026-12-20T21:21:39.507Z",
   "page": 21,
   "per_page": 100,
-  "total": 3936,
+  "total": 3937,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_f599aee59759",
+      "slug": "job-hunt-tooling-assistant",
+      "title": "Job Hunt Tooling Assistant",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f599aee59759.json"
+    },
     {
       "id": "opl_36605c6f3bce",
       "slug": "job-interviewer",
@@ -1286,28 +1295,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_660fb4cee5f1.json"
-    },
-    {
-      "id": "opl_6e1bef1b1251",
-      "slug": "lifestyle-product-images",
-      "title": "Lifestyle Product Images",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "Audience Demographics",
-          "default": "Software Engineers"
-        },
-        {
-          "name": "Lifestyle Scenario",
-          "default": "Office"
-        },
-        {
-          "name": "Product Name",
-          "default": "MacBook Pro"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e1bef1b1251.json"
     }
   ]
 }

@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-20T20:21:31.007Z",
+  "last_updated": "2026-12-20T21:21:39.507Z",
   "page": 22,
   "per_page": 100,
-  "total": 3936,
+  "total": 3937,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_6e1bef1b1251",
+      "slug": "lifestyle-product-images",
+      "title": "Lifestyle Product Images",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "Audience Demographics",
+          "default": "Software Engineers"
+        },
+        {
+          "name": "Lifestyle Scenario",
+          "default": "Office"
+        },
+        {
+          "name": "Product Name",
+          "default": "MacBook Pro"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e1bef1b1251.json"
+    },
     {
       "id": "opl_50f5ab8680ea",
       "slug": "lighthouse-performance-optimization",
@@ -1186,15 +1208,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e006fc18e1bc.json"
-    },
-    {
-      "id": "opl_8fad60e2fa9b",
-      "slug": "macro-photo-of-a-moss-terrarium-with-a-tiny-cabin-and-waterf",
-      "title": "Macro Photo of a Moss Terrarium with a Tiny Cabin and Waterfall",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8fad60e2fa9b.json"
     }
   ]
 }

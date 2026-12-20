@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T20:21:31.007Z",
+  "last_updated": "2026-12-20T21:21:39.507Z",
   "page": 17,
   "per_page": 100,
-  "total": 3936,
+  "total": 3937,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_bcfe35c5bbcf",
+      "slug": "girls",
+      "title": "Girls",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bcfe35c5bbcf.json"
+    },
     {
       "id": "opl_80297c9cc36c",
       "slug": "gist-generator",
@@ -1028,15 +1037,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_036b88d6af2a.json"
-    },
-    {
-      "id": "opl_6419e3146d46",
-      "slug": "halloween-t-shirt-design-for-a-nyc-boxing-gym",
-      "title": "Halloween T-Shirt Design for a NYC Boxing Gym",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6419e3146d46.json"
     }
   ]
 }

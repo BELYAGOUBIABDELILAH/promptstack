@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T20:21:31.007Z",
+  "last_updated": "2026-12-20T21:21:39.507Z",
   "page": 39,
   "per_page": 100,
-  "total": 3936,
+  "total": 3937,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_847a62984de2",
+      "slug": "vintage-cutaway-illustration-of-a-deep-sea-research-submarin",
+      "title": "Vintage Cutaway Illustration of a Deep-Sea Research Submarine",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_847a62984de2.json"
+    },
     {
       "id": "opl_11c92376151b",
       "slug": "vintage-film-matchlight-portrait",
@@ -1202,28 +1211,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b21248e17468.json"
-    },
-    {
-      "id": "opl_ee998eb43fef",
-      "slug": "writing-a-book-on-causes-of-death-from-data-sources",
-      "title": "Writing a Book on Causes of Death from Data Sources",
-      "category": "Security",
-      "folder": "security",
-      "variables": [
-        {
-          "name": "audience",
-          "default": "general public"
-        },
-        {
-          "name": "dataSource",
-          "default": "PubMed"
-        },
-        {
-          "name": "writingTone",
-          "default": "informative"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ee998eb43fef.json"
     }
   ]
 }

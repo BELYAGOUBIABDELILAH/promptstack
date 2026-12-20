@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**314 prompts in this category**
+**315 prompts in this category**
 
 ## Table of Contents
 
@@ -119,6 +119,7 @@
 - [Floating Cedar Teahouse on a Misty Mountain Lake (Morning Approach)](floating-cedar-teahouse-on-a-misty-mountain-lake-morning-app.md)
 - [Football Player Introduction Poster Template](football-player-introduction-poster-template.md)
 - [Fox gets trapped while trying to steal chicken](fox-gets-trapped-while-trying-to-steal-chicken.md)
+- [Friendsgiving and Potluck Dinner Coordination Plan (YAML)](friendsgiving-and-potluck-dinner-coordination-plan-yaml.md)
 - [Futuristic Supercar Brand Logo](futuristic-supercar-brand-logo.md)
 - [Game design](game-design.md)
 - [Game Theory for Students: Easy and Engaging Learning](game-theory-for-students-easy-and-engaging-learning.md)

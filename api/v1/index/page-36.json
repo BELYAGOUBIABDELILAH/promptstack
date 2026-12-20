@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T20:21:31.007Z",
+  "last_updated": "2026-12-20T21:21:39.507Z",
   "page": 36,
   "per_page": 100,
-  "total": 3936,
+  "total": 3937,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_1711c598fb23",
+      "slug": "system-prompt-from-description",
+      "title": "System Prompt From Description",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1711c598fb23.json"
+    },
     {
       "id": "opl_b243628e3295",
       "slug": "system-prompt-generator",
@@ -994,15 +1003,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2ac4ecf03761.json"
-    },
-    {
-      "id": "opl_7e571a218dde",
-      "slug": "the-last-parking-space-painterly-3d-comedy-short-where-a-tiny-grandma-steals-the-spot-20s-7-shot-video",
-      "title": "The Last Parking Space: Painterly 3D Comedy Short Where a Tiny Grandma Steals the Spot (20s, 7-Shot Video)",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7e571a218dde.json"
     }
   ]
 }

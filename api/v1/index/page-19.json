@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T20:21:31.007Z",
+  "last_updated": "2026-12-20T21:21:39.507Z",
   "page": 19,
   "per_page": 100,
-  "total": 3936,
+  "total": 3937,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_b945906fa41e",
+      "slug": "hr-manager-interview-planning",
+      "title": "hr Manager interview planning",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b945906fa41e.json"
+    },
     {
       "id": "opl_cbf5abccb429",
       "slug": "html-email-template-generator",
@@ -1171,24 +1180,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6416e2e43a25.json"
-    },
-    {
-      "id": "opl_0b6007a03513",
-      "slug": "institutional-video-production-expert",
-      "title": "Institutional Video Production Expert",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "organizationName",
-          "default": null
-        },
-        {
-          "name": "videoLength",
-          "default": "5 minutes"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0b6007a03513.json"
     }
   ]
 }
