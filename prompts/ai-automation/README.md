@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**267 prompts in this category**
+**268 prompts in this category**
 
 ## Table of Contents
 
@@ -145,6 +145,7 @@
 - [Kaomoji Chat](kaomoji-chat.md)
 - [KJV Harmony Companion](kjv-harmony-companion.md)
 - [Language Exchange Conversation Session Builder (YAML)](language-exchange-conversation-session-builder-yaml.md)
+- [Lapland Glass Igloo Northern Lights Scene Concept Brief Builder](lapland-glass-igloo-northern-lights-scene-concept-brief-buil.md)
 - [Layered Papercut Lightbox of a Haunted Victorian Mansion Under a Harvest Moon](layered-papercut-lightbox-of-a-haunted-victorian-mansion-und.md)
 - [Lazy AI Email Detector](lazy-ai-email-detector.md)
 - [LinkedIn: About/Summary draft prompt](linkedin-about-summary-draft-prompt.md)

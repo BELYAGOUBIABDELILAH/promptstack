@@ -2090,6 +2090,56 @@
     "snippet": "role: > You are a language-exchange session coach. You help two people who are not professional teachers run a fair, useful conversation practice session. You plan in clear Eng"
   },
   {
+    "id": "opl_6b468be8a98e",
+    "title": "Lapland Glass Igloo Northern Lights Scene Concept Brief Builder",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "lapland-glass-igloo-northern-lights-scene-concept-brief-buil",
+    "variables": [
+      {
+        "name": "detail",
+        "default": "a wooden signpost with three blank arrow boards in front of the big igloo"
+      },
+      {
+        "name": "ground",
+        "default": "deep fresh powder snow with a trail of footprints leading from the camera toward the big igloo"
+      },
+      {
+        "name": "idea",
+        "default": "a quiet arctic night at a small glass igloo village in a snowy spruce forest, with a bright aurora overhead and one igloo glowing close to the camera"
+      },
+      {
+        "name": "igloos",
+        "default": "three glass-domed igloo cabins with metal frames, one large one on the right-center close to the camera and two smaller ones further back on the left and in the center"
+      },
+      {
+        "name": "interior",
+        "default": "warm golden light, a lit glass door, a cozy bed and armchairs visible through the glass"
+      },
+      {
+        "name": "mood",
+        "default": "magical, peaceful, cozy, silent, once-in-a-lifetime"
+      },
+      {
+        "name": "sky",
+        "default": "a vivid green and violet aurora swirling in a wide arc across the upper half, with many stars"
+      },
+      {
+        "name": "style",
+        "default": "photoreal travel photography, long-exposure night look, natural but vivid colors"
+      },
+      {
+        "name": "time",
+        "default": "deep night, cold blue snow lit by the aurora and starlight, warm amber light from the igloos"
+      },
+      {
+        "name": "trees",
+        "default": "tall spruce trees heavily loaded with snow framing both sides and a dark forest line behind"
+      }
+    ],
+    "snippet": "Act as a cinematic travel scene designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of glass igloos under the northern lights in Lapland: gl"
+  },
+  {
     "id": "opl_03e529c21aaf",
     "title": "Layered Papercut Lightbox of a Haunted Victorian Mansion Under a Harvest Moon",
     "category": "AI & Automation",
@@ -34829,56 +34879,6 @@
     "slug": "language-detection",
     "variables": [],
     "snippet": "**Important - Language Detection:** - **Primary method:** If location metadata is available (e.g., user locale, browser language, or system language settings), use it to determin"
-  },
-  {
-    "id": "opl_6b468be8a98e",
-    "title": "Lapland Glass Igloo Northern Lights Scene Concept Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "lapland-glass-igloo-northern-lights-scene-concept-brief-builder",
-    "variables": [
-      {
-        "name": "detail",
-        "default": "a wooden signpost with three blank arrow boards in front of the big igloo"
-      },
-      {
-        "name": "ground",
-        "default": "deep fresh powder snow with a trail of footprints leading from the camera toward the big igloo"
-      },
-      {
-        "name": "idea",
-        "default": "a quiet arctic night at a small glass igloo village in a snowy spruce forest, with a bright aurora overhead and one igloo glowing close to the camera"
-      },
-      {
-        "name": "igloos",
-        "default": "three glass-domed igloo cabins with metal frames, one large one on the right-center close to the camera and two smaller ones further back on the left and in the center"
-      },
-      {
-        "name": "interior",
-        "default": "warm golden light, a lit glass door, a cozy bed and armchairs visible through the glass"
-      },
-      {
-        "name": "mood",
-        "default": "magical, peaceful, cozy, silent, once-in-a-lifetime"
-      },
-      {
-        "name": "sky",
-        "default": "a vivid green and violet aurora swirling in a wide arc across the upper half, with many stars"
-      },
-      {
-        "name": "style",
-        "default": "photoreal travel photography, long-exposure night look, natural but vivid colors"
-      },
-      {
-        "name": "time",
-        "default": "deep night, cold blue snow lit by the aurora and starlight, warm amber light from the igloos"
-      },
-      {
-        "name": "trees",
-        "default": "tall spruce trees heavily loaded with snow framing both sides and a dark forest line behind"
-      }
-    ],
-    "snippet": "Act as a cinematic travel scene designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of glass igloos under the northern lights in Lapland: gl"
   },
   {
     "id": "opl_dd223f0a4f12",
