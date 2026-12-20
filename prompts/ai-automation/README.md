@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**271 prompts in this category**
+**272 prompts in this category**
 
 ## Table of Contents
 
@@ -92,6 +92,7 @@
 - [deconstruct](deconstruct.md)
 - [Deep Learning Loop](deep-learning-loop.md)
 - [Defiant 90s Grunge Bedroom Portrait](defiant-90s-grunge-bedroom-portrait.md)
+- [Delft Blue Tile Panel of a Sailing Ship and Dutch Tulip Fields](delft-blue-tile-panel-of-a-sailing-ship-and-dutch-tulip-fiel.md)
 - [Designing a Feature Testing Page for Enterprise WeChat/DingTalk](designing-a-feature-testing-page-for-enterprise-wechat-dingtalk.md)
 - [dialectic](dialectic.md)
 - [Dizi ve Film Özeti Çeviri Asistanı](dizi-ve-film-zeti-eviri-asistan.md)
