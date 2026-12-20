@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**268 prompts in this category**
+**269 prompts in this category**
 
 ## Table of Contents
 
@@ -119,6 +119,7 @@
 - [Generate an enhanced command prompt](generate-an-enhanced-command-prompt.md)
 - [Generate GitLab CI Templates](generate-gitlab-ci-templates.md)
 - [Glam Horror Editorial Portrait](glam-horror-editorial-portrait.md)
+- [Glass Igloos Glowing Under a Green and Violet Aurora in Snowy Lapland](glass-igloos-glowing-under-a-green-and-violet-aurora-in-snow.md)
 - [Gmail Search Strings](gmail-search-strings.md)
 - [god mode](god-mode.md)
 - [Golden Hour Backlit Profile Portrait](golden-hour-backlit-profile-portrait.md)
