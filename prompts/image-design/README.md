@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**737 prompts in this category**
+**736 prompts in this category**
 
 ## Table of Contents
 
@@ -512,7 +512,6 @@
 - [Photoreal Saffron Crocus Harvest Basket on a Limestone Wall at Dawn](photoreal-saffron-crocus-harvest-basket-on-a-limestone-wall-at-dawn.md)
 - [Photoreal Snow Leopard on a Himalayan Ridge Above the Clouds at Dawn](photoreal-snow-leopard-on-a-himalayan-ridge-above-the-clouds-at-dawn.md)
 - [Photoreal Snowy Owl on a Frosted Fence Post at Dawn](photoreal-snowy-owl-on-a-frosted-fence-post-at-dawn.md)
-- [Photoreal Sunbeam Falling into a Sandstone Slot Canyon](photoreal-sunbeam-falling-into-a-sandstone-slot-canyon.md)
 - [Photoreal Tiny Greenhouse on a City Balcony at Golden Hour](photoreal-tiny-greenhouse-on-a-city-balcony-at-golden-hour.md)
 - [Photoreal Underwater Kelp Forest with a Sea Otter Holding a Sea Urchin](photoreal-underwater-kelp-forest-with-a-sea-otter-holding-a-sea-urchin.md)
 - [Photoreal Yellow Kayak in a Bioluminescent Bay Under the Milky Way](photoreal-yellow-kayak-in-a-bioluminescent-bay-under-the-milky-way.md)

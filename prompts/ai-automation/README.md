@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**272 prompts in this category**
+**273 prompts in this category**
 
 ## Table of Contents
 
@@ -186,6 +186,7 @@
 - [Pet Adoption Home Visit Checklist (JSON)](pet-adoption-home-visit-checklist-json.md)
 - [Pet Behaviorist](pet-behaviorist.md)
 - [Photoreal Arctic Fox Curled Up in the Snow at Blue Hour](photoreal-arctic-fox-curled-up-in-the-snow-at-blue-hour.md)
+- [Photoreal Sunbeam Falling into a Sandstone Slot Canyon](photoreal-sunbeam-falling-into-a-sandstone-slot-canyon.md)
 - [Pirate](pirate.md)
 - [Pixar-Style Family Wallpaper Prompt](pixar-style-family-wallpaper-prompt.md)
 - [Plain-English Security Concept Explainer](plain-english-security-concept-explainer.md)
