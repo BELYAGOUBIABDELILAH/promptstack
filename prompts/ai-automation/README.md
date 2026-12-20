@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**266 prompts in this category**
+**267 prompts in this category**
 
 ## Table of Contents
 
@@ -103,6 +103,7 @@
 - [Eerie Broken Doll Portrait](eerie-broken-doll-portrait.md)
 - [Elocutionist](elocutionist.md)
 - [EMAIL SEQUENCE WITH STORYTELLING](email-sequence-with-storytelling.md)
+- [Embroidery Hoop Art of a Thatched English Cottage Garden with a Beehive](embroidery-hoop-art-of-a-thatched-english-cottage-garden-wit.md)
 - [Encyclopedia Assistant](encyclopedia-assistant.md)
 - [Enhanmcnet suggestion and analysis](enhanmcnet-suggestion-and-analysis.md)
 - [Expert Technical Blog Writer Role](expert-technical-blog-writer-role.md)
