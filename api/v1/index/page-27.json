@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 27,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_b0c24cdb0dde",
+      "slug": "personal-operating-manual",
+      "title": "Personal \"Operating Manual\"",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b0c24cdb0dde.json"
+    },
     {
       "id": "opl_c89eebb7ee14",
       "slug": "personal-profesional-branding-advisor",
@@ -1149,20 +1158,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b99337a7ce14.json"
-    },
-    {
-      "id": "opl_112beba76314",
-      "slug": "pixel-dissolve-minimalist-3d-food-transformation",
-      "title": "Pixel Dissolve: Minimalist 3D Food Transformation",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [
-        {
-          "name": "food",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_112beba76314.json"
     }
   ]
 }

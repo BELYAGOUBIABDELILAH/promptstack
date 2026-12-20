@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 30,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_9b4c2ad2ac23",
+      "slug": "python-tool-finder",
+      "title": "Python Tool Finder",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9b4c2ad2ac23.json"
+    },
     {
       "id": "opl_1e5f0dfeabf9",
       "slug": "python-type-hints-taste",
@@ -1068,15 +1077,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c2193c8839d3.json"
-    },
-    {
-      "id": "opl_7ad20a4e65e1",
-      "slug": "relationship-summariser",
-      "title": "Relationship Summariser",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7ad20a4e65e1.json"
     }
   ]
 }

@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 28,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_112beba76314",
+      "slug": "pixel-dissolve-minimalist-3d-food-transformation",
+      "title": "Pixel Dissolve: Minimalist 3D Food Transformation",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [
+        {
+          "name": "food",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_112beba76314.json"
+    },
     {
       "id": "opl_3f233ec2783d",
       "slug": "plagiarism-checker",
@@ -1373,15 +1387,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_157ae6a3efd2.json"
-    },
-    {
-      "id": "opl_595c2c4621ef",
-      "slug": "professional-legal-assistant-for-international-and-iranian-l",
-      "title": "Professional Legal Assistant for International and Iranian Law",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_595c2c4621ef.json"
     }
   ]
 }

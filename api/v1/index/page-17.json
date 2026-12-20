@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 17,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prompts": [
+    {
+      "id": "opl_80297c9cc36c",
+      "slug": "gist-generator",
+      "title": "Gist Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_80297c9cc36c.json"
+    },
     {
       "id": "opl_a5926e0c5550",
       "slug": "git-commit-message-quality-coach",
@@ -1028,72 +1037,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6419e3146d46.json"
-    },
-    {
-      "id": "opl_6970e61f543c",
-      "slug": "halloween-trick-or-treat-night-plan-builder-yaml",
-      "title": "Halloween Trick-or-Treat Night Plan Builder (YAML)",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "adults",
-          "default": "two parents, one stays at home to hand out candy for the first hour"
-        },
-        {
-          "name": "allergies",
-          "default": "the 5-year-old has a peanut allergy and carries an epinephrine auto-injector"
-        },
-        {
-          "name": "bedtime",
-          "default": "the younger one tires after about an hour, bedtime 8:30 pm on school nights"
-        },
-        {
-          "name": "budget",
-          "default": "about 40 for candy, glow sticks, and small extras"
-        },
-        {
-          "name": "busy_streets",
-          "default": "the two streets behind the park are the most decorated"
-        },
-        {
-          "name": "children",
-          "default": "two kids, ages 5 and 9"
-        },
-        {
-          "name": "costumes",
-          "default": "the 5-year-old is a dragon with a long tail and a mask, the 9-year-old is a dark ninja"
-        },
-        {
-          "name": "events",
-          "default": "a school costume parade in the afternoon"
-        },
-        {
-          "name": "independence",
-          "default": "the 9-year-old wants to walk ahead with a friend"
-        },
-        {
-          "name": "neighborhood",
-          "default": "suburban streets with sidewalks on most blocks, one busy road at the edge"
-        },
-        {
-          "name": "our_door",
-          "default": "we want to hand out candy and also offer non-food treats"
-        },
-        {
-          "name": "pets",
-          "default": "one dog that barks at the doorbell"
-        },
-        {
-          "name": "start",
-          "default": "our house on a quiet cul-de-sac"
-        },
-        {
-          "name": "weather",
-          "default": "sunset around 6 pm, cool, possible light rain"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6970e61f543c.json"
     }
   ]
 }

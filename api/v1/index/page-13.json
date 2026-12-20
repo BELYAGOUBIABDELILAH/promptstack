@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 13,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prompts": [
+    {
+      "id": "opl_2efd7ea5f93b",
+      "slug": "devops-automator-agent-role",
+      "title": "DevOps Automator Agent Role",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2efd7ea5f93b.json"
+    },
     {
       "id": "opl_0e2db1087d59",
       "slug": "devops-engineer",
@@ -1163,32 +1172,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ee1c4c546780.json"
-    },
-    {
-      "id": "opl_c387809e62df",
-      "slug": "dynamic-cover-letter-generator",
-      "title": "Dynamic Cover Letter Generator",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "applicantName",
-          "default": null
-        },
-        {
-          "name": "cvContent",
-          "default": null
-        },
-        {
-          "name": "hiringComanyName",
-          "default": null
-        },
-        {
-          "name": "jobDescription",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c387809e62df.json"
     }
   ]
 }

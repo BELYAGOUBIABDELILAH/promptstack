@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 19,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_55af9aff9af2",
+      "slug": "hts-veri-analiz-portal-geli-tirme-ve-hata-ay-klama",
+      "title": "HTS Veri Analiz Portalı Geliştirme ve Hata Ayıklama",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "bugDescription",
+          "default": null
+        },
+        {
+          "name": "datasetSize",
+          "default": "large"
+        },
+        {
+          "name": "featureRequest",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_55af9aff9af2.json"
+    },
     {
       "id": "opl_c1496125634c",
       "slug": "http-benchmarking-tool-cli",
@@ -1167,15 +1189,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_88f5f5fd7534.json"
-    },
-    {
-      "id": "opl_6598a1c89459",
-      "slug": "instructional-video-on-muscles-for-students",
-      "title": "Instructional Video on Muscles for Students",
-      "category": "Product & Strategy",
-      "folder": "product-strategy",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6598a1c89459.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 39,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_b2233c127026",
+      "slug": "vintage-monochrome-silhouette-selfie",
+      "title": "Vintage Monochrome Silhouette Selfie",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b2233c127026.json"
+    },
     {
       "id": "opl_5d16ad8fc029",
       "slug": "vintage-wind-up-tin-toy-robots-parading-on-a-toy-shop-shelf",
@@ -1210,24 +1219,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ca8389ae5f4f.json"
-    },
-    {
-      "id": "opl_5590be0c530d",
-      "slug": "x-twitter-scraper",
-      "title": "X Twitter Scraper",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "userid",
-          "default": null
-        },
-        {
-          "name": "username",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5590be0c530d.json"
     }
   ]
 }

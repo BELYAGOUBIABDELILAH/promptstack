@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**265 prompts in this category**
+**266 prompts in this category**
 
 ## Table of Contents
 
@@ -50,6 +50,7 @@
 - [Bank Transaction Analysis](bank-transaction-analysis.md)
 - [Big 4 style report for retail traders - Enter the name and ticker of a U.S. publicly traded company.](big-4-style-report-for-retail-traders-enter-the-name-and-ticker-of-a-u-s-publicly-traded-company.md)
 - [bizcase](bizcase.md)
+- [Black Friday Deal and Purchase Decision Check (JSON)](black-friday-deal-and-purchase-decision-check-json.md)
 - [Blank Agent Skill Template](blank-agent-skill-template.md)
 - [Blog Outline Generator](blog-outline-generator.md)
 - [Book Publication Q&A](book-publication-q-a.md)

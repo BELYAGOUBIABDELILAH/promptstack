@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 7,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-6.json",
   "prompts": [
+    {
+      "id": "opl_1ce512b31f8a",
+      "slug": "business-assistant-ideator",
+      "title": "Business Assistant Ideator",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1ce512b31f8a.json"
+    },
     {
       "id": "opl_fbda5ab60d6c",
       "slug": "business-card-image-to-text",
@@ -1125,15 +1134,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aa933cb6ca52.json"
-    },
-    {
-      "id": "opl_84732564e35c",
-      "slug": "chimera-ai-powered-prompt-optimization-system",
-      "title": "Chimera AI-Powered Prompt Optimization System",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_84732564e35c.json"
     }
   ]
 }

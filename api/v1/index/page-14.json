@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 14,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prompts": [
+    {
+      "id": "opl_c387809e62df",
+      "slug": "dynamic-cover-letter-generator",
+      "title": "Dynamic Cover Letter Generator",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "applicantName",
+          "default": null
+        },
+        {
+          "name": "cvContent",
+          "default": null
+        },
+        {
+          "name": "hiringComanyName",
+          "default": null
+        },
+        {
+          "name": "jobDescription",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c387809e62df.json"
+    },
     {
       "id": "opl_722eabe7516d",
       "slug": "dynamic-recipe-generator-from-available-ingredients",
@@ -1218,15 +1244,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_75000e8ae04c.json"
-    },
-    {
-      "id": "opl_5c74c2ff9b40",
-      "slug": "evaluation-prompts-text-to-image",
-      "title": "Evaluation Prompts - Text To Image",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5c74c2ff9b40.json"
     }
   ]
 }

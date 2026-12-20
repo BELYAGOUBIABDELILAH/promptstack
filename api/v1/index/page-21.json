@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 21,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_292ae9d383ef",
+      "slug": "job-offer-comparison-matrix-json",
+      "title": "Job Offer Comparison Matrix (JSON)",
+      "category": "Security",
+      "folder": "security",
+      "variables": [
+        {
+          "name": "currency",
+          "default": "EUR"
+        },
+        {
+          "name": "offers",
+          "default": "Paste each offer here: company, title, base salary, bonus (target and how reliably it pays out), equity (type, amount, vesting schedule, latest valuation or strike price if known), signing bonus, benefits (health, pension match, learning budget, paid time off), remote policy, team and manager notes, company stage and funding, anything that worried you in the interviews"
+        },
+        {
+          "name": "priorities",
+          "default": "1. learning and growth, 2. total compensation, 3. work-life balance, 4. job security, 5. commute or remote flexibility"
+        },
+        {
+          "name": "situation",
+          "default": "Senior frontend engineer, 6 years of experience, currently employed, no urgent need to move, renting in a mid-cost city"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_292ae9d383ef.json"
+    },
     {
       "id": "opl_9b0e7af3e77b",
       "slug": "job-post-decoder",
@@ -1286,15 +1312,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_50f5ab8680ea.json"
-    },
-    {
-      "id": "opl_cd1082f292e9",
-      "slug": "lighting-advisor",
-      "title": "Lighting Advisor",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cd1082f292e9.json"
     }
   ]
 }

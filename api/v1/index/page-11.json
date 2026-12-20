@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 11,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prompts": [
+    {
+      "id": "opl_fca6c167ff32",
+      "slug": "creative-short-story-writing",
+      "title": "Creative Short Story Writing",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "name",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fca6c167ff32.json"
+    },
     {
       "id": "opl_2a78353ba786",
       "slug": "creative-story-ghostwriter",
@@ -1315,15 +1329,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e3783a2a4bd.json"
-    },
-    {
-      "id": "opl_085242e9a58b",
-      "slug": "data-safehouse",
-      "title": "Data Safehouse",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_085242e9a58b.json"
     }
   ]
 }

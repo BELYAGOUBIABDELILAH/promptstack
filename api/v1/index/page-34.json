@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 34,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_d939cb5f61a6",
+      "slug": "source-hunting-osint-mode",
+      "title": "Source-Hunting / OSINT Mode",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d939cb5f61a6.json"
+    },
     {
       "id": "opl_60703e619444",
       "slug": "spanish-girl-in-nightclub",
@@ -1091,24 +1100,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_037beb738091.json"
-    },
-    {
-      "id": "opl_c96e7c609e36",
-      "slug": "strategic-decision-making-matrix",
-      "title": "Strategic Decision-Making Matrix",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "option_a",
-          "default": null
-        },
-        {
-          "name": "option_b",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c96e7c609e36.json"
     }
   ]
 }

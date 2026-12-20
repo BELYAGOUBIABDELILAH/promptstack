@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 16,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_11937f01aa64",
+      "slug": "flashcard-study-system",
+      "title": "Flashcard Study System",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_11937f01aa64.json"
+    },
     {
       "id": "opl_14b01d903903",
       "slug": "flight-disruption-recovery-plan-json",
@@ -1204,15 +1213,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bcfe35c5bbcf.json"
-    },
-    {
-      "id": "opl_80297c9cc36c",
-      "slug": "gist-generator",
-      "title": "Gist Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_80297c9cc36c.json"
     }
   ]
 }

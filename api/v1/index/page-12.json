@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 12,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prompts": [
+    {
+      "id": "opl_085242e9a58b",
+      "slug": "data-safehouse",
+      "title": "Data Safehouse",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_085242e9a58b.json"
+    },
     {
       "id": "opl_b672597afefa",
       "slug": "data-scientist",
@@ -1222,15 +1231,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0245fd2bf4b3.json"
-    },
-    {
-      "id": "opl_2efd7ea5f93b",
-      "slug": "devops-automator-agent-role",
-      "title": "DevOps Automator Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2efd7ea5f93b.json"
     }
   ]
 }

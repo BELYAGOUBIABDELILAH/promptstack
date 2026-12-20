@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 33,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_be44c32c5d80",
+      "slug": "set-up-w-b-and-run-pod-during-training",
+      "title": "Set Up W&B and Run Pod During Training",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "namespace",
+          "default": null
+        },
+        {
+          "name": "projectName",
+          "default": null
+        },
+        {
+          "name": "sshKey",
+          "default": null
+        },
+        {
+          "name": "trainingScript",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_be44c32c5d80.json"
+    },
     {
       "id": "opl_06b4588734e8",
       "slug": "setting-up-a-new-ios-app-in-xcode",
@@ -1245,15 +1271,6 @@
       "folder": "research-analysis",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_859141b50b2a.json"
-    },
-    {
-      "id": "opl_d939cb5f61a6",
-      "slug": "source-hunting-osint-mode",
-      "title": "Source-Hunting / OSINT Mode",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d939cb5f61a6.json"
     }
   ]
 }

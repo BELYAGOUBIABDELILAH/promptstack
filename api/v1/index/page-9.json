@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 9,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prompts": [
+    {
+      "id": "opl_33b16c1ca364",
+      "slug": "code-recon",
+      "title": "Code Recon",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_33b16c1ca364.json"
+    },
     {
       "id": "opl_b85ea91ae011",
       "slug": "code-review-security-focus",
@@ -1346,15 +1355,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ec1f486cb52b.json"
-    },
-    {
-      "id": "opl_814063e450d9",
-      "slug": "context-generation-assistant-voice",
-      "title": "Context Generation Assistant (Voice)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_814063e450d9.json"
     }
   ]
 }

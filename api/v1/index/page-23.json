@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 23,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_219ad046961b",
+      "slug": "magical-halloween-neighborhood-street-at-dusk-cinematic-vide",
+      "title": "Magical Halloween Neighborhood Street at Dusk (Cinematic Video)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_219ad046961b.json"
+    },
     {
       "id": "opl_928127979184",
       "slug": "magician",
@@ -1148,20 +1157,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_002d4610329d.json"
-    },
-    {
-      "id": "opl_20531de07f76",
-      "slug": "meta-prompt",
-      "title": "Meta-prompt",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [
-        {
-          "name": "${describe_what_you_want_in_detail",
-          "default": "I want to sell notion template on my personal website. And I heard of polar.sh where I can integrate my payment gateway. I want you to tell me the following: 1. will I need a paid domain to take real payments? 2. Do i need to verify my website with indian income tax to take international payments? 3. Can I run this as a freelance business?"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_20531de07f76.json"
     }
   ]
 }

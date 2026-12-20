@@ -773,6 +773,60 @@
     "snippet": "Act as an expert business strategist and product manager. Conduct a rigorous, board-level teardown of the content on this page.. Please deconstruct and analyze the announcement us"
   },
   {
+    "id": "opl_c83d9b2c6597",
+    "title": "Black Friday Deal and Purchase Decision Check (JSON)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "black-friday-deal-and-purchase-decision-check-json",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "900 for everything, paid from savings, no credit card debt"
+      },
+      {
+        "name": "deals",
+        "default": "Laptop X at 649 (was 899) at Store A, Robot vacuum Y at 199 (was 399) at Store B, boots at 30% off at Store C, a 3-for-2 toy offer at Store D"
+      },
+      {
+        "name": "evidence",
+        "default": "I saw Laptop X at 699 in September, the vacuum's lowest tracked price is 219, no evidence for the others"
+      },
+      {
+        "name": "impulse",
+        "default": "I tend to add extra cheap items to reach free shipping and buy things just because they are on sale"
+      },
+      {
+        "name": "list",
+        "default": "a new laptop for school, a robot vacuum, winter boots for my child, and gifts for two nieces"
+      },
+      {
+        "name": "must_haves",
+        "default": "the laptop needs 16 GB RAM, at least 512 GB storage, and good battery life"
+      },
+      {
+        "name": "own",
+        "default": "a 6-year-old laptop that is slow but works, a corded vacuum, last year's boots are too small"
+      },
+      {
+        "name": "payment",
+        "default": "debit card and a store credit card with 0% for 6 months that I would rather not use"
+      },
+      {
+        "name": "region",
+        "default": "United States"
+      },
+      {
+        "name": "returns",
+        "default": "I need free returns, I live in an apartment and packages are sometimes stolen"
+      },
+      {
+        "name": "timing",
+        "default": "the laptop is needed before school starts in January, gifts before December 20"
+      }
+    ],
+    "snippet": "{ \"role\": \"Calm, numbers-first shopping decision assistant who helps people decide which Black Friday, Cyber Monday, and holiday sale deals are worth buying by checking real need"
+  },
+  {
     "id": "opl_de1856b52045",
     "title": "Blank Agent Skill Template",
     "category": "AI & Automation",

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 26,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_6ae260dd8932",
+      "slug": "omniroute-bulk-input-key-converter-cf",
+      "title": "Omniroute bulk input key converter (cf)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6ae260dd8932.json"
+    },
     {
       "id": "opl_f92d547605fb",
       "slug": "on-call-runbook-scaffold-generator-yaml",
@@ -1118,15 +1127,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_07b67785490b.json"
-    },
-    {
-      "id": "opl_b0c24cdb0dde",
-      "slug": "personal-operating-manual",
-      "title": "Personal \"Operating Manual\"",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b0c24cdb0dde.json"
     }
   ]
 }

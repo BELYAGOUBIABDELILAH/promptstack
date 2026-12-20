@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-20T05:21:29.981Z",
+  "last_updated": "2026-12-20T06:21:36.315Z",
   "page": 24,
   "per_page": 100,
-  "total": 3932,
+  "total": 3933,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_20531de07f76",
+      "slug": "meta-prompt",
+      "title": "Meta-prompt",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [
+        {
+          "name": "${describe_what_you_want_in_detail",
+          "default": "I want to sell notion template on my personal website. And I heard of polar.sh where I can integrate my payment gateway. I want you to tell me the following: 1. will I need a paid domain to take real payments? 2. Do i need to verify my website with indian income tax to take international payments? 3. Can I run this as a freelance business?"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_20531de07f76.json"
+    },
     {
       "id": "opl_e90842a7ac06",
       "slug": "meta-prompt-engineer",
@@ -1076,15 +1090,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fcfe9d0dd9a2.json"
-    },
-    {
-      "id": "opl_92bd40007621",
-      "slug": "name-my-bot",
-      "title": "Name My Bot",
-      "category": "Documentation",
-      "folder": "documentation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_92bd40007621.json"
     }
   ]
 }
