@@ -47,15 +47,15 @@ Promptstack organizes prompts into 19 task-focused categories:
 
 | Category | Prompts | Focus |
 |---|:---:|---|
-| [Coding & Development](prompts/coding-development) | 1,509 | Code generation, debugging, refactoring, and testing |
+| [Coding & Development](prompts/coding-development) | 1,510 | Code generation, debugging, refactoring, and testing |
 | [Image & Design](prompts/image-design) | 737 | Image generation, composition, and visual styling |
 | [Marketing & Social](prompts/marketing-social) | 314 | Campaign copy, social posts, and audience research |
 | [Data & Analytics](prompts/data-analytics) | 279 | Data extraction, SQL queries, and metrics evaluation |
 | [AI & Automation](prompts/ai-automation) | 270 | Agent prompts, workflow scripts, and system setup |
 | [Writing & Content](prompts/writing-content) | 265 | Editing, copywriting, storytelling, and translation |
 | [General](prompts/general) | 157 | Everyday productivity, brainstorming, and utilities |
-| [Education & Learning](prompts/education-learning) | 95 | Explanations, study guides, and concept breakdowns |
 | [Security](prompts/security) | 95 | Code auditing, threat modeling, and security policy |
+| [Education & Learning](prompts/education-learning) | 94 | Explanations, study guides, and concept breakdowns |
 | [Business & Career](prompts/business-career) | 67 | Resumes, cover letters, and workplace communication |
 | [Documentation](prompts/documentation) | 60 | Technical specs, README files, and API docs |
 | [Research & Analysis](prompts/research-analysis) | 45 | Literature review, synthesis, and comparative analysis |

@@ -1,7 +1,7 @@
 # Act as a Beginner Watercolor Painting Coach
 
-**Category:** Education & Learning  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -45,4 +45,4 @@
 > Rules: tie every step to my level, time, budget, and subjects; keep sessions short and achievable; use plain language with no art jargon left unexplained; never shame my work or compare me to experts; do not invent brand requirements or prices and tell me to check local prices; suggest good ventilation and keeping paints away from food and small children; if I mention pain in my hands, wrists, or eyes, suggest shorter sessions and breaks and seeing a doctor if it continues; use short paragraphs and checklists where they help. End with the three things I should do in my very first 30-minute session, in order.
 
 ---
-[← Back to Education & Learning](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

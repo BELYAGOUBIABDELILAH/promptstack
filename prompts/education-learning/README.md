@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**95 prompts in this category**
+**94 prompts in this category**
 
 ## Table of Contents
 
@@ -11,7 +11,6 @@
 - [30-Day Adaptive Personal Tutor](30-day-adaptive-personal-tutor.md)
 - [Act as a Beginner Crochet Coach](act-as-a-beginner-crochet-coach.md)
 - [Act as a Beginner Home Sewing and Clothing Repair Coach](act-as-a-beginner-home-sewing-and-clothing-repair-coach.md)
-- [Act as a Beginner Watercolor Painting Coach](act-as-a-beginner-watercolor-painting-coach.md)
 - [Act as a Resume Reviewer for Anthropic Fellows Program](act-as-a-resume-reviewer-for-anthropic-fellows-program.md)
 - [AI Certification Advisor](ai-certification-advisor.md)
 - [AI For Non Profits](ai-for-non-profits.md)
