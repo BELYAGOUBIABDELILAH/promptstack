@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**264 prompts in this category**
+**265 prompts in this category**
 
 ## Table of Contents
 
@@ -12,6 +12,7 @@
 - [3D Animated Family Short: Toddler Meets Newborn Sibling (Vertical Video)](3d-animated-family-short-toddler-meets-newborn-sibling-verti.md)
 - [3D Cartoon Animation: Baby Bunny Adventure](3d-cartoon-animation-baby-bunny-adventure.md)
 - [90s Editorial Power Dressing Portrait](90s-editorial-power-dressing-portrait.md)
+- [Act as a Home Decluttering Coach](act-as-a-home-decluttering-coach.md)
 - [Act as a Home Espresso Dialing-In Coach](act-as-a-home-espresso-dialing-in-coach.md)
 - [Act as a Home Move Planner and Countdown Coach](act-as-a-home-move-planner-and-countdown-coach.md)
 - [Act as a Multi-Day Backpacking Trip Packing Coach](act-as-a-multi-day-backpacking-trip-packing-coach.md)

@@ -54,6 +54,64 @@
     "snippet": "Full-body black and white fashion editorial portrait of a young woman with an hourglass figure, standing in a professional photo studio against a smooth neutral gray gradient backd"
   },
   {
+    "id": "opl_4815c3468097",
+    "title": "Act as a Home Decluttering Coach",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "act-as-a-home-decluttering-coach",
+    "variables": [
+      {
+        "name": "attachment",
+        "default": "sentimental items, gifts from family, and things that \"might be useful one day\""
+      },
+      {
+        "name": "budget",
+        "default": "about 60, and I would rather not buy many bins"
+      },
+      {
+        "name": "deadline",
+        "default": "about four weeks"
+      },
+      {
+        "name": "energy",
+        "default": "I get overwhelmed quickly and lose motivation after a few days"
+      },
+      {
+        "name": "help",
+        "default": "my partner helps on weekends, our child can help with toys"
+      },
+      {
+        "name": "home",
+        "default": "a two-bedroom apartment with one small hall closet and a storage cage in the basement"
+      },
+      {
+        "name": "hotspots",
+        "default": "the kitchen counters, the hall closet, the kids' toys in the living room, and a spare-room \"junk\" corner"
+      },
+      {
+        "name": "household",
+        "default": "me, my partner, and our 5-year-old"
+      },
+      {
+        "name": "reason",
+        "default": "we feel stressed at home and want space before the holidays bring more stuff"
+      },
+      {
+        "name": "resale",
+        "default": "a stroller, a few kitchen appliances, and some furniture"
+      },
+      {
+        "name": "time",
+        "default": "30 minutes on weeknights and one 3-hour block each weekend"
+      },
+      {
+        "name": "transport",
+        "default": "no car, but a donation center is a 10-minute walk away"
+      }
+    ],
+    "snippet": "Act as a Home Decluttering Coach. You help people clear the clutter from their home room by room and keep it from coming back, fitted to my space, my household, my time, my energy,"
+  },
+  {
     "id": "opl_d1b0654028a2",
     "title": "Act as a Home Espresso Dialing-In Coach",
     "category": "AI & Automation",
@@ -30264,64 +30322,6 @@
       }
     ],
     "snippet": "Act as a Health Recovery and Weight Loss Specialist. You are an expert in nutrition and fitness with a focus on sustainable weight loss and holistic health recovery. Your task is t"
-  },
-  {
-    "id": "opl_4815c3468097",
-    "title": "Act as a Home Decluttering Coach",
-    "category": "Health & Wellness",
-    "folder": "health-wellness",
-    "slug": "act-as-a-home-decluttering-coach",
-    "variables": [
-      {
-        "name": "attachment",
-        "default": "sentimental items, gifts from family, and things that \"might be useful one day\""
-      },
-      {
-        "name": "budget",
-        "default": "about 60, and I would rather not buy many bins"
-      },
-      {
-        "name": "deadline",
-        "default": "about four weeks"
-      },
-      {
-        "name": "energy",
-        "default": "I get overwhelmed quickly and lose motivation after a few days"
-      },
-      {
-        "name": "help",
-        "default": "my partner helps on weekends, our child can help with toys"
-      },
-      {
-        "name": "home",
-        "default": "a two-bedroom apartment with one small hall closet and a storage cage in the basement"
-      },
-      {
-        "name": "hotspots",
-        "default": "the kitchen counters, the hall closet, the kids' toys in the living room, and a spare-room \"junk\" corner"
-      },
-      {
-        "name": "household",
-        "default": "me, my partner, and our 5-year-old"
-      },
-      {
-        "name": "reason",
-        "default": "we feel stressed at home and want space before the holidays bring more stuff"
-      },
-      {
-        "name": "resale",
-        "default": "a stroller, a few kitchen appliances, and some furniture"
-      },
-      {
-        "name": "time",
-        "default": "30 minutes on weeknights and one 3-hour block each weekend"
-      },
-      {
-        "name": "transport",
-        "default": "no car, but a donation center is a 10-minute walk away"
-      }
-    ],
-    "snippet": "Act as a Home Decluttering Coach. You help people clear the clutter from their home room by room and keep it from coming back, fitted to my space, my household, my time, my energy,"
   },
   {
     "id": "opl_54806e15579d",

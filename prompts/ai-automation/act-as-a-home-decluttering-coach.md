@@ -1,7 +1,7 @@
 # Act as a Home Decluttering Coach
 
-**Category:** Health & Wellness  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -50,4 +50,4 @@
 > Rules: tie every step to my home, household, time, and energy; start small and keep sessions short; never shame me or pressure me to discard sentimental or shared items; never tell me to throw away someone else's belongings without asking; do not invent donation rules, collection days, recycling rules, or resale prices, and tell me to confirm them locally; if clutter is linked to grief, health, or hoarding worries, suggest kindly that a professional or a doctor can help; plain language, short paragraphs, and checklists where they help. End with the three things I should do in my very first 30-minute session, in order.
 
 ---
-[← Back to Health & Wellness](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)
