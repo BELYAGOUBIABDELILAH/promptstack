@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**313 prompts in this category**
+**314 prompts in this category**
 
 ## Table of Contents
 
@@ -152,6 +152,7 @@
 - [IELTS preparation plan for STEM students](ielts-preparation-plan-for-stem-students.md)
 - [Illustrator Style Describer Weavy](illustrator-style-describer-weavy.md)
 - [Image Analysis for Personal Style and Personality Assessment](image-analysis-for-personal-style-and-personality-assessment.md)
+- [Impressionist Painting of a Parisian Cafe Terrace on a Rainy Evening](impressionist-painting-of-a-parisian-cafe-terrace-on-a-rainy.md)
 - [Improve](improve.md)
 - [Institutional Video Production Expert](institutional-video-production-expert.md)
 - [Internal Project Proposal for Hospital Collaboration](internal-project-proposal-for-hospital-collaboration.md)

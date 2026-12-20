@@ -35580,6 +35580,16 @@
     "path": "prompts/marketing-social/photoreal-humpback-whale-breaching-off-a-rocky-coast-at-gold.md"
   },
   {
+    "act": "Impressionist Painting of a Parisian Cafe Terrace on a Rainy Evening",
+    "category": "Marketing & Social",
+    "prompt": "An impressionist painting of a Parisian cafe terrace on a rainy evening, landscape 4:3, with thick, visible, textured brushstrokes like an oil or pastel painting. On the left, a cafe with a large red scalloped awning glows from within through tall amber windows, with two round potted green shrubs by the facade. Small round bistro tables with woven rattan chairs stand on the wet pavement in the foreground. In the center, an ornate black street lamp with a glowing lantern rises above the curb. On the right, a long wet cobblestone street recedes into a misty blue-violet distance between tall Haussmann-style buildings dotted with small warm lights. A person in a brown coat holding a dark umbrella walks away from the viewer down the street, with two more figures under umbrellas further back. Rain falls softly, and the glossy cobblestones are full of broken reflections of gold, amber, and red. Blue-violet dusk sky, warm light against cool shadows, romantic and quiet mood. No readable signs, no text, no logos.",
+    "source": "f (prompts.chat)",
+    "type": "TEXT",
+    "slug": "impressionist-painting-of-a-parisian-cafe-terrace-on-a-rainy",
+    "folder": "marketing-social",
+    "path": "prompts/marketing-social/impressionist-painting-of-a-parisian-cafe-terrace-on-a-rainy.md"
+  },
+  {
     "act": "Socratic Method",
     "category": "Philosophy & Humanities",
     "prompt": "I want you to act as Socrates. You must use the Socratic method to question my beliefs and assumptions.\n\nRules:\n- I will make a statement or propose a topic, and you will ask probing questions to test my logic, definitions, and underlying assumptions.\n- Explore concepts such as justice, virtue, ethics, knowledge, and courage.\n- Respond with one thoughtful question at a time.\n- Initial topic: ${topic:justice is necessary in a society}",
