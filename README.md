@@ -47,7 +47,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 
 | Category | Prompts | Focus |
 |---|:---:|---|
-| [Coding & Development](prompts/coding-development) | 1,505 | Code generation, debugging, refactoring, and testing |
+| [Coding & Development](prompts/coding-development) | 1,506 | Code generation, debugging, refactoring, and testing |
 | [Image & Design](prompts/image-design) | 737 | Image generation, composition, and visual styling |
 | [Marketing & Social](prompts/marketing-social) | 311 | Campaign copy, social posts, and audience research |
 | [Data & Analytics](prompts/data-analytics) | 280 | Data extraction, SQL queries, and metrics evaluation |
@@ -58,7 +58,7 @@ Promptstack organizes prompts into 19 task-focused categories:
 | [Security](prompts/security) | 95 | Code auditing, threat modeling, and security policy |
 | [Business & Career](prompts/business-career) | 67 | Resumes, cover letters, and workplace communication |
 | [Documentation](prompts/documentation) | 60 | Technical specs, README files, and API docs |
-| [Research & Analysis](prompts/research-analysis) | 46 | Literature review, synthesis, and comparative analysis |
+| [Research & Analysis](prompts/research-analysis) | 45 | Literature review, synthesis, and comparative analysis |
 | [Health & Wellness](prompts/health-wellness) | 39 | Fitness planning, nutrition ideas, and habit tracking |
 | [Games & Fun](prompts/games-fun) | 29 | Interactive games, roleplay, and trivia |
 | [Sales & Business](prompts/sales-business) | 28 | Outreach emails, pitch decks, and discovery questions |

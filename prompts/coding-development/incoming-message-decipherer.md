@@ -1,7 +1,7 @@
 # Incoming Message Decipherer
 
-**Category:** Research & Analysis  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** danielhopeit@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -30,4 +30,4 @@
 > - Provide 2 or 3 short, low-stress, low-effort sample text replies he can copy, paste, or adapt immediately without having to overthink it.
 
 ---
-[← Back to Research & Analysis](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

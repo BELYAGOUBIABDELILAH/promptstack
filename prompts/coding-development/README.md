@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1505 prompts in this category**
+**1506 prompts in this category**
 
 ## Table of Contents
 
@@ -732,6 +732,7 @@
 - [Improve the following code](improve-the-following-code.md)
 - [Incident Response taste](incident-response-taste.md)
 - [Inclusive Language and Tone Reviewer](inclusive-language-and-tone-reviewer.md)
+- [Incoming Message Decipherer](incoming-message-decipherer.md)
 - [Indie Artist Instagram Caption Generator](indie-artist-instagram-caption-generator.md)
 - [Industry/Market Intelligence](industry-market-intelligence.md)
 - [Influencer Candid Bedtime Selfie](influencer-candid-bedtime-selfie.md)
