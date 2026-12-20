@@ -1,7 +1,7 @@
 # Outgoing Message Proofreader
 
-**Category:** Security  
-**Source:** prompts.chat
+**Category:** Marketing & Social  
+**Source:** danielhopeit@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -33,4 +33,4 @@
 > - **Option B (The Ultra-Short Version)**: A minimal-word version for when brevity is safest.
 
 ---
-[← Back to Security](README.md) · [Main index](../../README.md)
+[← Back to Marketing & Social](README.md) · [Main index](../../README.md)

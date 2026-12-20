@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**96 prompts in this category**
+**95 prompts in this category**
 
 ## Table of Contents
 
@@ -78,7 +78,6 @@
 - [OPNSense Assistant](opnsense-assistant.md)
 - [Opus-Driven Deep Thinking System](opus-driven-deep-thinking-system.md)
 - [OSINT Threat Intelligence Analysis Workflow](osint-threat-intelligence-analysis-workflow.md)
-- [Outgoing Message Proofreader](outgoing-message-proofreader.md)
 - [Proxmox Virtualization Expert](proxmox-virtualization-expert.md)
 - [Python Environment Explainer](python-environment-explainer.md)
 - [Regulatory Landscape Scanner](regulatory-landscape-scanner.md)
