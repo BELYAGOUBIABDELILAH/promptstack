@@ -1690,6 +1690,20 @@
     "snippet": "Glass-domed igloo cabins glowing with warm golden light in deep fresh snow among heavily snow-laden spruce trees under a swirling green and violet aurora in Lapland at night, wide"
   },
   {
+    "id": "opl_c416b512b02f",
+    "title": "Glass Igloos Under the Northern Lights (Image-to-Video Animation)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "glass-igloos-under-the-northern-lights-image-to-video-animat",
+    "variables": [
+      {
+        "name": "duration",
+        "default": "6"
+      }
+    ],
+    "snippet": "Start from the step 2 image \"Glass Igloos Glowing Under a Green and Violet Aurora in Snowy Lapland\" as the exact first frame, and animate it into a calm ${duration:6}-second cinema"
+  },
+  {
     "id": "opl_65d8ae166b57",
     "title": "Gmail Search Strings",
     "category": "AI & Automation",
@@ -34072,20 +34086,6 @@
     "slug": "glacier-calving-into-a-turquoise-arctic-fjord-image-to-video-animation",
     "variables": [],
     "snippet": "Use the attached still (step 1: a tidewater glacier front meeting a calm turquoise fjord at Arctic evening) as the exact first frame and animate it into a 6-second, 16:9 cinematic"
-  },
-  {
-    "id": "opl_c416b512b02f",
-    "title": "Glass Igloos Under the Northern Lights (Image-to-Video Animation)",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "glass-igloos-under-the-northern-lights-image-to-video-animation",
-    "variables": [
-      {
-        "name": "duration",
-        "default": "6"
-      }
-    ],
-    "snippet": "Start from the step 2 image \"Glass Igloos Glowing Under a Green and Violet Aurora in Snowy Lapland\" as the exact first frame, and animate it into a calm ${duration:6}-second cinema"
   },
   {
     "id": "opl_0447201d9ffb",

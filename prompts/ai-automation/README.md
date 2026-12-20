@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**269 prompts in this category**
+**270 prompts in this category**
 
 ## Table of Contents
 
@@ -120,6 +120,7 @@
 - [Generate GitLab CI Templates](generate-gitlab-ci-templates.md)
 - [Glam Horror Editorial Portrait](glam-horror-editorial-portrait.md)
 - [Glass Igloos Glowing Under a Green and Violet Aurora in Snowy Lapland](glass-igloos-glowing-under-a-green-and-violet-aurora-in-snow.md)
+- [Glass Igloos Under the Northern Lights (Image-to-Video Animation)](glass-igloos-under-the-northern-lights-image-to-video-animat.md)
 - [Gmail Search Strings](gmail-search-strings.md)
 - [god mode](god-mode.md)
 - [Golden Hour Backlit Profile Portrait](golden-hour-backlit-profile-portrait.md)
