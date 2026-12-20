@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1506 prompts in this category**
+**1507 prompts in this category**
 
 ## Table of Contents
 
@@ -1343,6 +1343,7 @@
 - [Task Creator](task-creator.md)
 - [Tattoo Studio Booking Web App Development](tattoo-studio-booking-web-app-development.md)
 - [Tauri Desktop App taste](tauri-desktop-app-taste.md)
+- [Team Leave and Holiday Coverage Planner](team-leave-and-holiday-coverage-planner.md)
 - [Tech Diagnostic Utility](tech-diagnostic-utility.md)
 - [Tech Project Planner](tech-project-planner.md)
 - [Tech Troubleshooter](tech-troubleshooter.md)
