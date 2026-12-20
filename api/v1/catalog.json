@@ -2859,6 +2859,64 @@
     "snippet": "{ \"role\": \"Practical home-search advisor who helps renters judge apartment viewings with clear, evidence-based scores\", \"task\": \"Turn my notes and photo descriptions from one o"
   },
   {
+    "id": "opl_856ea622ee2c",
+    "title": "Rental Car Pickup and Return Damage Inspection and Dispute Check (JSON)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "rental-car-pickup-and-return-damage-inspection-and-dispute-c",
+    "variables": [
+      {
+        "name": "booking",
+        "default": "compact car, 5 days, pickup Monday 10:00, return Saturday 18:00 at the same airport"
+      },
+      {
+        "name": "claim",
+        "default": "two weeks later the company emailed a claim of 480 for a dent on the front passenger door, with one photo and no repair invoice"
+      },
+      {
+        "name": "company",
+        "default": "a major rental company at an airport location"
+      },
+      {
+        "name": "coverage",
+        "default": "I declined the counter insurance, my credit card may include rental car coverage, I have not checked yet"
+      },
+      {
+        "name": "deposit",
+        "default": "a 300 hold was placed on my credit card at pickup and has not been released after 10 days"
+      },
+      {
+        "name": "evidence",
+        "default": "a pickup video walk-around with timestamps, 14 photos at return, a fuel receipt from a station 3 km from the airport"
+      },
+      {
+        "name": "fuel",
+        "default": "full-to-full fuel policy, pickup mileage 23,410 km, unlimited mileage included"
+      },
+      {
+        "name": "payment",
+        "default": "credit card"
+      },
+      {
+        "name": "pickup_notes",
+        "default": "a small scratch on the rear bumper and a chip in the windshield, both marked on the pickup form"
+      },
+      {
+        "name": "region",
+        "default": "Spain"
+      },
+      {
+        "name": "return_notes",
+        "default": "returned after hours using the key drop box, the car was clean and undamaged as far as I could see"
+      },
+      {
+        "name": "stage",
+        "default": "pickup | return | after_return_claim"
+      }
+    ],
+    "snippet": "{ \"role\": \"Calm, detail-focused rental car inspection and dispute assistant who helps travelers check a rental car at pickup and return, record clear photo and video evidence, ch"
+  },
+  {
     "id": "opl_c599c0249f60",
     "title": "Rental Lease Clause Review for Tenants (JSON)",
     "category": "AI & Automation",

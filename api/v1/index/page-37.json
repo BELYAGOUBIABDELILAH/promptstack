@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T19:21:25.843Z",
+  "last_updated": "2026-12-20T20:21:31.007Z",
   "page": 37,
   "per_page": 100,
-  "total": 3935,
+  "total": 3936,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_85b155f35397",
+      "slug": "the-lovelyline",
+      "title": "The Lovelyline",
+      "category": "Product & Strategy",
+      "folder": "product-strategy",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_85b155f35397.json"
+    },
     {
       "id": "opl_1aee54f7cb21",
       "slug": "the-midnight-informant",
@@ -1129,15 +1138,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_29ba9ccc8917.json"
-    },
-    {
-      "id": "opl_54af463578e8",
-      "slug": "uipath-xaml-code-review-specialist",
-      "title": "UiPath XAML Code Review Specialist",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_54af463578e8.json"
     }
   ]
 }

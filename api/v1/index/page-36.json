@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T19:21:25.843Z",
+  "last_updated": "2026-12-20T20:21:31.007Z",
   "page": 36,
   "per_page": 100,
-  "total": 3935,
+  "total": 3936,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_b243628e3295",
+      "slug": "system-prompt-generator",
+      "title": "System Prompt Generator",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b243628e3295.json"
+    },
     {
       "id": "opl_b41a1133ee0f",
       "slug": "system-prompt-guide-and-write",
@@ -994,15 +1003,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7e571a218dde.json"
-    },
-    {
-      "id": "opl_85b155f35397",
-      "slug": "the-lovelyline",
-      "title": "The Lovelyline",
-      "category": "Product & Strategy",
-      "folder": "product-strategy",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_85b155f35397.json"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**270 prompts in this category**
+**271 prompts in this category**
 
 ## Table of Contents
 
@@ -206,6 +206,7 @@
 - [Red Covered Bridge Over a Misty River in Peak Autumn Foliage](red-covered-bridge-over-a-misty-river-in-peak-autumn-foliage.md)
 - [Relationship Coach](relationship-coach.md)
 - [Rental Apartment Viewing Scorecard and Comparison (JSON)](rental-apartment-viewing-scorecard-and-comparison-json.md)
+- [Rental Car Pickup and Return Damage Inspection and Dispute Check (JSON)](rental-car-pickup-and-return-damage-inspection-and-dispute-c.md)
 - [Rental Lease Clause Review for Tenants (JSON)](rental-lease-clause-review-for-tenants-json.md)
 - [Reply-Focused Cold Email Builder](reply-focused-cold-email-builder.md)
 - [Research topics](research-topics.md)

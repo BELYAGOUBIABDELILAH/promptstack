@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T19:21:25.843Z",
+  "last_updated": "2026-12-20T20:21:31.007Z",
   "page": 34,
   "per_page": 100,
-  "total": 3935,
+  "total": 3936,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_e316761cd7a9",
+      "slug": "soundproofing-advisor",
+      "title": "Soundproofing Advisor",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e316761cd7a9.json"
+    },
     {
       "id": "opl_859141b50b2a",
       "slug": "source-finder",
@@ -1086,20 +1095,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7338177aec31.json"
-    },
-    {
-      "id": "opl_55a20213c0d9",
-      "slug": "strategic-app-design-content-engineering-prompt",
-      "title": "Strategic App Design & Content Engineering Prompt",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "app_category_and_name",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_55a20213c0d9.json"
     }
   ]
 }
