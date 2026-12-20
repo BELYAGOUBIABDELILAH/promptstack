@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T06:21:36.315Z",
+  "last_updated": "2026-12-20T07:21:36.535Z",
   "page": 19,
   "per_page": 100,
-  "total": 3933,
+  "total": 3934,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_cbf5abccb429",
+      "slug": "html-email-template-generator",
+      "title": "HTML Email Template Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cbf5abccb429.json"
+    },
     {
       "id": "opl_55af9aff9af2",
       "slug": "hts-veri-analiz-portal-geli-tirme-ve-hata-ay-klama",
@@ -1180,15 +1189,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0b6007a03513.json"
-    },
-    {
-      "id": "opl_88f5f5fd7534",
-      "slug": "instructional-model-advisor",
-      "title": "Instructional Model Advisor",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_88f5f5fd7534.json"
     }
   ]
 }

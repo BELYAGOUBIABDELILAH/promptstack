@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-20T06:21:36.315Z",
+  "last_updated": "2026-12-20T07:21:36.535Z",
   "page": 21,
   "per_page": 100,
-  "total": 3933,
+  "total": 3934,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_36605c6f3bce",
+      "slug": "job-interviewer",
+      "title": "Job Interviewer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "Position",
+          "default": "Software Developer"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_36605c6f3bce.json"
+    },
     {
       "id": "opl_292ae9d383ef",
       "slug": "job-offer-comparison-matrix-json",
@@ -1294,24 +1308,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e1bef1b1251.json"
-    },
-    {
-      "id": "opl_50f5ab8680ea",
-      "slug": "lighthouse-performance-optimization",
-      "title": "Lighthouse & Performance Optimization",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "specific_steps",
-          "default": null
-        },
-        {
-          "name": "url",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_50f5ab8680ea.json"
     }
   ]
 }

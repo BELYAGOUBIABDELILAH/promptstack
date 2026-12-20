@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T06:21:36.315Z",
+  "last_updated": "2026-12-20T07:21:36.535Z",
   "page": 38,
   "per_page": 100,
-  "total": 3933,
+  "total": 3934,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_1bf6f2fb1ba2",
+      "slug": "ukiyo-e-woodblock-print-of-a-spring-kite-festival",
+      "title": "Ukiyo-e Woodblock Print of a Spring Kite Festival",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1bf6f2fb1ba2.json"
+    },
     {
       "id": "opl_95c054f1eb5c",
       "slug": "ukrainian-petrykivka-folk-painting-of-twin-firebirds-above-a",
@@ -1238,20 +1247,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f9e7ae0be967.json"
-    },
-    {
-      "id": "opl_93f99e512baa",
-      "slug": "vintage-invention-patent",
-      "title": "Vintage Invention Patent",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "invention",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93f99e512baa.json"
     }
   ]
 }

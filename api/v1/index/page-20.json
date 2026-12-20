@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T06:21:36.315Z",
+  "last_updated": "2026-12-20T07:21:36.535Z",
   "page": 20,
   "per_page": 100,
-  "total": 3933,
+  "total": 3934,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prompts": [
+    {
+      "id": "opl_88f5f5fd7534",
+      "slug": "instructional-model-advisor",
+      "title": "Instructional Model Advisor",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_88f5f5fd7534.json"
+    },
     {
       "id": "opl_6598a1c89459",
       "slug": "instructional-video-on-muscles-for-students",
@@ -1083,20 +1092,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f599aee59759.json"
-    },
-    {
-      "id": "opl_36605c6f3bce",
-      "slug": "job-interviewer",
-      "title": "Job Interviewer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "Position",
-          "default": "Software Developer"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_36605c6f3bce.json"
     }
   ]
 }

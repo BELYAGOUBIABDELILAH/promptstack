@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-20T06:21:36.315Z",
+  "last_updated": "2026-12-20T07:21:36.535Z",
   "page": 22,
   "per_page": 100,
-  "total": 3933,
+  "total": 3934,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_50f5ab8680ea",
+      "slug": "lighthouse-performance-optimization",
+      "title": "Lighthouse & Performance Optimization",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "specific_steps",
+          "default": null
+        },
+        {
+          "name": "url",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_50f5ab8680ea.json"
+    },
     {
       "id": "opl_cd1082f292e9",
       "slug": "lighting-advisor",
@@ -1177,15 +1195,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8fad60e2fa9b.json"
-    },
-    {
-      "id": "opl_37f3219c42ab",
-      "slug": "macro-photograph-of-dewdrops-on-a-spider-web-at-sunrise",
-      "title": "Macro Photograph of Dewdrops on a Spider Web at Sunrise",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_37f3219c42ab.json"
     }
   ]
 }

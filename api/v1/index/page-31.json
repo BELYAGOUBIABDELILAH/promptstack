@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T06:21:36.315Z",
+  "last_updated": "2026-12-20T07:21:36.535Z",
   "page": 31,
   "per_page": 100,
-  "total": 3933,
+  "total": 3934,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_c2193c8839d3",
+      "slug": "relationship-coach",
+      "title": "Relationship Coach",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c2193c8839d3.json"
+    },
     {
       "id": "opl_7ad20a4e65e1",
       "slug": "relationship-summariser",
@@ -1312,20 +1321,6 @@
       "folder": "sales-business",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aabc0e544811.json"
-    },
-    {
-      "id": "opl_d709b3eb615d",
-      "slug": "sales-funnel-builder-from-url",
-      "title": "Sales Funnel Builder from URL",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "url",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d709b3eb615d.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T06:21:36.315Z",
+  "last_updated": "2026-12-20T07:21:36.535Z",
   "page": 23,
   "per_page": 100,
-  "total": 3933,
+  "total": 3934,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_37f3219c42ab",
+      "slug": "macro-photograph-of-dewdrops-on-a-spider-web-at-sunrise",
+      "title": "Macro Photograph of Dewdrops on a Spider Web at Sunrise",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_37f3219c42ab.json"
+    },
     {
       "id": "opl_219ad046961b",
       "slug": "magical-halloween-neighborhood-street-at-dusk-cinematic-vide",
@@ -1127,36 +1136,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e45e8a603e5c.json"
-    },
-    {
-      "id": "opl_002d4610329d",
-      "slug": "meta-agent-builder-for-letta-platform",
-      "title": "Meta Agent Builder for Letta Platform",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "agentType",
-          "default": null
-        },
-        {
-          "name": "optimizationTips",
-          "default": null
-        },
-        {
-          "name": "roleSpecifications",
-          "default": null
-        },
-        {
-          "name": "setupGuide",
-          "default": null
-        },
-        {
-          "name": "workflowName",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_002d4610329d.json"
     }
   ]
 }

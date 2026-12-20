@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**311 prompts in this category**
+**312 prompts in this category**
 
 ## Table of Contents
 
@@ -140,6 +140,7 @@
 - [High Conversion Cold Email](high-conversion-cold-email.md)
 - [High-Ranking SEO Content Creator](high-ranking-seo-content-creator.md)
 - [Holiday Dinner Cooking Timeline Builder (YAML)](holiday-dinner-cooking-timeline-builder-yaml.md)
+- [Holiday Gift Plan and Budget Builder (YAML)](holiday-gift-plan-and-budget-builder-yaml.md)
 - [Home Renovation Contractor Quote Comparison (JSON)](home-renovation-contractor-quote-comparison-json.md)
 - [Home Water Leak and Plumbing Problem Triage (JSON)](home-water-leak-and-plumbing-problem-triage-json.md)
 - [hr Manager interview planning](hr-manager-interview-planning.md)

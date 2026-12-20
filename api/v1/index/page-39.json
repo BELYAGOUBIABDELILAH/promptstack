@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-20T06:21:36.315Z",
+  "last_updated": "2026-12-20T07:21:36.535Z",
   "page": 39,
   "per_page": 100,
-  "total": 3933,
+  "total": 3934,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_93f99e512baa",
+      "slug": "vintage-invention-patent",
+      "title": "Vintage Invention Patent",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "invention",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93f99e512baa.json"
+    },
     {
       "id": "opl_b2233c127026",
       "slug": "vintage-monochrome-silhouette-selfie",
@@ -1210,15 +1224,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a0b5fbb4547e.json"
-    },
-    {
-      "id": "opl_ca8389ae5f4f",
-      "slug": "writing-style-replication",
-      "title": "Writing Style Replication",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ca8389ae5f4f.json"
     }
   ]
 }

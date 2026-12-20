@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-20T06:21:36.315Z",
+  "last_updated": "2026-12-20T07:21:36.535Z",
   "page": 18,
   "per_page": 100,
-  "total": 3933,
+  "total": 3934,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
@@ -733,6 +733,56 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0ff0d02f260d.json"
+    },
+    {
+      "id": "opl_91fc5731694c",
+      "slug": "holiday-gift-plan-and-budget-builder-yaml",
+      "title": "Holiday Gift Plan and Budget Builder (YAML)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "avoid",
+          "default": "no more plastic toys for the kids, my sister prefers no clutter, my mother has a nut allergy"
+        },
+        {
+          "name": "budget",
+          "default": "about 700 for everything including wrapping and shipping"
+        },
+        {
+          "name": "far_away",
+          "default": "my best friend lives in another country"
+        },
+        {
+          "name": "holiday",
+          "default": "Christmas, gifts opened at my parents' house on December 25"
+        },
+        {
+          "name": "interests",
+          "default": "my partner likes cooking and hiking, the 6-year-old loves dinosaurs, the 10-year-old is into drawing, my dad likes gardening, my mom likes puzzles and tea"
+        },
+        {
+          "name": "recipients",
+          "default": "my partner, our two kids aged 6 and 10, my parents, my sister and her husband, two nieces aged 4 and 9, my best friend, my child's teacher, and a team of 6 coworkers"
+        },
+        {
+          "name": "shopping",
+          "default": "mostly online, a local market on weekends, I want to support small shops when possible"
+        },
+        {
+          "name": "skills",
+          "default": "I can bake and do simple crafts, about 2 hours a week until mid-December"
+        },
+        {
+          "name": "stress",
+          "default": "I always overspend on the kids and rush the last gifts"
+        },
+        {
+          "name": "traditions",
+          "default": "stockings for the kids, a family Secret Santa among the adults with a 40 limit"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_91fc5731694c.json"
     },
     {
       "id": "opl_cc34c625d283",
@@ -1552,15 +1602,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b945906fa41e.json"
-    },
-    {
-      "id": "opl_cbf5abccb429",
-      "slug": "html-email-template-generator",
-      "title": "HTML Email Template Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_cbf5abccb429.json"
     }
   ]
 }

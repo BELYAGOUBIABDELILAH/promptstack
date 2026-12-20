@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-20T06:21:36.315Z",
+  "last_updated": "2026-12-20T07:21:36.535Z",
   "page": 30,
   "per_page": 100,
-  "total": 3933,
+  "total": 3934,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_ced85f1028dd",
+      "slug": "python-security-vulnerability-auditor-owasp-mapped-production-hardened",
+      "title": "Python Security Vulnerability Auditor (OWASP-Mapped & Production-Hardened)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ced85f1028dd.json"
+    },
     {
       "id": "opl_9b4c2ad2ac23",
       "slug": "python-tool-finder",
@@ -1068,15 +1077,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b5cf11502bec.json"
-    },
-    {
-      "id": "opl_c2193c8839d3",
-      "slug": "relationship-coach",
-      "title": "Relationship Coach",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c2193c8839d3.json"
     }
   ]
 }
