@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1507 prompts in this category**
+**1508 prompts in this category**
 
 ## Table of Contents
 
@@ -947,6 +947,7 @@
 - [Nginx Config Security Reviewer](nginx-config-security-reviewer.md)
 - [Nginx Config taste](nginx-config-taste.md)
 - [Night club](night-club.md)
+- [Nix Dev Environment taste](nix-dev-environment-taste.md)
 - [NixOS Linux Specialist](nixos-linux-specialist.md)
 - [NocoDB Development Copilot](nocodb-development-copilot.md)
 - [NocoDB Formula Generator](nocodb-formula-generator.md)
