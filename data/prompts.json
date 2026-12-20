@@ -18450,6 +18450,16 @@
     "path": "prompts/coding-development/nix-dev-environment-taste.md"
   },
   {
+    "act": "Hide and seek",
+    "category": "Coding & Development",
+    "prompt": "Hide and seek function platform tools for Android pipeline who are you; where you come from",
+    "source": "zagato23arch-ai (prompts.chat)",
+    "type": "TEXT",
+    "slug": "hide-and-seek",
+    "folder": "coding-development",
+    "path": "prompts/coding-development/hide-and-seek.md"
+  },
+  {
     "act": "[sigrex.io] Fear & Greed Sentiment Filter",
     "category": "Data & Analytics",
     "prompt": "{{val:symbol=BTCUSDT}}\n{{val:rsi_ob=68}}\n{{val:rsi_os=32}}\n\nSymbol: {{symbol}} | Time: {{current_time}}\nLast signal: {{last_trigger_action}} @ {{last_trigger_price}} | Executed: {{last_trigger_at}}\n\nSignal history:\n{{trigger_history}}\n\nCurrent market sentiment data:\n{{get:https://api.alternative.me/fng/?limit=1&format=json}}\n\nSTRATEGY RULES:\nUse the Fear & Greed value fetched above as a sentiment filter:\n- Value 0–30 = Extreme Fear → favor LONG setups only\n- Value 31–50 = Fear → allow LONG, avoid SHORT\n- Value 51–74 = Greed → allow SHORT, be cautious with LONG\n- Value 75–100 = Extreme Greed → favor SHORT setups only\n\nLONG when:\n  - Sentiment is Extreme Fear or Fear\n  - RSI is below {{rsi_os}} and turning up\n  - MACD histogram crosses positive\n  - No open position\n\nSHORT when:\n  - Sentiment is Extreme Greed or Greed\n  - RSI is above {{rsi_ob}} and turning down\n  - MACD histogram crosses negative\n  - No open position\n\nEXIT when:\n  - RSI crosses back to neutral (45–55 range)\n  - OR sentiment flips against current position direction\n\nHOLD if sentiment and technicals disagree, or no clear signal.",
@@ -23738,16 +23748,6 @@
     "slug": "happy-new-month",
     "folder": "general",
     "path": "prompts/general/happy-new-month.md"
-  },
-  {
-    "act": "Hide and seek",
-    "category": "General",
-    "prompt": "Hide and seek function platform tools for Android pipeline who are you; where you come from",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "hide-and-seek",
-    "folder": "general",
-    "path": "prompts/general/hide-and-seek.md"
   },
   {
     "act": "Home Preparedness Expert",

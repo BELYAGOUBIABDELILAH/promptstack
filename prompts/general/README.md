@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**158 prompts in this category**
+**157 prompts in this category**
 
 ## Table of Contents
 
@@ -67,7 +67,6 @@
 - [Golden Prompt for Short, Useful Answers](golden-prompt-for-short-useful-answers.md)
 - [Grok customize](grok-customize.md)
 - [Happy new month](happy-new-month.md)
-- [Hide and seek](hide-and-seek.md)
 - [Home Preparedness Expert](home-preparedness-expert.md)
 - [How CODA Evaluates Dental Schools and Clinics](how-coda-evaluates-dental-schools-and-clinics.md)
 - [How to make a Memdeklaro self-declaration of identity?](how-to-make-a-memdeklaro-self-declaration-of-identity.md)

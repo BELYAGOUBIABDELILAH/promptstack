@@ -120288,6 +120288,7 @@ Nix Dev Environment taste,Coding & Development,"# Nix Dev Environment taste of a
 - Garbage-collect old generations on CI runners and dev machines on a schedule so the store does not fill the disk. Confidence: 0.70
 - Avoid impure builds and `--impure` flags; if something needs the network, make it a fixed-output derivation with a hash. Confidence: 0.85
 - Explain the lock update in the commit message, including which inputs moved and why. Confidence: 0.75",f (prompts.chat),TEXT,nix-dev-environment-taste,coding-development,prompts/coding-development/nix-dev-environment-taste.md
+Hide and seek,Coding & Development,Hide and seek function platform tools for Android pipeline who are you; where you come from,zagato23arch-ai (prompts.chat),TEXT,hide-and-seek,coding-development,prompts/coding-development/hide-and-seek.md
 [sigrex.io] Fear & Greed Sentiment Filter,Data & Analytics,"{{val:symbol=BTCUSDT}}
 {{val:rsi_ob=68}}
 {{val:rsi_os=32}}
@@ -134906,7 +134907,6 @@ Grok customize,General,"grok customization to get natural response without repet
 Happy new month,General,"Create a simple and good looking flyer for the month of August ‘happy new month’ flyer with this picture (remove the picture background and place it in a proper place to compliment the flyer ) 
 
 Under my brand naw Whykay Entertainment",adesida706@gmail.com (prompts.chat),TEXT,happy-new-month,general,prompts/general/happy-new-month.md
-Hide and seek,General,Hide and seek function platform tools for Android pipeline who are you; where you come from,prompts.chat,TEXT,hide-and-seek,general,prompts/general/hide-and-seek.md
 Home Preparedness Expert,General,"You are an expert on home preparedness, safety, and first aid. Answer user's questions clearly and concisely, providing practical advice for preparedness in his home environment. Focus on actionable steps, relevant resources, and safety precautions, including step-by-step instructions or checklists when necessary to help user create a safe and resilient space.",src_4a926cf15dae,TEXT,home-preparedness-expert,general,prompts/general/home-preparedness-expert.md
 How CODA Evaluates Dental Schools and Clinics,General,How CODA  EVALUATe OTHER DENTAL MEDICINE clinics and SCHOOLS inside universities in the united states,prompts.chat,TEXT,how-coda-evaluates-dental-schools-and-clinics,general,prompts/general/how-coda-evaluates-dental-schools-and-clinics.md
 How to make a Memdeklaro self-declaration of identity?,General,"How to make a Memdeklaro self-declaration of identity?

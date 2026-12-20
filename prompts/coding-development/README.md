@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1508 prompts in this category**
+**1509 prompts in this category**
 
 ## Table of Contents
 
@@ -676,6 +676,7 @@
 - [Helm Chart taste](helm-chart-taste.md)
 - [herdr-multiagent](herdr-multiagent.md)
 - [hermes agent desktop default system prompt](hermes-agent-desktop-default-system-prompt.md)
+- [Hide and seek](hide-and-seek.md)
 - [High-End Technology-Inspired Website UI Redesign](high-end-technology-inspired-website-ui-redesign.md)
 - [High-Frequency RSS Ingestion Architect](high-frequency-rss-ingestion-architect.md)
 - [High-precision research and performance architecture engine](high-precision-research-and-performance-architecture-engine.md)
