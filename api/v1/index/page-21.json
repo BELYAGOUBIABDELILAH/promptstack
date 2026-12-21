@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21T11:21:14.847Z",
+  "last_updated": "2026-12-21T12:21:19.953Z",
   "page": 21,
   "per_page": 100,
-  "total": 3939,
+  "total": 3940,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
@@ -366,6 +366,64 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2cad77d1f145.json"
+    },
+    {
+      "id": "opl_20f7e9f0ca45",
+      "slug": "kitchen-remodel-timeline-and-budget-plan-yaml",
+      "title": "Kitchen Remodel Timeline and Budget Plan (YAML)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "budget",
+          "default": "about 25000 including appliances, with 3000 already set aside as a reserve"
+        },
+        {
+          "name": "constraints",
+          "default": "work allowed only Monday to Friday 08:00 to 17:00, no water shutoff during morning video calls"
+        },
+        {
+          "name": "dates",
+          "default": "start on February 2, must be finished before family visits on April 10"
+        },
+        {
+          "name": "decided",
+          "default": "white shaker cabinets and a quartz countertop, appliances not chosen yet, tile not chosen yet"
+        },
+        {
+          "name": "diet",
+          "default": "one vegetarian, the child is a picky eater"
+        },
+        {
+          "name": "home",
+          "default": "third-floor apartment in a building with an elevator and a building manager who must approve work hours"
+        },
+        {
+          "name": "household",
+          "default": "two adults working from home, one 9-year-old, and a dog"
+        },
+        {
+          "name": "quotes",
+          "default": "one signed quote from a general contractor with a 6-week estimate, cabinets ordered separately by me"
+        },
+        {
+          "name": "scope",
+          "default": "full remodel of a 12 square meter kitchen, new cabinets and countertops, move the sink 1 meter to the window, new tile floor, new lighting, keep the existing window and walls"
+        },
+        {
+          "name": "temp_gear",
+          "default": "a microwave, an electric kettle, a toaster, and a slow cooker"
+        },
+        {
+          "name": "temp_space",
+          "default": "a corner of the living room near the balcony door, with a fridge that can be moved there"
+        },
+        {
+          "name": "worries",
+          "default": "cabinet delivery delays, hidden water damage under the sink, the budget running over, and eating takeout every day"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_20f7e9f0ca45.json"
     },
     {
       "id": "opl_24c242558fe5",
@@ -1286,15 +1344,6 @@
       "folder": "health-wellness",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8dbee8d7030a.json"
-    },
-    {
-      "id": "opl_ef150c986f03",
-      "slug": "life-solution",
-      "title": "Life solution",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ef150c986f03.json"
     }
   ]
 }

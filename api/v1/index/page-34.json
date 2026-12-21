@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T11:21:14.847Z",
+  "last_updated": "2026-12-21T12:21:19.953Z",
   "page": 34,
   "per_page": 100,
-  "total": 3939,
+  "total": 3940,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_a6a1de10a72c",
+      "slug": "sop-checklist-generator",
+      "title": "SOP & Checklist Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a6a1de10a72c.json"
+    },
     {
       "id": "opl_f9c7f58c0256",
       "slug": "sop-documentation-generator",
@@ -1086,15 +1095,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3b9f9a1ef1e1.json"
-    },
-    {
-      "id": "opl_0fd8dc84cdc4",
-      "slug": "storybook-taste",
-      "title": "Storybook taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0fd8dc84cdc4.json"
     }
   ]
 }

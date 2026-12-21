@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1512 prompts in this category**
+**1513 prompts in this category**
 
 ## Table of Contents
 
@@ -788,6 +788,7 @@
 - [karpathy-guidelines](karpathy-guidelines.md)
 - [Kickstart Prompt for Web UX & UI Design](kickstart-prompt-for-web-ux-ui-design.md)
 - [Kitchen Morning Window Light (candid, cozy)](kitchen-morning-window-light-candid-cozy.md)
+- [Kitchen Remodel Timeline and Budget Plan (YAML)](kitchen-remodel-timeline-and-budget-plan-yaml.md)
 - [Knowledgeable Software Development Mentor](knowledgeable-software-development-mentor.md)
 - [Korean Slice-of-Life Comedy: A Woman and Her Tiger-Hat Cat (16:9 Video)](korean-slice-of-life-comedy-a-woman-and-her-tiger-hat-cat-16.md)
 - [KP Prompting](kp-prompting.md)

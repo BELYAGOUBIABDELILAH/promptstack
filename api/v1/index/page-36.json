@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T11:21:14.847Z",
+  "last_updated": "2026-12-21T12:21:19.953Z",
   "page": 36,
   "per_page": 100,
-  "total": 3939,
+  "total": 3940,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_9a6fc23d0100",
+      "slug": "system-prompt-feature-editor",
+      "title": "System Prompt Feature Editor",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9a6fc23d0100.json"
+    },
     {
       "id": "opl_cbb8790fafd9",
       "slug": "system-prompt-few-shot-learning-editor",
@@ -994,15 +1003,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_68fe08e3cb9d.json"
-    },
-    {
-      "id": "opl_bde3892eb67d",
-      "slug": "the-gravedigger-s-vigil",
-      "title": "The Gravedigger's Vigil",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bde3892eb67d.json"
     }
   ]
 }

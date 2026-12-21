@@ -1,12 +1,82 @@
 {
-  "last_updated": "2026-12-21T11:21:14.847Z",
+  "last_updated": "2026-12-21T12:21:19.953Z",
   "page": 32,
   "per_page": 100,
-  "total": 3939,
+  "total": 3940,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_71462658f4ed",
+      "slug": "salary-negotiation-prep-sheet-builder-json",
+      "title": "Salary Negotiation Prep Sheet Builder (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "achievements",
+          "default": "built the churn dashboard used by sales leadership, automated the monthly reporting that took 3 days, trained two new analysts"
+        },
+        {
+          "name": "company",
+          "default": "a mid-size software company, about 400 people"
+        },
+        {
+          "name": "constraints",
+          "default": "annual review cycle in March, my manager said budgets are tight this year"
+        },
+        {
+          "name": "conversation_type",
+          "default": "raise review with my current manager"
+        },
+        {
+          "name": "currency",
+          "default": "EUR"
+        },
+        {
+          "name": "current_pay",
+          "default": "42000 base, no bonus"
+        },
+        {
+          "name": "hope",
+          "default": "about 50000"
+        },
+        {
+          "name": "location",
+          "default": "Lisbon, hybrid 3 days in the office"
+        },
+        {
+          "name": "market_data",
+          "default": "a friend in a similar role earns more, nothing else yet"
+        },
+        {
+          "name": "meeting",
+          "default": "in 3 weeks, 30 minutes, video call"
+        },
+        {
+          "name": "options",
+          "default": "no other offer, but recruiters contact me sometimes"
+        },
+        {
+          "name": "role",
+          "default": "senior data analyst"
+        },
+        {
+          "name": "scope",
+          "default": "now own the pricing analytics area that a departed senior used to cover"
+        },
+        {
+          "name": "style",
+          "default": "I get nervous and tend to accept the first answer"
+        },
+        {
+          "name": "tenure",
+          "default": "2 years and 4 months"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_71462658f4ed.json"
+    },
     {
       "id": "opl_b0a963873333",
       "slug": "salary-research-sidekick",
@@ -1232,15 +1302,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0593010aecc7.json"
-    },
-    {
-      "id": "opl_f4092f4d9956",
-      "slug": "serene-monochrome-knitwear-portrait",
-      "title": "Serene Monochrome Knitwear Portrait",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f4092f4d9956.json"
     }
   ]
 }

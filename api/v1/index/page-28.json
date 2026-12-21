@@ -1,12 +1,42 @@
 {
-  "last_updated": "2026-12-21T11:21:14.847Z",
+  "last_updated": "2026-12-21T12:21:19.953Z",
   "page": 28,
   "per_page": 100,
-  "total": 3939,
+  "total": 3940,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_93cb36ec58c3",
+      "slug": "pitchside-tunnel-moment-with-your-favorite-footballer",
+      "title": "Pitchside Tunnel Moment with Your Favorite Footballer",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "Footballer Name",
+          "default": null
+        },
+        {
+          "name": "Jersey Number",
+          "default": null
+        },
+        {
+          "name": "Jersey Team Name",
+          "default": null
+        },
+        {
+          "name": "Mood",
+          "default": null
+        },
+        {
+          "name": "User Outfit Description",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93cb36ec58c3.json"
+    },
     {
       "id": "opl_431731b99080",
       "slug": "pixar-style-family-wallpaper-prompt",
@@ -1369,15 +1399,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ccf3be71d6f7.json"
-    },
-    {
-      "id": "opl_d8e252e10251",
-      "slug": "professional-identity-identifier",
-      "title": "Professional identity identifier",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d8e252e10251.json"
     }
   ]
 }

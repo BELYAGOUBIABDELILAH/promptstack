@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-21T11:21:14.847Z",
+  "last_updated": "2026-12-21T12:21:19.953Z",
   "page": 31,
   "per_page": 100,
-  "total": 3939,
+  "total": 3940,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_b547b5c3fe3e",
+      "slug": "regex-generator",
+      "title": "RegEx Generator",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "pattern",
+          "default": "email"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b547b5c3fe3e.json"
+    },
     {
       "id": "opl_30c6c12bf2e6",
       "slug": "regex-pattern-explainer-and-tester",
@@ -1358,76 +1372,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_22953585b577.json"
-    },
-    {
-      "id": "opl_71462658f4ed",
-      "slug": "salary-negotiation-prep-sheet-builder-json",
-      "title": "Salary Negotiation Prep Sheet Builder (JSON)",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "achievements",
-          "default": "built the churn dashboard used by sales leadership, automated the monthly reporting that took 3 days, trained two new analysts"
-        },
-        {
-          "name": "company",
-          "default": "a mid-size software company, about 400 people"
-        },
-        {
-          "name": "constraints",
-          "default": "annual review cycle in March, my manager said budgets are tight this year"
-        },
-        {
-          "name": "conversation_type",
-          "default": "raise review with my current manager"
-        },
-        {
-          "name": "currency",
-          "default": "EUR"
-        },
-        {
-          "name": "current_pay",
-          "default": "42000 base, no bonus"
-        },
-        {
-          "name": "hope",
-          "default": "about 50000"
-        },
-        {
-          "name": "location",
-          "default": "Lisbon, hybrid 3 days in the office"
-        },
-        {
-          "name": "market_data",
-          "default": "a friend in a similar role earns more, nothing else yet"
-        },
-        {
-          "name": "meeting",
-          "default": "in 3 weeks, 30 minutes, video call"
-        },
-        {
-          "name": "options",
-          "default": "no other offer, but recruiters contact me sometimes"
-        },
-        {
-          "name": "role",
-          "default": "senior data analyst"
-        },
-        {
-          "name": "scope",
-          "default": "now own the pricing analytics area that a departed senior used to cover"
-        },
-        {
-          "name": "style",
-          "default": "I get nervous and tend to accept the first answer"
-        },
-        {
-          "name": "tenure",
-          "default": "2 years and 4 months"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_71462658f4ed.json"
     }
   ]
 }

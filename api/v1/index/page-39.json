@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T11:21:14.847Z",
+  "last_updated": "2026-12-21T12:21:19.953Z",
   "page": 39,
   "per_page": 100,
-  "total": 3939,
+  "total": 3940,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_19f51199bf22",
+      "slug": "vintage-chromolithograph-plate-of-forest-mushrooms-and-mosse",
+      "title": "Vintage Chromolithograph Plate of Forest Mushrooms and Mosses",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_19f51199bf22.json"
+    },
     {
       "id": "opl_4d50b1071283",
       "slug": "vintage-copper-engraving-portrait-with-glasses-in-front-of-y",
@@ -1186,36 +1195,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3890b19a2c8b.json"
-    },
-    {
-      "id": "opl_c41c18c9eddf",
-      "slug": "write-an-email",
-      "title": "Write an Email",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "language",
-          "default": "English"
-        },
-        {
-          "name": "length",
-          "default": "200"
-        },
-        {
-          "name": "recipient",
-          "default": null
-        },
-        {
-          "name": "tone",
-          "default": "professional|friendly"
-        },
-        {
-          "name": "topic",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c41c18c9eddf.json"
     }
   ]
 }

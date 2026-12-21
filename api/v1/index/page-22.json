@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T11:21:14.847Z",
+  "last_updated": "2026-12-21T12:21:19.953Z",
   "page": 22,
   "per_page": 100,
-  "total": 3939,
+  "total": 3940,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_ef150c986f03",
+      "slug": "life-solution",
+      "title": "Life solution",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ef150c986f03.json"
+    },
     {
       "id": "opl_660fb4cee5f1",
       "slug": "lifelike-face-mask",
@@ -1199,15 +1208,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a0e3a4d9c463.json"
-    },
-    {
-      "id": "opl_93957fc5e2d9",
-      "slug": "machine-learning-experiment-taste",
-      "title": "Machine Learning Experiment taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93957fc5e2d9.json"
     }
   ]
 }

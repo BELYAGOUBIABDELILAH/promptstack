@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T11:21:14.847Z",
+  "last_updated": "2026-12-21T12:21:19.953Z",
   "page": 27,
   "per_page": 100,
-  "total": 3939,
+  "total": 3940,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_a2fd606668ac",
+      "slug": "persian-silent-no-documentary-portrait",
+      "title": "Persian Silent “No” Documentary Portrait",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a2fd606668ac.json"
+    },
     {
       "id": "opl_8a9b6e81b93a",
       "slug": "person-behaviour",
@@ -1128,36 +1137,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5bce50473b57.json"
-    },
-    {
-      "id": "opl_93cb36ec58c3",
-      "slug": "pitchside-tunnel-moment-with-your-favorite-footballer",
-      "title": "Pitchside Tunnel Moment with Your Favorite Footballer",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "Footballer Name",
-          "default": null
-        },
-        {
-          "name": "Jersey Number",
-          "default": null
-        },
-        {
-          "name": "Jersey Team Name",
-          "default": null
-        },
-        {
-          "name": "Mood",
-          "default": null
-        },
-        {
-          "name": "User Outfit Description",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93cb36ec58c3.json"
     }
   ]
 }
