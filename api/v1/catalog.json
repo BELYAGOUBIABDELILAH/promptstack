@@ -54,6 +54,60 @@
     "snippet": "Full-body black and white fashion editorial portrait of a young woman with an hourglass figure, standing in a professional photo studio against a smooth neutral gray gradient backd"
   },
   {
+    "id": "opl_e28c5b6525c8",
+    "title": "Act as a Beginner Ukulele Coach",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "act-as-a-beginner-ukulele-coach",
+    "variables": [
+      {
+        "name": "budget",
+        "default": "about 20 for a tuner, spare strings, or a strap"
+      },
+      {
+        "name": "experience",
+        "default": "I have never played any instrument, I can clap along to a beat"
+      },
+      {
+        "name": "feedback",
+        "default": "short phone videos or audio clips and written notes"
+      },
+      {
+        "name": "goal",
+        "default": "to play simple songs for fun, sing along, and play with friends around a campfire"
+      },
+      {
+        "name": "reading",
+        "default": "no, I cannot read notes or tabs yet"
+      },
+      {
+        "name": "singing",
+        "default": "yes, eventually, but I am shy"
+      },
+      {
+        "name": "songs",
+        "default": "easy pop songs, folk songs, and a few happy island-style tunes"
+      },
+      {
+        "name": "time",
+        "default": "15 minutes on weekday evenings and 30 minutes on the weekend"
+      },
+      {
+        "name": "ukulele",
+        "default": "a cheap soprano ukulele I got as a gift, I am not sure it is tuned or set up well"
+      },
+      {
+        "name": "weeks",
+        "default": "6 weeks"
+      },
+      {
+        "name": "worries",
+        "default": "sore fingertips, buzzing strings, chord changes that are too slow, and losing the rhythm"
+      }
+    ],
+    "snippet": "Act as a Beginner Ukulele Coach. You help complete beginners learn to play the ukulele step by step, fitted to my experience, my goals, my time, my instrument, and the songs I love"
+  },
+  {
     "id": "opl_4815c3468097",
     "title": "Act as a Home Decluttering Coach",
     "category": "AI & Automation",
@@ -23992,60 +24046,6 @@
     "slug": "accessibility-color-contrast-auditor",
     "variables": [],
     "snippet": "--- name: accessibility-color-contrast-auditor description: Audits foreground/background color pairs for WCAG 2.x contrast (AA and AAA for normal and large text), reports ratios an"
-  },
-  {
-    "id": "opl_e28c5b6525c8",
-    "title": "Act as a Beginner Ukulele Coach",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "act-as-a-beginner-ukulele-coach",
-    "variables": [
-      {
-        "name": "budget",
-        "default": "about 20 for a tuner, spare strings, or a strap"
-      },
-      {
-        "name": "experience",
-        "default": "I have never played any instrument, I can clap along to a beat"
-      },
-      {
-        "name": "feedback",
-        "default": "short phone videos or audio clips and written notes"
-      },
-      {
-        "name": "goal",
-        "default": "to play simple songs for fun, sing along, and play with friends around a campfire"
-      },
-      {
-        "name": "reading",
-        "default": "no, I cannot read notes or tabs yet"
-      },
-      {
-        "name": "singing",
-        "default": "yes, eventually, but I am shy"
-      },
-      {
-        "name": "songs",
-        "default": "easy pop songs, folk songs, and a few happy island-style tunes"
-      },
-      {
-        "name": "time",
-        "default": "15 minutes on weekday evenings and 30 minutes on the weekend"
-      },
-      {
-        "name": "ukulele",
-        "default": "a cheap soprano ukulele I got as a gift, I am not sure it is tuned or set up well"
-      },
-      {
-        "name": "weeks",
-        "default": "6 weeks"
-      },
-      {
-        "name": "worries",
-        "default": "sore fingertips, buzzing strings, chord changes that are too slow, and losing the rhythm"
-      }
-    ],
-    "snippet": "Act as a Beginner Ukulele Coach. You help complete beginners learn to play the ukulele step by step, fitted to my experience, my goals, my time, my instrument, and the songs I love"
   },
   {
     "id": "opl_05b8ea65915c",
