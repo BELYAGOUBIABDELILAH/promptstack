@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**281 prompts in this category**
+**282 prompts in this category**
 
 ## Table of Contents
 
@@ -64,6 +64,7 @@
 - [Candid Tehran Street Photo — بریم؟](candid-tehran-street-photo.md)
 - [Character Lock — Keep One AI Character Identical Across Every Shot of an AI Ad](character-lock-keep-one-ai-character-identical-across-every-shot-of-an-ai-ad.md)
 - [CHARACTER SHEET](character-sheet.md)
+- [Chefchaouen Blue Alley Sunrise Scene Concept Brief Builder](chefchaouen-blue-alley-sunrise-scene-concept-brief-builder.md)
 - [Chief Executive Officer](chief-executive-officer.md)
 - [Chinese to English Translation Proofreading Expert](chinese-to-english-translation-proofreading-expert.md)
 - [Chore Helper](chore-helper.md)

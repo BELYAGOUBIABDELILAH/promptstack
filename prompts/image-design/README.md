@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**732 prompts in this category**
+**731 prompts in this category**
 
 ## Table of Contents
 
@@ -137,7 +137,6 @@
 - [Charcoal Portrait — الهی بمیرم](charcoal-portrait.md)
 - [Cheap Travel Ticket Advisor](cheap-travel-ticket-advisor.md)
 - [Checklist Pro](checklist-pro.md)
-- [Chefchaouen Blue Alley Sunrise Scene Concept Brief Builder](chefchaouen-blue-alley-sunrise-scene-concept-brief-builder.md)
 - [Chefchaouen Blue Alley with Two Cats at Sunrise (Image-to-Video Animation)](chefchaouen-blue-alley-with-two-cats-at-sunrise-image-to-video-animation.md)
 - [Chiaroscuro Fine Art Portrait Collage](chiaroscuro-fine-art-portrait-collage.md)
 - [Chinese to English Translation Assistant](chinese-to-english-translation-assistant.md)
