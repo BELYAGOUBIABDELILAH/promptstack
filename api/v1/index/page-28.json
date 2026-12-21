@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T10:21:28.037Z",
+  "last_updated": "2026-12-21T11:21:14.847Z",
   "page": 28,
   "per_page": 100,
-  "total": 3938,
+  "total": 3939,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_431731b99080",
+      "slug": "pixar-style-family-wallpaper-prompt",
+      "title": "Pixar-Style Family Wallpaper Prompt",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_431731b99080.json"
+    },
     {
       "id": "opl_110de58b6c2d",
       "slug": "pixel-art-alpine-railway-station-at-sunset-16-bit-game-scene",
@@ -1369,24 +1378,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d8e252e10251.json"
-    },
-    {
-      "id": "opl_c680691d0bfc",
-      "slug": "professional-image-creation-for-printable-sales-materials",
-      "title": "Professional Image Creation for Printable Sales Materials",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "style",
-          "default": "modern"
-        },
-        {
-          "name": "theme",
-          "default": "product promotion"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c680691d0bfc.json"
     }
   ]
 }

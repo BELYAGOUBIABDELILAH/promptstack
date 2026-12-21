@@ -2014,6 +2014,60 @@
     "snippet": "{ \"role\": \"Practical, calm home buying advisor who helps first-time and repeat buyers turn a long, alarming home inspection report into a clear, prioritized list of what matters,"
   },
   {
+    "id": "opl_b94d313c8cf3",
+    "title": "Home Internet Outage and Slow Speed Credit Claim (JSON)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "home-internet-outage-and-slow-speed-credit-claim-json",
+    "variables": [
+      {
+        "name": "connection",
+        "default": "fiber to the home | cable | DSL | fixed wireless | mobile broadband"
+      },
+      {
+        "name": "contacts",
+        "default": "one phone call on Wednesday, the agent said it was a local fault and gave reference number 4471, no follow-up since"
+      },
+      {
+        "name": "impact",
+        "default": "I work from home three days a week and lost a full working day, and I paid for a mobile data top-up of 15"
+      },
+      {
+        "name": "outages",
+        "default": "full outage from Tuesday 08:00 to Thursday 14:00 last week, plus short drops most evenings since then"
+      },
+      {
+        "name": "plan",
+        "default": "fiber broadband, advertised up to 500 Mbps down and 50 Mbps up, 12-month contract, monthly price 40"
+      },
+      {
+        "name": "problem",
+        "default": "the connection drops several times every evening and speeds fall below 50 Mbps between 19:00 and 23:00"
+      },
+      {
+        "name": "region",
+        "default": "United Kingdom"
+      },
+      {
+        "name": "setup",
+        "default": "provider's router in the hallway, a two-floor apartment, about 12 devices, one work laptop that needs video calls"
+      },
+      {
+        "name": "tests",
+        "default": "three tests on Wi-Fi from the sofa showing 30 to 60 Mbps, none on a cable yet"
+      },
+      {
+        "name": "tried",
+        "default": "restarted the router twice, checked the provider's status page once"
+      },
+      {
+        "name": "want",
+        "default": "a credit for the outage days, a fix for the evening slowdowns, and the option to leave without a fee if it is not fixed"
+      }
+    ],
+    "snippet": "{ \"role\": \"Calm, methodical home internet troubleshooting and service credit assistant who helps households log outages and slow speeds, run fair speed tests, work through fixes"
+  },
+  {
     "id": "opl_37648fff3d61",
     "title": "How To AI This?",
     "category": "AI & Automation",

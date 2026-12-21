@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**277 prompts in this category**
+**278 prompts in this category**
 
 ## Table of Contents
 
@@ -134,6 +134,7 @@
 - [Hand-Embroidered Hoop Art of a Wildflower Beekeeping Meadow](hand-embroidered-hoop-art-of-a-wildflower-beekeeping-meadow.md)
 - [Health Insurance Open Enrollment Plan Comparison (JSON)](health-insurance-open-enrollment-plan-comparison-json.md)
 - [Home Inspection Report Repair and Negotiation Plan (JSON)](home-inspection-report-repair-and-negotiation-plan-json.md)
+- [Home Internet Outage and Slow Speed Credit Claim (JSON)](home-internet-outage-and-slow-speed-credit-claim-json.md)
 - [How To AI This?](how-to-ai-this.md)
 - [Human-Like Creative Writing Challenge](human-like-creative-writing-challenge.md)
 - [Humanize AI Text](humanize-ai-text.md)

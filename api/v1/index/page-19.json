@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-21T10:21:28.037Z",
+  "last_updated": "2026-12-21T11:21:14.847Z",
   "page": 19,
   "per_page": 100,
-  "total": 3938,
+  "total": 3939,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_72c90f216054",
+      "slug": "how-to-obtain-a-radio-and-tv-license-in-nigeria",
+      "title": "How to Obtain a Radio and TV License in Nigeria",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "location",
+          "default": null
+        },
+        {
+          "name": "stationType",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_72c90f216054.json"
+    },
     {
       "id": "opl_b945906fa41e",
       "slug": "hr-manager-interview-planning",
@@ -1171,15 +1189,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ce3805ab26bd.json"
-    },
-    {
-      "id": "opl_6416e2e43a25",
-      "slug": "instagram-ui-torn-paper-reveal",
-      "title": "Instagram UI Torn Paper Reveal",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6416e2e43a25.json"
     }
   ]
 }

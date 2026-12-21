@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21T10:21:28.037Z",
+  "last_updated": "2026-12-21T11:21:14.847Z",
   "page": 18,
   "per_page": 100,
-  "total": 3938,
+  "total": 3939,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-19.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
@@ -1046,6 +1046,60 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_74aed652f8fc.json"
     },
     {
+      "id": "opl_b94d313c8cf3",
+      "slug": "home-internet-outage-and-slow-speed-credit-claim-json",
+      "title": "Home Internet Outage and Slow Speed Credit Claim (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "connection",
+          "default": "fiber to the home | cable | DSL | fixed wireless | mobile broadband"
+        },
+        {
+          "name": "contacts",
+          "default": "one phone call on Wednesday, the agent said it was a local fault and gave reference number 4471, no follow-up since"
+        },
+        {
+          "name": "impact",
+          "default": "I work from home three days a week and lost a full working day, and I paid for a mobile data top-up of 15"
+        },
+        {
+          "name": "outages",
+          "default": "full outage from Tuesday 08:00 to Thursday 14:00 last week, plus short drops most evenings since then"
+        },
+        {
+          "name": "plan",
+          "default": "fiber broadband, advertised up to 500 Mbps down and 50 Mbps up, 12-month contract, monthly price 40"
+        },
+        {
+          "name": "problem",
+          "default": "the connection drops several times every evening and speeds fall below 50 Mbps between 19:00 and 23:00"
+        },
+        {
+          "name": "region",
+          "default": "United Kingdom"
+        },
+        {
+          "name": "setup",
+          "default": "provider's router in the hallway, a two-floor apartment, about 12 devices, one work laptop that needs video calls"
+        },
+        {
+          "name": "tests",
+          "default": "three tests on Wi-Fi from the sofa showing 30 to 60 Mbps, none on a cable yet"
+        },
+        {
+          "name": "tried",
+          "default": "restarted the router twice, checked the provider's status page once"
+        },
+        {
+          "name": "want",
+          "default": "a credit for the outage days, a fix for the evening slowdowns, and the option to leave without a fee if it is not fixed"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b94d313c8cf3.json"
+    },
+    {
       "id": "opl_a837214a915b",
       "slug": "home-network-ref-doc-creator",
       "title": "Home Network Ref Doc Creator",
@@ -1584,24 +1638,6 @@
       "folder": "general",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9a2d8d59b7d0.json"
-    },
-    {
-      "id": "opl_72c90f216054",
-      "slug": "how-to-obtain-a-radio-and-tv-license-in-nigeria",
-      "title": "How to Obtain a Radio and TV License in Nigeria",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "location",
-          "default": null
-        },
-        {
-          "name": "stationType",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_72c90f216054.json"
     }
   ]
 }

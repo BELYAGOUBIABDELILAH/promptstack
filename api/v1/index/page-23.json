@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T10:21:28.037Z",
+  "last_updated": "2026-12-21T11:21:14.847Z",
   "page": 23,
   "per_page": 100,
-  "total": 3938,
+  "total": 3939,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prompts": [
+    {
+      "id": "opl_e006fc18e1bc",
+      "slug": "machine-learning-professor",
+      "title": "Machine Learning Professor",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e006fc18e1bc.json"
+    },
     {
       "id": "opl_8fad60e2fa9b",
       "slug": "macro-photo-of-a-moss-terrarium-with-a-tiny-cabin-and-waterf",
@@ -1127,15 +1136,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bb77c81d1a62.json"
-    },
-    {
-      "id": "opl_1539c23ba4e5",
-      "slug": "mermaid-diagram-creator-editor",
-      "title": "Mermaid Diagram Creator & Editor",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1539c23ba4e5.json"
     }
   ]
 }

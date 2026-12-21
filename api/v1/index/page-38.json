@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-21T10:21:28.037Z",
+  "last_updated": "2026-12-21T11:21:14.847Z",
   "page": 38,
   "per_page": 100,
-  "total": 3938,
+  "total": 3939,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_0e48b5a0727c",
+      "slug": "ugc-style-tiktok-script-generator-for-gen-z-skincare",
+      "title": "UGC-Style TikTok Script Generator for Gen Z Skincare",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "callToAction",
+          "default": null
+        },
+        {
+          "name": "keyBenefits",
+          "default": null
+        },
+        {
+          "name": "productName",
+          "default": null
+        },
+        {
+          "name": "trendyElement",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0e48b5a0727c.json"
+    },
     {
       "id": "opl_1be1ef2ef814",
       "slug": "ui-architect-agent-role",
@@ -1233,15 +1259,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_19f51199bf22.json"
-    },
-    {
-      "id": "opl_4d50b1071283",
-      "slug": "vintage-copper-engraving-portrait-with-glasses-in-front-of-y",
-      "title": "Vintage copper engraving portrait with glasses in front of yellow circle",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4d50b1071283.json"
     }
   ]
 }
