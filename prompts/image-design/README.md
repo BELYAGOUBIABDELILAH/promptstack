@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**731 prompts in this category**
+**730 prompts in this category**
 
 ## Table of Contents
 
@@ -99,7 +99,6 @@
 - [Black-and-White Manga Ink Sketch: Messy-Bun Daydreamer Portrait (9:16 JSON)](black-and-white-manga-ink-sketch-messy-bun-daydreamer-portrait-9-16-json.md)
 - [Blender Object Maker](blender-object-maker.md)
 - [Blue Light Expert](blue-light-expert.md)
-- [Blue Stepped Alley in Chefchaouen with Two Cats at Sunrise](blue-stepped-alley-in-chefchaouen-with-two-cats-at-sunrise.md)
 - [Board Game Box Cover Art Director](board-game-box-cover-art-director.md)
 - [Boiler chicker buisness](boiler-chicker-buisness.md)
 - [Book Identification Bot](book-identification-bot.md)

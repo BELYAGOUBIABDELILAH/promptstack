@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**282 prompts in this category**
+**283 prompts in this category**
 
 ## Table of Contents
 
@@ -57,6 +57,7 @@
 - [Black Friday Deal and Purchase Decision Check (JSON)](black-friday-deal-and-purchase-decision-check-json.md)
 - [Blank Agent Skill Template](blank-agent-skill-template.md)
 - [Blog Outline Generator](blog-outline-generator.md)
+- [Blue Stepped Alley in Chefchaouen with Two Cats at Sunrise](blue-stepped-alley-in-chefchaouen-with-two-cats-at-sunrise.md)
 - [Book Publication Q&A](book-publication-q-a.md)
 - [Book Summarizer](book-summarizer.md)
 - [Borrow Skill](borrow-skill.md)
