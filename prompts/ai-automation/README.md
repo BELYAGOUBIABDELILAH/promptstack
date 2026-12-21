@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**274 prompts in this category**
+**275 prompts in this category**
 
 ## Table of Contents
 
@@ -277,6 +277,7 @@
 - [Website Design Recreator Skill](website-design-recreator-skill.md)
 - [Wedding Budget Allocation and Payment Planner (YAML)](wedding-budget-allocation-and-payment-planner-yaml.md)
 - [Western-Centric Bias Correction Prompt](western-centric-bias-correction-prompt.md)
+- [Whitewashed Aegean Cliffside Village with a Blue-Domed Chapel at Sunset](whitewashed-aegean-cliffside-village-with-a-blue-domed-chape.md)
 - [Wickedsmaht.fun](wickedsmaht-fun.md)
 - [writer](writer.md)
 - [技术支持群问答汇总表生成器-企业微信专用](untitled-prompt.md)
