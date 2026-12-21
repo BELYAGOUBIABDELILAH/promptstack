@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T03:21:18.762Z",
+  "last_updated": "2026-12-21T04:21:40.615Z",
   "page": 37,
   "per_page": 100,
-  "total": 3937,
+  "total": 3938,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_2ac4ecf03761",
+      "slug": "the-last-adagio",
+      "title": "The Last Adagio",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2ac4ecf03761.json"
+    },
     {
       "id": "opl_7e571a218dde",
       "slug": "the-last-parking-space-painterly-3d-comedy-short-where-a-tiny-grandma-steals-the-spot-20s-7-shot-video",
@@ -1129,15 +1138,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0e48b5a0727c.json"
-    },
-    {
-      "id": "opl_1be1ef2ef814",
-      "slug": "ui-architect-agent-role",
-      "title": "UI Architect Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1be1ef2ef814.json"
     }
   ]
 }

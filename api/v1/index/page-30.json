@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21T03:21:18.762Z",
+  "last_updated": "2026-12-21T04:21:40.615Z",
   "page": 30,
   "per_page": 100,
-  "total": 3937,
+  "total": 3938,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
@@ -457,6 +457,15 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d26c5dc0fb8d.json"
+    },
+    {
+      "id": "opl_d52f9cb17f3b",
+      "slug": "reading-plan-and-page-pace-planner",
+      "title": "Reading Plan and Page Pace Planner",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d52f9cb17f3b.json"
     },
     {
       "id": "opl_e75aed4db22e",
@@ -1059,24 +1068,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_30c6c12bf2e6.json"
-    },
-    {
-      "id": "opl_c0d2963efc37",
-      "slug": "regulatory-landscape-scanner",
-      "title": "Regulatory Landscape Scanner",
-      "category": "Security",
-      "folder": "security",
-      "variables": [
-        {
-          "name": "describe_your_project",
-          "default": null
-        },
-        {
-          "name": "list_states_where_project_operates",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0d2963efc37.json"
     }
   ]
 }

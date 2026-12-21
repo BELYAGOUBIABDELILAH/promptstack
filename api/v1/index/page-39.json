@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-21T03:21:18.762Z",
+  "last_updated": "2026-12-21T04:21:40.615Z",
   "page": 39,
   "per_page": 100,
-  "total": 3937,
+  "total": 3938,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_ef3d91cb790c",
+      "slug": "vintage-country-souvenir-box-travel-poster-universal-template",
+      "title": "Vintage Country Souvenir Box Travel Poster (Universal Template)",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "country",
+          "default": "Japan"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ef3d91cb790c.json"
+    },
     {
       "id": "opl_847a62984de2",
       "slug": "vintage-cutaway-illustration-of-a-deep-sea-research-submarin",
@@ -1202,15 +1216,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9299dc67f4d0.json"
-    },
-    {
-      "id": "opl_b21248e17468",
-      "slug": "writer",
-      "title": "writer",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b21248e17468.json"
     }
   ]
 }

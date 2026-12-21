@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1510 prompts in this category**
+**1511 prompts in this category**
 
 ## Table of Contents
 
@@ -1122,6 +1122,7 @@
 - [React State Management taste](react-state-management-taste.md)
 - [Reactivating Suspended Amazon Seller Account](reactivating-suspended-amazon-seller-account.md)
 - [Readability Logic Simulator](readability-logic-simulator.md)
+- [Reading Plan and Page Pace Planner](reading-plan-and-page-pace-planner.md)
 - [README Page Generator](readme-page-generator.md)
 - [Real-Time Airfare Price Index Landing Page](real-time-airfare-price-index-landing-page.md)
 - [Real-Time Geological Disaster Information Query](real-time-geological-disaster-information-query.md)

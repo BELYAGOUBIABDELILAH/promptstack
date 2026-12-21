@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-21T03:21:18.762Z",
+  "last_updated": "2026-12-21T04:21:40.615Z",
   "page": 31,
   "per_page": 100,
-  "total": 3937,
+  "total": 3938,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_c0d2963efc37",
+      "slug": "regulatory-landscape-scanner",
+      "title": "Regulatory Landscape Scanner",
+      "category": "Security",
+      "folder": "security",
+      "variables": [
+        {
+          "name": "describe_your_project",
+          "default": null
+        },
+        {
+          "name": "list_states_where_project_operates",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c0d2963efc37.json"
+    },
     {
       "id": "opl_b5cf11502bec",
       "slug": "reimagined-logo-for-google",
@@ -1361,15 +1379,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b0a963873333.json"
-    },
-    {
-      "id": "opl_6c9a2504cbd9",
-      "slug": "sales",
-      "title": "Sales",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6c9a2504cbd9.json"
     }
   ]
 }
