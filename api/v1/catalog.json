@@ -436,6 +436,60 @@
     "snippet": "Act as a Data Processing Expert. You specialize in converting and transforming large datasets into various text formats efficiently. Your task is to create a versatile text convert"
   },
   {
+    "id": "opl_a4739b4237fc",
+    "title": "Aegean Cliffside Village Sunset Scene Concept Brief Builder",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "aegean-cliffside-village-sunset-scene-concept-brief-builder",
+    "variables": [
+      {
+        "name": "chapel",
+        "default": "a small white chapel with a bright blue dome and a cross at the top-left"
+      },
+      {
+        "name": "distance",
+        "default": "dark volcanic cliffs curving away and hazy islands and headlands on the horizon"
+      },
+      {
+        "name": "flowers",
+        "default": "big clusters of magenta bougainvillea along the walls and the stairway"
+      },
+      {
+        "name": "idea",
+        "default": "a quiet summer evening in a whitewashed village on a Greek island cliff, with the sun touching the horizon and a small ferry crossing the sea below"
+      },
+      {
+        "name": "lights",
+        "default": "a few windows and wall lanterns already glowing warm in the village"
+      },
+      {
+        "name": "mood",
+        "default": "warm, peaceful, romantic, timeless, summer evening"
+      },
+      {
+        "name": "sea",
+        "default": "a calm deep blue sea filling the right side, with one small white ferry mid-right leaving a thin wake"
+      },
+      {
+        "name": "sky",
+        "default": "the sun just above the horizon on the right, an orange, pink, and violet sky with long thin clouds"
+      },
+      {
+        "name": "stairway",
+        "default": "a winding stone stairway with low white walls leading down through the village in the lower left-center"
+      },
+      {
+        "name": "style",
+        "default": "photoreal travel photography, golden hour, natural but rich colors"
+      },
+      {
+        "name": "village",
+        "default": "white cube houses with flat roofs, blue doors, and small terraces stacked down a steep cliff on the left side of the frame"
+      }
+    ],
+    "snippet": "Act as a cinematic travel scene designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a whitewashed Aegean cliffside village at sunset: whi"
+  },
+  {
     "id": "opl_5b903b44b29e",
     "title": "Aerochrome Infrared Photograph of a Birch Forest and a Still Lake",
     "category": "AI & Automation",
@@ -31283,60 +31337,6 @@
       }
     ],
     "snippet": "Start from the step 2 image \"Whitewashed Aegean Cliffside Village with a Blue-Domed Chapel at Sunset\" as the exact first frame, and animate it into a calm ${duration:6}-second cine"
-  },
-  {
-    "id": "opl_a4739b4237fc",
-    "title": "Aegean Cliffside Village Sunset Scene Concept Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "aegean-cliffside-village-sunset-scene-concept-brief-builder",
-    "variables": [
-      {
-        "name": "chapel",
-        "default": "a small white chapel with a bright blue dome and a cross at the top-left"
-      },
-      {
-        "name": "distance",
-        "default": "dark volcanic cliffs curving away and hazy islands and headlands on the horizon"
-      },
-      {
-        "name": "flowers",
-        "default": "big clusters of magenta bougainvillea along the walls and the stairway"
-      },
-      {
-        "name": "idea",
-        "default": "a quiet summer evening in a whitewashed village on a Greek island cliff, with the sun touching the horizon and a small ferry crossing the sea below"
-      },
-      {
-        "name": "lights",
-        "default": "a few windows and wall lanterns already glowing warm in the village"
-      },
-      {
-        "name": "mood",
-        "default": "warm, peaceful, romantic, timeless, summer evening"
-      },
-      {
-        "name": "sea",
-        "default": "a calm deep blue sea filling the right side, with one small white ferry mid-right leaving a thin wake"
-      },
-      {
-        "name": "sky",
-        "default": "the sun just above the horizon on the right, an orange, pink, and violet sky with long thin clouds"
-      },
-      {
-        "name": "stairway",
-        "default": "a winding stone stairway with low white walls leading down through the village in the lower left-center"
-      },
-      {
-        "name": "style",
-        "default": "photoreal travel photography, golden hour, natural but rich colors"
-      },
-      {
-        "name": "village",
-        "default": "white cube houses with flat roofs, blue doors, and small terraces stacked down a steep cliff on the left side of the frame"
-      }
-    ],
-    "snippet": "Act as a cinematic travel scene designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a whitewashed Aegean cliffside village at sunset: whi"
   },
   {
     "id": "opl_b90a0f86f703",

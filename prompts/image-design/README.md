@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**736 prompts in this category**
+**735 prompts in this category**
 
 ## Table of Contents
 
@@ -34,7 +34,6 @@
 - [add or poster for well control training](add-or-poster-for-well-control-training.md)
 - [ADHD Tech Advisor](adhd-tech-advisor.md)
 - [Aegean Cliffside Village at Sunset (Image-to-Video Animation)](aegean-cliffside-village-at-sunset-image-to-video-animation.md)
-- [Aegean Cliffside Village Sunset Scene Concept Brief Builder](aegean-cliffside-village-sunset-scene-concept-brief-builder.md)
 - [Aerochrome Infrared Photograph of a Birch Forest and a Still Lake](aerochrome-infrared-photograph-of-a-birch-forest-and-a-still-lake.md)
 - [Aesthetic Mirror Selfie of a Curly-Haired Woman in a Mocha Ribbed Crop Top](aesthetic-mirror-selfie-of-a-curly-haired-woman-in-a-mocha-r.md)
 - [AI Agents News](ai-agents-news.md)
