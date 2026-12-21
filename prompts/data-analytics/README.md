@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**278 prompts in this category**
+**277 prompts in this category**
 
 ## Table of Contents
 
@@ -95,7 +95,6 @@
 - [Data Visualization taste](data-visualization-taste.md)
 - [Database Schema Design taste](database-schema-design-taste.md)
 - [Databricks](databricks.md)
-- [dbt Analytics Project taste](dbt-analytics-project-taste.md)
 - [Debater](debater.md)
 - [Deduce](deduce.md)
 - [Deep Research - Gemini](deep-research-gemini.md)

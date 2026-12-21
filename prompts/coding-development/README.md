@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1515 prompts in this category**
+**1516 prompts in this category**
 
 ## Table of Contents
 
@@ -442,6 +442,7 @@
 - [Database Migrations taste](database-migrations-taste.md)
 - [Dating Profile Optimization Suite](dating-profile-optimization-suite.md)
 - [DAX Terminal](dax-terminal.md)
+- [dbt Analytics Project taste](dbt-analytics-project-taste.md)
 - [DD](dd.md)
 - [Dead Code Surgeon - Phased Codebase Audit & Cleanup Roadmap](dead-code-surgeon-phased-codebase-audit-cleanup-roadmap.md)
 - [debug](debug.md)

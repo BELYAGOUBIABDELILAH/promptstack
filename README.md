@@ -4,7 +4,7 @@
 
 **A collection of reusable AI prompts organized by category, with a free static JSON API.**
 
-[![Prompts](https://img.shields.io/badge/prompts-3%2C941-orange?style=flat-square)](#browse-by-category)
+[![Prompts](https://img.shields.io/badge/prompts-3%2C942-orange?style=flat-square)](#browse-by-category)
 [![Categories](https://img.shields.io/badge/categories-19-blue?style=flat-square)](#browse-by-category)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
@@ -47,11 +47,11 @@ Promptstack organizes prompts into 19 task-focused categories:
 
 | Category | Prompts | Focus |
 |---|:---:|---|
-| [Coding & Development](prompts/coding-development) | 1,515 | Code generation, debugging, refactoring, and testing |
+| [Coding & Development](prompts/coding-development) | 1,516 | Code generation, debugging, refactoring, and testing |
 | [Image & Design](prompts/image-design) | 730 | Image generation, composition, and visual styling |
 | [Marketing & Social](prompts/marketing-social) | 316 | Campaign copy, social posts, and audience research |
 | [AI & Automation](prompts/ai-automation) | 283 | Agent prompts, workflow scripts, and system setup |
-| [Data & Analytics](prompts/data-analytics) | 278 | Data extraction, SQL queries, and metrics evaluation |
+| [Data & Analytics](prompts/data-analytics) | 277 | Data extraction, SQL queries, and metrics evaluation |
 | [Writing & Content](prompts/writing-content) | 265 | Editing, copywriting, storytelling, and translation |
 | [General](prompts/general) | 157 | Everyday productivity, brainstorming, and utilities |
 | [Security](prompts/security) | 95 | Code auditing, threat modeling, and security policy |

@@ -1,7 +1,7 @@
 # dbt Analytics Project taste
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -30,4 +30,4 @@
 > - Set model contracts on public marts that other teams or tools depend on. Confidence: 0.70
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)
