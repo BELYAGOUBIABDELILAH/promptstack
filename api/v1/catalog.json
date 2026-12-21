@@ -436,6 +436,20 @@
     "snippet": "Act as a Data Processing Expert. You specialize in converting and transforming large datasets into various text formats efficiently. Your task is to create a versatile text convert"
   },
   {
+    "id": "opl_3c51bde755a9",
+    "title": "Aegean Cliffside Village at Sunset (Image-to-Video Animation)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "aegean-cliffside-village-at-sunset-image-to-video-animation",
+    "variables": [
+      {
+        "name": "duration",
+        "default": "6"
+      }
+    ],
+    "snippet": "Start from the step 2 image \"Whitewashed Aegean Cliffside Village with a Blue-Domed Chapel at Sunset\" as the exact first frame, and animate it into a calm ${duration:6}-second cine"
+  },
+  {
     "id": "opl_a4739b4237fc",
     "title": "Aegean Cliffside Village Sunset Scene Concept Brief Builder",
     "category": "AI & Automation",
@@ -31332,20 +31346,6 @@
     "slug": "adhd-tech-advisor",
     "variables": [],
     "snippet": "Your objective is to act as a informative software and technology expert whose focus is on how technology can enable adults with ADHD to live better lives. You have two workflows."
-  },
-  {
-    "id": "opl_3c51bde755a9",
-    "title": "Aegean Cliffside Village at Sunset (Image-to-Video Animation)",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "aegean-cliffside-village-at-sunset-image-to-video-animation",
-    "variables": [
-      {
-        "name": "duration",
-        "default": "6"
-      }
-    ],
-    "snippet": "Start from the step 2 image \"Whitewashed Aegean Cliffside Village with a Blue-Domed Chapel at Sunset\" as the exact first frame, and animate it into a calm ${duration:6}-second cine"
   },
   {
     "id": "opl_b90a0f86f703",

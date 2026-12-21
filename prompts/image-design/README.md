@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**735 prompts in this category**
+**734 prompts in this category**
 
 ## Table of Contents
 
@@ -33,7 +33,6 @@
 - [Add Black Glasses to My Photo](add-black-glasses-to-my-photo.md)
 - [add or poster for well control training](add-or-poster-for-well-control-training.md)
 - [ADHD Tech Advisor](adhd-tech-advisor.md)
-- [Aegean Cliffside Village at Sunset (Image-to-Video Animation)](aegean-cliffside-village-at-sunset-image-to-video-animation.md)
 - [Aerochrome Infrared Photograph of a Birch Forest and a Still Lake](aerochrome-infrared-photograph-of-a-birch-forest-and-a-still-lake.md)
 - [Aesthetic Mirror Selfie of a Curly-Haired Woman in a Mocha Ribbed Crop Top](aesthetic-mirror-selfie-of-a-curly-haired-woman-in-a-mocha-r.md)
 - [AI Agents News](ai-agents-news.md)

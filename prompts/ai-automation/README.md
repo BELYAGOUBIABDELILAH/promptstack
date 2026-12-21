@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**275 prompts in this category**
+**276 prompts in this category**
 
 ## Table of Contents
 
@@ -21,6 +21,7 @@
 - [Act as an Adult Beginner Swimming Coach](act-as-an-adult-beginner-swimming-coach.md)
 - [Act as an FTTH Telecommunications Expert](act-as-an-ftth-telecommunications-expert.md)
 - [Advanced Text Converter for Large Datasets](advanced-text-converter-for-large-datasets.md)
+- [Aegean Cliffside Village at Sunset (Image-to-Video Animation)](aegean-cliffside-village-at-sunset-image-to-video-animation.md)
 - [Aegean Cliffside Village Sunset Scene Concept Brief Builder](aegean-cliffside-village-sunset-scene-concept-brief-builder.md)
 - [Aerochrome Infrared Photograph of a Birch Forest and a Still Lake](aerochrome-infrared-photograph-of-a-birch-forest-and-a-still.md)
 - [Aesthetic Sunset](aesthetic-sunset.md)
