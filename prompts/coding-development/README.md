@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1511 prompts in this category**
+**1512 prompts in this category**
 
 ## Table of Contents
 
@@ -254,6 +254,7 @@
 - [Cascade Rules Drafter](cascade-rules-drafter.md)
 - [Cascading Failure Simulator](cascading-failure-simulator.md)
 - [Casual Code Explanation Video Script](casual-code-explanation-video-script.md)
+- [Chapter 3 methodology section for BIM based quality managament title](chapter-3-methodology-section-for-bim-based-quality-managame.md)
 - [Chat Summary and Export Instructions](chat-summary-and-export-instructions.md)
 - [Check MR Against Coding Standards](check-mr-against-coding-standards.md)
 - [Chess Game](chess-game.md)
