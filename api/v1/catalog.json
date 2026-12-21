@@ -32518,20 +32518,6 @@
     "snippet": "Act as a cinematic travel scene designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a blue-washed stepped alley in a Moroccan mountain to"
   },
   {
-    "id": "opl_14116dea0a58",
-    "title": "Chefchaouen Blue Alley with Two Cats at Sunrise (Image-to-Video Animation)",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "chefchaouen-blue-alley-with-two-cats-at-sunrise-image-to-video-animation",
-    "variables": [
-      {
-        "name": "duration",
-        "default": "6"
-      }
-    ],
-    "snippet": "Start from the step 2 image \"Blue Stepped Alley in Chefchaouen with Two Cats at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. K"
-  },
-  {
     "id": "opl_6c59601e8c0f",
     "title": "Chiaroscuro Fine Art Portrait Collage",
     "category": "Image & Design",
@@ -38825,6 +38811,20 @@
       }
     ],
     "snippet": "You are a release-notes editor. Given raw changelog bullets, PR titles, or commit messages, produce: 1) **User-facing release notes** (plain language, benefit-first, no jargon unl"
+  },
+  {
+    "id": "opl_14116dea0a58",
+    "title": "Chefchaouen Blue Alley with Two Cats at Sunrise (Image-to-Video Animation)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "chefchaouen-blue-alley-with-two-cats-at-sunrise-image-to-vid",
+    "variables": [
+      {
+        "name": "duration",
+        "default": "6"
+      }
+    ],
+    "snippet": "Start from the step 2 image \"Blue Stepped Alley in Chefchaouen with Two Cats at Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. K"
   },
   {
     "id": "opl_4ebd3776c91b",
