@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**280 prompts in this category**
+**281 prompts in this category**
 
 ## Table of Contents
 
@@ -86,6 +86,7 @@
 - [Creating PWA AI Chatbot](creating-pwa-ai-chatbot.md)
 - [Customer Interview Insight Extractor (JSON)](customer-interview-insight-extractor-json.md)
 - [Cut-Paper Shadow Box of a Coral Reef Aquarium](cut-paper-shadow-box-of-a-coral-reef-aquarium.md)
+- [Cutaway Illustration of a Cozy Three-Level Treehouse Library at Dusk](cutaway-illustration-of-a-cozy-three-level-treehouse-library.md)
 - [Cyanotype Sun Print of Coastal Ferns and Seaweed](cyanotype-sun-print-of-coastal-ferns-and-seaweed.md)
 - [Cyber Secuirty Practioner](cyber-secuirty-practioner.md)
 - [Cyber Security Specialist](cyber-security-specialist.md)
