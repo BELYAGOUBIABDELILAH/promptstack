@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 7,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-6.json",
@@ -438,6 +438,15 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6c9e3f48923c.json"
+    },
+    {
+      "id": "opl_2f3e4e3b73d8",
+      "slug": "car-maintenance-service-schedule-planner",
+      "title": "Car Maintenance Service Schedule Planner",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2f3e4e3b73d8.json"
     },
     {
       "id": "opl_50e24b367d24",
@@ -1125,15 +1134,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ed3119e45905.json"
-    },
-    {
-      "id": "opl_aa933cb6ca52",
-      "slug": "asistente-de-recetas-de-cocina-chilena",
-      "title": "Chilean Cuisine Recipe Assistant",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aa933cb6ca52.json"
     }
   ]
 }

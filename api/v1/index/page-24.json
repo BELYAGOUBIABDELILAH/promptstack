@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 24,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prompts": [
+    {
+      "id": "opl_b06c4fd5e59d",
+      "slug": "mental-health-adviser",
+      "title": "Mental Health Adviser",
+      "category": "Health & Wellness",
+      "folder": "health-wellness",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b06c4fd5e59d.json"
+    },
     {
       "id": "opl_0c352b7dc24b",
       "slug": "menu-food-cost-and-pricing-calculator",
@@ -1102,15 +1111,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ac348170686d.json"
-    },
-    {
-      "id": "opl_df7129346485",
-      "slug": "n8n-agent-implementation",
-      "title": "N8N Agent Implementation",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_df7129346485.json"
     }
   ]
 }

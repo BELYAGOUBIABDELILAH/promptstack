@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 14,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prompts": [
+    {
+      "id": "opl_e5d4f1508308",
+      "slug": "dynamic-character-profile-generator",
+      "title": "Dynamic character profile generator",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e5d4f1508308.json"
+    },
     {
       "id": "opl_ee1c4c546780",
       "slug": "dynamic-chinese-fire-horse-celebration",
@@ -1276,15 +1285,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d56c783ea2c6.json"
-    },
-    {
-      "id": "opl_52989deef86e",
-      "slug": "evaluate-technology-options",
-      "title": "Evaluate Technology Options",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_52989deef86e.json"
     }
   ]
 }

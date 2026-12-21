@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 8,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-9.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-7.json",
   "prompts": [
+    {
+      "id": "opl_aa933cb6ca52",
+      "slug": "asistente-de-recetas-de-cocina-chilena",
+      "title": "Chilean Cuisine Recipe Assistant",
+      "category": "Education & Learning",
+      "folder": "education-learning",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aa933cb6ca52.json"
+    },
     {
       "id": "opl_84732564e35c",
       "slug": "chimera-ai-powered-prompt-optimization-system",
@@ -1224,15 +1233,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2bd56bd12575.json"
-    },
-    {
-      "id": "opl_9e68fb775d40",
-      "slug": "code-oprimisation-optimise-your-code",
-      "title": "Code oprimisation  / optimise your code",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9e68fb775d40.json"
     }
   ]
 }

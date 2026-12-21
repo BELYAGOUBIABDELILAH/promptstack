@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 21,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_ef22e856236f",
+      "slug": "job-hunt-email-finder",
+      "title": "Job Hunt Email Finder",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ef22e856236f.json"
+    },
     {
       "id": "opl_6079ca8c93e6",
       "slug": "job-hunt-strategist",
@@ -1335,15 +1344,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1a33506dd541.json"
-    },
-    {
-      "id": "opl_33ee21cc797d",
-      "slug": "life-coach-33ee21",
-      "title": "Life coach",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_33ee21cc797d.json"
     }
   ]
 }

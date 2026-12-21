@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 25,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_df7129346485",
+      "slug": "n8n-agent-implementation",
+      "title": "N8N Agent Implementation",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_df7129346485.json"
+    },
     {
       "id": "opl_b526987361f7",
       "slug": "n8n-automation-ideator",
@@ -1090,15 +1099,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c893ab99a045.json"
-    },
-    {
-      "id": "opl_c11432251de8",
-      "slug": "off-the-beaten-path",
-      "title": "Off The Beaten Path",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c11432251de8.json"
     }
   ]
 }

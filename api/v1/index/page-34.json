@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 34,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_b99af25733cd",
+      "slug": "some-silly-moves-hand-drawn-anime-phone-cam-comedy-of-two-fr",
+      "title": "Some Silly Moves: Hand-Drawn Anime Phone-Cam Comedy of Two Friends (30s Video)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b99af25733cd.json"
+    },
     {
       "id": "opl_a144ff905396",
       "slug": "song-recommender",
@@ -1073,28 +1082,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_41370c3805f4.json"
-    },
-    {
-      "id": "opl_a2f3008d903e",
-      "slug": "story-generator",
-      "title": "Story Generator",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "Genre",
-          "default": "fantasy, sci-fi, mystery, romance, horror"
-        },
-        {
-          "name": "Length",
-          "default": "short, medium, long"
-        },
-        {
-          "name": "Tone",
-          "default": "dark, humorous, inspirational"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a2f3008d903e.json"
     }
   ]
 }

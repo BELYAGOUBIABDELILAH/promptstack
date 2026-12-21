@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 28,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_1a5c95f1b230",
+      "slug": "pirate",
+      "title": "Pirate",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1a5c95f1b230.json"
+    },
     {
       "id": "opl_5bce50473b57",
       "slug": "pitch",
@@ -1394,15 +1403,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9599f2fd627e.json"
-    },
-    {
-      "id": "opl_0e9dcbbaf183",
-      "slug": "professional-full-stack-developer-for-network-mapping-monito",
-      "title": "Professional Full-Stack Developer for Network Mapping & Monitoring Application",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0e9dcbbaf183.json"
     }
   ]
 }

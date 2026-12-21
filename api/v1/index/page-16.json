@@ -1,12 +1,50 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 16,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_9a1e2b947055",
+      "slug": "flaneur",
+      "title": "flaneur",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "amount",
+          "default": null
+        },
+        {
+          "name": "family",
+          "default": null
+        },
+        {
+          "name": "flexible",
+          "default": null
+        },
+        {
+          "name": "hiking",
+          "default": null
+        },
+        {
+          "name": "passport_nationality",
+          "default": null
+        },
+        {
+          "name": "please_recommend",
+          "default": null
+        },
+        {
+          "name": "singapore",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9a1e2b947055.json"
+    },
     {
       "id": "opl_da22c4d766ad",
       "slug": "flappy-bird-game",
@@ -1249,15 +1287,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_64e9dda08ed2.json"
-    },
-    {
-      "id": "opl_073d496cbb79",
-      "slug": "girl-of-dreams",
-      "title": "Girl of Dreams",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_073d496cbb79.json"
     }
   ]
 }

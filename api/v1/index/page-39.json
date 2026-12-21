@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 39,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_85737be60963",
+      "slug": "vintage-black-and-white-photograph-of-galata-tower",
+      "title": "Vintage Black and White Photograph of Galata Tower",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_85737be60963.json"
+    },
     {
       "id": "opl_5ac7ce92f9c7",
       "slug": "vintage-botanical-illustration-generator",
@@ -1181,20 +1190,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ef9360abf756.json"
-    },
-    {
-      "id": "opl_72c6c65d1367",
-      "slug": "world-of-darkness-b-w-style",
-      "title": "World of Darkness B&W style",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "subject",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_72c6c65d1367.json"
     }
   ]
 }

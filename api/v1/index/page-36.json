@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 36,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_27eda67c6b0c",
+      "slug": "system-prompt-editor-general",
+      "title": "System Prompt Editor (General)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_27eda67c6b0c.json"
+    },
     {
       "id": "opl_d7526f4d1134",
       "slug": "system-prompt-enhancement-ideator",
@@ -994,15 +1003,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_203bba3cd7af.json"
-    },
-    {
-      "id": "opl_7dbddbad2559",
-      "slug": "the-fighter",
-      "title": "The Fighter",
-      "category": "Sales & Business",
-      "folder": "sales-business",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7dbddbad2559.json"
     }
   ]
 }

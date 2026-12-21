@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 15,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prompts": [
+    {
+      "id": "opl_52989deef86e",
+      "slug": "evaluate-technology-options",
+      "title": "Evaluate Technology Options",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_52989deef86e.json"
+    },
     {
       "id": "opl_75000e8ae04c",
       "slug": "evaluation-prompt-generator-bias-and-censorship",
@@ -1281,44 +1290,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_225165b7619b.json"
-    },
-    {
-      "id": "opl_9a1e2b947055",
-      "slug": "flaneur",
-      "title": "flaneur",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "amount",
-          "default": null
-        },
-        {
-          "name": "family",
-          "default": null
-        },
-        {
-          "name": "flexible",
-          "default": null
-        },
-        {
-          "name": "hiking",
-          "default": null
-        },
-        {
-          "name": "passport_nationality",
-          "default": null
-        },
-        {
-          "name": "please_recommend",
-          "default": null
-        },
-        {
-          "name": "singapore",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9a1e2b947055.json"
     }
   ]
 }

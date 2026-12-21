@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 27,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_049bb36e802f",
+      "slug": "peripheral-finder",
+      "title": "Peripheral Finder",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_049bb36e802f.json"
+    },
     {
       "id": "opl_340bf99fc6df",
       "slug": "persian-miniature-painting-of-a-night-garden-pavilion-with-musicians-by-a-moonlit-pool",
@@ -1111,15 +1120,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_af3506b7174d.json"
-    },
-    {
-      "id": "opl_1a5c95f1b230",
-      "slug": "pirate",
-      "title": "Pirate",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1a5c95f1b230.json"
     }
   ]
 }

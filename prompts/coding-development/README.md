@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1514 prompts in this category**
+**1515 prompts in this category**
 
 ## Table of Contents
 
@@ -248,6 +248,7 @@
 - [Candlestick Reversal Pattern Detector in Pine Script](candlestick-reversal-pattern-detector-in-pine-script.md)
 - [cantankerous](cantankerous.md)
 - [Car Buying Intake Interview](car-buying-intake-interview.md)
+- [Car Maintenance Service Schedule Planner](car-maintenance-service-schedule-planner.md)
 - [Career Coach](career-coach.md)
 - [Career Counselor](career-counselor.md)
 - [Career Profile from Resume Builder](career-profile-from-resume-builder.md)

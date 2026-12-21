@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T18:21:39.366Z",
+  "last_updated": "2026-12-21T19:21:37.133Z",
   "page": 12,
   "per_page": 100,
-  "total": 3941,
+  "total": 3942,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prompts": [
+    {
+      "id": "opl_7e5bd2942a71",
+      "slug": "data-pipeline-testing-agent",
+      "title": "Data Pipeline Testing Agent",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7e5bd2942a71.json"
+    },
     {
       "id": "opl_4e3783a2a4bd",
       "slug": "data-relationship-utility",
@@ -1209,28 +1218,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6780e2f8173e.json"
-    },
-    {
-      "id": "opl_7e22e9358978",
-      "slug": "devil-adv",
-      "title": "devil adv",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "explanation_of_the_underlying_value_or_assumption_difference",
-          "default": null
-        },
-        {
-          "name": "genuine_acknowledgment_of_valid_points",
-          "default": null
-        },
-        {
-          "name": "one_sentence_summary_of_what_the_page_argues",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7e22e9358978.json"
     }
   ]
 }
