@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 40,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": null,
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prompts": [
+    {
+      "id": "opl_3890b19a2c8b",
+      "slug": "world-of-darkness-colored-comic-style",
+      "title": "World of Darkness Colored Comic style",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "subject",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3890b19a2c8b.json"
+    },
     {
       "id": "opl_c41c18c9eddf",
       "slug": "write-an-email",

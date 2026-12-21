@@ -1,12 +1,62 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 14,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prompts": [
+    {
+      "id": "opl_ee1c4c546780",
+      "slug": "dynamic-chinese-fire-horse-celebration",
+      "title": "Dynamic Chinese Fire Horse Celebration",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "additional_mood",
+          "default": "Excitement and joy radiate from all characters"
+        },
+        {
+          "name": "artistic_style",
+          "default": "Chinese ink wash with dynamic, flowing lines that capture rapid movement. The brushstrokes are bold and energetic, creating a sense of rushing movement and intensity"
+        },
+        {
+          "name": "color_meaning",
+          "default": "warmth, joy, and celebration"
+        },
+        {
+          "name": "color_palette",
+          "default": "Vibrant reds, golds, oranges, blacks, white highlights for intensity, contrasting with additional accent colors"
+        },
+        {
+          "name": "companion_character",
+          "default": "a mysterious ethereal character"
+        },
+        {
+          "name": "composition",
+          "default": "Vertical portrait, the horse and companion moving diagonally across the frame, with dynamic elements creating movement in the background. The motion creates a sense of forward momentum"
+        },
+        {
+          "name": "environment_elements",
+          "default": "festive red Chinese lanterns bursting throughout, and fireworks illuminating the night sky in brilliant reds, golds, and oranges"
+        },
+        {
+          "name": "flame_colors",
+          "default": "golden and crimson flames"
+        },
+        {
+          "name": "mood",
+          "default": "Vibrant, celebratory, passionate, energetic"
+        },
+        {
+          "name": "style_balance",
+          "default": "the traditional aesthetic with celebratory elements"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ee1c4c546780.json"
+    },
     {
       "id": "opl_c387809e62df",
       "slug": "dynamic-cover-letter-generator",
@@ -1235,15 +1285,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_52989deef86e.json"
-    },
-    {
-      "id": "opl_75000e8ae04c",
-      "slug": "evaluation-prompt-generator-bias-and-censorship",
-      "title": "Evaluation Prompt Generator - Bias And Censorship",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_75000e8ae04c.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 30,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_6e30052d809f",
+      "slug": "python-interpreter",
+      "title": "Python Interpreter",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e30052d809f.json"
+    },
     {
       "id": "opl_117d7f14a59d",
       "slug": "python-package-finder",
@@ -1005,15 +1014,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93bfdd44430d.json"
-    },
-    {
-      "id": "opl_c8ae2071e62c",
-      "slug": "refute",
-      "title": "Refute",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c8ae2071e62c.json"
     }
   ]
 }

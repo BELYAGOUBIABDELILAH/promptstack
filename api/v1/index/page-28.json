@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 28,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prompts": [
+    {
+      "id": "opl_5bce50473b57",
+      "slug": "pitch",
+      "title": "Pitch",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "audience",
+          "default": null
+        },
+        {
+          "name": "differentiator",
+          "default": null
+        },
+        {
+          "name": "problem",
+          "default": null
+        },
+        {
+          "name": "product",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5bce50473b57.json"
+    },
     {
       "id": "opl_93cb36ec58c3",
       "slug": "pitchside-tunnel-moment-with-your-favorite-footballer",
@@ -1377,28 +1403,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0e9dcbbaf183.json"
-    },
-    {
-      "id": "opl_ccf3be71d6f7",
-      "slug": "professional-github-dashboard-for-portfolio-enhancement",
-      "title": "Professional GitHub Dashboard for Portfolio Enhancement",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "githubUsername",
-          "default": null
-        },
-        {
-          "name": "technology",
-          "default": "React"
-        },
-        {
-          "name": "theme",
-          "default": "light"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ccf3be71d6f7.json"
     }
   ]
 }

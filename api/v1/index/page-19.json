@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 19,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_9a2d8d59b7d0",
+      "slug": "how-to-make-a-memdeklaro-self-declaration-of-identity",
+      "title": "How to make a Memdeklaro self-declaration of identity?",
+      "category": "General",
+      "folder": "general",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9a2d8d59b7d0.json"
+    },
     {
       "id": "opl_72c90f216054",
       "slug": "how-to-obtain-a-radio-and-tv-license-in-nigeria",
@@ -1171,24 +1180,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5fb725efe068.json"
-    },
-    {
-      "id": "opl_ce3805ab26bd",
-      "slug": "instagram-profile-search-navigator",
-      "title": "Instagram Profile Search Navigator",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "creator_handle",
-          "default": null
-        },
-        {
-          "name": "topic_details",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ce3805ab26bd.json"
     }
   ]
 }

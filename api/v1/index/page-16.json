@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 16,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_da22c4d766ad",
+      "slug": "flappy-bird-game",
+      "title": "Flappy Bird game",
+      "category": "Games & Fun",
+      "folder": "games-fun",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_da22c4d766ad.json"
+    },
     {
       "id": "opl_11937f01aa64",
       "slug": "flashcard-study-system",
@@ -1249,15 +1258,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_073d496cbb79.json"
-    },
-    {
-      "id": "opl_e28a7b19a8f8",
-      "slug": "girl-taking-selfie-with-avatar-characters-in-cinema",
-      "title": "Girl Taking Selfie with Avatar Characters in Cinema",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e28a7b19a8f8.json"
     }
   ]
 }

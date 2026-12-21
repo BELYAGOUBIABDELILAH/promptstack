@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 12,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prompts": [
+    {
+      "id": "opl_4e3783a2a4bd",
+      "slug": "data-relationship-utility",
+      "title": "Data Relationship Utility",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e3783a2a4bd.json"
+    },
     {
       "id": "opl_085242e9a58b",
       "slug": "data-safehouse",
@@ -1222,15 +1231,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7e22e9358978.json"
-    },
-    {
-      "id": "opl_0245fd2bf4b3",
-      "slug": "devops-automator",
-      "title": "DevOps Automator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0245fd2bf4b3.json"
     }
   ]
 }

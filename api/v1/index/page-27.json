@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 27,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_340bf99fc6df",
+      "slug": "persian-miniature-painting-of-a-night-garden-pavilion-with-musicians-by-a-moonlit-pool",
+      "title": "Persian Miniature Painting of a Night Garden Pavilion with Musicians by a Moonlit Pool",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_340bf99fc6df.json"
+    },
     {
       "id": "opl_a2fd606668ac",
       "slug": "persian-silent-no-documentary-portrait",
@@ -1111,32 +1120,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1a5c95f1b230.json"
-    },
-    {
-      "id": "opl_5bce50473b57",
-      "slug": "pitch",
-      "title": "Pitch",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "audience",
-          "default": null
-        },
-        {
-          "name": "differentiator",
-          "default": null
-        },
-        {
-          "name": "problem",
-          "default": null
-        },
-        {
-          "name": "product",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5bce50473b57.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 15,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prompts": [
+    {
+      "id": "opl_75000e8ae04c",
+      "slug": "evaluation-prompt-generator-bias-and-censorship",
+      "title": "Evaluation Prompt Generator - Bias And Censorship",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_75000e8ae04c.json"
+    },
     {
       "id": "opl_5c74c2ff9b40",
       "slug": "evaluation-prompts-text-to-image",
@@ -1310,15 +1319,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9a1e2b947055.json"
-    },
-    {
-      "id": "opl_da22c4d766ad",
-      "slug": "flappy-bird-game",
-      "title": "Flappy Bird game",
-      "category": "Games & Fun",
-      "folder": "games-fun",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_da22c4d766ad.json"
     }
   ]
 }

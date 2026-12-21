@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 29,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_ccf3be71d6f7",
+      "slug": "professional-github-dashboard-for-portfolio-enhancement",
+      "title": "Professional GitHub Dashboard for Portfolio Enhancement",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "githubUsername",
+          "default": null
+        },
+        {
+          "name": "technology",
+          "default": "React"
+        },
+        {
+          "name": "theme",
+          "default": "light"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ccf3be71d6f7.json"
+    },
     {
       "id": "opl_d8e252e10251",
       "slug": "professional-identity-identifier",
@@ -1191,15 +1213,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a3f11dad8c8c.json"
-    },
-    {
-      "id": "opl_6e30052d809f",
-      "slug": "python-interpreter",
-      "title": "Python Interpreter",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6e30052d809f.json"
     }
   ]
 }

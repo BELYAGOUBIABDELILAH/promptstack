@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1513 prompts in this category**
+**1514 prompts in this category**
 
 ## Table of Contents
 
@@ -317,6 +317,7 @@
 - [Code Translator: Any Language to Any Language](code-translator-any-language-to-any-language.md)
 - [Code Writing Specialist for Exams](code-writing-specialist-for-exams.md)
 - [Codebase WIKI Documentation Skill](codebase-wiki-documentation-skill.md)
+- [CODEOWNERS Coverage and Ownership Checker](codeowners-coverage-and-ownership-checker.md)
 - [Coding Structure with MVC and SOLID Principles](coding-structure-with-mvc-and-solid-principles.md)
 - [Cold Drink Can HTML5 Animation Website](cold-drink-can-html5-animation-website.md)
 - [Cold Start Safe Architecture](cold-start-safe-architecture.md)

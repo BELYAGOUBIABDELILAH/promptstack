@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 34,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_a144ff905396",
+      "slug": "song-recommender",
+      "title": "Song Recommender",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a144ff905396.json"
+    },
     {
       "id": "opl_a6a1de10a72c",
       "slug": "sop-checklist-generator",
@@ -1086,15 +1095,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a2f3008d903e.json"
-    },
-    {
-      "id": "opl_3b9f9a1ef1e1",
-      "slug": "storyboard-grid",
-      "title": "Storyboard Grid",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3b9f9a1ef1e1.json"
     }
   ]
 }

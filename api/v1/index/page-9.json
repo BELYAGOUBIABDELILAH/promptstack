@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21T17:21:18.884Z",
+  "last_updated": "2026-12-21T18:21:39.366Z",
   "page": 9,
   "per_page": 100,
-  "total": 3940,
+  "total": 3941,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
@@ -248,6 +248,15 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1cded60f9c42.json"
+    },
+    {
+      "id": "opl_6abcebd6cb7b",
+      "slug": "codeowners-coverage-and-ownership-checker",
+      "title": "CODEOWNERS Coverage and Ownership Checker",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6abcebd6cb7b.json"
     },
     {
       "id": "opl_d31f300773e7",
@@ -1346,15 +1355,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_23e8a4bb63de.json"
-    },
-    {
-      "id": "opl_ec1f486cb52b",
-      "slug": "context-gap-closer",
-      "title": "Context Gap Closer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ec1f486cb52b.json"
     }
   ]
 }
