@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**733 prompts in this category**
+**732 prompts in this category**
 
 ## Table of Contents
 
@@ -72,7 +72,6 @@
 - [Architectural Sketch & Markup Overlay](architectural-sketch-markup-overlay.md)
 - [Architectural Study Sheet: [HISTORIC_SITE_NAME]](architectural-study-sheet-historic-site-name.md)
 - [Art Nouveau Panel of a Grey Heron Among Blue Irises in a Moonlit Pond](art-nouveau-panel-of-a-grey-heron-among-blue-irises-in-a-moonlit-pond.md)
-- [Art Nouveau Poster of a Tea Picker on a Misty Tea Plantation](art-nouveau-poster-of-a-tea-picker-on-a-misty-tea-plantation.md)
 - [Article Text Scraper](article-text-scraper.md)
 - [Artist Advisor](artist-advisor.md)
 - [Assertiveness Coach](assertiveness-coach.md)

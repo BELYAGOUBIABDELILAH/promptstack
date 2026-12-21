@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**279 prompts in this category**
+**280 prompts in this category**
 
 ## Table of Contents
 
@@ -38,6 +38,7 @@
 - [Animated Weather Radar Map: Brescia Storm](animated-weather-radar-map-brescia-storm.md)
 - [Anime Comic Cartoon Character Skill Template](anime-comic-cartoon-character-skill-template.md)
 - [Arctic Research Station Under a Green Aurora](arctic-research-station-under-a-green-aurora.md)
+- [Art Nouveau Poster of a Tea Picker on a Misty Tea Plantation](art-nouveau-poster-of-a-tea-picker-on-a-misty-tea-plantation.md)
 - [Artificial Intelligence Paper Analysis](artificial-intelligence-paper-analysis.md)
 - [Artistic Half-Skeleton Glamour Portrait](artistic-half-skeleton-glamour-portrait.md)
 - [Assistant Description Text Generator](assistant-description-text-generator.md)
