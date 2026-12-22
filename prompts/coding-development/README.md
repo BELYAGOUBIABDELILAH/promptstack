@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1521 prompts in this category**
+**1522 prompts in this category**
 
 ## Table of Contents
 
@@ -1177,6 +1177,7 @@
 - [Room Paint Quantity Estimator](room-paint-quantity-estimator.md)
 - [Root Cause Analysis Agent Role](root-cause-analysis-agent-role.md)
 - [Root Cause Architect (5 Whys Technique)](root-cause-architect-5-whys-technique.md)
+- [Rough Anime Crayon Doodle: Turn Any Character into a Scribbly Japanese-Style Sketch](rough-anime-crayon-doodle-turn-any-character-into-a-scribbly.md)
 - [RPA/Agentic AI Process Developer Portfolio Design for Claude](rpa-agentic-ai-process-developer-portfolio-design-for-claude.md)
 - [Rubber Duck Debugging with AI](rubber-duck-debugging-with-ai.md)
 - [Running Training Plan Load Checker](running-training-plan-load-checker.md)
