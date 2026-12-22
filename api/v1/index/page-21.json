@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T10:21:45.869Z",
+  "last_updated": "2026-12-22T11:21:26.295Z",
   "page": 21,
   "per_page": 100,
-  "total": 3945,
+  "total": 3946,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_2c47742e5e00",
+      "slug": "job-description-analyst-for-user",
+      "title": "Job Description Analyst For user",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2c47742e5e00.json"
+    },
     {
       "id": "opl_f3458de14e65",
       "slug": "job-description-evaluator",
@@ -1335,15 +1344,6 @@
       "folder": "health-wellness",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e4ba610fc5a.json"
-    },
-    {
-      "id": "opl_f51cafd0d35e",
-      "slug": "library-migration",
-      "title": "library migration",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f51cafd0d35e.json"
     }
   ]
 }

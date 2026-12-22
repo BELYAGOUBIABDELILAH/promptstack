@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T10:21:45.869Z",
+  "last_updated": "2026-12-22T11:21:26.295Z",
   "page": 16,
   "per_page": 100,
-  "total": 3945,
+  "total": 3946,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_be9204fd1922",
+      "slug": "fix-blotchy-ai-faces-skin-hair-texture-transfer-for-photorea",
+      "title": "Fix Blotchy AI Faces: Skin & Hair Texture Transfer for Photoreal Character Sheets",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_be9204fd1922.json"
+    },
     {
       "id": "opl_7858f47911cd",
       "slug": "fix-latex-dollars",
@@ -1274,28 +1283,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3622a5a458ee.json"
-    },
-    {
-      "id": "opl_d279c71ce649",
-      "slug": "giant-object-in-city",
-      "title": "Giant Object in City",
-      "category": "Travel & Places",
-      "folder": "travel-places",
-      "variables": [
-        {
-          "name": "date",
-          "default": null
-        },
-        {
-          "name": "location",
-          "default": null
-        },
-        {
-          "name": "object",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d279c71ce649.json"
     }
   ]
 }

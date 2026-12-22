@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T10:21:45.869Z",
+  "last_updated": "2026-12-22T11:21:26.295Z",
   "page": 36,
   "per_page": 100,
-  "total": 3945,
+  "total": 3946,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_772ab46d36a6",
+      "slug": "system-prompt-depersonaliser",
+      "title": "System Prompt Depersonaliser",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_772ab46d36a6.json"
+    },
     {
       "id": "opl_82ce913e9a7c",
       "slug": "system-prompt-doctor",
@@ -981,15 +990,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dcb4a5d45c09.json"
-    },
-    {
-      "id": "opl_d9cc593cf6dd",
-      "slug": "the-curriculum-mapping-prompt",
-      "title": "The curriculum mapping prompt.",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d9cc593cf6dd.json"
     }
   ]
 }

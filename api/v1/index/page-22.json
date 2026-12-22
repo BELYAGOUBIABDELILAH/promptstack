@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T10:21:45.869Z",
+  "last_updated": "2026-12-22T11:21:26.295Z",
   "page": 22,
   "per_page": 100,
-  "total": 3945,
+  "total": 3946,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-23.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-21.json",
   "prompts": [
+    {
+      "id": "opl_f51cafd0d35e",
+      "slug": "library-migration",
+      "title": "library migration",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f51cafd0d35e.json"
+    },
     {
       "id": "opl_e5383ededbef",
       "slug": "libreoffice-calc",
@@ -1194,20 +1203,6 @@
       "folder": "ai-automation",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e0d53800c8ac.json"
-    },
-    {
-      "id": "opl_e315cf168bab",
-      "slug": "luxury-beauty-product-infographics-creator",
-      "title": "Luxury Beauty Product Infographics Creator",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "websiteUrl",
-          "default": "eliteprofessionaluae.com"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e315cf168bab.json"
     }
   ]
 }

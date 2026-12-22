@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1518 prompts in this category**
+**1519 prompts in this category**
 
 ## Table of Contents
 
@@ -550,6 +550,7 @@
 - [Evaluation Prompt Generator - Bias And Censorship](evaluation-prompt-generator-bias-and-censorship.md)
 - [Evaluation Prompts - Text To Image](evaluation-prompts-text-to-image.md)
 - [Evaluation Prompts - Text To Video](evaluation-prompts-text-to-video.md)
+- [Event Seating Chart Planner](event-seating-chart-planner.md)
 - [Event-Driven Architecture taste](event-driven-architecture-taste.md)
 - [Exam Revision Timetable Planner](exam-revision-timetable-planner.md)
 - [Expert Discovery Interviewer Guide](expert-discovery-interviewer-guide.md)

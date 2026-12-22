@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T10:21:45.869Z",
+  "last_updated": "2026-12-22T11:21:26.295Z",
   "page": 29,
   "per_page": 100,
-  "total": 3945,
+  "total": 3946,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_bf2073b81864",
+      "slug": "professional-badge-photo-ready-to-use",
+      "title": "Professional Badge Photo, Ready to Use",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bf2073b81864.json"
+    },
     {
       "id": "opl_ccd48e1dc1f5",
       "slug": "professional-betting-predictions",
@@ -1211,20 +1220,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b5f1629c0586.json"
-    },
-    {
-      "id": "opl_117fd1fec4c4",
-      "slug": "python-code-generator-clean-optimized-production-ready",
-      "title": "Python Code Generator — Clean, Optimized & Production-Ready",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "describe_your_requirements_here",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_117fd1fec4c4.json"
     }
   ]
 }

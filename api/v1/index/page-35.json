@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T10:21:45.869Z",
+  "last_updated": "2026-12-22T11:21:26.295Z",
   "page": 35,
   "per_page": 100,
-  "total": 3945,
+  "total": 3946,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_52a659314c8a",
+      "slug": "storage-media-expert",
+      "title": "Storage Media Expert",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_52a659314c8a.json"
+    },
     {
       "id": "opl_f5e20b0cf4e7",
       "slug": "storage-recs-from-photos",
@@ -1179,15 +1188,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5b60ad5a52a1.json"
-    },
-    {
-      "id": "opl_772ab46d36a6",
-      "slug": "system-prompt-depersonaliser",
-      "title": "System Prompt Depersonaliser",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_772ab46d36a6.json"
     }
   ]
 }

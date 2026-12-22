@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-22T10:21:45.869Z",
+  "last_updated": "2026-12-22T11:21:26.295Z",
   "page": 32,
   "per_page": 100,
-  "total": 3945,
+  "total": 3946,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prompts": [
+    {
+      "id": "opl_58f8ea307169",
+      "slug": "saas-landing-page-builder",
+      "title": "SaaS Landing Page Builder",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "targetAudience",
+          "default": "business professionals"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_58f8ea307169.json"
+    },
     {
       "id": "opl_54ef6a6a84bf",
       "slug": "saas-payment-plan-options",
@@ -1289,28 +1303,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a6cac2c506e8.json"
-    },
-    {
-      "id": "opl_7244b440f22d",
-      "slug": "seo-strategy-for-container-tracking-keywords",
-      "title": "SEO Strategy for Container Tracking Keywords",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [
-        {
-          "name": "keyword",
-          "default": "container tracking"
-        },
-        {
-          "name": "language",
-          "default": "English"
-        },
-        {
-          "name": "length",
-          "default": "2000"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7244b440f22d.json"
     }
   ]
 }
