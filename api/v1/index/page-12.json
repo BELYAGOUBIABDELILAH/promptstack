@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 12,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prompts": [
+    {
+      "id": "opl_5b1d7970b411",
+      "slug": "data-pipeline-taste",
+      "title": "Data Pipeline taste",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5b1d7970b411.json"
+    },
     {
       "id": "opl_7e5bd2942a71",
       "slug": "data-pipeline-testing-agent",
@@ -1209,15 +1218,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ad681aa9ac3f.json"
-    },
-    {
-      "id": "opl_6780e2f8173e",
-      "slug": "development-q-a",
-      "title": "Development Q&A",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6780e2f8173e.json"
     }
   ]
 }

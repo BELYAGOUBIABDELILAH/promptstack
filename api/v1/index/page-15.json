@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 15,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-16.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prompts": [
+    {
+      "id": "opl_d56c783ea2c6",
+      "slug": "evaluate-and-suggest-improvements-for-computer-science-phd-t",
+      "title": "Evaluate and Suggest Improvements for Computer Science PhD Thesis",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d56c783ea2c6.json"
+    },
     {
       "id": "opl_52989deef86e",
       "slug": "evaluate-technology-options",
@@ -1325,15 +1334,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a92cbba2c90a.json"
-    },
-    {
-      "id": "opl_e3caa77c9cb6",
-      "slug": "fix-blank-screen-issues-after-deploy-on-vercel-angular-react",
-      "title": "Fix Blank Screen Issues After Deploy on Vercel (Angular, React, Vite)",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e3caa77c9cb6.json"
     }
   ]
 }

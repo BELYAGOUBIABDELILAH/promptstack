@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 34,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_82e88a725438",
+      "slug": "software-quality-assurance-tester",
+      "title": "Software Quality Assurance Tester",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_82e88a725438.json"
+    },
     {
       "id": "opl_dfcd272b2bab",
       "slug": "solar-system-scale-model-classroom-poster",
@@ -1052,36 +1061,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c329b1eb15f3.json"
-    },
-    {
-      "id": "opl_bd914c6af86d",
-      "slug": "stone-watermill-scene-concept-brief-builder",
-      "title": "Stone Watermill Scene Concept Brief Builder",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "mill",
-          "default": "two-story fieldstone mill, about 200 years old"
-        },
-        {
-          "name": "mood",
-          "default": "quiet, golden, misty, timeless"
-        },
-        {
-          "name": "region",
-          "default": "temperate forest valley"
-        },
-        {
-          "name": "season",
-          "default": "autumn dawn"
-        },
-        {
-          "name": "style",
-          "default": "photoreal landscape photography"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bd914c6af86d.json"
     }
   ]
 }

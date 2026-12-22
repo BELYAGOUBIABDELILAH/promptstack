@@ -1,12 +1,50 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 38,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prompts": [
+    {
+      "id": "opl_f6cd6c867707",
+      "slug": "tv-wall-planner-screen-size-seating-distance-mount-height-and-materials",
+      "title": "TV Wall Planner: Screen Size, Seating Distance, Mount Height and Materials",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "below_tv",
+          "default": "media console 24 inches tall"
+        },
+        {
+          "name": "cable_run_in",
+          "default": "72"
+        },
+        {
+          "name": "eye_height_in",
+          "default": "42"
+        },
+        {
+          "name": "mount_type",
+          "default": "fixed"
+        },
+        {
+          "name": "seat_distance_in",
+          "default": "110"
+        },
+        {
+          "name": "tv_diagonal_in",
+          "default": "65"
+        },
+        {
+          "name": "wall_type",
+          "default": "wood stud drywall"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f6cd6c867707.json"
+    },
     {
       "id": "opl_2ce6409ef837",
       "slug": "tvs-raider",
@@ -1228,32 +1266,6 @@
       "folder": "marketing-social",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ac77eea818f3.json"
-    },
-    {
-      "id": "opl_1a958c678693",
-      "slug": "video-extractor-prompt",
-      "title": "Video extractor prompt",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "code_here_with_inline_comments_explaining_what_each_line_does",
-          "default": null
-        },
-        {
-          "name": "concept_name",
-          "default": null
-        },
-        {
-          "name": "infer_the_main_topic_from_the_content",
-          "default": null
-        },
-        {
-          "name": "language",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1a958c678693.json"
     }
   ]
 }

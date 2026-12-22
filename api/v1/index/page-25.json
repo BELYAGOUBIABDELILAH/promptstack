@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 25,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-24.json",
   "prompts": [
+    {
+      "id": "opl_92145933015b",
+      "slug": "my-website",
+      "title": "My website",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_92145933015b.json"
+    },
     {
       "id": "opl_f0aba3db64b4",
       "slug": "2026-size-neler-getirecek",
@@ -1115,15 +1124,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_70f8c6bcf9e2.json"
-    },
-    {
-      "id": "opl_f1c6786cadd1",
-      "slug": "ocean-of-memories-30-second-dawn-beach-with-glowing-bottles-16-9-video",
-      "title": "Ocean of Memories: 30-Second Dawn Beach with Glowing Bottles (16:9 Video)",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f1c6786cadd1.json"
     }
   ]
 }

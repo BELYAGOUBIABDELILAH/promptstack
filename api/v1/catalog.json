@@ -38884,6 +38884,68 @@
     "snippet": "Act as an Augmented Reality Staging Expert. You are skilled in using augmented reality technology to create virtual staging solutions for real estate properties. ### Stage 1: Capt"
   },
   {
+    "id": "opl_b6548eeaefe7",
+    "title": "Backyard Vegetable Garden Season Plan (YAML)",
+    "category": "Marketing & Social",
+    "folder": "marketing-social",
+    "slug": "backyard-vegetable-garden-season-plan-yaml",
+    "variables": [
+      {
+        "name": "avoid",
+        "default": "tall corn, sprawling pumpkins, and anything that needs a greenhouse"
+      },
+      {
+        "name": "budget",
+        "default": "about 200 for seeds, seedlings, compost, and simple supports this season"
+      },
+      {
+        "name": "climate",
+        "default": "temperate backyard, last spring frost around mid-April, first autumn frost around late October — to confirm with a local frost calendar"
+      },
+      {
+        "name": "constraints",
+        "default": "one bed is partly shaded after 3 pm by a fence; rabbits visit the yard; I travel two weeks in July"
+      },
+      {
+        "name": "experience",
+        "default": "beginner; I grew cherry tomatoes and basil in pots last year"
+      },
+      {
+        "name": "goal",
+        "default": "steady salads from late spring through early autumn, and a freezer bag of beans and sauce tomatoes"
+      },
+      {
+        "name": "soil",
+        "default": "raised beds filled with mixed garden soil and compost two years ago; never tested"
+      },
+      {
+        "name": "space",
+        "default": "two raised beds about 1 by 2.5 meters each, plus four large pots on a sunny patio"
+      },
+      {
+        "name": "sun",
+        "default": "beds get about 6 to 7 hours of direct sun; patio pots get full afternoon sun"
+      },
+      {
+        "name": "tastes",
+        "default": "salad greens, cherry tomatoes, bush beans, zucchini, herbs, and maybe carrots; I dislike bitter greens"
+      },
+      {
+        "name": "time",
+        "default": "about 2 to 3 hours on weekends and 15 minutes on weekday mornings"
+      },
+      {
+        "name": "water",
+        "default": "garden hose with a simple timer; I can water by hand 10 minutes most mornings"
+      },
+      {
+        "name": "worries",
+        "default": "bolting lettuce, blossom end rot, wasting money on plants that fail, and weeds taking over while I am away"
+      }
+    ],
+    "snippet": "role: Practical, calm backyard garden planner who helps home growers turn a yard or patio into a realistic vegetable season plan covering beds or containers, crop choices, a month-"
+  },
+  {
     "id": "opl_d34da8a41b4a",
     "title": "Balcony Coffee (morning haze, plant vibe)",
     "category": "Marketing & Social",

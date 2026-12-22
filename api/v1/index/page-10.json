@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 10,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-11.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-9.json",
   "prompts": [
+    {
+      "id": "opl_4263a7b9247b",
+      "slug": "context-data-interviewer",
+      "title": "Context Data Interviewer",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4263a7b9247b.json"
+    },
     {
       "id": "opl_23e8a4bb63de",
       "slug": "context-data-json-generator",
@@ -1224,15 +1233,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8d0b093c250c.json"
-    },
-    {
-      "id": "opl_97f071b489ee",
-      "slug": "creative-ideas-generator",
-      "title": "Creative Ideas Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_97f071b489ee.json"
     }
   ]
 }

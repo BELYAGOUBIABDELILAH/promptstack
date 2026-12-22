@@ -1,12 +1,42 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 35,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_bd914c6af86d",
+      "slug": "stone-watermill-scene-concept-brief-builder",
+      "title": "Stone Watermill Scene Concept Brief Builder",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "mill",
+          "default": "two-story fieldstone mill, about 200 years old"
+        },
+        {
+          "name": "mood",
+          "default": "quiet, golden, misty, timeless"
+        },
+        {
+          "name": "region",
+          "default": "temperate forest valley"
+        },
+        {
+          "name": "season",
+          "default": "autumn dawn"
+        },
+        {
+          "name": "style",
+          "default": "photoreal landscape photography"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bd914c6af86d.json"
+    },
     {
       "id": "opl_52a659314c8a",
       "slug": "storage-media-expert",
@@ -1179,15 +1209,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5fb1f78f9f47.json"
-    },
-    {
-      "id": "opl_5b60ad5a52a1",
-      "slug": "system-prompt-creator-q-a-workflow",
-      "title": "System Prompt Creator - Q&A Workflow",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5b60ad5a52a1.json"
     }
   ]
 }

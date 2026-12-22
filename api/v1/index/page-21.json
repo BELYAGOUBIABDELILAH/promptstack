@@ -1,12 +1,34 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 21,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_10b900094649",
+      "slug": "job-and-internship-tracker-for-google-sheets",
+      "title": "Job and Internship Tracker for Google Sheets",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "graduationDate",
+          "default": "December 2026"
+        },
+        {
+          "name": "interests",
+          "default": "AI/ML, Computer Vision, Defense"
+        },
+        {
+          "name": "major",
+          "default": "Computer Engineering"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_10b900094649.json"
+    },
     {
       "id": "opl_2c47742e5e00",
       "slug": "job-description-analyst-for-user",
@@ -1335,15 +1357,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_edb0053e55f1.json"
-    },
-    {
-      "id": "opl_4e4ba610fc5a",
-      "slug": "letter-from-lisa-a-heartfelt-plea-to-her-father",
-      "title": "Letter from Lisa: A Heartfelt Plea to Her Father",
-      "category": "Health & Wellness",
-      "folder": "health-wellness",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e4ba610fc5a.json"
     }
   ]
 }

@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 39,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_1a958c678693",
+      "slug": "video-extractor-prompt",
+      "title": "Video extractor prompt",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "code_here_with_inline_comments_explaining_what_each_line_does",
+          "default": null
+        },
+        {
+          "name": "concept_name",
+          "default": null
+        },
+        {
+          "name": "infer_the_main_topic_from_the_content",
+          "default": null
+        },
+        {
+          "name": "language",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1a958c678693.json"
+    },
     {
       "id": "opl_275be93dda80",
       "slug": "video-review-and-teacher",
@@ -1158,15 +1184,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b5f41cc2734d.json"
-    },
-    {
-      "id": "opl_e4d31054ee84",
-      "slug": "womanized",
-      "title": "Womanized",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e4d31054ee84.json"
     }
   ]
 }

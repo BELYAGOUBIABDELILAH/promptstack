@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 16,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_e3caa77c9cb6",
+      "slug": "fix-blank-screen-issues-after-deploy-on-vercel-angular-react",
+      "title": "Fix Blank Screen Issues After Deploy on Vercel (Angular, React, Vite)",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e3caa77c9cb6.json"
+    },
     {
       "id": "opl_be9204fd1922",
       "slug": "fix-blotchy-ai-faces-skin-hair-texture-transfer-for-photorea",
@@ -1274,15 +1283,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bd07afc251fe.json"
-    },
-    {
-      "id": "opl_3622a5a458ee",
-      "slug": "ghibli-style-anime-character",
-      "title": "Ghibli style anime character",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3622a5a458ee.json"
     }
   ]
 }

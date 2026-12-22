@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 9,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-10.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prompts": [
+    {
+      "id": "opl_2bd56bd12575",
+      "slug": "code-generation-for-online-assessments",
+      "title": "code generation for online assessments",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2bd56bd12575.json"
+    },
     {
       "id": "opl_9e68fb775d40",
       "slug": "code-oprimisation-optimise-your-code",
@@ -1346,15 +1355,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_fd363b329a60.json"
-    },
-    {
-      "id": "opl_4263a7b9247b",
-      "slug": "context-data-interviewer",
-      "title": "Context Data Interviewer",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4263a7b9247b.json"
     }
   ]
 }

@@ -1,12 +1,54 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 14,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-13.json",
   "prompts": [
+    {
+      "id": "opl_5ff2a9b97bdd",
+      "slug": "dutch-windmill-canal-scene-concept-brief-builder",
+      "title": "Dutch Windmill Canal Scene Concept Brief Builder",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "banks",
+          "default": "grass and reeds on both sides, a narrow dirt path along a grassy dike on the opposite bank"
+        },
+        {
+          "name": "canal",
+          "default": "a long straight canal with still, mirror-like water receding to a vanishing point"
+        },
+        {
+          "name": "foreground",
+          "default": "a small dark wooden rowboat moored at the water's edge"
+        },
+        {
+          "name": "landscape",
+          "default": "flat green meadows with low mist and a distant line of trees"
+        },
+        {
+          "name": "mood",
+          "default": "peaceful, quiet, timeless, fresh"
+        },
+        {
+          "name": "style",
+          "default": "photoreal landscape photography, natural colors"
+        },
+        {
+          "name": "time",
+          "default": "sunrise, soft pink, lilac, and gold sky with a warm glow near the horizon"
+        },
+        {
+          "name": "windmills",
+          "default": "five round tapered brick windmills with dark caps and wooden lattice sails, standing in a row along one bank"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ff2a9b97bdd.json"
+    },
     {
       "id": "opl_e5d4f1508308",
       "slug": "dynamic-character-profile-generator",
@@ -1276,15 +1318,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bbfdb0fc5a93.json"
-    },
-    {
-      "id": "opl_d56c783ea2c6",
-      "slug": "evaluate-and-suggest-improvements-for-computer-science-phd-t",
-      "title": "Evaluate and Suggest Improvements for Computer Science PhD Thesis",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d56c783ea2c6.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 27,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_0443ecb00f39",
+      "slug": "pdfcount",
+      "title": "pdfcount",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_0443ecb00f39.json"
+    },
     {
       "id": "opl_7d6035432f56",
       "slug": "performance-debugging-assistant",
@@ -1164,15 +1173,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8df6a97f9aea.json"
-    },
-    {
-      "id": "opl_220f10df2907",
-      "slug": "pink-hair-green-eyes-a-cozy-bedroom-portrait",
-      "title": "Pink Hair, Green Eyes: A Cozy Bedroom Portrait",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_220f10df2907.json"
     }
   ]
 }

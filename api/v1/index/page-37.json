@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 37,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_dcb4a5d45c09",
+      "slug": "the-covert-exchange-in-the-fog",
+      "title": "The Covert Exchange in the Fog",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dcb4a5d45c09.json"
+    },
     {
       "id": "opl_d9cc593cf6dd",
       "slug": "the-curriculum-mapping-prompt",
@@ -1149,44 +1158,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4dcb40a69075.json"
-    },
-    {
-      "id": "opl_f6cd6c867707",
-      "slug": "tv-wall-planner-screen-size-seating-distance-mount-height-and-materials",
-      "title": "TV Wall Planner: Screen Size, Seating Distance, Mount Height and Materials",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "below_tv",
-          "default": "media console 24 inches tall"
-        },
-        {
-          "name": "cable_run_in",
-          "default": "72"
-        },
-        {
-          "name": "eye_height_in",
-          "default": "42"
-        },
-        {
-          "name": "mount_type",
-          "default": "fixed"
-        },
-        {
-          "name": "seat_distance_in",
-          "default": "110"
-        },
-        {
-          "name": "tv_diagonal_in",
-          "default": "65"
-        },
-        {
-          "name": "wall_type",
-          "default": "wood stud drywall"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f6cd6c867707.json"
     }
   ]
 }

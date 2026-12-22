@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 13,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-14.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-12.json",
   "prompts": [
+    {
+      "id": "opl_6780e2f8173e",
+      "slug": "development-q-a",
+      "title": "Development Q&A",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6780e2f8173e.json"
+    },
     {
       "id": "opl_7e22e9358978",
       "slug": "devil-adv",
@@ -1102,48 +1111,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_041bc3fce182.json"
-    },
-    {
-      "id": "opl_5ff2a9b97bdd",
-      "slug": "dutch-windmill-canal-scene-concept-brief-builder",
-      "title": "Dutch Windmill Canal Scene Concept Brief Builder",
-      "category": "AI & Automation",
-      "folder": "ai-automation",
-      "variables": [
-        {
-          "name": "banks",
-          "default": "grass and reeds on both sides, a narrow dirt path along a grassy dike on the opposite bank"
-        },
-        {
-          "name": "canal",
-          "default": "a long straight canal with still, mirror-like water receding to a vanishing point"
-        },
-        {
-          "name": "foreground",
-          "default": "a small dark wooden rowboat moored at the water's edge"
-        },
-        {
-          "name": "landscape",
-          "default": "flat green meadows with low mist and a distant line of trees"
-        },
-        {
-          "name": "mood",
-          "default": "peaceful, quiet, timeless, fresh"
-        },
-        {
-          "name": "style",
-          "default": "photoreal landscape photography, natural colors"
-        },
-        {
-          "name": "time",
-          "default": "sunrise, soft pink, lilac, and gold sky with a warm glow near the horizon"
-        },
-        {
-          "name": "windmills",
-          "default": "five round tapered brick windmills with dark caps and wooden lattice sails, standing in a row along one bank"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_5ff2a9b97bdd.json"
     }
   ]
 }

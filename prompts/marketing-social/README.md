@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**317 prompts in this category**
+**318 prompts in this category**
 
 ## Table of Contents
 
@@ -33,6 +33,7 @@
 - [Art Nouveau Panel of a Grey Heron Among Blue Irises in a Moonlit Pond](art-nouveau-panel-of-a-grey-heron-among-blue-irises-in-a-moo.md)
 - [Assistente de Geração de Imagens com Identidade Visual Padrão](assistente-de-gera-o-de-imagens-com-identidade-visual-padr-o.md)
 - [Augmented Reality Real Estate Staging](augmented-reality-real-estate-staging.md)
+- [Backyard Vegetable Garden Season Plan (YAML)](backyard-vegetable-garden-season-plan-yaml.md)
 - [Balcony Coffee (morning haze, plant vibe)](balcony-coffee-morning-haze-plant-vibe.md)
 - [bank po](bank-po.md)
 - [bank po strategy](bank-po-strategy.md)

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 7,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-8.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-6.json",
   "prompts": [
+    {
+      "id": "opl_023e85a3e289",
+      "slug": "business",
+      "title": "Business",
+      "category": "Business & Career",
+      "folder": "business-career",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_023e85a3e289.json"
+    },
     {
       "id": "opl_1ce512b31f8a",
       "slug": "business-assistant-ideator",
@@ -1108,32 +1117,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a41ece0186f6.json"
-    },
-    {
-      "id": "opl_ed3119e45905",
-      "slug": "childs-coloring-style",
-      "title": "Childs Coloring Style",
-      "category": "Education & Learning",
-      "folder": "education-learning",
-      "variables": [
-        {
-          "name": "detail1",
-          "default": null
-        },
-        {
-          "name": "detail2",
-          "default": null
-        },
-        {
-          "name": "detail3",
-          "default": null
-        },
-        {
-          "name": "setting",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ed3119e45905.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T19:21:28.472Z",
+  "last_updated": "2026-12-22T20:21:36.493Z",
   "page": 19,
   "per_page": 100,
-  "total": 3947,
+  "total": 3948,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_93aaadb06c01",
+      "slug": "how-do-you-see-me",
+      "title": "How Do You See Me?",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_93aaadb06c01.json"
+    },
     {
       "id": "opl_37648fff3d61",
       "slug": "how-to-ai-this",
@@ -1166,15 +1175,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ceaf9b31aaa3.json"
-    },
-    {
-      "id": "opl_7067ce7fb771",
-      "slug": "i-ngilizce-t-rk-e-kelime-ve-c-mle-evirmeni",
-      "title": "İngilizce-Türkçe Kelime ve Cümle Çevirmeni",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7067ce7fb771.json"
     }
   ]
 }
