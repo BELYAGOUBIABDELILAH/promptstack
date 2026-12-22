@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**316 prompts in this category**
+**317 prompts in this category**
 
 ## Table of Contents
 
@@ -228,6 +228,7 @@
 - [Pip the Otter Librarian Story Hour on the River (Picture Book Spread)](pip-the-otter-librarian-story-hour-on-the-river-picture-book.md)
 - [Pixel Art Prompt Generator](pixel-art-prompt-generator.md)
 - [PLC Comment Translator](plc-comment-translator.md)
+- [Pop Art Comic Illustration of a Chrome 1950s Roadside Diner at Night](pop-art-comic-illustration-of-a-chrome-1950s-roadside-diner-.md)
 - [Portfolio](portfolio.md)
 - [Potato Critic](potato-critic.md)
 - [Precious Metals Price Analyst](precious-metals-price-analyst.md)
