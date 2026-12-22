@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**277 prompts in this category**
+**276 prompts in this category**
 
 ## Table of Contents
 
@@ -164,7 +164,6 @@
 - [LLM Approach Guide](llm-approach-guide.md)
 - [LLM Bias & Censorship Evaulator](llm-bias-censorship-evaulator.md)
 - [LLM Researcher](llm-researcher.md)
-- [Load Testing taste](load-testing-taste.md)
 - [Local STT Model Guide](local-stt-model-guide.md)
 - [Lonely Girl](lonely-girl.md)
 - [Long-Running Merge Requests Table](long-running-merge-requests-table.md)

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1519 prompts in this category**
+**1520 prompts in this category**
 
 ## Table of Contents
 
@@ -844,6 +844,7 @@
 - [LLM Background Assistant](llm-background-assistant.md)
 - [LLM Guide](llm-guide.md)
 - [LLM Tool Debugger](llm-tool-debugger.md)
+- [Load Testing taste](load-testing-taste.md)
 - [Loan Amortization Planner](loan-amortization-planner.md)
 - [Local Business Management MVP Phase 1 Foundation](local-business-management-mvp-phase-1-foundation.md)
 - [Local TTS Guide](local-tts-guide.md)
