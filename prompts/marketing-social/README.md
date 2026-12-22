@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**319 prompts in this category**
+**320 prompts in this category**
 
 ## Table of Contents
 
@@ -163,6 +163,7 @@
 - [Investor Pitch Presentation](investor-pitch-presentation.md)
 - [Isometric Cozy Corner Bakery at Dawn (3D Diorama)](isometric-cozy-corner-bakery-at-dawn-3d-diorama.md)
 - [Iznik Ceramic Tile Panel of Tulips, Carnations, and a Cypress Tree](iznik-ceramic-tile-panel-of-tulips-carnations-and-a-cypress-.md)
+- [Japanese Woodblock Print of Mount Fuji Reflected in a Calm Lake at Dawn](japanese-woodblock-print-of-mount-fuji-reflected-in-a-calm-l.md)
 - [Juicestain’s art breakthrough](juicestain-s-art-breakthrough.md)
 - [Kakashi](kakashi.md)
 - [Kids Birthday Party Plan Builder (YAML)](kids-birthday-party-plan-builder-yaml.md)
