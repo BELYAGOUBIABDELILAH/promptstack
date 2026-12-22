@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T02:21:18.107Z",
+  "last_updated": "2026-12-22T04:21:34.371Z",
   "page": 19,
   "per_page": 100,
-  "total": 3943,
+  "total": 3944,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-18.json",
   "prompts": [
+    {
+      "id": "opl_8630488733cc",
+      "slug": "how-to-build-this",
+      "title": "How To Build This?",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8630488733cc.json"
+    },
     {
       "id": "opl_e0b8ddcd6d35",
       "slug": "how-to-do-this",
@@ -1166,15 +1175,6 @@
       "folder": "writing-content",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_a3a7ee2f697b.json"
-    },
-    {
-      "id": "opl_6ae4c598c0ed",
-      "slug": "innovative-research-enhancement-ideas-generator",
-      "title": "Innovative Research Enhancement Ideas Generator",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6ae4c598c0ed.json"
     }
   ]
 }

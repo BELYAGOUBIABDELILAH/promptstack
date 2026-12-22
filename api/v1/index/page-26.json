@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T02:21:18.107Z",
+  "last_updated": "2026-12-22T04:21:34.371Z",
   "page": 26,
   "per_page": 100,
-  "total": 3943,
+  "total": 3944,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-27.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-25.json",
   "prompts": [
+    {
+      "id": "opl_c893ab99a045",
+      "slug": "odds-daily",
+      "title": "Odds daily",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c893ab99a045.json"
+    },
     {
       "id": "opl_c11432251de8",
       "slug": "off-the-beaten-path",
@@ -1163,15 +1172,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3f05ac71e54c.json"
-    },
-    {
-      "id": "opl_1ac6b60fe3ca",
-      "slug": "performance-tuning-agent-role",
-      "title": "Performance Tuning Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1ac6b60fe3ca.json"
     }
   ]
 }

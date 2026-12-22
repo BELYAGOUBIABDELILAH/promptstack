@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T02:21:18.107Z",
+  "last_updated": "2026-12-22T04:21:34.371Z",
   "page": 35,
   "per_page": 100,
-  "total": 3943,
+  "total": 3944,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_67203d55ebb7",
+      "slug": "storage-solution-ideator",
+      "title": "Storage Solution Ideator",
+      "category": "Games & Fun",
+      "folder": "games-fun",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_67203d55ebb7.json"
+    },
     {
       "id": "opl_41370c3805f4",
       "slug": "story",
@@ -1179,15 +1188,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_82ce913e9a7c.json"
-    },
-    {
-      "id": "opl_15b6edda3c3b",
-      "slug": "system-prompt-editor-add-rag",
-      "title": "System Prompt Editor - Add RAG",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_15b6edda3c3b.json"
     }
   ]
 }

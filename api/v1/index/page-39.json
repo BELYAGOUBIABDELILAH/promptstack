@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T02:21:18.107Z",
+  "last_updated": "2026-12-22T04:21:34.371Z",
   "page": 39,
   "per_page": 100,
-  "total": 3943,
+  "total": 3944,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_f3817125f6ef",
+      "slug": "vineyard-tasting-pavilion-terrace-at-sunset-downhill-vine-ro",
+      "title": "Vineyard Tasting Pavilion Terrace at Sunset (Downhill Vine Row View)",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f3817125f6ef.json"
+    },
     {
       "id": "opl_703fddca8ff0",
       "slug": "vintage-analog-portrait",
@@ -1167,24 +1176,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b76187b47f3c.json"
-    },
-    {
-      "id": "opl_76d47118a9c8",
-      "slug": "workplace-english-speaking-coach",
-      "title": "Workplace English Speaking Coach",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "industry",
-          "default": "general"
-        },
-        {
-          "name": "languageLevel",
-          "default": "intermediate"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_76d47118a9c8.json"
     }
   ]
 }

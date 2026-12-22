@@ -1812,6 +1812,68 @@
     "snippet": "Create a prompt to create family picture in a studio with customized arrangement of the family members"
   },
   {
+    "id": "opl_66765909d3e2",
+    "title": "Family Road Trip Day-by-Day Plan and Packing List (YAML)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "family-road-trip-day-by-day-plan-and-packing-list-yaml",
+    "variables": [
+      {
+        "name": "bookings",
+        "default": "2 nights booked at a lakeside campsite cabin, nothing else booked yet"
+      },
+      {
+        "name": "budget",
+        "default": "about 2500 for fuel, tolls, parking, places to stay, food, and activities"
+      },
+      {
+        "name": "car",
+        "default": "a 6-year-old petrol station wagon with a roof box, last service 8 months ago"
+      },
+      {
+        "name": "constraints",
+        "default": "the younger child gets car sick on winding roads, the dog needs a walk every 2 to 3 hours"
+      },
+      {
+        "name": "dates",
+        "default": "leaving on Saturday July 12, back home by Friday July 18 evening"
+      },
+      {
+        "name": "drivers",
+        "default": "both adults can drive, one prefers not to drive at night or in heavy traffic"
+      },
+      {
+        "name": "food",
+        "default": "one child is a picky eater, we want to cook simple dinners twice and picnic for lunch most days"
+      },
+      {
+        "name": "group",
+        "default": "two adults, a 7-year-old, a 12-year-old, and a medium-size dog"
+      },
+      {
+        "name": "limit",
+        "default": "no more than 4 hours of driving per day, with a stop at least every 2 hours"
+      },
+      {
+        "name": "places",
+        "default": "a mountain pass viewpoint, a waterfall walk, an old harbor town, one beach day"
+      },
+      {
+        "name": "route",
+        "default": "a 7-day loop from our home city through the mountains to the coast and back, about 1400 km in total"
+      },
+      {
+        "name": "stay",
+        "default": "pet-friendly cabins, small guesthouses, or apartments with parking, one place with a washing machine"
+      },
+      {
+        "name": "worries",
+        "default": "long traffic jams, the car breaking down, the kids getting bored, and the budget running over"
+      }
+    ],
+    "snippet": "role: Practical, calm road trip planner who helps families and friends turn a road trip idea into a realistic day-by-day driving plan, covering routes and driving limits, rest stop"
+  },
+  {
     "id": "opl_adde3a80faf9",
     "title": "Fantasy Dataset Creator for Machine Learning",
     "category": "AI & Automation",

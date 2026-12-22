@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T02:21:18.107Z",
+  "last_updated": "2026-12-22T04:21:34.371Z",
   "page": 30,
   "per_page": 100,
-  "total": 3943,
+  "total": 3944,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_73185b27a490",
+      "slug": "python-environment-explainer",
+      "title": "Python Environment Explainer",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_73185b27a490.json"
+    },
     {
       "id": "opl_b028390fd5cb",
       "slug": "python-for-automation",
@@ -1005,15 +1014,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_28d4400baaf6.json"
-    },
-    {
-      "id": "opl_7ac38b718a59",
-      "slug": "refine-your-resume-for-professionalism-and-ats-compatibility",
-      "title": "Refine Your Resume for Professionalism and ATS Compatibility",
-      "category": "Business & Career",
-      "folder": "business-career",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7ac38b718a59.json"
     }
   ]
 }

@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-22T02:21:18.107Z",
+  "last_updated": "2026-12-22T04:21:34.371Z",
   "page": 40,
   "per_page": 100,
-  "total": 3943,
+  "total": 3944,
   "total_pages": 40,
   "next": null,
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prompts": [
+    {
+      "id": "opl_76d47118a9c8",
+      "slug": "workplace-english-speaking-coach",
+      "title": "Workplace English Speaking Coach",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [
+        {
+          "name": "industry",
+          "default": "general"
+        },
+        {
+          "name": "languageLevel",
+          "default": "intermediate"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_76d47118a9c8.json"
+    },
     {
       "id": "opl_ef9360abf756",
       "slug": "world-landmarks-hyper-realistic-3d-dioramas",

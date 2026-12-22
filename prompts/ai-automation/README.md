@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**285 prompts in this category**
+**286 prompts in this category**
 
 ## Table of Contents
 
@@ -120,6 +120,7 @@
 - [Face Identity Preservation Negative Prompt](face-identity-preservation-negative-prompt.md)
 - [Fact-Checking Evaluation Assistant](fact-checking-evaluation-assistant.md)
 - [Family picture](family-picture.md)
+- [Family Road Trip Day-by-Day Plan and Packing List (YAML)](family-road-trip-day-by-day-plan-and-packing-list-yaml.md)
 - [Fantasy Dataset Creator for Machine Learning](fantasy-dataset-creator-for-machine-learning.md)
 - [Football](football.md)
 - [For the Love of My Life](for-the-love-of-my-life.md)

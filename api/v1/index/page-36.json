@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T02:21:18.107Z",
+  "last_updated": "2026-12-22T04:21:34.371Z",
   "page": 36,
   "per_page": 100,
-  "total": 3943,
+  "total": 3944,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_15b6edda3c3b",
+      "slug": "system-prompt-editor-add-rag",
+      "title": "System Prompt Editor - Add RAG",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_15b6edda3c3b.json"
+    },
     {
       "id": "opl_e37da1dd32ea",
       "slug": "system-prompt-editor-output-format-instructions",
@@ -981,15 +990,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2839f8542ad2.json"
-    },
-    {
-      "id": "opl_9d03f9660c82",
-      "slug": "the-digital-frontier-pixelated-pioneers",
-      "title": "The Digital Frontier: Pixelated Pioneers",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9d03f9660c82.json"
     }
   ]
 }

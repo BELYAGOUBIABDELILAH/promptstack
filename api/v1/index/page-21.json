@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T02:21:18.107Z",
+  "last_updated": "2026-12-22T04:21:34.371Z",
   "page": 21,
   "per_page": 100,
-  "total": 3943,
+  "total": 3944,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_194ec4af2fbd",
+      "slug": "job-fit",
+      "title": "Job Fit",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_194ec4af2fbd.json"
+    },
     {
       "id": "opl_ef22e856236f",
       "slug": "job-hunt-email-finder",
@@ -1335,15 +1344,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e5383ededbef.json"
-    },
-    {
-      "id": "opl_1a33506dd541",
-      "slug": "license-selection-assistant-from-intellectual-property-exper",
-      "title": "License Selection Assistant from Intellectual Property expert",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1a33506dd541.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T02:21:18.107Z",
+  "last_updated": "2026-12-22T04:21:34.371Z",
   "page": 16,
   "per_page": 100,
-  "total": 3943,
+  "total": 3944,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_225165b7619b",
+      "slug": "flaky-test-detector",
+      "title": "Flaky Test Detector",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_225165b7619b.json"
+    },
     {
       "id": "opl_9a1e2b947055",
       "slug": "flaneur",
@@ -1278,15 +1287,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_448db129f405.json"
-    },
-    {
-      "id": "opl_64e9dda08ed2",
-      "slug": "gifted-adult-helper",
-      "title": "Gifted Adult Helper",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_64e9dda08ed2.json"
     }
   ]
 }
