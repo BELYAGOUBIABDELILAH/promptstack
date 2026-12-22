@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1520 prompts in this category**
+**1521 prompts in this category**
 
 ## Table of Contents
 
@@ -437,6 +437,7 @@
 - [Data Relationship Utility](data-relationship-utility.md)
 - [Data Tag Generator](data-tag-generator.md)
 - [Data Validator Agent Role](data-validator-agent-role.md)
+- [Data Visualization taste](data-visualization-taste.md)
 - [Database Architect Agent Role](database-architect-agent-role.md)
 - [Database Migration Safety Review](database-migration-safety-review.md)
 - [Database Migrations taste](database-migrations-taste.md)
