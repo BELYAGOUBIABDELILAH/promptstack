@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**291 prompts in this category**
+**292 prompts in this category**
 
 ## Table of Contents
 
@@ -65,6 +65,7 @@
 - [Borrow Skill](borrow-skill.md)
 - [Business Idea Evaluation and Scoring](business-idea-evaluation-and-scoring.md)
 - [Candid Tehran Street Photo — بریم؟](candid-tehran-street-photo.md)
+- [Cappadocia Hot Air Balloons at Sunrise Scene Concept Brief Builder](cappadocia-hot-air-balloons-at-sunrise-scene-concept-brief-b.md)
 - [Car Repair Manual Writer](car-repair-manual-writer.md)
 - [Character Lock — Keep One AI Character Identical Across Every Shot of an AI Ad](character-lock-keep-one-ai-character-identical-across-every-shot-of-an-ai-ad.md)
 - [CHARACTER SHEET](character-sheet.md)
