@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**265 prompts in this category**
+**264 prompts in this category**
 
 ## Table of Contents
 
@@ -46,7 +46,6 @@
 - [Blogging prompt](blogging-prompt.md)
 - [Bookstore Aisle (artsy, quiet luxury)](bookstore-aisle-artsy-quiet-luxury.md)
 - [Car poster](car-poster.md)
-- [Car Repair Manual Writer](car-repair-manual-writer.md)
 - [Cartoon series](cartoon-series.md)
 - [Chaotic Text Editor](chaotic-text-editor.md)
 - [Character](character.md)

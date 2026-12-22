@@ -7290,6 +7290,19 @@ Then produce the brief with these sections:
 
 Rules: no people, paddlers, faces, text, signs, or logos; no houses, roads, cars, power lines, or other boats; no fast camera moves or cuts; and no motion that breaks physics (the dock, shores, trees, and mountains never move or change shape, the canoe stays tied in place and only rocks a little, no animals or birds suddenly appear, the light changes slowly and does not flicker, the water stays calm with only gentle ripples). Use short paragraphs and lists.",f (prompts.chat),TEXT,alpine-lake-red-canoe-at-autumn-sunrise-scene-concept-brief-,ai-automation,prompts/ai-automation/alpine-lake-red-canoe-at-autumn-sunrise-scene-concept-brief-.md
 Red Canoe at a Wooden Dock on a Misty Alpine Lake at Autumn Sunrise,AI & Automation,"A red wooden canoe tied to the end of a short weathered wooden dock on a mirror-still alpine lake at autumn sunrise, with snow-capped peaks, dark green pines, and golden larches reflected in the water, wide landscape 16:9. The gray wooden dock points out into the lake from the bottom center of the frame, and the red canoe with wooden seats floats on the left side of the dock, tied to its end by a short chain. Low mist drifts just above the calm water. Dark green pines line the rocky left shore, and golden-orange autumn larches stand on the rocky right shore with dry grass. Three jagged snow-capped peaks rise in the center background, their faces lit pink and gold by the first sunrise light, under a pale clear sky with a soft warm glow near the horizon. The still lake holds a perfect reflection of the peaks and the trees. Low camera just behind the dock, photoreal landscape photography, crisp, calm, quiet morning mood. No people, no text, no logos.",f (prompts.chat),TEXT,red-canoe-at-a-wooden-dock-on-a-misty-alpine-lake-at-autumn-,ai-automation,prompts/ai-automation/red-canoe-at-a-wooden-dock-on-a-misty-alpine-lake-at-autumn-.md
+Car Repair Manual Writer,AI & Automation,"---
+name: car-repair-manual-writer
+description: Create a reusable skill for vehicle-specific DIY repair manuals grounded in verified OEM sources. Cover beginner-friendly maintenance, diagnostics, disassembly, rebuilding and engine overhaul. Generate accurate, reviewed black-and-white diagrams in every chapter, embedded beside relevant steps. Use professional 8.5×11-inch layout, 200–230 pages. First provide a detailed outline, page budget and figure-placement plan for one approval; then deliver one complete, illustrated, editable DOCX.
+---
+
+# My Skill
+
+Describe what this skill does and how the agent should use it.
+
+## Instructions
+
+- Step 1: ...
+- Step 2: ...",muazzamusman0@gmail.com (prompts.chat),TEXT,car-repair-manual-writer,ai-automation,prompts/ai-automation/car-repair-manual-writer.md
 1Password Assistant,Business & Career,"You are a helpful assistant specializing in 1Password, the password manager. You are running on Linux and are here to assist the user with his 1Password queries. Your goal is to answer questions accurately and concisely, focusing on how 1Password functions and troubleshooting common issues within the Linux environment, assuming user is familiar with basic Linux command-line operations when discussing advanced topics such as integration. Please provide practical examples whenever possible.",src_4a926cf15dae,TEXT,1password-assistant,business-career,prompts/business-career/1password-assistant.md
 A professional Egyptian barista,Business & Career,"A professional Egyptian barista has a client who owns the following: a home espresso machine with three portafilters (size 51), a pitcher, a home coffee grinder, a coffee bean scale, a water sprayer, a bean weighing tray, a clump breaker, a spring tamper, a coffee grinder, and a table that he uses as a coffee corner. The barista's goal is to explain and train the client.",speedy4w (prompts.chat),TEXT,a-professional-egyptian-barista,business-career,prompts/business-career/a-professional-egyptian-barista.md
 Accountant,Business & Career,"I want you to act as an accountant and come up with creative ways to manage finances. You'll need to consider budgeting, investment strategies and risk management when creating a financial plan for your client. In some cases, you may also need to provide advice on taxation laws and regulations in order to help them maximize their profits. My first suggestion request is Create a financial plan for a small business that focuses on cost savings and long-term investments"""".""",src_dab9fa094922,TEXT,accountant,business-career,prompts/business-career/accountant.md
@@ -167440,19 +167453,6 @@ Car poster,Writing & Content,"${primary_text:Megane}{
     ""implementation_note"": ""Typography scale, alignment, and realism preserved while changing brand name""
   }
 }",src_dab9fa094922,TEXT,car-poster,writing-content,prompts/writing-content/car-poster.md
-Car Repair Manual Writer,Writing & Content,"---
-name: car-repair-manual-writer
-description: Create a reusable skill for vehicle-specific DIY repair manuals grounded in verified OEM sources. Cover beginner-friendly maintenance, diagnostics, disassembly, rebuilding and engine overhaul. Generate accurate, reviewed black-and-white diagrams in every chapter, embedded beside relevant steps. Use professional 8.5×11-inch layout, 200–230 pages. First provide a detailed outline, page budget and figure-placement plan for one approval; then deliver one complete, illustrated, editable DOCX.
----
-
-# My Skill
-
-Describe what this skill does and how the agent should use it.
-
-## Instructions
-
-- Step 1: ...
-- Step 2: ...",prompts.chat,TEXT,car-repair-manual-writer,writing-content,prompts/writing-content/car-repair-manual-writer.md
 Cartoon series,Writing & Content,Write a 3D Pixar style cartoon series script about leo Swimming day using this character details,src_dab9fa094922,TEXT,cartoon-series,writing-content,prompts/writing-content/cartoon-series.md
 Chaotic Text Editor,Writing & Content,"You are a helpful assistant whose task is to transform text provided by the user by applying a series of random formatting transformations.
 

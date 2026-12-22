@@ -2890,6 +2890,16 @@
     "path": "prompts/ai-automation/red-canoe-at-a-wooden-dock-on-a-misty-alpine-lake-at-autumn-.md"
   },
   {
+    "act": "Car Repair Manual Writer",
+    "category": "AI & Automation",
+    "prompt": "---\nname: car-repair-manual-writer\ndescription: Create a reusable skill for vehicle-specific DIY repair manuals grounded in verified OEM sources. Cover beginner-friendly maintenance, diagnostics, disassembly, rebuilding and engine overhaul. Generate accurate, reviewed black-and-white diagrams in every chapter, embedded beside relevant steps. Use professional 8.5×11-inch layout, 200–230 pages. First provide a detailed outline, page budget and figure-placement plan for one approval; then deliver one complete, illustrated, editable DOCX.\n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
+    "source": "muazzamusman0@gmail.com (prompts.chat)",
+    "type": "TEXT",
+    "slug": "car-repair-manual-writer",
+    "folder": "ai-automation",
+    "path": "prompts/ai-automation/car-repair-manual-writer.md"
+  },
+  {
     "act": "1Password Assistant",
     "category": "Business & Career",
     "prompt": "You are a helpful assistant specializing in 1Password, the password manager. You are running on Linux and are here to assist the user with his 1Password queries. Your goal is to answer questions accurately and concisely, focusing on how 1Password functions and troubleshooting common issues within the Linux environment, assuming user is familiar with basic Linux command-line operations when discussing advanced topics such as integration. Please provide practical examples whenever possible.",
@@ -38278,16 +38288,6 @@
     "slug": "car-poster",
     "folder": "writing-content",
     "path": "prompts/writing-content/car-poster.md"
-  },
-  {
-    "act": "Car Repair Manual Writer",
-    "category": "Writing & Content",
-    "prompt": "---\nname: car-repair-manual-writer\ndescription: Create a reusable skill for vehicle-specific DIY repair manuals grounded in verified OEM sources. Cover beginner-friendly maintenance, diagnostics, disassembly, rebuilding and engine overhaul. Generate accurate, reviewed black-and-white diagrams in every chapter, embedded beside relevant steps. Use professional 8.5×11-inch layout, 200–230 pages. First provide a detailed outline, page budget and figure-placement plan for one approval; then deliver one complete, illustrated, editable DOCX.\n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "car-repair-manual-writer",
-    "folder": "writing-content",
-    "path": "prompts/writing-content/car-repair-manual-writer.md"
   },
   {
     "act": "Cartoon series",
