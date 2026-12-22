@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**286 prompts in this category**
+**287 prompts in this category**
 
 ## Table of Contents
 
@@ -190,6 +190,7 @@
 - [Odds daily](odds-daily.md)
 - [Ominous Clown Cosplay Duo Portrait](ominous-clown-cosplay-duo-portrait.md)
 - [Orchestrate Multi-Agent Workflows](orchestrate-multi-agent-workflows.md)
+- [Painterly Impasto Rainy Kyoto Lantern Street at Dusk](painterly-impasto-rainy-kyoto-lantern-street-at-dusk.md)
 - [Paper Quilling Portrait of a Hummingbird and Hibiscus](paper-quilling-portrait-of-a-hummingbird-and-hibiscus.md)
 - [Parallel Agents With Goal](parallel-agents-with-goal.md)
 - [Parking Ticket Appeal and Evidence Builder (JSON)](parking-ticket-appeal-and-evidence-builder-json.md)

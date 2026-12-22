@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**730 prompts in this category**
+**729 prompts in this category**
 
 ## Table of Contents
 
@@ -474,7 +474,6 @@
 - [Outdoor Staircase Image Analysis](outdoor-staircase-image-analysis.md)
 - [Outlandish Job Application Ideator](outlandish-job-application-ideator.md)
 - [Oversharing Bot Guy](oversharing-bot-guy.md)
-- [Painterly Impasto Rainy Kyoto Lantern Street at Dusk](painterly-impasto-rainy-kyoto-lantern-street-at-dusk.md)
 - [Paper-Craft Lighthouse in a Storm](paper-craft-lighthouse-in-a-storm.md)
 - [Paper-Craft Lighthouse Storm Animation](paper-craft-lighthouse-storm-animation.md)
 - [PARALLEL 17 R&D](parallel-17-r-d.md)
