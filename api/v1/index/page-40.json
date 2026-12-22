@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-22T18:21:42.725Z",
+  "last_updated": "2026-12-22T19:21:28.472Z",
   "page": 40,
   "per_page": 100,
-  "total": 3946,
+  "total": 3947,
   "total_pages": 40,
   "next": null,
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-39.json",
   "prompts": [
+    {
+      "id": "opl_aeb205d7cbf2",
+      "slug": "wonder-land-adventure",
+      "title": "Wonder Land Adventure",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [
+        {
+          "name": "adventureType",
+          "default": null
+        },
+        {
+          "name": "protagonistName",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aeb205d7cbf2.json"
+    },
     {
       "id": "opl_2be25502bcb4",
       "slug": "work-on-linear-issue",

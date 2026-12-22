@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**290 prompts in this category**
+**291 prompts in this category**
 
 ## Table of Contents
 
@@ -270,6 +270,7 @@
 - [Time Commitment](time-commitment.md)
 - [Time management and calculating for my employees to be signed in by email](time-management-and-calculating-for-my-employees-to-be-signe.md)
 - [Tom and Jerry](tom-and-jerry.md)
+- [Train Delay Compensation Claim (JSON)](train-delay-compensation-claim-json.md)
 - [Transform the provided clothing product image.](transform-the-provided-clothing-product-image.md)
 - [Translation Dictionary](translation-dictionary.md)
 - [trello-integration-skill](trello-integration-skill.md)

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T18:21:42.725Z",
+  "last_updated": "2026-12-22T19:21:28.472Z",
   "page": 39,
   "per_page": 100,
-  "total": 3946,
+  "total": 3947,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_275be93dda80",
+      "slug": "video-review-and-teacher",
+      "title": "Video review and teacher",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_275be93dda80.json"
+    },
     {
       "id": "opl_08294366a121",
       "slug": "video-scenario",
@@ -1158,24 +1167,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e4d31054ee84.json"
-    },
-    {
-      "id": "opl_aeb205d7cbf2",
-      "slug": "wonder-land-adventure",
-      "title": "Wonder Land Adventure",
-      "category": "Marketing & Social",
-      "folder": "marketing-social",
-      "variables": [
-        {
-          "name": "adventureType",
-          "default": null
-        },
-        {
-          "name": "protagonistName",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_aeb205d7cbf2.json"
     }
   ]
 }

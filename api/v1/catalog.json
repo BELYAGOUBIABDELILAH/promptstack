@@ -4065,6 +4065,68 @@
     "snippet": "*STORYLINE: \"The House Sitter’s Big Day\"* _7 scenes, about 45-60 seconds total if you make it as a series_ *Scene 1: The Calm Before Chaos* It’s a quiet Sunday morning. The hum"
   },
   {
+    "id": "opl_c91ea55afd0c",
+    "title": "Train Delay Compensation Claim (JSON)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "train-delay-compensation-claim-json",
+    "variables": [
+      {
+        "name": "care",
+        "default": "one bottle of water offered after 60 minutes; no meal voucher; no hotel"
+      },
+      {
+        "name": "deadlines",
+        "default": "I think I have months to claim but I am not sure; disruption was 5 days ago"
+      },
+      {
+        "name": "delay",
+        "default": "arrived 2 hours 40 minutes after the scheduled arrival time on the ticket"
+      },
+      {
+        "name": "docs",
+        "default": "e-ticket PDF, booking confirmation email, photos of the delay board, taxi receipt, bank statement line for the meal"
+      },
+      {
+        "name": "expenses",
+        "default": "taxi home 35 EUR with receipt; meal at station 12 EUR with card statement"
+      },
+      {
+        "name": "goal",
+        "default": "cash compensation or a refund if that fits the rules, plus reimbursement of reasonable extra costs; I prefer cash over a voucher"
+      },
+      {
+        "name": "offer",
+        "default": "an email offering 25 percent voucher credit toward a future ticket; I have not accepted it"
+      },
+      {
+        "name": "operator",
+        "default": "the mainline rail operator named on my ticket"
+      },
+      {
+        "name": "region",
+        "default": "EU/EEA train journey under EU rail passenger rights | UK domestic or international | US Amtrak or other US carrier | other / not sure"
+      },
+      {
+        "name": "story",
+        "default": "the train sat outside the station for 90 minutes with no clear updates, then crawled in; I missed my last connecting bus home and paid for a taxi"
+      },
+      {
+        "name": "ticket",
+        "default": "e-ticket PDF, booking reference ABC123, paid 89 EUR, flexible fare, passenger name matches my ID"
+      },
+      {
+        "name": "trip",
+        "default": "outbound high-speed train from City A to City B on 12 March, ticket bought online, reserved seat, arrived 2 hours 40 minutes late"
+      },
+      {
+        "name": "type",
+        "default": "long delay on arrival | cancellation | missed connection because of a delay | denied boarding / no seat | partial cancellation"
+      }
+    ],
+    "snippet": "{ \"role\": \"Calm, careful passenger-rights assistant who helps train travelers understand a delay or cancellation, gather evidence, check whether compensation or a refund may appl"
+  },
+  {
     "id": "opl_7f9226b534cc",
     "title": "Transform the provided clothing product image.",
     "category": "AI & Automation",

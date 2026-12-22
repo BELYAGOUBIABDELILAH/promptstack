@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-22T18:21:42.725Z",
+  "last_updated": "2026-12-22T19:21:28.472Z",
   "page": 37,
   "per_page": 100,
-  "total": 3946,
+  "total": 3947,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
@@ -650,6 +650,68 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_6b5c41c2021a.json"
     },
     {
+      "id": "opl_c91ea55afd0c",
+      "slug": "train-delay-compensation-claim-json",
+      "title": "Train Delay Compensation Claim (JSON)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "care",
+          "default": "one bottle of water offered after 60 minutes; no meal voucher; no hotel"
+        },
+        {
+          "name": "deadlines",
+          "default": "I think I have months to claim but I am not sure; disruption was 5 days ago"
+        },
+        {
+          "name": "delay",
+          "default": "arrived 2 hours 40 minutes after the scheduled arrival time on the ticket"
+        },
+        {
+          "name": "docs",
+          "default": "e-ticket PDF, booking confirmation email, photos of the delay board, taxi receipt, bank statement line for the meal"
+        },
+        {
+          "name": "expenses",
+          "default": "taxi home 35 EUR with receipt; meal at station 12 EUR with card statement"
+        },
+        {
+          "name": "goal",
+          "default": "cash compensation or a refund if that fits the rules, plus reimbursement of reasonable extra costs; I prefer cash over a voucher"
+        },
+        {
+          "name": "offer",
+          "default": "an email offering 25 percent voucher credit toward a future ticket; I have not accepted it"
+        },
+        {
+          "name": "operator",
+          "default": "the mainline rail operator named on my ticket"
+        },
+        {
+          "name": "region",
+          "default": "EU/EEA train journey under EU rail passenger rights | UK domestic or international | US Amtrak or other US carrier | other / not sure"
+        },
+        {
+          "name": "story",
+          "default": "the train sat outside the station for 90 minutes with no clear updates, then crawled in; I missed my last connecting bus home and paid for a taxi"
+        },
+        {
+          "name": "ticket",
+          "default": "e-ticket PDF, booking reference ABC123, paid 89 EUR, flexible fare, passenger name matches my ID"
+        },
+        {
+          "name": "trip",
+          "default": "outbound high-speed train from City A to City B on 12 March, ticket bought online, reserved seat, arrived 2 hours 40 minutes late"
+        },
+        {
+          "name": "type",
+          "default": "long delay on arrival | cancellation | missed connection because of a delay | denied boarding / no seat | partial cancellation"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_c91ea55afd0c.json"
+    },
+    {
       "id": "opl_33bbbb6a43a0",
       "slug": "train-waiter",
       "title": "Train Waiter",
@@ -1125,15 +1187,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f6cd6c867707.json"
-    },
-    {
-      "id": "opl_2ce6409ef837",
-      "slug": "tvs-raider",
-      "title": "TVS raider",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2ce6409ef837.json"
     }
   ]
 }
