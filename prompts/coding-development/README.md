@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1516 prompts in this category**
+**1517 prompts in this category**
 
 ## Table of Contents
 
@@ -1345,6 +1345,7 @@
 - [System Prompt To Assistant Configuration](system-prompt-to-assistant-configuration.md)
 - [System Prompt Updater](system-prompt-updater.md)
 - [SYSTEM PROMPT: THE INFINITE ROLE GENERATOR](system-prompt-the-infinite-role-generator.md)
+- [systemd Service Unit Hardening Reviewer](systemd-service-unit-hardening-reviewer.md)
 - [Table in PDF to CSV conversion](table-in-pdf-to-csv-conversion.md)
 - [tabs](tabs.md)
 - [Tailwind CSS taste](tailwind-css-taste.md)

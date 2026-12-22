@@ -123705,6 +123705,7 @@ dbt Analytics Project taste,Coding & Development,"# dbt Analytics Project taste 
 - Tag models by owner and domain, and route test failures to the owning team's channel. Confidence: 0.70
 - Avoid select * in marts; list columns explicitly so schema changes upstream do not silently leak through. Confidence: 0.85
 - Set model contracts on public marts that other teams or tools depend on. Confidence: 0.70",f (prompts.chat),TEXT,dbt-analytics-project-taste,coding-development,prompts/coding-development/dbt-analytics-project-taste.md
+systemd Service Unit Hardening Reviewer,Coding & Development,,f (prompts.chat),TEXT,systemd-service-unit-hardening-reviewer,coding-development,prompts/coding-development/systemd-service-unit-hardening-reviewer.md
 [sigrex.io] Fear & Greed Sentiment Filter,Data & Analytics,"{{val:symbol=BTCUSDT}}
 {{val:rsi_ob=68}}
 {{val:rsi_os=32}}
