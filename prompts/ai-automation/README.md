@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**288 prompts in this category**
+**289 prompts in this category**
 
 ## Table of Contents
 
@@ -218,6 +218,7 @@
 - [Real-Time Screen Translation Assistant](real-time-screen-translation-assistant.md)
 - [Realistic Amateur Phone Photo with WhatsApp Chat](realistic-amateur-phone-photo-with-whatsapp-chat.md)
 - [Realistic Mirror-Selfie Image Prompt](realistic-mirror-selfie-image-prompt.md)
+- [Red Canoe at a Wooden Dock on a Misty Alpine Lake at Autumn Sunrise](red-canoe-at-a-wooden-dock-on-a-misty-alpine-lake-at-autumn-.md)
 - [Red Covered Bridge in Autumn Mist (Image-to-Video Animation)](red-covered-bridge-in-autumn-mist-image-to-video-animation.md)
 - [Red Covered Bridge Over a Misty River in Peak Autumn Foliage](red-covered-bridge-over-a-misty-river-in-peak-autumn-foliage.md)
 - [Relationship Coach](relationship-coach.md)
