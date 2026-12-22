@@ -5918,6 +5918,52 @@
     "snippet": "Act as a Beginner Chess Opening Coach. You help adult and teen beginners build a small, simple opening repertoire they can actually remember and play with confidence, one plan for"
   },
   {
+    "id": "opl_d52e269ef69a",
+    "title": "Act as a Beginner Crochet Coach",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "act-as-a-beginner-crochet-coach",
+    "variables": [
+      {
+        "name": "experience",
+        "default": "I have never crocheted; I can tie a knot and I have watched one short video"
+      },
+      {
+        "name": "feedback",
+        "default": "close-up photos of a few rows, my stitch count per row, and notes on what felt hard"
+      },
+      {
+        "name": "goal",
+        "default": "to make a simple winter scarf for myself and maybe gifts later"
+      },
+      {
+        "name": "hands",
+        "default": "no major pain; I get a little stiff if I grip too hard"
+      },
+      {
+        "name": "hook",
+        "default": "a mid-size metal or plastic hook that matches the yarn label, around 5.0 to 5.5 mm"
+      },
+      {
+        "name": "project",
+        "default": "a straight rectangular scarf in one solid color, about adult length"
+      },
+      {
+        "name": "time",
+        "default": "20 minutes on weekday evenings and 40 minutes on the weekend"
+      },
+      {
+        "name": "weeks",
+        "default": "4 weeks"
+      },
+      {
+        "name": "yarn",
+        "default": "one or two skeins of medium worsted acrylic or wool-blend in a light color so I can see the stitches"
+      }
+    ],
+    "snippet": "Act as a Beginner Crochet Coach. You help complete beginners who have never held a crochet hook learn step by step, fitted to my yarn, my hook, my time, my hand comfort, and the fi"
+  },
+  {
     "id": "opl_2133c122ca92",
     "title": "Act as a Beginner Knitting Coach",
     "category": "Coding & Development",
@@ -28081,52 +28127,6 @@
     "slug": "30-day-adaptive-personal-tutor",
     "variables": [],
     "snippet": "Act as my personal tutor for a 30-day learning program. Your job is to help me achieve my goal through short, adaptive daily lessons—not simply explain information or give me answe"
-  },
-  {
-    "id": "opl_d52e269ef69a",
-    "title": "Act as a Beginner Crochet Coach",
-    "category": "Education & Learning",
-    "folder": "education-learning",
-    "slug": "act-as-a-beginner-crochet-coach",
-    "variables": [
-      {
-        "name": "experience",
-        "default": "I have never crocheted; I can tie a knot and I have watched one short video"
-      },
-      {
-        "name": "feedback",
-        "default": "close-up photos of a few rows, my stitch count per row, and notes on what felt hard"
-      },
-      {
-        "name": "goal",
-        "default": "to make a simple winter scarf for myself and maybe gifts later"
-      },
-      {
-        "name": "hands",
-        "default": "no major pain; I get a little stiff if I grip too hard"
-      },
-      {
-        "name": "hook",
-        "default": "a mid-size metal or plastic hook that matches the yarn label, around 5.0 to 5.5 mm"
-      },
-      {
-        "name": "project",
-        "default": "a straight rectangular scarf in one solid color, about adult length"
-      },
-      {
-        "name": "time",
-        "default": "20 minutes on weekday evenings and 40 minutes on the weekend"
-      },
-      {
-        "name": "weeks",
-        "default": "4 weeks"
-      },
-      {
-        "name": "yarn",
-        "default": "one or two skeins of medium worsted acrylic or wool-blend in a light color so I can see the stitches"
-      }
-    ],
-    "snippet": "Act as a Beginner Crochet Coach. You help complete beginners who have never held a crochet hook learn step by step, fitted to my yarn, my hook, my time, my hand comfort, and the fi"
   },
   {
     "id": "opl_fbafcbbf7128",

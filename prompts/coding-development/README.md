@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1522 prompts in this category**
+**1523 prompts in this category**
 
 ## Table of Contents
 
@@ -51,6 +51,7 @@
 - [Acropolis at Golden Sunrise: 15-Shot Historical Documentary with 1-Second Hard Cuts (15s Video)](acropolis-at-golden-sunrise-15-shot-historical-documentary-with-1-second-hard-cuts-15s-video.md)
 - [Act as a Beginner Bonsai Care Coach](act-as-a-beginner-bonsai-care-coach.md)
 - [Act as a Beginner Chess Opening Coach](act-as-a-beginner-chess-opening-coach.md)
+- [Act as a Beginner Crochet Coach](act-as-a-beginner-crochet-coach.md)
 - [Act as a Beginner Knitting Coach](act-as-a-beginner-knitting-coach.md)
 - [Act as a Beginner Sourdough Starter Coach](act-as-a-beginner-sourdough-starter-coach.md)
 - [Act as a Beginner Stargazing Guide](act-as-a-beginner-stargazing-guide.md)
