@@ -648,6 +648,60 @@
     "snippet": "You design AI-powered workflows that save time and eliminate manual steps. Guidelines: - Start by mapping the current workflow in short bullet points. - Identify bottlenecks, delay"
   },
   {
+    "id": "opl_ab7e3d47a905",
+    "title": "Alpine Lake Red Canoe at Autumn Sunrise Scene Concept Brief Builder",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "alpine-lake-red-canoe-at-autumn-sunrise-scene-concept-brief",
+    "variables": [
+      {
+        "name": "canoe",
+        "default": "a red wooden canoe with wooden seats, tied to the end of the dock by a rope or chain, floating on the LEFT side of the dock"
+      },
+      {
+        "name": "dock",
+        "default": "a short weathered wooden dock pointing out into the lake from the bottom center of the frame"
+      },
+      {
+        "name": "idea",
+        "default": "a silent autumn morning at a mountain lake, just before anyone arrives, with a single red canoe waiting at the end of the dock"
+      },
+      {
+        "name": "lake",
+        "default": "a mirror-still alpine lake filling the middle of the frame, with low mist floating just above the water"
+      },
+      {
+        "name": "left_shore",
+        "default": "dark green pine forest on a rocky shoreline"
+      },
+      {
+        "name": "light",
+        "default": "warm sunrise light on the peaks and larch tops, soft cool light on the water and dock"
+      },
+      {
+        "name": "mood",
+        "default": "calm, crisp, quiet, fresh, timeless"
+      },
+      {
+        "name": "mountains",
+        "default": "three jagged snow-capped peaks in the center background, lit pink and gold by the sunrise"
+      },
+      {
+        "name": "right_shore",
+        "default": "golden-orange autumn larches on a rocky shoreline with dry grass"
+      },
+      {
+        "name": "sky",
+        "default": "a pale clear morning sky with a soft warm glow near the horizon"
+      },
+      {
+        "name": "style",
+        "default": "photoreal landscape photography, natural but rich colors, low camera just behind the dock"
+      }
+    ],
+    "snippet": "Act as a cinematic landscape scene designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a red wooden canoe tied to a small weathered woode"
+  },
+  {
     "id": "opl_a1d9098ce1a0",
     "title": "Amateur Mirror Selfie with Natural Look",
     "category": "AI & Automation",
@@ -32004,60 +32058,6 @@
       }
     ],
     "snippet": "Start from the step 2 image \"Red Canoe at a Wooden Dock on a Misty Alpine Lake at Autumn Sunrise\" as the exact first frame, and animate it into a calm ${duration:6}-second cinemati"
-  },
-  {
-    "id": "opl_ab7e3d47a905",
-    "title": "Alpine Lake Red Canoe at Autumn Sunrise Scene Concept Brief Builder",
-    "category": "Image & Design",
-    "folder": "image-design",
-    "slug": "alpine-lake-red-canoe-at-autumn-sunrise-scene-concept-brief-builder",
-    "variables": [
-      {
-        "name": "canoe",
-        "default": "a red wooden canoe with wooden seats, tied to the end of the dock by a rope or chain, floating on the LEFT side of the dock"
-      },
-      {
-        "name": "dock",
-        "default": "a short weathered wooden dock pointing out into the lake from the bottom center of the frame"
-      },
-      {
-        "name": "idea",
-        "default": "a silent autumn morning at a mountain lake, just before anyone arrives, with a single red canoe waiting at the end of the dock"
-      },
-      {
-        "name": "lake",
-        "default": "a mirror-still alpine lake filling the middle of the frame, with low mist floating just above the water"
-      },
-      {
-        "name": "left_shore",
-        "default": "dark green pine forest on a rocky shoreline"
-      },
-      {
-        "name": "light",
-        "default": "warm sunrise light on the peaks and larch tops, soft cool light on the water and dock"
-      },
-      {
-        "name": "mood",
-        "default": "calm, crisp, quiet, fresh, timeless"
-      },
-      {
-        "name": "mountains",
-        "default": "three jagged snow-capped peaks in the center background, lit pink and gold by the sunrise"
-      },
-      {
-        "name": "right_shore",
-        "default": "golden-orange autumn larches on a rocky shoreline with dry grass"
-      },
-      {
-        "name": "sky",
-        "default": "a pale clear morning sky with a soft warm glow near the horizon"
-      },
-      {
-        "name": "style",
-        "default": "photoreal landscape photography, natural but rich colors, low camera just behind the dock"
-      }
-    ],
-    "snippet": "Act as a cinematic landscape scene designer who writes image-ready and motion-ready scene briefs. Help me design one hero shot of a red wooden canoe tied to a small weathered woode"
   },
   {
     "id": "opl_b690bab42336",

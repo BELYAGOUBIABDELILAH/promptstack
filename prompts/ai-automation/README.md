@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**287 prompts in this category**
+**288 prompts in this category**
 
 ## Table of Contents
 
@@ -33,6 +33,7 @@
 - [AI Response Structure G](ai-response-structure-g.md)
 - [AI voice assistant](ai-voice-assistant.md)
 - [AI Workflow Automator](ai-workflow-automator.md)
+- [Alpine Lake Red Canoe at Autumn Sunrise Scene Concept Brief Builder](alpine-lake-red-canoe-at-autumn-sunrise-scene-concept-brief-.md)
 - [Amateur Mirror Selfie with Natural Look](amateur-mirror-selfie-with-natural-look.md)
 - [Anaelle Medical AI Triage Assistant Logo](anaelle-medical-ai-triage-assistant-logo.md)
 - [Animated Weather Radar Map: Brescia Storm](animated-weather-radar-map-brescia-storm.md)
