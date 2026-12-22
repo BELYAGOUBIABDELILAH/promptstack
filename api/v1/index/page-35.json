@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T01:21:21.238Z",
+  "last_updated": "2026-12-22T02:21:18.107Z",
   "page": 35,
   "per_page": 100,
-  "total": 3942,
+  "total": 3943,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prompts": [
+    {
+      "id": "opl_41370c3805f4",
+      "slug": "story",
+      "title": "story",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_41370c3805f4.json"
+    },
     {
       "id": "opl_a2f3008d903e",
       "slug": "story-generator",
@@ -1179,15 +1188,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_15b6edda3c3b.json"
-    },
-    {
-      "id": "opl_e37da1dd32ea",
-      "slug": "system-prompt-editor-output-format-instructions",
-      "title": "System Prompt Editor - Output Format Instructions",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e37da1dd32ea.json"
     }
   ]
 }

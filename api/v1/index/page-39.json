@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T01:21:21.238Z",
+  "last_updated": "2026-12-22T02:21:18.107Z",
   "page": 39,
   "per_page": 100,
-  "total": 3942,
+  "total": 3943,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_703fddca8ff0",
+      "slug": "vintage-analog-portrait",
+      "title": "Vintage Analog Portrait — ناز",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_703fddca8ff0.json"
+    },
     {
       "id": "opl_85737be60963",
       "slug": "vintage-black-and-white-photograph-of-galata-tower",
@@ -1176,20 +1185,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_76d47118a9c8.json"
-    },
-    {
-      "id": "opl_ef9360abf756",
-      "slug": "world-landmarks-hyper-realistic-3d-dioramas",
-      "title": "World Landmarks: Hyper-Realistic 3D Dioramas",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "Landmark Name",
-          "default": "EIFFEL TOWER"
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ef9360abf756.json"
     }
   ]
 }

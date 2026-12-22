@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T01:21:21.238Z",
+  "last_updated": "2026-12-22T02:21:18.107Z",
   "page": 36,
   "per_page": 100,
-  "total": 3942,
+  "total": 3943,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_e37da1dd32ea",
+      "slug": "system-prompt-editor-output-format-instructions",
+      "title": "System Prompt Editor - Output Format Instructions",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e37da1dd32ea.json"
+    },
     {
       "id": "opl_27eda67c6b0c",
       "slug": "system-prompt-editor-general",
@@ -981,28 +990,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9d03f9660c82.json"
-    },
-    {
-      "id": "opl_203bba3cd7af",
-      "slug": "the-elite-seo-blog-architect-ghostwriter",
-      "title": "The Elite SEO Blog Architect & Ghostwriter",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [
-        {
-          "name": "Core_Topic",
-          "default": null
-        },
-        {
-          "name": "Primary_Keyword",
-          "default": null
-        },
-        {
-          "name": "Target_Audience",
-          "default": null
-        }
-      ],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_203bba3cd7af.json"
     }
   ]
 }

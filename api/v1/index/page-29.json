@@ -1,12 +1,38 @@
 {
-  "last_updated": "2026-12-22T01:21:21.238Z",
+  "last_updated": "2026-12-22T02:21:18.107Z",
   "page": 29,
   "per_page": 100,
-  "total": 3942,
+  "total": 3943,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_9599f2fd627e",
+      "slug": "professional-email-writer-for-any-occasion",
+      "title": "Professional Email Writer for Any Occasion",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [
+        {
+          "name": "customized_email_based_on_variables",
+          "default": null
+        },
+        {
+          "name": "language",
+          "default": "English"
+        },
+        {
+          "name": "length",
+          "default": "short"
+        },
+        {
+          "name": "tone",
+          "default": "formal"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_9599f2fd627e.json"
+    },
     {
       "id": "opl_0e9dcbbaf183",
       "slug": "professional-full-stack-developer-for-network-mapping-monito",
@@ -1204,15 +1230,6 @@
       "folder": "security",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_73185b27a490.json"
-    },
-    {
-      "id": "opl_b028390fd5cb",
-      "slug": "python-for-automation",
-      "title": "Python For Automation",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b028390fd5cb.json"
     }
   ]
 }

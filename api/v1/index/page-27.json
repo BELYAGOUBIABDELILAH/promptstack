@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T01:21:21.238Z",
+  "last_updated": "2026-12-22T02:21:18.107Z",
   "page": 27,
   "per_page": 100,
-  "total": 3942,
+  "total": 3943,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-26.json",
   "prompts": [
+    {
+      "id": "opl_06535b31af8e",
+      "slug": "performing-a-popular-song-at-a-concert",
+      "title": "Performing a Popular Song at a Concert",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_06535b31af8e.json"
+    },
     {
       "id": "opl_049bb36e802f",
       "slug": "peripheral-finder",
@@ -1111,15 +1120,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1e606e41b6aa.json"
-    },
-    {
-      "id": "opl_af3506b7174d",
-      "slug": "pipeline-failure-and-duration-comparison",
-      "title": "Pipeline Failure and Duration Comparison",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_af3506b7174d.json"
     }
   ]
 }

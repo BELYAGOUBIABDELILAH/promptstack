@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**284 prompts in this category**
+**285 prompts in this category**
 
 ## Table of Contents
 
@@ -191,6 +191,7 @@
 - [Orchestrate Multi-Agent Workflows](orchestrate-multi-agent-workflows.md)
 - [Paper Quilling Portrait of a Hummingbird and Hibiscus](paper-quilling-portrait-of-a-hummingbird-and-hibiscus.md)
 - [Parallel Agents With Goal](parallel-agents-with-goal.md)
+- [Parking Ticket Appeal and Evidence Builder (JSON)](parking-ticket-appeal-and-evidence-builder-json.md)
 - [pdfcount](pdfcount.md)
 - [Pet Adoption Home Visit Checklist (JSON)](pet-adoption-home-visit-checklist-json.md)
 - [Pet Behaviorist](pet-behaviorist.md)

@@ -2862,6 +2862,60 @@
     "snippet": "For this task, write yourself a new goal and spawn agents in parallel - as many as needed to do it better and faster. Split the work into independent pieces, dispatch them concurre"
   },
   {
+    "id": "opl_6695c15a2641",
+    "title": "Parking Ticket Appeal and Evidence Builder (JSON)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "parking-ticket-appeal-and-evidence-builder-json",
+    "variables": [
+      {
+        "name": "evidence",
+        "default": "a photo of the permit after I found it face down, a receipt for the furniture delivery, and a text from my mother saying I arrived at 10:30"
+      },
+      {
+        "name": "issuer",
+        "default": "the city council parking services"
+      },
+      {
+        "name": "more_evidence",
+        "default": "photos of the sign and markings today, a copy of the visitor permit record, a witness statement from my mother"
+      },
+      {
+        "name": "received",
+        "default": "ticket was on the windshield on Monday, no letter by post yet"
+      },
+      {
+        "name": "region",
+        "default": "United Kingdom"
+      },
+      {
+        "name": "signs",
+        "default": "one permit zone sign at the end of the street, partly covered by a tree branch, faded bay markings"
+      },
+      {
+        "name": "story",
+        "default": "I parked for 20 minutes to drop off furniture at my parents' house, my visitor permit was on the dashboard but had slipped face down under the windshield"
+      },
+      {
+        "name": "ticket",
+        "default": "issued on Monday at 10:42 on a residential street, reason given was parking in a permit zone without a valid permit, amount 70, reduced to 35 if paid within 14 days"
+      },
+      {
+        "name": "ticket_type",
+        "default": "penalty charge notice from the city council | private parking charge from a car park operator | police or traffic ticket | not sure"
+      },
+      {
+        "name": "vehicle",
+        "default": "my own car, I am the registered keeper"
+      },
+      {
+        "name": "want",
+        "default": "cancel the ticket, or at least keep the option to pay the reduced amount if the appeal fails"
+      }
+    ],
+    "snippet": "{ \"role\": \"Calm, careful parking ticket appeal assistant who helps drivers understand a parking ticket or penalty notice, check it for errors, collect and organize evidence, deci"
+  },
+  {
     "id": "opl_0443ecb00f39",
     "title": "pdfcount",
     "category": "AI & Automation",
