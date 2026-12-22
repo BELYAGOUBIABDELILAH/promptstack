@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**318 prompts in this category**
+**319 prompts in this category**
 
 ## Table of Contents
 
@@ -217,6 +217,7 @@
 - [Pet Store Advertising Campaign Strategy](pet-store-advertising-campaign-strategy.md)
 - [Photo emhanced](photo-emhanced.md)
 - [Photo shoot for branding](photo-shoot-for-branding.md)
+- [Photoreal Arctic Hare Curled Asleep in Powder Snow at Blue Hour](photoreal-arctic-hare-curled-asleep-in-powder-snow-at-blue-h.md)
 - [Photoreal Atlantic Puffin Colony on a Sea Cliff at Golden Hour](photoreal-atlantic-puffin-colony-on-a-sea-cliff-at-golden-ho.md)
 - [Photoreal Bull Moose Wading in a Misty Mountain Lake at Autumn Sunrise](photoreal-bull-moose-wading-in-a-misty-mountain-lake-at-autu.md)
 - [Photoreal Humpback Whale Breaching off a Rocky Coast at Golden Hour](photoreal-humpback-whale-breaching-off-a-rocky-coast-at-gold.md)
