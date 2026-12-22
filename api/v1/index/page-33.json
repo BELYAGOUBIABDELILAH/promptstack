@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T09:21:40.261Z",
+  "last_updated": "2026-12-22T10:21:45.869Z",
   "page": 33,
   "per_page": 100,
-  "total": 3944,
+  "total": 3945,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_7c71912e619f",
+      "slug": "seo-tooling-advisor",
+      "title": "SEO Tooling Advisor",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7c71912e619f.json"
+    },
     {
       "id": "opl_6dbb693084a7",
       "slug": "seo-fundamentals",
@@ -1262,15 +1271,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dfcd272b2bab.json"
-    },
-    {
-      "id": "opl_81d706c3ac01",
-      "slug": "solidity-smart-contract-taste",
-      "title": "Solidity Smart Contract taste",
-      "category": "Security",
-      "folder": "security",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_81d706c3ac01.json"
     }
   ]
 }

@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T09:21:40.261Z",
+  "last_updated": "2026-12-22T10:21:45.869Z",
   "page": 36,
   "per_page": 100,
-  "total": 3944,
+  "total": 3945,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-37.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prompts": [
+    {
+      "id": "opl_82ce913e9a7c",
+      "slug": "system-prompt-doctor",
+      "title": "System Prompt Doctor",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_82ce913e9a7c.json"
+    },
     {
       "id": "opl_15b6edda3c3b",
       "slug": "system-prompt-editor-add-rag",
@@ -981,15 +990,6 @@
       "folder": "education-learning",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d9cc593cf6dd.json"
-    },
-    {
-      "id": "opl_2839f8542ad2",
-      "slug": "the-data-detective",
-      "title": "The Data Detective",
-      "category": "Data & Analytics",
-      "folder": "data-analytics",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2839f8542ad2.json"
     }
   ]
 }

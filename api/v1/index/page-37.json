@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T09:21:40.261Z",
+  "last_updated": "2026-12-22T10:21:45.869Z",
   "page": 37,
   "per_page": 100,
-  "total": 3944,
+  "total": 3945,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_2839f8542ad2",
+      "slug": "the-data-detective",
+      "title": "The Data Detective",
+      "category": "Data & Analytics",
+      "folder": "data-analytics",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2839f8542ad2.json"
+    },
     {
       "id": "opl_9d03f9660c82",
       "slug": "the-digital-frontier-pixelated-pioneers",
@@ -1125,15 +1134,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_dcafc9aa4939.json"
-    },
-    {
-      "id": "opl_bd5f7f631474",
-      "slug": "typescript-type-expert-agent-role",
-      "title": "TypeScript Type Expert Agent Role",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_bd5f7f631474.json"
     }
   ]
 }

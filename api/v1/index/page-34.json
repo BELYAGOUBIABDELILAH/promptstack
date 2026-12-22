@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T09:21:40.261Z",
+  "last_updated": "2026-12-22T10:21:45.869Z",
   "page": 34,
   "per_page": 100,
-  "total": 3944,
+  "total": 3945,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-35.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-33.json",
   "prompts": [
+    {
+      "id": "opl_81d706c3ac01",
+      "slug": "solidity-smart-contract-taste",
+      "title": "Solidity Smart Contract taste",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_81d706c3ac01.json"
+    },
     {
       "id": "opl_9079757b46c6",
       "slug": "solo-indie-steam-game-feasibility-planner",
@@ -1073,15 +1082,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_52a659314c8a.json"
-    },
-    {
-      "id": "opl_f5e20b0cf4e7",
-      "slug": "storage-recs-from-photos",
-      "title": "Storage Recs (From Photos)",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f5e20b0cf4e7.json"
     }
   ]
 }

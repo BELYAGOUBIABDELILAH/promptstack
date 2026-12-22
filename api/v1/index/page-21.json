@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-22T09:21:40.261Z",
+  "last_updated": "2026-12-22T10:21:45.869Z",
   "page": 21,
   "per_page": 100,
-  "total": 3944,
+  "total": 3945,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-22.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-20.json",
   "prompts": [
+    {
+      "id": "opl_f3458de14e65",
+      "slug": "job-description-evaluator",
+      "title": "Job Description Evaluator",
+      "category": "Security",
+      "folder": "security",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f3458de14e65.json"
+    },
     {
       "id": "opl_194ec4af2fbd",
       "slug": "job-fit",
@@ -1335,15 +1344,6 @@
       "folder": "data-analytics",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f51cafd0d35e.json"
-    },
-    {
-      "id": "opl_e5383ededbef",
-      "slug": "libreoffice-calc",
-      "title": "LibreOffice Calc",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e5383ededbef.json"
     }
   ]
 }

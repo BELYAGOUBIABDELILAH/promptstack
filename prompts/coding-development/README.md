@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1517 prompts in this category**
+**1518 prompts in this category**
 
 ## Table of Contents
 
@@ -568,6 +568,7 @@
 - [FBD Analog Scaling With Wire-Break Detection](fbd-analog-scaling-with-wire-break-detection.md)
 - [Feature Flag Rollout Plan Builder (YAML)](feature-flag-rollout-plan-builder-yaml.md)
 - [Feature Flag Rollout taste](feature-flag-rollout-taste.md)
+- [Feature Flag Stale Cleanup Auditor](feature-flag-stale-cleanup-auditor.md)
 - [Feedback Synthesizer](feedback-synthesizer.md)
 - [Fieldwork Analysis for Observational Participant Studies](fieldwork-analysis-for-observational-participant-studies.md)
 - [File & Folder Organisation](file-folder-organisation.md)

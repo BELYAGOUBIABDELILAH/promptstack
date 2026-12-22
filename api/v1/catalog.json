@@ -12724,6 +12724,15 @@
     "snippet": "# Feature Flag Rollout taste of a release engineer - Separate deploy from release: ship code dark behind a flag and turn it on independently of the deployment. Confidence: 0.95 - U"
   },
   {
+    "id": "opl_70fd6d300d2f",
+    "title": "Feature Flag Stale Cleanup Auditor",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "feature-flag-stale-cleanup-auditor",
+    "variables": [],
+    "snippet": "--- name: feature-flag-stale-cleanup-auditor description: Audits feature flags against your codebase and plans their cleanup - finds release flags 100% on or off for weeks, rollout"
+  },
+  {
     "id": "opl_eac3ed80fc90",
     "title": "Feedback Synthesizer",
     "category": "Coding & Development",

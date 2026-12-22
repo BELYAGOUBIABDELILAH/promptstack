@@ -1,12 +1,30 @@
 {
-  "last_updated": "2026-12-22T09:21:40.261Z",
+  "last_updated": "2026-12-22T10:21:45.869Z",
   "page": 16,
   "per_page": 100,
-  "total": 3944,
+  "total": 3945,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-17.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-15.json",
   "prompts": [
+    {
+      "id": "opl_7858f47911cd",
+      "slug": "fix-latex-dollars",
+      "title": "Fix LaTeX dollars",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [
+        {
+          "name": "VAR",
+          "default": null
+        },
+        {
+          "name": "ZSH_CUSTOM",
+          "default": null
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_7858f47911cd.json"
+    },
     {
       "id": "opl_225165b7619b",
       "slug": "flaky-test-detector",
@@ -1278,15 +1296,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_d279c71ce649.json"
-    },
-    {
-      "id": "opl_448db129f405",
-      "slug": "giant-letter-landmark-poster-fill-in-template-that-merges-any-landmark-into-one-oversized-typographic-letter-4-5",
-      "title": "Giant-Letter Landmark Poster: Fill-in Template That Merges Any Landmark Into One Oversized Typographic Letter (4:5)",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_448db129f405.json"
     }
   ]
 }
