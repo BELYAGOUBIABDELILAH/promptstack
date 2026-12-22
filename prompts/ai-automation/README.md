@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**283 prompts in this category**
+**284 prompts in this category**
 
 ## Table of Contents
 
@@ -55,6 +55,7 @@
 - [Big 4 style report for retail traders - Enter the name and ticker of a U.S. publicly traded company.](big-4-style-report-for-retail-traders-enter-the-name-and-ticker-of-a-u-s-publicly-traded-company.md)
 - [bizcase](bizcase.md)
 - [Black Friday Deal and Purchase Decision Check (JSON)](black-friday-deal-and-purchase-decision-check-json.md)
+- [Black Sails in the Fog: 15-Second Four-Shot Maritime Reveal of a Giant Pirate Ship (16:9 Video)](black-sails-in-the-fog-15-second-four-shot-maritime-reveal-o.md)
 - [Blank Agent Skill Template](blank-agent-skill-template.md)
 - [Blog Outline Generator](blog-outline-generator.md)
 - [Blue Stepped Alley in Chefchaouen with Two Cats at Sunrise](blue-stepped-alley-in-chefchaouen-with-two-cats-at-sunrise.md)
