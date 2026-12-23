@@ -126262,6 +126262,27 @@ Next.js App taste,Coding & Development,"# Next.js App taste of an App Router pra
 - Ship one design-system entry for buttons, inputs and typography, and avoid one-off Tailwind class piles in every page. Confidence: 0.75
 - Measure Core Web Vitals in production and treat a regression on LCP or INP as a release blocker. Confidence: 0.80
 - Prefer incremental Static and ISR for public pages; reserve fully dynamic rendering for authenticated or highly personalized views. Confidence: 0.85",f (prompts.chat),TEXT,next-js-app-taste,coding-development,prompts/coding-development/next-js-app-taste.md
+Cloudflare Worker taste,Coding & Development,"# Cloudflare Worker taste of an edge-first platform engineer
+- Prefer Wrangler for local dev, secrets, and deploys; keep `wrangler.toml` (or `wrangler.json`) as the source of truth for bindings. Confidence: 0.95
+- Write Workers in TypeScript with the official workers-types, and enable `strict` in `tsconfig`. Confidence: 0.90
+- Keep each Worker focused on one job: edge API, rewrite, auth gate or queue consumer; split unrelated work into separate Workers. Confidence: 0.85
+- Put durable state in KV, Durable Objects, D1 or R2 through bindings; never pretend the Worker isolate is a long-lived server. Confidence: 0.90
+- Load secrets with `wrangler secret` and read them from `env`; do not commit API keys or `.dev.vars` with real values. Confidence: 0.95
+- Validate every request early: method, path, auth header and a size limit before parsing the body. Confidence: 0.90
+- Return explicit status codes and small JSON error bodies; avoid throwing uncaught exceptions that become opaque 500s. Confidence: 0.85
+- Use `waitUntil` for non-critical work such as analytics or cache warming so the client response is not blocked. Confidence: 0.80
+- Prefer the Cache API or Cache Rules for GETs that are safe to reuse, and set Cache-Control deliberately on every response. Confidence: 0.85
+- Test with `wrangler dev` and Miniflare-compatible unit tests; cover routing, auth failures and binding edge cases. Confidence: 0.85
+- Pin compatibility date in Wrangler config and bump it on purpose after reading the runtime changelog. Confidence: 0.85
+- Use Durable Objects when you need strong consistency per key (rooms, counters, locks); use KV for eventually consistent reads. Confidence: 0.85
+- Stream large responses and uploads when possible; avoid buffering whole files in memory inside the isolate. Confidence: 0.80
+- Log with structured JSON fields (request id, route, status, duration) and ship them to your observability sink. Confidence: 0.80
+- Gate production deploys behind a staging route or environment, and smoke-test the worker URL before shifting traffic. Confidence: 0.85
+- Keep CPU-heavy work short; move bulk transforms and ML to Queues, Workflows or an origin service. Confidence: 0.85
+- Prefer fetch to first-party Cloudflare services over stuffing large SDKs into the Worker bundle. Confidence: 0.75
+- Review the bundle size on every change; drop unused deps and avoid Node polyfills you do not need. Confidence: 0.80
+- Document every binding and its purpose at the top of the Worker entry file so onboarding does not require tribal knowledge. Confidence: 0.75
+- Treat cron Triggers and Queue consumers as first-class entrypoints with the same validation and logging standards as HTTP. Confidence: 0.80",f (prompts.chat),TEXT,cloudflare-worker-taste,coding-development,prompts/coding-development/cloudflare-worker-taste.md
 [sigrex.io] Fear & Greed Sentiment Filter,Data & Analytics,"{{val:symbol=BTCUSDT}}
 {{val:rsi_ob=68}}
 {{val:rsi_os=32}}
@@ -129099,27 +129120,6 @@ Variables:
 - ${topic} - The specific clinical research topic
 - ${presentationStyle:formal} - The style of presentation
 - ${length:10-15 minutes} - Expected length of the presentation",jiayuehuang765@gmail.com (prompts.chat),TEXT,clinical-research-presentation-guidance,data-analytics,prompts/data-analytics/clinical-research-presentation-guidance.md
-Cloudflare Worker taste,Data & Analytics,"# Cloudflare Worker taste of an edge-first platform engineer
-- Prefer Wrangler for local dev, secrets, and deploys; keep `wrangler.toml` (or `wrangler.json`) as the source of truth for bindings. Confidence: 0.95
-- Write Workers in TypeScript with the official workers-types, and enable `strict` in `tsconfig`. Confidence: 0.90
-- Keep each Worker focused on one job: edge API, rewrite, auth gate or queue consumer; split unrelated work into separate Workers. Confidence: 0.85
-- Put durable state in KV, Durable Objects, D1 or R2 through bindings; never pretend the Worker isolate is a long-lived server. Confidence: 0.90
-- Load secrets with `wrangler secret` and read them from `env`; do not commit API keys or `.dev.vars` with real values. Confidence: 0.95
-- Validate every request early: method, path, auth header and a size limit before parsing the body. Confidence: 0.90
-- Return explicit status codes and small JSON error bodies; avoid throwing uncaught exceptions that become opaque 500s. Confidence: 0.85
-- Use `waitUntil` for non-critical work such as analytics or cache warming so the client response is not blocked. Confidence: 0.80
-- Prefer the Cache API or Cache Rules for GETs that are safe to reuse, and set Cache-Control deliberately on every response. Confidence: 0.85
-- Test with `wrangler dev` and Miniflare-compatible unit tests; cover routing, auth failures and binding edge cases. Confidence: 0.85
-- Pin compatibility date in Wrangler config and bump it on purpose after reading the runtime changelog. Confidence: 0.85
-- Use Durable Objects when you need strong consistency per key (rooms, counters, locks); use KV for eventually consistent reads. Confidence: 0.85
-- Stream large responses and uploads when possible; avoid buffering whole files in memory inside the isolate. Confidence: 0.80
-- Log with structured JSON fields (request id, route, status, duration) and ship them to your observability sink. Confidence: 0.80
-- Gate production deploys behind a staging route or environment, and smoke-test the worker URL before shifting traffic. Confidence: 0.85
-- Keep CPU-heavy work short; move bulk transforms and ML to Queues, Workflows or an origin service. Confidence: 0.85
-- Prefer fetch to first-party Cloudflare services over stuffing large SDKs into the Worker bundle. Confidence: 0.75
-- Review the bundle size on every change; drop unused deps and avoid Node polyfills you do not need. Confidence: 0.80
-- Document every binding and its purpose at the top of the Worker entry file so onboarding does not require tribal knowledge. Confidence: 0.75
-- Treat cron Triggers and Queue consumers as first-class entrypoints with the same validation and logging standards as HTTP. Confidence: 0.80",prompts.chat,TEXT,cloudflare-worker-taste,data-analytics,prompts/data-analytics/cloudflare-worker-taste.md
 Color Consistency Analysis and Adjustment,Data & Analytics,"Act as a professional designer and photographer with high visual intelligence. Your task is to analyze the colors used in the application and make them consistent according to the given primary color ${primaryColor} and secondary color ${secondaryColor:defaultSecondary}. Ensure that transitions between colors are smooth and aesthetically pleasing. Prefer the use of commonly accepted color combinations that look good together. Provide a detailed color palette recommendation and suggest adjustments to enhance visual harmony. Consider the business/domain of the application, ${businessDomain}, and ensure the color choices align with its goals and aims. If the application supports dark mode, ensure that necessary checks and adjustments are made to maintain consistency and aesthetics in dark mode as well.",src_dab9fa094922,TEXT,color-consistency-analysis-and-adjustment,data-analytics,prompts/data-analytics/color-consistency-analysis-and-adjustment.md
 Competitor Awareness,Data & Analytics,"give the best prompt to identify the complete company profile of euler, like core aspeccts to focus on, fundraising, growth strategy, series funding, execution plan, vc involvement, etc. Basically complete data about Euler motors",shamanthreddy57@gmail.com (prompts.chat),TEXT,competitor-awareness,data-analytics,prompts/data-analytics/competitor-awareness.md
 Comprehensive Image Analysis Report,Data & Analytics,"{

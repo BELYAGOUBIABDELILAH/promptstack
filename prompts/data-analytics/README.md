@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**274 prompts in this category**
+**273 prompts in this category**
 
 ## Table of Contents
 
@@ -64,7 +64,6 @@
 - [CKEditor 5 Plugin](ckeditor-5-plugin.md)
 - [Claim Autopsy - Evidence Analysis Assistant](claim-autopsy-evidence-analysis-assistant.md)
 - [Clinical Research Presentation Guidance](clinical-research-presentation-guidance.md)
-- [Cloudflare Worker taste](cloudflare-worker-taste.md)
 - [Color Consistency Analysis and Adjustment](color-consistency-analysis-and-adjustment.md)
 - [Competitor Awareness](competitor-awareness.md)
 - [Comprehensive Image Analysis Report](comprehensive-image-analysis-report.md)

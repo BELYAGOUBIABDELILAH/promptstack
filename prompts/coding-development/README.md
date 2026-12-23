@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1525 prompts in this category**
+**1526 prompts in this category**
 
 ## Table of Contents
 
@@ -292,6 +292,7 @@
 - [CLAUDE.md Generator for AI Coding Agents](claude-md-generator-for-ai-coding-agents.md)
 - [CLI silently install software on windows](cli-silently-install-software-on-windows.md)
 - [Cline Rules Generator](cline-rules-generator.md)
+- [Cloudflare Worker taste](cloudflare-worker-taste.md)
 - [CMake C++ Project taste](cmake-c-project-taste.md)
 - [Coauthored Doc Generator](coauthored-doc-generator.md)
 - [Code Editor (General)](code-editor-general.md)
