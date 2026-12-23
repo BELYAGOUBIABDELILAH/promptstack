@@ -1,8 +1,8 @@
 {
   "folder": "ai-automation",
   "name": "AI & Automation",
-  "last_updated": "2026-12-23T10:21:36.541Z",
-  "total": 290,
+  "last_updated": "2026-12-23T12:21:36.256Z",
+  "total": 291,
   "prompts": [
     {
       "id": "opl_a0ea04a6dfe4",
@@ -4220,6 +4220,22 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ac348170686d.json"
+    },
+    {
+      "id": "opl_ffc72ffb7ebc",
+      "slug": "nature",
+      "title": "Nature",
+      "prompt": "---\nname: nature\ndescription: Introduction \n---\n\n# Nature\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "provenance_status": "needs-review",
+      "lifecycle_status": "draft",
+      "source_ids": [
+        "src_2aa2aef3c724"
+      ],
+      "revision": 1,
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ffc72ffb7ebc.json"
     },
     {
       "id": "opl_3b9b2541e071",

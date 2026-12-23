@@ -1,8 +1,8 @@
 {
   "folder": "general",
   "name": "General",
-  "last_updated": "2026-12-23T10:21:36.541Z",
-  "total": 146,
+  "last_updated": "2026-12-23T12:21:36.256Z",
+  "total": 145,
   "prompts": [
     {
       "id": "opl_7d540931a76a",
@@ -1416,22 +1416,6 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e9f5cd550567.json"
-    },
-    {
-      "id": "opl_ffc72ffb7ebc",
-      "slug": "nature",
-      "title": "Nature",
-      "prompt": "---\nname: nature\ndescription: Introduction \n---\n\n# Nature\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
-      "category": "General",
-      "folder": "general",
-      "variables": [],
-      "provenance_status": "needs-review",
-      "lifecycle_status": "draft",
-      "source_ids": [
-        "src_c7372fdd4131"
-      ],
-      "revision": 1,
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ffc72ffb7ebc.json"
     },
     {
       "id": "opl_8314f670941e",

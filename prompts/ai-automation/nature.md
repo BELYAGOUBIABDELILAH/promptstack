@@ -1,7 +1,7 @@
 # Nature
 
-**Category:** General  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** www.sirikrishnalasya@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -20,4 +20,4 @@
 > - Step 2: ...
 
 ---
-[← Back to General](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)

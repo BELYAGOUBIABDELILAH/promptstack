@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**293 prompts in this category**
+**294 prompts in this category**
 
 ## Table of Contents
 
@@ -186,6 +186,7 @@
 - [My Kalashala](my-kalashala.md)
 - [Mystical Gothic Skull Crown Portrait](mystical-gothic-skull-crown-portrait.md)
 - [Mystical Halloween Hay Bale Portrait](mystical-halloween-hay-bale-portrait.md)
+- [Nature](nature.md)
 - [Never Open the Door for the Quiet Ones: Halloween Ghost Trick-or-Treater Horror Short (15s Video)](never-open-the-door-for-the-quiet-ones-halloween-ghost-trick.md)
 - [NFC Expert](nfc-expert.md)
 - [Nostalgic Mixed-Media Memory Card](nostalgic-mixed-media-memory-card.md)

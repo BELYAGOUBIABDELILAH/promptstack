@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**157 prompts in this category**
+**156 prompts in this category**
 
 ## Table of Contents
 
@@ -96,7 +96,6 @@
 - [Movie Website with Menu Navigation](movie-website-with-menu-navigation.md)
 - [Münchener Skyline als Umrissbild darstellen](m-nchener-skyline-als-umrissbild-darstellen.md)
 - [National Architecture Dioramas](national-architecture-dioramas.md)
-- [Nature](nature.md)
 - [Neon Koi Pond Under a Rainy Tokyo Alley](neon-koi-pond-under-a-rainy-tokyo-alley.md)
 - [Nigeria](nigeria.md)
 - [Oil Painting of a Lighthouse Keeper's Kitchen in a Storm](oil-painting-of-a-lighthouse-keeper-s-kitchen-in-a-storm.md)

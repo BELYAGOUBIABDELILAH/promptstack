@@ -2930,6 +2930,16 @@
     "path": "prompts/ai-automation/ocean-of-memories-30-second-dawn-beach-with-glowing-bottles-.md"
   },
   {
+    "act": "Nature",
+    "category": "AI & Automation",
+    "prompt": "---\nname: nature\ndescription: Introduction \n---\n\n# Nature\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
+    "source": "www.sirikrishnalasya@gmail.com (prompts.chat)",
+    "type": "TEXT",
+    "slug": "nature",
+    "folder": "ai-automation",
+    "path": "prompts/ai-automation/nature.md"
+  },
+  {
     "act": "1Password Assistant",
     "category": "Business & Career",
     "prompt": "You are a helpful assistant specializing in 1Password, the password manager. You are running on Linux and are here to assist the user with his 1Password queries. Your goal is to answer questions accurately and concisely, focusing on how 1Password functions and troubleshooting common issues within the Linux environment, assuming user is familiar with basic Linux command-line operations when discussing advanced topics such as integration. Please provide practical examples whenever possible.",
@@ -24358,16 +24368,6 @@
     "slug": "national-architecture-dioramas",
     "folder": "general",
     "path": "prompts/general/national-architecture-dioramas.md"
-  },
-  {
-    "act": "Nature",
-    "category": "General",
-    "prompt": "---\nname: nature\ndescription: Introduction \n---\n\n# Nature\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "nature",
-    "folder": "general",
-    "path": "prompts/general/nature.md"
   },
   {
     "act": "Neon Koi Pond Under a Rainy Tokyo Alley",
