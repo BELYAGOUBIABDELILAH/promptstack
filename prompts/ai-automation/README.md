@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**295 prompts in this category**
+**296 prompts in this category**
 
 ## Table of Contents
 
@@ -106,6 +106,7 @@
 - [Delft Blue Tile Panel of a Sailing Ship and Dutch Tulip Fields](delft-blue-tile-panel-of-a-sailing-ship-and-dutch-tulip-fiel.md)
 - [Designing a Feature Testing Page for Enterprise WeChat/DingTalk](designing-a-feature-testing-page-for-enterprise-wechat-dingtalk.md)
 - [dialectic](dialectic.md)
+- [Diwali wish](diwali-wish.md)
 - [Dizi ve Film Özeti Çeviri Asistanı](dizi-ve-film-zeti-eviri-asistan.md)
 - [Dual Lighting Narrative Scene](dual-lighting-narrative-scene.md)
 - [Dutch Windmill Canal at Sunrise (Image-to-Video Animation)](dutch-windmill-canal-at-sunrise-image-to-video-animation.md)

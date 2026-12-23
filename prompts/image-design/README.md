@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**729 prompts in this category**
+**728 prompts in this category**
 
 ## Table of Contents
 
@@ -226,7 +226,6 @@
 - [Dimensions Estimator](dimensions-estimator.md)
 - [Directive Assistant: Domina](directive-assistant-domina.md)
 - [Director Variation Grid: One Still, Eight Auteur Re-Shoots](director-variation-grid-one-still-eight-auteur-re-shoots.md)
-- [Diwali wish](diwali-wish.md)
 - [Document My Writing Style](document-my-writing-style.md)
 - [Document Workflow Expert](document-workflow-expert.md)
 - [Does It Have An API?](does-it-have-an-api.md)
