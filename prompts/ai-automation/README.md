@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**298 prompts in this category**
+**299 prompts in this category**
 
 ## Table of Contents
 
@@ -206,6 +206,7 @@
 - [Pet Behaviorist](pet-behaviorist.md)
 - [Photo-to-Watercolor Travel Art Poster: Two-Part Destination Collage (4:5 Template)](photo-to-watercolor-travel-art-poster-two-part-destination-c.md)
 - [Photoreal Arctic Fox Curled Up in the Snow at Blue Hour](photoreal-arctic-fox-curled-up-in-the-snow-at-blue-hour.md)
+- [Photoreal Mandarin Duck Pair on a Still Autumn Pond at First Light](photoreal-mandarin-duck-pair-on-a-still-autumn-pond-at-first.md)
 - [Photoreal Snowy Owl on a Frosted Fence Post at Dawn](photoreal-snowy-owl-on-a-frosted-fence-post-at-dawn.md)
 - [Photoreal Sunbeam Falling into a Sandstone Slot Canyon](photoreal-sunbeam-falling-into-a-sandstone-slot-canyon.md)
 - [Pirate](pirate.md)
