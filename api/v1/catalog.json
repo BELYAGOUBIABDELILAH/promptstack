@@ -4606,6 +4606,60 @@
     "snippet": "Solona token launchpad for spl and sol2020 tokens with the metadata, bonding curve, migrate after through apps amm. Remixing the idea of pump.fun and virtuals but creating an AI ag"
   },
   {
+    "id": "opl_1329a92b8019",
+    "title": "Winter Storm Home Preparedness Plan (YAML)",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "winter-storm-home-preparedness-plan-yaml",
+    "variables": [
+      {
+        "name": "choice",
+        "default": "we plan to shelter in place unless local officials tell us to leave"
+      },
+      {
+        "name": "constraints",
+        "default": "small storage space; we do not want to buy a lot of specialty gear; one adult works from home"
+      },
+      {
+        "name": "heat",
+        "default": "central gas furnace with electric blower; no generator yet; a few flashlights and one power bank"
+      },
+      {
+        "name": "home",
+        "default": "two-story house with a basement, gas furnace, electric stove, municipal water"
+      },
+      {
+        "name": "household",
+        "default": "two adults, one school-age child, and one older relative who uses a daily heart medication"
+      },
+      {
+        "name": "location",
+        "default": "inland town that sometimes loses power for 12 to 48 hours in ice or heavy snow"
+      },
+      {
+        "name": "medical",
+        "default": "daily prescription for one adult; child has no special meds; we have a 7-day pill box refill habit"
+      },
+      {
+        "name": "neighbors",
+        "default": "we know the family next door and an older neighbor across the street"
+      },
+      {
+        "name": "pets",
+        "default": "one medium dog who needs kibble, a leash, and a familiar bed"
+      },
+      {
+        "name": "supplies",
+        "default": "about 1 day of easy food, some bottled water, a first aid kit, extra blankets, phone chargers"
+      },
+      {
+        "name": "worries",
+        "default": "power outage, cold house, frozen pipes, closed roads, phone battery dying, and the dog getting scared"
+      }
+    ],
+    "snippet": "role: Practical, calm home preparedness planner who helps households get ready for a winter storm, with a 72-hour supply picture, heat and power backup notes, medication and pet ne"
+  },
+  {
     "id": "opl_b21248e17468",
     "title": "writer",
     "category": "AI & Automation",

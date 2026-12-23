@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23T17:21:37.445Z",
+  "last_updated": "2026-12-23T18:21:26.768Z",
   "page": 39,
   "per_page": 100,
-  "total": 3949,
+  "total": 3950,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
@@ -1177,13 +1177,58 @@
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_910f7699eb4e.json"
     },
     {
-      "id": "opl_8021e5732b82",
-      "slug": "wisdom-generator",
-      "title": "Wisdom Generator",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8021e5732b82.json"
+      "id": "opl_1329a92b8019",
+      "slug": "winter-storm-home-preparedness-plan-yaml",
+      "title": "Winter Storm Home Preparedness Plan (YAML)",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "choice",
+          "default": "we plan to shelter in place unless local officials tell us to leave"
+        },
+        {
+          "name": "constraints",
+          "default": "small storage space; we do not want to buy a lot of specialty gear; one adult works from home"
+        },
+        {
+          "name": "heat",
+          "default": "central gas furnace with electric blower; no generator yet; a few flashlights and one power bank"
+        },
+        {
+          "name": "home",
+          "default": "two-story house with a basement, gas furnace, electric stove, municipal water"
+        },
+        {
+          "name": "household",
+          "default": "two adults, one school-age child, and one older relative who uses a daily heart medication"
+        },
+        {
+          "name": "location",
+          "default": "inland town that sometimes loses power for 12 to 48 hours in ice or heavy snow"
+        },
+        {
+          "name": "medical",
+          "default": "daily prescription for one adult; child has no special meds; we have a 7-day pill box refill habit"
+        },
+        {
+          "name": "neighbors",
+          "default": "we know the family next door and an older neighbor across the street"
+        },
+        {
+          "name": "pets",
+          "default": "one medium dog who needs kibble, a leash, and a familiar bed"
+        },
+        {
+          "name": "supplies",
+          "default": "about 1 day of easy food, some bottled water, a first aid kit, extra blankets, phone chargers"
+        },
+        {
+          "name": "worries",
+          "default": "power outage, cold house, frozen pipes, closed roads, phone battery dying, and the dog getting scared"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_1329a92b8019.json"
     }
   ]
 }

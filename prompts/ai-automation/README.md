@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**297 prompts in this category**
+**298 prompts in this category**
 
 ## Table of Contents
 
@@ -301,5 +301,6 @@
 - [Western-Centric Bias Correction Prompt](western-centric-bias-correction-prompt.md)
 - [Whitewashed Aegean Cliffside Village with a Blue-Domed Chapel at Sunset](whitewashed-aegean-cliffside-village-with-a-blue-domed-chape.md)
 - [Wickedsmaht.fun](wickedsmaht-fun.md)
+- [Winter Storm Home Preparedness Plan (YAML)](winter-storm-home-preparedness-plan-yaml.md)
 - [writer](writer.md)
 - [技术支持群问答汇总表生成器-企业微信专用](untitled-prompt.md)
