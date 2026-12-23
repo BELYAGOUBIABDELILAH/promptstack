@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-23T02:21:37.771Z",
+  "last_updated": "2026-12-23T03:21:33.559Z",
   "page": 30,
   "per_page": 100,
-  "total": 3948,
+  "total": 3949,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-31.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-29.json",
   "prompts": [
+    {
+      "id": "opl_e64fe3d7daf0",
+      "slug": "python-auto-typer-with-customizable-delay-e64fe3",
+      "title": "Python Auto Typer with Customizable Delay",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e64fe3d7daf0.json"
+    },
     {
       "id": "opl_b5f1629c0586",
       "slug": "python-coach",
@@ -1015,15 +1024,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ac02b9507672.json"
-    },
-    {
-      "id": "opl_b0f030be89ac",
-      "slug": "redis-caching-taste",
-      "title": "Redis Caching taste",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b0f030be89ac.json"
     }
   ]
 }

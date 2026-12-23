@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-23T02:21:37.771Z",
+  "last_updated": "2026-12-23T03:21:33.559Z",
   "page": 29,
   "per_page": 100,
-  "total": 3948,
+  "total": 3949,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-28.json",
   "prompts": [
+    {
+      "id": "opl_2d121c6feeb2",
+      "slug": "professional-artist-sketchbook-page",
+      "title": "Professional Artist Sketchbook Page",
+      "category": "Image & Design",
+      "folder": "image-design",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_2d121c6feeb2.json"
+    },
     {
       "id": "opl_b2d3bb6b2236",
       "slug": "professional-associations-explorer",
@@ -1211,15 +1220,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b32f0068eed9.json"
-    },
-    {
-      "id": "opl_e64fe3d7daf0",
-      "slug": "python-auto-typer-with-customizable-delay-e64fe3",
-      "title": "Python Auto Typer with Customizable Delay",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e64fe3d7daf0.json"
     }
   ]
 }

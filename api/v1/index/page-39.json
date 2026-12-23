@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-23T02:21:37.771Z",
+  "last_updated": "2026-12-23T03:21:33.559Z",
   "page": 39,
   "per_page": 100,
-  "total": 3948,
+  "total": 3949,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-40.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prompts": [
+    {
+      "id": "opl_ac77eea818f3",
+      "slug": "video",
+      "title": "Video",
+      "category": "Marketing & Social",
+      "folder": "marketing-social",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_ac77eea818f3.json"
+    },
     {
       "id": "opl_1a958c678693",
       "slug": "video-extractor-prompt",
@@ -1175,15 +1184,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_8021e5732b82.json"
-    },
-    {
-      "id": "opl_b5f41cc2734d",
-      "slug": "woman-with-glasses-in-a-field",
-      "title": "Woman with Glasses in a Field",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b5f41cc2734d.json"
     }
   ]
 }

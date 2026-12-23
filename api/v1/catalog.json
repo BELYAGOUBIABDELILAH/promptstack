@@ -18881,6 +18881,15 @@
     "snippet": "--- name: post-implementation-audit description: Read-only audit of completed code changes. Use after implementation or remediation to verify requirements, correctness, regressions"
   },
   {
+    "id": "opl_417a365a50f0",
+    "title": "Postgres EXPLAIN Slow Query Analyzer",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "postgres-explain-slow-query-analyzer",
+    "variables": [],
+    "snippet": "--- name: postgres-explain-slow-query-analyzer description: Reads Postgres EXPLAIN and EXPLAIN ANALYZE plans (text or JSON) and finds why a query is slow - sequential scans on larg"
+  },
+  {
     "id": "opl_c2cbfba688dc",
     "title": "Postgres Helper",
     "category": "Coding & Development",

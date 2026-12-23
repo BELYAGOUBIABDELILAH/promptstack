@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1523 prompts in this category**
+**1524 prompts in this category**
 
 ## Table of Contents
 
@@ -1044,6 +1044,7 @@
 - [Policy Agent Client Manager](policy-agent-client-manager.md)
 - [Pomodoro Timer](pomodoro-timer.md)
 - [Post-Implementation Audit](post-implementation-audit.md)
+- [Postgres EXPLAIN Slow Query Analyzer](postgres-explain-slow-query-analyzer.md)
 - [Postgres Helper](postgres-helper.md)
 - [PostgreSQL taste](postgresql-taste.md)
 - [Power BI](power-bi.md)

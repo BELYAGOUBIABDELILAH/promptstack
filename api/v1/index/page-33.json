@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-23T02:21:37.771Z",
+  "last_updated": "2026-12-23T03:21:33.559Z",
   "page": 33,
   "per_page": 100,
-  "total": 3948,
+  "total": 3949,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-34.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prompts": [
+    {
+      "id": "opl_e857b05a4a92",
+      "slug": "seo-prompt",
+      "title": "SEO Prompt",
+      "category": "Writing & Content",
+      "folder": "writing-content",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e857b05a4a92.json"
+    },
     {
       "id": "opl_a6cac2c506e8",
       "slug": "seo-specialist",
@@ -1275,15 +1284,6 @@
       "folder": "coding-development",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4e3f0211a941.json"
-    },
-    {
-      "id": "opl_89815fe43684",
-      "slug": "software-implementor-ai-agent-for-data-entry-and-testing",
-      "title": "Software Implementor AI Agent for Data Entry and Testing",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_89815fe43684.json"
     }
   ]
 }

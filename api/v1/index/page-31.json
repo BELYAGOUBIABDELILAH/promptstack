@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-23T02:21:37.771Z",
+  "last_updated": "2026-12-23T03:21:33.559Z",
   "page": 31,
   "per_page": 100,
-  "total": 3948,
+  "total": 3949,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-32.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-30.json",
   "prompts": [
+    {
+      "id": "opl_b0f030be89ac",
+      "slug": "redis-caching-taste",
+      "title": "Redis Caching taste",
+      "category": "Coding & Development",
+      "folder": "coding-development",
+      "variables": [],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_b0f030be89ac.json"
+    },
     {
       "id": "opl_6a0f03b4e114",
       "slug": "reduce-code-complexity",
@@ -1349,15 +1358,6 @@
         }
       ],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_51e7ec2dc1fa.json"
-    },
-    {
-      "id": "opl_3048cd1c56bc",
-      "slug": "rustic-farm",
-      "title": "Rustic Farm",
-      "category": "Coding & Development",
-      "folder": "coding-development",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_3048cd1c56bc.json"
     }
   ]
 }

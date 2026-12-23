@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-23T02:21:37.771Z",
+  "last_updated": "2026-12-23T03:21:33.559Z",
   "page": 37,
   "per_page": 100,
-  "total": 3948,
+  "total": 3949,
   "total_pages": 40,
   "next": "https://prompts.axiomrepo.tech/v1/index/page-38.json",
   "prev": "https://prompts.axiomrepo.tech/v1/index/page-36.json",
   "prompts": [
+    {
+      "id": "opl_e74ed364c082",
+      "slug": "the-colorful-fish-learning-emotions",
+      "title": "The Colorful Fish Learning Emotions",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [
+        {
+          "name": "fishName",
+          "default": "Finny"
+        }
+      ],
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_e74ed364c082.json"
+    },
     {
       "id": "opl_dcb4a5d45c09",
       "slug": "the-covert-exchange-in-the-fog",
@@ -1149,15 +1163,6 @@
       "folder": "image-design",
       "variables": [],
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f82858d537ec.json"
-    },
-    {
-      "id": "opl_4dcb40a69075",
-      "slug": "tv-premiere-weekly-listing-prompt",
-      "title": "TV Premiere Weekly Listing Prompt",
-      "category": "Writing & Content",
-      "folder": "writing-content",
-      "variables": [],
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4dcb40a69075.json"
     }
   ]
 }
