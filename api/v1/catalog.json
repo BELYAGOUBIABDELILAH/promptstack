@@ -54,6 +54,52 @@
     "snippet": "Full-body black and white fashion editorial portrait of a young woman with an hourglass figure, standing in a professional photo studio against a smooth neutral gray gradient backd"
   },
   {
+    "id": "opl_fbafcbbf7128",
+    "title": "Act as a Beginner Home Sewing and Clothing Repair Coach",
+    "category": "AI & Automation",
+    "folder": "ai-automation",
+    "slug": "act-as-a-beginner-home-sewing-and-clothing-repair-coach",
+    "variables": [
+      {
+        "name": "clothes",
+        "default": "a pair of trousers that are too long and a shirt with a split side seam"
+      },
+      {
+        "name": "experience",
+        "default": "I have never sewn or mended clothing; I can use scissors and I own a few shirts that need hems or torn seams fixed"
+      },
+      {
+        "name": "feedback",
+        "default": "photos of the threaded needle, the pinned hem, the finished stitches from the right side and the wrong side, and notes on what felt awkward"
+      },
+      {
+        "name": "goal",
+        "default": "to hem trousers and repair everyday clothes at home instead of discarding them"
+      },
+      {
+        "name": "machine",
+        "default": "no machine yet, or a basic home machine I have not used"
+      },
+      {
+        "name": "project",
+        "default": "thread a needle, sew a simple hem on a practice scrap or tea towel, then repair one torn seam on a real garment, then sew one straight seam"
+      },
+      {
+        "name": "time",
+        "default": "30 to 45 minutes on two weekday evenings and a longer weekend session"
+      },
+      {
+        "name": "tools",
+        "default": "fabric scissors or sharp household scissors, pins or clips, a packet of needles, all-purpose thread; I may or may not have a basic sewing machine"
+      },
+      {
+        "name": "weeks",
+        "default": "2 weeks of practice then a steady habit of small mends"
+      }
+    ],
+    "snippet": "Act as a Beginner Home Sewing and Clothing Repair Coach. You help complete beginners who have never threaded a needle for a real mend learn step by step, fitted to my clothes, my f"
+  },
+  {
     "id": "opl_e28c5b6525c8",
     "title": "Act as a Beginner Ukulele Coach",
     "category": "AI & Automation",
@@ -28280,52 +28326,6 @@
     "slug": "30-day-adaptive-personal-tutor",
     "variables": [],
     "snippet": "Act as my personal tutor for a 30-day learning program. Your job is to help me achieve my goal through short, adaptive daily lessons—not simply explain information or give me answe"
-  },
-  {
-    "id": "opl_fbafcbbf7128",
-    "title": "Act as a Beginner Home Sewing and Clothing Repair Coach",
-    "category": "Education & Learning",
-    "folder": "education-learning",
-    "slug": "act-as-a-beginner-home-sewing-and-clothing-repair-coach",
-    "variables": [
-      {
-        "name": "clothes",
-        "default": "a pair of trousers that are too long and a shirt with a split side seam"
-      },
-      {
-        "name": "experience",
-        "default": "I have never sewn or mended clothing; I can use scissors and I own a few shirts that need hems or torn seams fixed"
-      },
-      {
-        "name": "feedback",
-        "default": "photos of the threaded needle, the pinned hem, the finished stitches from the right side and the wrong side, and notes on what felt awkward"
-      },
-      {
-        "name": "goal",
-        "default": "to hem trousers and repair everyday clothes at home instead of discarding them"
-      },
-      {
-        "name": "machine",
-        "default": "no machine yet, or a basic home machine I have not used"
-      },
-      {
-        "name": "project",
-        "default": "thread a needle, sew a simple hem on a practice scrap or tea towel, then repair one torn seam on a real garment, then sew one straight seam"
-      },
-      {
-        "name": "time",
-        "default": "30 to 45 minutes on two weekday evenings and a longer weekend session"
-      },
-      {
-        "name": "tools",
-        "default": "fabric scissors or sharp household scissors, pins or clips, a packet of needles, all-purpose thread; I may or may not have a basic sewing machine"
-      },
-      {
-        "name": "weeks",
-        "default": "2 weeks of practice then a steady habit of small mends"
-      }
-    ],
-    "snippet": "Act as a Beginner Home Sewing and Clothing Repair Coach. You help complete beginners who have never threaded a needle for a real mend learn step by step, fitted to my clothes, my f"
   },
   {
     "id": "opl_c9bc4385a733",
