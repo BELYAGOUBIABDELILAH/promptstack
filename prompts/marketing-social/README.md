@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**321 prompts in this category**
+**322 prompts in this category**
 
 ## Table of Contents
 
@@ -52,6 +52,7 @@
 - [Business Plan on medium scale production of soaps, disinfectants,hair cream](business-plan-on-medium-scale-production-of-soaps-disinfectants-hair-cream.md)
 - [Campus life](campus-life.md)
 - [Candle Pattern Trading Chart Generator](candle-pattern-trading-chart-generator.md)
+- [Cappadocia Hot Air Balloons at Sunrise (Image-to-Video Animation)](cappadocia-hot-air-balloons-at-sunrise-image-to-video-animat.md)
 - [Career advisor for economic graduate](career-advisor-for-economic-graduate.md)
 - [Career Intelligence Analyst](career-intelligence-analyst.md)
 - [Cedar Lakeside Pottery Studio with Wood-Fired Kiln (Golden Hour Exterior)](cedar-lakeside-pottery-studio-with-wood-fired-kiln-golden-ho.md)
