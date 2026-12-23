@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1526 prompts in this category**
+**1527 prompts in this category**
 
 ## Table of Contents
 
@@ -1058,6 +1058,7 @@
 - [Present](present.md)
 - [Principal AI Code Reviewer + Senior Software Engineer / Architect Prompt](principal-ai-code-reviewer-senior-software-engineer-architect-prompt.md)
 - [Prioritize Review Comments](prioritize-review-comments.md)
+- [Prisma ORM taste](prisma-orm-taste.md)
 - [Privacy-First Chat App with Multi-Feature Support](privacy-first-chat-app-with-multi-feature-support.md)
 - [Private Group Coaching Infrastructure](private-group-coaching-infrastructure.md)
 - [Pro Closer for Small Business Loans](pro-closer-for-small-business-loans.md)

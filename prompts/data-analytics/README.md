@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**273 prompts in this category**
+**272 prompts in this category**
 
 ## Table of Contents
 
@@ -214,7 +214,6 @@
 - [Pre-Interview Intelligence Dossier](pre-interview-intelligence-dossier.md)
 - [Pre-Launch Checklist Generator](pre-launch-checklist-generator.md)
 - [Predictive Eye Tracking Heatmap Generator](predictive-eye-tracking-heatmap-generator.md)
-- [Prisma ORM taste](prisma-orm-taste.md)
 - [Product Picker](product-picker.md)
 - [Prometheus Query Genie](prometheus-query-genie.md)
 - [Prompt 101 (full)](prompt-101-full.md)
