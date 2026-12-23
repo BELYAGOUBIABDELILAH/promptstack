@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1524 prompts in this category**
+**1525 prompts in this category**
 
 ## Table of Contents
 
@@ -954,6 +954,7 @@
 - [News Brief Generator](news-brief-generator.md)
 - [Next.js](next-js.md)
 - [Next.js App Router taste](next-js-app-router-taste.md)
+- [Next.js App taste](next-js-app-taste.md)
 - [Next.js React Comprehensive Clash of Clans Tool](next-js-react-comprehensive-clash-of-clans-tool.md)
 - [Next.js Specialized Front-End Developer](next-js-specialized-front-end-developer.md)
 - [Nginx Config Security Reviewer](nginx-config-security-reviewer.md)

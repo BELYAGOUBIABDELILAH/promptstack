@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**275 prompts in this category**
+**274 prompts in this category**
 
 ## Table of Contents
 
@@ -186,7 +186,6 @@
 - [Natural Language To JSON](natural-language-to-json.md)
 - [Natural Language To YAML](natural-language-to-yaml.md)
 - [Network Engineer: Home Edition](network-engineer-home-edition-8f3072.md)
-- [Next.js App taste](next-js-app-taste.md)
 - [Night Neon Alley (half-body, edgy)](night-neon-alley-half-body-edgy.md)
 - [Nightclub Booth Flash (half-body, party candids)](nightclub-booth-flash-half-body-party-candids.md)
 - [Note-Taking Assistant](note-taking-assistant-43fb78.md)
