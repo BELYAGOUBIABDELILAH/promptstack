@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**299 prompts in this category**
+**300 prompts in this category**
 
 ## Table of Contents
 
@@ -272,6 +272,7 @@
 - [Text Summarizer](text-summarizer.md)
 - [The Colorful Fish Learning Emotions](the-colorful-fish-learning-emotions.md)
 - [The Room That Forgot Gravity](the-room-that-forgot-gravity.md)
+- [theme and colors](theme-and-colors.md)
 - [TikTok Video Style Prompt Generator](tiktok-video-style-prompt-generator.md)
 - [Tilt-Shift Photograph of Mountain Rice Terraces and a Stilt-House Village at Dawn](tilt-shift-photograph-of-mountain-rice-terraces-and-a-stilt-.md)
 - [Time Commitment](time-commitment.md)

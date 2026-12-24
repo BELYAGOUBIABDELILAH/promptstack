@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**92 prompts in this category**
+**91 prompts in this category**
 
 ## Table of Contents
 
@@ -88,7 +88,6 @@
 - [TCRE Framework - AI Prompt Engineer](tcre-framework-ai-prompt-engineer.md)
 - [Teacher of React.js](teacher-of-react-js.md)
 - [The curriculum mapping prompt.](the-curriculum-mapping-prompt.md)
-- [theme and colors](theme-and-colors.md)
 - [TMA help](tma-help.md)
 - [Transition to Professional Services Consultant](transition-to-professional-services-consultant.md)
 - [Ultra-photorealistic Infographics](ultra-photorealistic-infographics.md)

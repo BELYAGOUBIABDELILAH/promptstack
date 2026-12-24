@@ -1,7 +1,7 @@
 # theme and colors
 
-**Category:** Education & Learning  
-**Source:** prompts.chat
+**Category:** AI & Automation  
+**Source:** boymaster590@gmail.com (prompts.chat)
 
 ## Prompt
 
@@ -20,4 +20,4 @@
 > - Step 2: ...
 
 ---
-[← Back to Education & Learning](README.md) · [Main index](../../README.md)
+[← Back to AI & Automation](README.md) · [Main index](../../README.md)

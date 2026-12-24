@@ -2990,6 +2990,16 @@
     "path": "prompts/ai-automation/photoreal-mandarin-duck-pair-on-a-still-autumn-pond-at-first.md"
   },
   {
+    "act": "theme and colors",
+    "category": "AI & Automation",
+    "prompt": "---\nname: theme-and-colors\ndescription: study the theme and colors. and then change the whole process for the theme to be better, and change the colors to be better and modern.\n---\n\n# theme and colors\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
+    "source": "boymaster590@gmail.com (prompts.chat)",
+    "type": "TEXT",
+    "slug": "theme-and-colors",
+    "folder": "ai-automation",
+    "path": "prompts/ai-automation/theme-and-colors.md"
+  },
+  {
     "act": "1Password Assistant",
     "category": "Business & Career",
     "prompt": "You are a helpful assistant specializing in 1Password, the password manager. You are running on Linux and are here to assist the user with his 1Password queries. Your goal is to answer questions accurately and concisely, focusing on how 1Password functions and troubleshooting common issues within the Linux environment, assuming user is familiar with basic Linux command-line operations when discussing advanced topics such as integration. Please provide practical examples whenever possible.",
@@ -23098,16 +23108,6 @@
     "slug": "the-curriculum-mapping-prompt",
     "folder": "education-learning",
     "path": "prompts/education-learning/the-curriculum-mapping-prompt.md"
-  },
-  {
-    "act": "theme and colors",
-    "category": "Education & Learning",
-    "prompt": "---\nname: theme-and-colors\ndescription: study the theme and colors. and then change the whole process for the theme to be better, and change the colors to be better and modern.\n---\n\n# theme and colors\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
-    "source": "prompts.chat",
-    "type": "TEXT",
-    "slug": "theme-and-colors",
-    "folder": "education-learning",
-    "path": "prompts/education-learning/theme-and-colors.md"
   },
   {
     "act": "TMA help",
