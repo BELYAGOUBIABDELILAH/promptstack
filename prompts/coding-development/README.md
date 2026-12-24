@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1527 prompts in this category**
+**1528 prompts in this category**
 
 ## Table of Contents
 
@@ -792,6 +792,7 @@
 - [JSON To Natural Language](json-to-natural-language.md)
 - [JSON To OpenAPI JSON Converter](json-to-openapi-json-converter.md)
 - [JWT Token Inspector](jwt-token-inspector.md)
+- [Kafka Streaming taste](kafka-streaming-taste.md)
 - [Kanban Board](kanban-board.md)
 - [karpathy-guidelines](karpathy-guidelines.md)
 - [Kickstart Prompt for Web UX & UI Design](kickstart-prompt-for-web-ux-ui-design.md)

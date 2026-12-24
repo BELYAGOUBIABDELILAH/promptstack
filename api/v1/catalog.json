@@ -15676,6 +15676,15 @@
     "snippet": "--- name: jwt-token-inspector description: Decodes a JWT without trusting it and lints the header and claims: alg none, remote jku/x5u keys, missing or expired exp, nbf/iat clock s"
   },
   {
+    "id": "opl_f358b86082cf",
+    "title": "Kafka Streaming taste",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "kafka-streaming-taste",
+    "variables": [],
+    "snippet": "# Kafka Streaming taste of a pragmatic event platform engineer - Name topics by domain and event, such as `orders.order-placed.v1`, and put the schema version in the name only when"
+  },
+  {
     "id": "opl_e041dff2f33a",
     "title": "Kanban Board",
     "category": "Coding & Development",
@@ -26284,15 +26293,6 @@
     "slug": "jupyter-notebook-taste",
     "variables": [],
     "snippet": "# Jupyter Notebook taste of a data scientist who wants notebooks that rerun cleanly - Make every notebook run top to bottom with \"Restart and Run All\" before sharing or committing"
-  },
-  {
-    "id": "opl_f358b86082cf",
-    "title": "Kafka Streaming taste",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "kafka-streaming-taste",
-    "variables": [],
-    "snippet": "# Kafka Streaming taste of a pragmatic event platform engineer - Name topics by domain and event, such as `orders.order-placed.v1`, and put the schema version in the name only when"
   },
   {
     "id": "opl_bf5d2d8ca591",

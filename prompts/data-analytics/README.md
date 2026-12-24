@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**272 prompts in this category**
+**271 prompts in this category**
 
 ## Table of Contents
 
@@ -151,7 +151,6 @@
 - [Issue Closure Rate Comparison](issue-closure-rate-comparison.md)
 - [JSON Schema To Markdown Table](json-schema-to-markdown-table.md)
 - [Jupyter Notebook taste](jupyter-notebook-taste.md)
-- [Kafka Streaming taste](kafka-streaming-taste.md)
 - [Legal Document Generator Agent Role](legal-document-generator-agent-role.md)
 - [LEGO Minifigure Character Transformation](lego-minifigure-character-transformation.md)
 - [Lego Movie Style Prompt](lego-movie-style-prompt.md)
