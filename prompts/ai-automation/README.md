@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**300 prompts in this category**
+**301 prompts in this category**
 
 ## Table of Contents
 
@@ -162,6 +162,7 @@
 - [Job search agent](job-search-agent.md)
 - [Kaomoji Chat](kaomoji-chat.md)
 - [KJV Harmony Companion](kjv-harmony-companion.md)
+- [language editor](language-editor.md)
 - [Language Exchange Conversation Session Builder (YAML)](language-exchange-conversation-session-builder-yaml.md)
 - [Lapland Glass Igloo Northern Lights Scene Concept Brief Builder](lapland-glass-igloo-northern-lights-scene-concept-brief-buil.md)
 - [Layered Papercut Lightbox of a Haunted Victorian Mansion Under a Harvest Moon](layered-papercut-lightbox-of-a-haunted-victorian-mansion-und.md)

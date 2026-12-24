@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**264 prompts in this category**
+**263 prompts in this category**
 
 ## Table of Contents
 
@@ -136,7 +136,6 @@
 - [Journalist](journalist.md)
 - [LangGraph WeChat Account Introduction](langgraph.md)
 - [Language Detector](language-detector.md)
-- [language editor](language-editor.md)
 - [Large Language Models Security Specialist](large-language-models-security-specialist.md)
 - [Legal Advisor](legal-advisor.md)
 - [LinkedIn Ghostwriter](linkedin-ghostwriter.md)

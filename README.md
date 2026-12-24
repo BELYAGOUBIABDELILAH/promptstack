@@ -50,9 +50,9 @@ Promptstack organizes prompts into 19 task-focused categories:
 | [Coding & Development](prompts/coding-development) | 1,533 | Code generation, debugging, refactoring, and testing |
 | [Image & Design](prompts/image-design) | 728 | Image generation, composition, and visual styling |
 | [Marketing & Social](prompts/marketing-social) | 326 | Campaign copy, social posts, and audience research |
-| [AI & Automation](prompts/ai-automation) | 300 | Agent prompts, workflow scripts, and system setup |
+| [AI & Automation](prompts/ai-automation) | 301 | Agent prompts, workflow scripts, and system setup |
 | [Data & Analytics](prompts/data-analytics) | 269 | Data extraction, SQL queries, and metrics evaluation |
-| [Writing & Content](prompts/writing-content) | 264 | Editing, copywriting, storytelling, and translation |
+| [Writing & Content](prompts/writing-content) | 263 | Editing, copywriting, storytelling, and translation |
 | [General](prompts/general) | 156 | Everyday productivity, brainstorming, and utilities |
 | [Security](prompts/security) | 94 | Code auditing, threat modeling, and security policy |
 | [Education & Learning](prompts/education-learning) | 91 | Explanations, study guides, and concept breakdowns |

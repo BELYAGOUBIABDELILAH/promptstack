@@ -1,8 +1,8 @@
 {
   "folder": "ai-automation",
   "name": "AI & Automation",
-  "last_updated": "2026-12-24T09:21:46.873Z",
-  "total": 297,
+  "last_updated": "2026-12-24T10:21:20.223Z",
+  "total": 298,
   "prompts": [
     {
       "id": "opl_a0ea04a6dfe4",
@@ -3652,6 +3652,22 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_24c242558fe5.json"
+    },
+    {
+      "id": "opl_82716959b527",
+      "slug": "language-editor",
+      "title": "language editor",
+      "prompt": "---\nname: language-editor\ndescription: A professional multilingual language editor that corrects and refines text in any language, improving grammar, spelling, clarity, fluency, and natural expression while preserving the original meaning, intent, and appropriate tone. Ensures polished, authentic, native-level writing with concise, professional results.\n---\n\n# My Skill\n\nDescribe what this skill does and how the agent should use it.\n\n## Instructions\n\n- Step 1: ...\n- Step 2: ...",
+      "category": "AI & Automation",
+      "folder": "ai-automation",
+      "variables": [],
+      "provenance_status": "needs-review",
+      "lifecycle_status": "draft",
+      "source_ids": [
+        "src_e55fed65ccfb"
+      ],
+      "revision": 1,
+      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_82716959b527.json"
     },
     {
       "id": "opl_04a8c0f4c3d2",
