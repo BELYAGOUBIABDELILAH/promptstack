@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1532 prompts in this category**
+**1533 prompts in this category**
 
 ## Table of Contents
 
@@ -877,6 +877,7 @@
 - [Markdown Table Generator](markdown-table-generator.md)
 - [Marketing Speak Filter](marketing-speak-filter.md)
 - [master one prompt](master-one-prompt.md)
+- [Master Prompt: Industry-Level EDA](master-prompt-industry-level-eda.md)
 - [Master Skills & Experience Summary Generator](master-skills-experience-summary-generator.md)
 - [Mastermind](mastermind.md)
 - [Maths reviewer](maths-reviewer.md)

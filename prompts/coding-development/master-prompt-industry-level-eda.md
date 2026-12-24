@@ -1,7 +1,7 @@
 # Master Prompt: Industry-Level EDA
 
-**Category:** Data & Analytics  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** tharun-7733 (prompts.chat)
 
 ## Prompt
 
@@ -121,4 +121,4 @@
 > [ ] Is every recommendation measurable?   [ ] Are limitations stated honestly?
 
 ---
-[← Back to Data & Analytics](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**270 prompts in this category**
+**269 prompts in this category**
 
 ## Table of Contents
 
@@ -169,7 +169,6 @@
 - [Marcos & Shortcuts](marcos-shortcuts.md)
 - [Market Pulse](market-pulse.md)
 - [Master Pitch Deck Creation](master-pitch-deck-creation.md)
-- [Master Prompt: Industry-Level EDA](master-prompt-industry-level-eda.md)
 - [Mechanical Part Render to Technical Drawing Converter](mechanical-part-render-to-technical-drawing-converter.md)
 - [Melancholic Dawn on the Misty Pier](melancholic-dawn-on-the-misty-pier.md)
 - [Memory Profiler CLI](memory-profiler-cli.md)
