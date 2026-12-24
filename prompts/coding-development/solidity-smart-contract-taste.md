@@ -1,7 +1,7 @@
 # Solidity Smart Contract taste
 
-**Category:** Security  
-**Source:** prompts.chat
+**Category:** Coding & Development  
+**Source:** f (prompts.chat)
 
 ## Prompt
 
@@ -29,4 +29,4 @@
 > - Get an independent audit and run a bug bounty before holding meaningful user funds on mainnet. Confidence: 0.90
 
 ---
-[← Back to Security](README.md) · [Main index](../../README.md)
+[← Back to Coding & Development](README.md) · [Main index](../../README.md)

@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**95 prompts in this category**
+**94 prompts in this category**
 
 ## Table of Contents
 
@@ -87,7 +87,6 @@
 - [Security Analyst for Vulnerability Triage](security-analyst-for-vulnerability-triage.md)
 - [security fixes cves](security-fixes-cves.md)
 - [Software Discovery System Prompt Generator](software-discovery-system-prompt-generator.md)
-- [Solidity Smart Contract taste](solidity-smart-contract-taste.md)
 - [Sports Events Weekly Listings Prompt](sports-events-weekly-listings-prompt.md)
 - [Sprezzatura](sprezzatura.md)
 - [Structured Text Captioning](structured-text-captioning.md)

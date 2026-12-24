@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1529 prompts in this category**
+**1530 prompts in this category**
 
 ## Table of Contents
 
@@ -1275,6 +1275,7 @@
 - [Software Evaluation Assistant](software-evaluation-assistant.md)
 - [Software Implementor AI Agent for Data Entry and Testing](software-implementor-ai-agent-for-data-entry-and-testing.md)
 - [Software Quality Assurance Tester](software-quality-assurance-tester.md)
+- [Solidity Smart Contract taste](solidity-smart-contract-taste.md)
 - [Solr Search Engine](solr-search-engine.md)
 - [Some Silly Moves: Hand-Drawn Anime Phone-Cam Comedy of Two Friends (30s Video)](some-silly-moves-hand-drawn-anime-phone-cam-comedy-of-two-fr.md)
 - [SOP & Checklist Generator](sop-checklist-generator.md)
