@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1533 prompts in this category**
+**1534 prompts in this category**
 
 ## Table of Contents
 
@@ -444,6 +444,7 @@
 - [Database Architect Agent Role](database-architect-agent-role.md)
 - [Database Migration Safety Review](database-migration-safety-review.md)
 - [Database Migrations taste](database-migrations-taste.md)
+- [Database Schema Design taste](database-schema-design-taste.md)
 - [Dating Profile Optimization Suite](dating-profile-optimization-suite.md)
 - [DAX Terminal](dax-terminal.md)
 - [dbt Analytics Project taste](dbt-analytics-project-taste.md)

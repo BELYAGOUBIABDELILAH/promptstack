@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**269 prompts in this category**
+**268 prompts in this category**
 
 ## Table of Contents
 
@@ -91,7 +91,6 @@
 - [Data Transformer](data-transformer.md)
 - [Data Trends Identifier](data-trends-identifier.md)
 - [Data Visualization and Storytelling](data-visualization-and-storytelling.md)
-- [Database Schema Design taste](database-schema-design-taste.md)
 - [Databricks](databricks.md)
 - [Debater](debater.md)
 - [Deduce](deduce.md)

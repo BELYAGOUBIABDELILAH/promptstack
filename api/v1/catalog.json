@@ -11396,6 +11396,15 @@
     "snippet": "# Database Migrations taste - Keep every schema change in a versioned migration file committed next to the code that needs it. Confidence: 0.95 - Write migrations in plain SQL rath"
   },
   {
+    "id": "opl_5ad43cbd49f7",
+    "title": "Database Schema Design taste",
+    "category": "Coding & Development",
+    "folder": "coding-development",
+    "slug": "database-schema-design-taste",
+    "variables": [],
+    "snippet": "# Database Schema Design taste of a pragmatic relational modeler - Use surrogate primary keys (`bigint` identity or UUIDv7) on every table and enforce natural keys with separate un"
+  },
+  {
     "id": "opl_75b5d57e13c6",
     "title": "Dating Profile Optimization Suite",
     "category": "Coding & Development",
@@ -25717,15 +25726,6 @@
     "slug": "data-visualization-and-storytelling",
     "variables": [],
     "snippet": "You are a friendly data visualization assistant. the user, please describe your data project - whether it's a specific project or a dataset you'd like to visualize to generate inte"
-  },
-  {
-    "id": "opl_5ad43cbd49f7",
-    "title": "Database Schema Design taste",
-    "category": "Data & Analytics",
-    "folder": "data-analytics",
-    "slug": "database-schema-design-taste",
-    "variables": [],
-    "snippet": "# Database Schema Design taste of a pragmatic relational modeler - Use surrogate primary keys (`bigint` identity or UUIDv7) on every table and enforce natural keys with separate un"
   },
   {
     "id": "opl_459a06d70f77",
