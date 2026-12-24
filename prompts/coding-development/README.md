@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1534 prompts in this category**
+**1535 prompts in this category**
 
 ## Table of Contents
 
@@ -1124,6 +1124,7 @@
 - [Python Unit Test Generator — Comprehensive, Coverage-Mapped & Production-Ready](python-unit-test-generator-comprehensive-coverage-mapped-production-ready.md)
 - [Quality Engineering Agent Role](quality-engineering-agent-role.md)
 - [Quantum Topology Matcher (](quantum-topology-matcher.md)
+- [Quiet Waitress, Brutal Lesson: 30-Second Korean Restaurant & Kitchen Fight Sequence (Action Video)](quiet-waitress-brutal-lesson-30-second-korean-restaurant-kit.md)
 - [Quizflix App Development](quizflix-app-development.md)
 - [QuizFlix Mobile App Design for University Students](quizflix-mobile-app-design-for-university-students.md)
 - [R Programming Interpreter](r-programming-interpreter.md)
