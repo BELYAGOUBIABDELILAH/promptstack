@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**271 prompts in this category**
+**270 prompts in this category**
 
 ## Table of Contents
 
@@ -195,7 +195,6 @@
 - [Orchestration Agent Manager](orchestration-agent-manager.md)
 - [Overqualification Narrative Architect](overqualification-narrative-architect.md)
 - [Oxford 3000: Step-by-Step Vocabulary Coach](oxford-3000-step-by-step-vocabulary-coach.md)
-- [Pandas Data Analysis taste](pandas-data-analysis-taste.md)
 - [Passenger Seat Car Selfie (golden hour, candid)](passenger-seat-car-selfie-golden-hour-candid.md)
 - [Patent Illustration Design with SolidWorks and Origin Styles](patent-illustration-design-with-solidworks-and-origin-styles.md)
 - [Personal "Operating Manual"](personal-operating-manual.md)

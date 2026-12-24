@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1528 prompts in this category**
+**1529 prompts in this category**
 
 ## Table of Contents
 
@@ -1001,6 +1001,7 @@
 - [Packling List Checker](packling-list-checker.md)
 - [Page-by-Page Build](page-by-page-build.md)
 - [Paladin Octem Plus (Research Swarm)](paladin-octem-plus-research-swarm.md)
+- [Pandas Data Analysis taste](pandas-data-analysis-taste.md)
 - [Password Generator](password-generator.md)
 - [Pathology Slide Analysis Assistant](pathology-slide-analysis-assistant.md)
 - [Pay Appraisal](pay-appraisal.md)
