@@ -1,8 +1,8 @@
 {
   "folder": "image-design",
   "name": "Image & Design",
-  "last_updated": "2026-12-24T01:21:40.235Z",
-  "total": 638,
+  "last_updated": "2026-12-24T02:21:38.140Z",
+  "total": 637,
   "prompts": [
     {
       "id": "opl_d614fa9da78c",
@@ -4180,27 +4180,6 @@
       ],
       "revision": 1,
       "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_4c7eb882d542.json"
-    },
-    {
-      "id": "opl_f86a92b1c3ba",
-      "slug": "faroese-turf-roof-village-above-a-sea-gorge-at-golden-hour-image-to-video-animation",
-      "title": "Faroese Turf-Roof Village Above a Sea Gorge at Golden Hour (Image-to-Video Animation)",
-      "prompt": "Start from the step 2 image \"Turf-Roofed Faroese Village Above a Sea Gorge at Golden Hour\" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. Keep the cluster of about ten turf-roof houses on the left-center terrace (most black or very dark, one bright red near the center), the a few white sheep on the lower-left foreground slope, the tall waterfall on the right plunging into the deep teal inlet, the golden sidelight from the left, the distant headland, the sky, and the style exactly as in the image. The waterfall continuously falls and mists at the base; teal water gently surges and foams against the cliff; grass and turf roofs barely stir in a light wind; the sheep stay put; warm light holds. Very slow gentle camera drift, no new objects, no people appearing, no cars, no boats, no cuts, no text, no logos. Natural, realistic motion and soft coastal ambience.",
-      "category": "Image & Design",
-      "folder": "image-design",
-      "variables": [
-        {
-          "name": "duration",
-          "default": "6"
-        }
-      ],
-      "provenance_status": "needs-review",
-      "lifecycle_status": "draft",
-      "source_ids": [
-        "src_c7372fdd4131"
-      ],
-      "revision": 1,
-      "url": "https://prompts.axiomrepo.tech/v1/prompts/opl_f86a92b1c3ba.json"
     },
     {
       "id": "opl_6baf7b5f8a64",

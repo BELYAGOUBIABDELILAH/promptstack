@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**325 prompts in this category**
+**326 prompts in this category**
 
 ## Table of Contents
 
@@ -117,6 +117,7 @@
 - [Exclusive Warm Weather Getaway](exclusive-warm-weather-getaway.md)
 - [explain a Concept via Allegorical Story](explain-a-concept-via-allegorical-story.md)
 - [Extract a Writing Outline from Scientific Content](extract-a-writing-outline-from-scientific-content.md)
+- [Faroese Turf-Roof Village Above a Sea Gorge at Golden Hour (Image-to-Video Animation)](faroese-turf-roof-village-above-a-sea-gorge-at-golden-hour-i.md)
 - [Faroese Turf-Roof Village Above a Sea Gorge at Golden Hour Scene Concept Brief Builder](faroese-turf-roof-village-above-a-sea-gorge-at-golden-hour-s.md)
 - [Feature coding template](feature-coding-template.md)
 - [Finding the company](finding-the-company.md)
