@@ -2,7 +2,7 @@
 
 [← Back to main index](../../README.md)
 
-**1531 prompts in this category**
+**1532 prompts in this category**
 
 ## Table of Contents
 
@@ -127,6 +127,7 @@
 - [Analyze Database Schema and Relationships](analyze-database-schema-and-relationships.md)
 - [Analyze PDF and Create MATLAB Code](analyze-pdf-and-create-matlab-code.md)
 - [Analyze Stack Trace](analyze-stack-trace.md)
+- [Ancient Egyptians Casually Use Modern Tech: Six-Vignette Comedy Montage (20s Video)](ancient-egyptians-casually-use-modern-tech-six-vignette-come.md)
 - [Ancient Roman Floor Mosaic of an Octopus and Fishing Boats](ancient-roman-floor-mosaic-of-an-octopus-and-fishing-boats.md)
 - [Android AI App Security Specialist Task](android-ai-app-security-specialist-task.md)
 - [Android Update Checker Script for Pydroid 3](android-update-checker-script-for-pydroid-3.md)
